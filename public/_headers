@@ -1,4 +1,20 @@
+# Cabeceras de Cloudflare (static assets).
 /*
   X-Content-Type-Options: nosniff
   Referrer-Policy: strict-origin-when-cross-origin
+
+# Copia de revisión: solo la dirección de pruebas queda fuera de Google. bikesunrise.com sí se indexa.
+https://web.bikesunriseproject.workers.dev/*
   X-Robots-Tag: noindex
+
+# Ficheros con nombre único por versión: caché larga
+/_next/static/*
+  Cache-Control: public, max-age=31536000, immutable
+/fonts/*
+  Cache-Control: public, max-age=31536000, immutable
+
+# Imágenes: un mes en el navegador
+/images/*
+  Cache-Control: public, max-age=2592000
+/gpx/*
+  Cache-Control: public, max-age=86400

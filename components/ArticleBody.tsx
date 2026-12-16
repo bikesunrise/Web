@@ -3,23 +3,26 @@ import Link from 'next/link';
 import {BookOpen, ListChecks, ArrowUpRight} from 'lucide-react';
 import {plain,heading,chaptersFor,hasContent} from '@/lib/article';
 import {conIconos} from '@/lib/iconos';
+import {nivelarBloques} from '@/lib/titulos';
 import MapaRuta from '@/components/MapaRuta';
 import {MAPAS} from '@/lib/mapas';
+import {aMedida,srcsetDe,medidas,optimizarHtml} from '@/lib/imagenes';
 export default function ArticleBody({blocks,title,guide=false,cover}:{blocks:Block[];title:string;guide?:boolean;cover?:string}){
  const chapters=chaptersFor(blocks,guide);
  const destinations=entries.filter(e=>e.kind==='journey').slice(0,6);
  function render(b:Block,key:number){const v=b.value;const mr0=typeof v==='string'&&v.match(/class="bs-mapa-ruta" data-mapa="([a-z0-9-]+)"/);if(mr0&&MAPAS[mr0[1]])return <MapaRuta datos={MAPAS[mr0[1]]} key={key}/>;if(!hasContent(b))return null;
-  if(b.type==='destinations')return <div className="guide-destinations" key={key}>{destinations.map(e=><Link href={e.path+'/'} key={e.path}><img src={imageFor(e)} alt="" loading="lazy"/><span>{e.title.replace('Viajar en bicicleta por ','')}<b aria-hidden="true">↗</b></span></Link>)}</div>;
+  if(b.type==='destinations')return <div className="guide-destinations" key={key}>{destinations.map(e=><Link href={e.path+'/'} key={e.path}><img src={aMedida(imageFor(e),800)} alt="" loading="lazy" decoding="async" {...medidas(imageFor(e))}/><span>{e.title.replace('Viajar en bicicleta por ','')}<b aria-hidden="true">↗</b></span></Link>)}</div>;
   if(b.type==='html'&&typeof v==='string'){
    const mr=v.match(/class="bs-mapa-ruta" data-mapa="([a-z0-9-]+)"/);if(mr&&MAPAS[mr[1]])return <MapaRuta datos={MAPAS[mr[1]]} key={key}/>;
-   if(/^\s*<(ul|ol)[ >]/.test(v))return <div className="editorial-interest" key={key}><span className="interest-label"><ListChecks size={17} aria-hidden="true"/> En detalle</span><div dangerouslySetInnerHTML={{__html:v}}/></div>;
-   return <div className={'rich-block '+(/<table[ >]/.test(v)?'table-scroll':'')+(/class="bs-/.test(v)?' bs-bloque':'')} key={key} dangerouslySetInnerHTML={{__html:conIconos(v)}}/>;
+   if(/^\s*<(ul|ol)[ >]/.test(v))return <div className="editorial-interest" key={key}><span className="interest-label"><ListChecks size={17} aria-hidden="true"/> En detalle</span><div dangerouslySetInnerHTML={{__html:optimizarHtml(v)}}/></div>;
+   return <div className={'rich-block '+(/<table[ >]/.test(v)?'table-scroll':'')+(/class="bs-/.test(v)?' bs-bloque':'')} key={key} dangerouslySetInnerHTML={{__html:optimizarHtml(conIconos(v))}}/>;
   }
+  if(b.type==='h2')return <h2 key={key}>{v}</h2>;
   if(b.type==='h3')return <h3 key={key}>{v}</h3>;
   if(b.type==='h4')return <h4 key={key}>{v}</h4>;
   if(b.type==='p')return <p key={key}>{v}</p>;
   if(b.type==='blockquote')return <blockquote key={key}>{v}</blockquote>;
-  if(b.type==='figure'&&typeof v==='string'&&v.startsWith('/images/'))return <figure key={key}><img src={v} alt={`Fotografía de ${title}`} loading="lazy"/></figure>;
+  if(b.type==='figure'&&typeof v==='string'&&v.startsWith('/images/'))return <figure key={key}><img src={aMedida(v,1400)} srcSet={srcsetDe(v)} sizes="(max-width: 900px) 100vw, 900px" alt={`Fotografía de ${title}`} loading="lazy" decoding="async" {...medidas(v)}/></figure>;
   if((b.type==='ul'||b.type==='ol')&&Array.isArray(v)){const Tag=b.type;return <div className="editorial-interest" key={key}><span className="interest-label"><ListChecks size={17} aria-hidden="true"/> En detalle</span><Tag>{v.map((x,j)=><li key={j}>{x}</li>)}</Tag></div>}
   return null;
  }
@@ -64,14 +67,14 @@ export default function ArticleBody({blocks,title,guide=false,cover}:{blocks:Blo
   return result;
  }
  return <div className="article-body editorial-body magazine-body">
- <div className="reading-meta"><span><BookOpen size={16} aria-hidden="true"/> CUADERNO BIKESUNRISE</span><span>{readMinutes} min de lectura aprox.</span></div>
+ <div className="reading-meta"><span><BookOpen size={16} aria-hidden="true"/> {readMinutes} min de lectura</span></div>
  <div className="magazine-layout"><div className="magazine-main">
  {chapters.map((c,i)=>{
- const bs=!c.title?c.blocks.filter(b=>!isParagraph(b)||plain(String(b.value)).toLocaleLowerCase()!==title.toLocaleLowerCase()):c.blocks;
+ const bs=nivelarBloques(!c.title?c.blocks.filter(b=>!isParagraph(b)||plain(String(b.value)).toLocaleLowerCase()!==title.toLocaleLowerCase()):c.blocks,c.title?2:1);
  if(!bs.length)return null;
  return <section className={'editorial-chapter '+(!c.title?'chapter-intro':'')} id={c.title?`capitulo-${i}`:undefined} key={i}>
  {c.title&&<header><span className="chapter-number">{String(i).padStart(2,'0')}</span>{c.html?<h2 dangerouslySetInnerHTML={{__html:c.html}}/>:<h2>{c.title}</h2>}</header>}
- {!c.title&&cover&&bs.length>0&&!bs.some(isPhoto)?<div className="editorial-opening"><div className="opening-copy">{content(bs.slice(0,2))}</div><figure><img src={cover} alt={title} loading="lazy"/></figure>{bs.length>2&&<div className="opening-rest">{content(bs.slice(2))}</div>}</div>:chapterBody(bs,i)}
+ {!c.title&&cover&&bs.length>0&&!bs.some(isPhoto)?<div className="editorial-opening"><div className="opening-copy">{content(bs.slice(0,2))}</div><figure><img src={aMedida(cover,1400)} srcSet={srcsetDe(cover)} sizes="(max-width: 900px) 100vw, 50vw" alt={title} loading="lazy" decoding="async" {...medidas(cover)}/></figure>{bs.length>2&&<div className="opening-rest">{content(bs.slice(2))}</div>}</div>:chapterBody(bs,i)}
  </section>})}
  </div>
  {chapters.some(c=>c.title)&&<aside className="reading-rail"><nav aria-label="Índice de lectura"><span className="rail-label">EN ESTE ARTÍCULO</span>{chapters.map((c,i)=>c.title&&<a href={'#capitulo-'+i} key={i}><small>{String(i).padStart(2,'0')}</small><span>{c.title}</span></a>)}<Link className="rail-explore" href="/blog/">Más historias y guías <ArrowUpRight size={16} aria-hidden="true"/></Link></nav></aside>}

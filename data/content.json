@@ -3576,7 +3576,7 @@
       },
       {
         "type": "html",
-        "value": "<ul><li><a href=\"https://en.eurovelo.com/ev13\" rel=\"noopener noreferrer\">EuroVelo 13 – Página oficial</a></li><li><a href=\"https://ev13.eu/mobile/en/\" rel=\"noopener noreferrer\">Mapa interactivo de la EuroVelo 13</a></li></ul>"
+        "value": "<ul><li><a href=\"https://en.eurovelo.com/ev13\" rel=\"noopener noreferrer\">EuroVelo 13 – Página oficial</a></li><li><a href=\"https://en.eurovelo.com/ev13\" rel=\"noopener noreferrer\">Mapa interactivo de la EuroVelo 13</a></li></ul>"
       }
     ]
   },

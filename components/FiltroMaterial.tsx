@@ -52,7 +52,7 @@ export default function FiltroMaterial({ actual, cuentas, total, onSelect }: Pro
           if (!presentes.length) return null;
           return (
             <section key={titulo} className="filtro-grupo">
-              <h3><Icon size={17} strokeWidth={1.6} aria-hidden="true" />{titulo}</h3>
+              <h2 className="filtro-titulo"><Icon size={17} strokeWidth={1.6} aria-hidden="true" />{titulo}</h2>
               {presentes.map((c) => <Fila key={c} cat={c} texto={TIPO.get(c)?.h1 ?? c} n={cuentas[c]} />)}
             </section>
           );

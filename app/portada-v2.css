@@ -289,5 +289,8 @@
 @media (max-width:420px){.pv2 .pie-in{grid-template-columns:1fr}
 .pv2 .legal{flex-direction:column}}
 @media (min-width:901px) and (max-width:1180px){.pv2 .ficha{width:min(280px,calc(100% - 36px))}}
-.pv2 h1,.pv2 h2,.pv2 h3,.pv2 .a-tit,.pv2 .d-pais,.pv2 .h-pais,.pv2 .v-tit,.pv2 .pie-marca,.pv2 .marca{font-family:var(--serif)!important;font-weight:800!important;letter-spacing:-.04em!important;font-variation-settings:"SOFT" 100,"WONK" 1!important;text-transform:none!important}
+.pv2 h1,.pv2 .a-tit,.pv2 .d-pais,.pv2 .h-pais,.pv2 .v-tit,.pv2 .pie-marca,.pv2 .marca{font-family:var(--serif)!important;font-weight:800!important;letter-spacing:-.04em!important;font-variation-settings:"SOFT" 100,"WONK" 1!important;text-transform:none!important}
 .pv2 .cuerpo h2 span{font-weight:600!important;letter-spacing:-.02em!important}
+/* H2 y H3 en Firjar 700, como el resto de la web (16/12/2026) */
+.pv2 h2,.pv2 h3{font-family:var(--subtitulos)!important;font-weight:700!important;font-variation-settings:normal!important}
+.pv2 .cuerpo h2 span{font-weight:700!important}

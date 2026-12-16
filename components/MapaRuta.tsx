@@ -51,7 +51,7 @@ export default function MapaRuta({ datos }: { datos: DatosMapa }) {
   const pueblos: Poi[] = datos.pois.filter((p) => !p.tipo && p.km != null).map((p) => ({ tipo: 'pueblo', nombre: p.nombre, km: Number(String(p.km).replace(',', '.')), lat: p.lat, lon: p.lon }));
   return (
     <figure className="bs-mapa-ruta-fig guia-ruta">
-      <div ref={ref} className="bs-mapa-ruta-map" aria-label="Mapa interactivo de la ruta" />
+      <div ref={ref} className="bs-mapa-ruta-map" role="region" aria-label="Mapa interactivo de la ruta" />
       {datos.perfil && <Perfil track={datos.perfil} pueblos={pueblos} km={km} onKm={setKm} />}
       <figcaption>
         <ul>

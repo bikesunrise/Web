@@ -1,0 +1,11 @@
+// Despliegue en Cloudflare Workers (web estática exportada por Next.js en out/).
+// not_found_handling sirve out/404.html con código 404 en las direcciones que no existen.
+{
+  "name": "web",
+  "compatibility_date": "2026-11-01",
+  "assets": {
+    "directory": "./out",
+    "not_found_handling": "404-page",
+    "html_handling": "auto-trailing-slash"
+  }
+}

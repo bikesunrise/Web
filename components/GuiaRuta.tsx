@@ -10,6 +10,7 @@ import 'leaflet/dist/leaflet.css';
 import 'maplibre-gl/dist/maplibre-gl.css';
 import { fondoMapa } from '@/lib/mapaBase';
 import { ICONOS, conIconos } from '@/lib/iconos';
+import { nivelarHtml } from '@/lib/titulos';
 
 export type Punto = [number, number, number, number]; // lat, lon, km, altitud
 export type Poi = { tipo: string; nombre: string; km: number; // en guías sin traza puede venir null
@@ -51,7 +52,7 @@ const TIPO: Record<string, { nombre: string; icono: string; color: string }> = {
 };
 const Icono = ({ n }: { n: string }) => <span className="gr-ico" dangerouslySetInnerHTML={{ __html: ICONOS[n] ?? '' }} />;
 const Cinta = ({ children }: { children: string }) => <div className="gr-cinta"><span>{children}</span></div>;
-const Html = ({ html, className }: { html: string; className?: string }) => <div className={className} dangerouslySetInnerHTML={{ __html: conIconos(html) }} />;
+const Html = ({ html, className }: { html: string; className?: string }) => <div className={className} dangerouslySetInnerHTML={{ __html: conIconos(nivelarHtml(html, 1).html) }} />;
 
 // Barra de pestañas en una sola fila, sin desplazamiento lateral: columnas iguales (el título puede ir
 // en dos líneas) y, si no caben todas, la última columna es «Más», un menú con el resto.
@@ -88,14 +89,14 @@ function Pestanas({ lista, activa, onElegir }: { lista: { id: string; titulo: st
         <button key={p.id} type="button" role="tab" id={`tab-${p.id}`} aria-selected={activa === p.id} aria-controls={`panel-${p.id}`} onClick={() => onElegir(p.id)}>{p.titulo}</button>
       ))}
       {resto.length > 0 && (
-        <div className="gr-tabs-mas">
-          <button type="button" aria-haspopup="true" aria-expanded={abierto} aria-selected={!!enResto} className={enResto ? 'activa' : undefined} onClick={() => setAbierto((v) => !v)}>
+        <div className="gr-tabs-mas" role="presentation">
+          <button type="button" role="tab" aria-expanded={abierto} aria-controls="gr-tabs-menu" aria-selected={!!enResto} className={enResto ? 'activa' : undefined} onClick={() => setAbierto((v) => !v)}>
             {enResto ? enResto.titulo : `Más (${resto.length})`}<svg viewBox="0 0 12 8" aria-hidden="true"><path d="M1 1.5l5 5 5-5" fill="none" stroke="currentColor" strokeWidth="1.6" /></svg>
           </button>
-          {abierto && (
-            <ul className="gr-tabs-menu">
+          {(
+            <ul className="gr-tabs-menu" id="gr-tabs-menu" role="presentation" hidden={!abierto}>
               {resto.map((p) => (
-                <li key={p.id}><button type="button" role="tab" id={`tab-${p.id}`} aria-selected={activa === p.id} aria-controls={`panel-${p.id}`} onClick={() => { onElegir(p.id); setAbierto(false); }}>{p.titulo}</button></li>
+                <li key={p.id} role="presentation"><button type="button" role="tab" id={`tab-${p.id}`} aria-selected={activa === p.id} aria-controls={`panel-${p.id}`} onClick={() => { onElegir(p.id); setAbierto(false); }}>{p.titulo}</button></li>
               ))}
             </ul>
           )}
@@ -195,8 +196,8 @@ function Galeria({ fotos }: { fotos: Foto[] }) {
   );
 }
 
-export default function GuiaRuta({ guia, titulo, portada, portadaCredito, faqHtml, conclusionHtml, relacionadas }: {
-  guia: Guia; titulo: string; portada: string; portadaCredito?: { credito: string; enlace: string; alt: string }; faqHtml?: string; conclusionHtml?: string; relacionadas: Relacionada[];
+export default function GuiaRuta({ guia, titulo, portada, portadaImg, portadaCredito, faqHtml, conclusionHtml, relacionadas }: {
+  guia: Guia; titulo: string; portada: string; portadaImg?: { src: string; srcSet?: string; sizes: string; width?: number; height?: number }; portadaCredito?: { credito: string; enlace: string; alt: string }; faqHtml?: string; conclusionHtml?: string; relacionadas: Relacionada[];
 }) {
   const { track, pois, ficha } = guia;
   const segmentos = guia.segmentos ?? [];
@@ -289,7 +290,8 @@ export default function GuiaRuta({ guia, titulo, portada, portadaCredito, faqHtm
   const lista = pois.filter((p) => p.tipo === filtro && (p.nombre || filtro === 'agua'));
   return (
     <div className="guia-ruta">
-      <header className="gr-portada" style={{ backgroundImage: `url('${portada}')` }}>
+      <header className="gr-portada">
+        {portadaImg ? <img className="foto-portada" {...portadaImg} alt={portadaCredito?.alt || ''} fetchPriority="high" decoding="async" /> : <div className="foto-portada" style={{ backgroundImage: `url('${portada}')`, backgroundSize: 'cover', backgroundPosition: 'center' }} />}
         <div className="gr-portada-txt">
           <Link className="gr-volver" href="/rutas/">← Rutas</Link>
           <h1>{titulo}</h1>
@@ -341,7 +343,7 @@ export default function GuiaRuta({ guia, titulo, portada, portadaCredito, faqHtm
               </button>
             ))}
           </div>
-          <div ref={mapaRef} className="gr-mapa" aria-label="Mapa interactivo de la ruta" />
+          <div ref={mapaRef} className="gr-mapa" role="region" aria-label="Mapa interactivo de la ruta" />
           {segmentos.length > 0 && <ul className="gr-leyenda">{segmentos.filter((sg, i) => segmentos.findIndex((o) => o.nombre === sg.nombre) === i).map((sg) => <li key={sg.nombre}><i style={{ background: sg.color, opacity: sg.discontinuo ? 0.6 : 1 }} />{sg.nombre}</li>)}</ul>}
           {hayTraza && <Perfil track={track} pueblos={pois.filter((p) => p.tipo === 'pueblo')} km={km} onKm={setKm} />}
           <div className="gr-acciones">
@@ -356,7 +358,7 @@ export default function GuiaRuta({ guia, titulo, portada, portadaCredito, faqHtm
       <section className="gr-pestanas" aria-label="Información práctica">
         <Pestanas lista={[...ficha.pestanas, { id: 'lugares', titulo: 'Lugares' }]} activa={tab} onElegir={setTab} />
         <div className="gr-paneles">
-          {ficha.pestanas.map((p) => <div key={p.id} role="tabpanel" id={`panel-${p.id}`} aria-labelledby={`tab-${p.id}`} hidden={tab !== p.id} className={'gr-panel rich-block ' + (p.id === 'lo-mejor' ? 'gr-panel--dos' : '')} dangerouslySetInnerHTML={{ __html: conIconos(p.html) }} />)}
+          {ficha.pestanas.map((p) => <div key={p.id} role="tabpanel" id={`panel-${p.id}`} aria-labelledby={`tab-${p.id}`} hidden={tab !== p.id} className={'gr-panel rich-block ' + (p.id === 'lo-mejor' ? 'gr-panel--dos' : '')} dangerouslySetInnerHTML={{ __html: conIconos(nivelarHtml(p.html, 1).html) }} />)}
           <div role="tabpanel" id="panel-lugares" aria-labelledby="tab-lugares" hidden={tab !== 'lugares'} className="gr-panel">
             <div className="gr-filtros" role="group" aria-label="Tipo de lugar">
               {tipos.map((t) => <button key={t} type="button" aria-pressed={filtro === t} onClick={() => setFiltro(t)}><Icono n={TIPO[t].icono} />{TIPO[t].nombre}</button>)}

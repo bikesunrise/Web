@@ -34,7 +34,10 @@ La importación pública no equivale a una migración completa de WordPress: tod
 - `data/content.json`: artículos, páginas y crónicas importadas.
 - `app/globals.css`: diseño y responsive.
 - `public/images`: fotografía propia y recursos locales.
-- `public/_headers`: cabeceras Cloudflare. Incluye `X-Robots-Tag: noindex` para que esta copia de revisión no compita con la web actual. Retirarlo SOLO al preparar la migración del dominio principal.
+- `public/_headers`: cabeceras Cloudflare. `X-Robots-Tag: noindex` solo se aplica a la dirección de pruebas (web.bikesunriseproject.workers.dev); en bikesunrise.com la web se indexa. También fija la caché de scripts, letras e imágenes.
+- `wrangler.jsonc`: despliegue en Cloudflare Workers; sirve `404.html` en las direcciones que no existen.
+- `scripts/variantes.py`: crea versiones WebP de 800, 1400 y 2400 px de cada imagen de `public/images` y el índice `data/variantes.json`. Ejecutarlo después de añadir o cambiar imágenes, antes de `npm run build`.
+- `fonts-originales/`: letras TTF completas. En `public/fonts` solo van las versiones WOFF2 recortadas al alfabeto latino (pyftsubset).
 - `public/_redirects`: dos redirecciones propuestas; revisar su equivalencia editorial antes del lanzamiento.
 
 ## Fuentes técnicas

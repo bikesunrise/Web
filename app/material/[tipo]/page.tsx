@@ -1,3 +1,4 @@
+import { titulo } from '@/lib/seo';
 // Páginas por tipo de material (/material/<tipo>/): cabecera con patrón, todos los productos de ese tipo
 // y los artículos de Bikesunrise sobre el tema. Los tipos están en data/material-tipos.json.
 // Más adelante cada producto tendrá su página en /material/<tipo>/<producto>/ cuando tenga reseña.
@@ -24,7 +25,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { tipo } = await params;
   const t = TIPOS.find((x) => x.slug === tipo);
   if (!t) return {};
-  return { title: t.titulo, description: t.intro.slice(0, 158), alternates: { canonical: `/material/${t.slug}/` } };
+  return { title: titulo(t.titulo), description: t.intro.slice(0, 158), alternates: { canonical: `/material/${t.slug}/` }, openGraph: { title: t.titulo, description: t.intro.slice(0, 158), url: `/material/${t.slug}/`, images: [{ url: '/images/og-bikesunrise.jpg', width: 1200, height: 630 }] } };
 }
 
 export default async function TipoMaterial({ params }: Props) {
@@ -40,7 +41,7 @@ export default async function TipoMaterial({ params }: Props) {
   return (
     <>
       <Header />
-      <main className="inner-page archive-page">
+      <main id="contenido" className="inner-page archive-page">
         <section className="archive-hero editorial-hero topographic-hero patron-hero">
           <div>
             <span className="section-kicker"><Link href="/material-para-bikepacking/">MATERIAL</Link> / {t.h1.toUpperCase()}</span>

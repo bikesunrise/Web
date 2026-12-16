@@ -22,10 +22,8 @@ export function imageFor(entry: Entry) {
   if (key.includes('ruta') || key.includes('eurovelo')) return '/images/routes.jpg';
   return '/images/journey.jpg';
 }
-export function category(path: string) {
-  const first = path.split('/')[1];
-  return ({viajes:'Expedición',rutas:'Ruta',resenas:'Reseña',eurovelo:'EuroVelo',seguros:'Seguros',herramientas:'Herramientas',viajar:'Guía'} as Record<string,string>)[first] || 'Guía';
-}
+export { category } from './categoria';
+import { category } from './categoria';
 export const archiveSources: Record<string,string[]> = {
   '/blog': ['article','journey'], '/portfolio/viajes': ['viajes'], '/portfolios':['viajes'],
   '/rutas':['rutas'], '/resenas':['resenas'], '/eurovelo':['eurovelo'],
