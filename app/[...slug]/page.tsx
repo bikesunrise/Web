@@ -7,7 +7,7 @@ import ArchiveBrowser from '@/components/ArchiveBrowser';
 import FotoPortada from '@/components/FotoPortada';
 import { aMedida, srcsetDe, medidas } from '@/lib/imagenes';
 import DatosEstructurados from '@/components/DatosEstructurados';
-import { titulo, absoluta, SIN_INDICE, CANONICA, AUTOR, EDITOR, SITIO } from '@/lib/seo';
+import { titulo, absoluta, SIN_INDICE, CANONICA, AUTOR, EDITOR, SITIO, MODIFICADO, faqDe } from '@/lib/seo';
 import type { Entry } from '@/lib/content';
 import ArticleRoadmap,{ArticleSummary} from '@/components/ArticleRoadmap';
 import ArticleBody from '@/components/ArticleBody';
@@ -30,7 +30,8 @@ function ldDe(e:Entry){
  const migas=[['/','Inicio'],...(padre?[padre]:[]),[e.path+'/',e.title]].map(([u,n],i)=>({'@type':'ListItem',position:i+1,name:n,item:SITIO+(u.endsWith('/')?u:u+'/')}));
  const out:object[]=[{'@type':'BreadcrumbList',itemListElement:migas}];
  const legal=/aviso-legal|privacidad|cookies|contacto/.test(e.path);
- if((e.kind==='article'||e.kind==='journey'||e.kind==='page')&&e.blocks.length&&!legal)out.push({'@type':'Article',headline:e.title.slice(0,110),description:e.excerpt?.slice(0,200)||undefined,image:[absoluta(aMedida(imageFor(e),1400))],...(e.date?{datePublished:e.date,dateModified:e.date}:{}),author:AUTOR,publisher:EDITOR,mainEntityOfPage:SITIO+e.path+'/',inLanguage:'es'});
+ if((e.kind==='article'||e.kind==='journey'||e.kind==='page')&&e.blocks.length&&!legal)out.push({'@type':'Article',headline:e.title.slice(0,110),description:e.excerpt?.slice(0,200)||undefined,image:[absoluta(aMedida(imageFor(e),1400))],...(e.date?{datePublished:e.date,dateModified:MODIFICADO[e.path]||e.date}:{}),author:AUTOR,publisher:EDITOR,mainEntityOfPage:SITIO+e.path+'/',inLanguage:'es'});
+ const faq=legal?undefined:faqDe(e.blocks.map(b=>String((b as {value?:unknown}).value??'')));if(faq)out.push(faq);
  if(e.kind==='archive')out.push({'@type':'CollectionPage',name:e.title,url:SITIO+e.path+'/',inLanguage:'es',isPartOf:{'@type':'WebSite',name:'Bikesunrise',url:SITIO+'/'}});
  return out;
 }
