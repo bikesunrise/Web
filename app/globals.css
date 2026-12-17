@@ -605,5 +605,18 @@ main:not(.illustrated-story) .magazine-body .editorial-chapter>header .chapter-n
 .illustrated-story .editorial-chapter:has(+.editorial-chapter:nth-child(4n+4)){--siguiente:#294638}
 .illustrated-story .editorial-chapter:last-child{--siguiente:#f9f7f2}
 .illustrated-story .editorial-chapter::after{background:var(--siguiente,#f9f7f2)}
-.illustrated-story .editorial-chapter:is(:has(+.editorial-chapter),:last-child){background-image:linear-gradient(to bottom,transparent calc(100% - 140px),color-mix(in srgb,var(--siguiente) 70%,transparent) 100%)}
+.illustrated-story .editorial-chapter:is(:has(+.editorial-chapter),:last-child){background-image:linear-gradient(to bottom,transparent calc(100% - 140px),color-mix(in srgb,var(--siguiente) 70%,transparent) 100%),var(--veta-cap,none);background-size:auto,1000px;background-repeat:no-repeat,repeat}
 @media (max-width:760px){.illustrated-story .editorial-chapter{padding-bottom:130px}}
+
+/* Veta orgánica de fondo en los artículos (17/12/2026): baldosa sin costuras (bocetos/portadas-pais/veta_mosaico.py).
+   Cada artículo tiene su color; en los capítulos ilustrados, cada banda el suyo según su fondo. */
+main.article-page[data-veta]{background-repeat:repeat;background-size:1000px}
+main.article-page[data-veta="ocre"]{background-image:url(/images/veta/ocre.svg)}
+main.article-page[data-veta="salvia"]{background-image:url(/images/veta/salvia.svg)}
+main.article-page[data-veta="tierra"]{background-image:url(/images/veta/tierra.svg)}
+main.article-page[data-veta="pizarra"]{background-image:url(/images/veta/pizarra.svg)}
+main.article-page[data-veta="tinta"]{background-image:url(/images/veta/tinta.svg)}
+.illustrated-story .editorial-chapter:nth-child(4n+1){--veta-cap:url(/images/veta/ocre.svg)}
+.illustrated-story .editorial-chapter:nth-child(4n+2){--veta-cap:url(/images/veta/salvia.svg)}
+.illustrated-story .editorial-chapter:nth-child(4n+3){--veta-cap:url(/images/veta/tierra.svg)}
+.illustrated-story .editorial-chapter:nth-child(4n+4){--veta-cap:url(/images/veta/crema.svg)}
