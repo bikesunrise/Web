@@ -10,6 +10,7 @@ import { imageFor, byPath } from '@/lib/content';
 import fotosAmerica from './historia-v2/fotos.json';
 import trazos from './historia-v2/trazos.json';
 import heroes from './historia-v2/heroes.json';
+import carteles from './historia-v2/carteles.json';
 import HistoriaCliente from './historia-v2/HistoriaCliente';
 import { pie, filtroTinta } from './portada-v2/pie';
 
@@ -119,8 +120,7 @@ export default function HistoriaV2({ entry }: { entry: Entry }) {
       previo = a;
     });
   }
-  const capa = heroIlustrado(slug);
-  const hero: Foto = am?.hero || { src: imageFor(entry), alt: `Paisaje del viaje en bicicleta por ${pais}` };
+  const cartel = (carteles as Record<string, { ar: number; tinta: string; sub: string; etiquetas: { x: number; y: number; t: string; izq: boolean }[] }>)[slug];
   const lede = intro.find((b) => b.type === 'p');
   const titulados = capitulos.map((c, k) => ({ t: c.titulo, k })).filter((x) => x.t);
   const resumen = entry.summary?.length ? entry.summary : titulados.map((x) => x.t);
@@ -176,22 +176,21 @@ export default function HistoriaV2({ entry }: { entry: Entry }) {
   return (
     <div className="hv2 hv3">
       <div dangerouslySetInnerHTML={{ __html: filtroTinta }} />
-      <header className={'b-hero' + (capa ? ' b-hero--capas b-hero--ilu' : '')}
-        style={{ '--fxd': capa?.fx ?? 0.5, '--fxm': capa?.fxm ?? capa?.fx ?? 0.5, '--fy': capa?.fy ?? 0.5, '--ix': 0, '--ar': capa?.ar ?? 16 / 9, '--tinta': capa?.tinta ?? '#fff', '--cielo': capa?.cielo ?? '#1d2a26', '--find': capa?.fin ?? 1, '--finm': capa?.finm ?? capa?.fin ?? 1, '--based': capa?.base ?? 0.62, '--basem': capa?.basem ?? capa?.base ?? 0.62, '--tam': capa?.tam ?? 0.145, '--letras': Math.max(6, ...pais.split(' ').map((w) => w.length)) } as React.CSSProperties}>
-        {/* la escena tiene la proporción de la foto y la cubre entera: el título se ancla a ella y no se descuadra */}
-        <div className="b-escena">
-          <img className="b-hero-fondo" src={capa ? `/historias/${slug}/hero-fondo.svg` : hero.src} alt={capa ? '' : hero.alt} fetchPriority="high" />
-          {capa ? <img className="b-hero-frente" src={`/historias/${slug}/hero-frente.svg`} alt={capa.alt} /> : null}
-        </div>
-        <div className="b-hero-txt">
-          <p className="b-hero-pre">Viajar en bicicleta por</p>
+      {/* cabecera «cartel» (bocetos/portadas-pais/generar.py): silueta del país con relieve y el recorrido verificado */}
+      <header className="b-cartel" style={{ '--t': cartel?.tinta ?? '#2f3b33' } as React.CSSProperties}>
+        <img className="b-cartel-fondo" src="/historias/fondo-veta.svg" alt="" aria-hidden="true" />
+        <div className="b-cartel-txt">
+          <p className="b-cartel-pre" aria-hidden="true">Viajar en bicicleta por</p>
           <h1><span className="sr-only">Viajar en bicicleta por </span>{pais}</h1>
+          {cartel?.sub ? <p className="b-cartel-sub">{cartel.sub}</p> : null}
+          <p className="b-cartel-ruta"><Link href="/portfolio/viajes/">Historias</Link> <span aria-hidden="true">›</span> {CONT(slug)}</p>
+          <a className="b-cartel-leer" href="#b-leer">Empezar a leer <span aria-hidden="true">↓</span></a>
         </div>
-        {(trazos as Record<string, Trazo>)[slug] ? <TrazoRuta t={(trazos as Record<string, Trazo>)[slug]} pais={pais} /> : null}
-        <div className="b-hero-pie">
-          <p className="b-ruta"><Link href="/portfolio/viajes/">Historias</Link> <span aria-hidden="true">›</span> {CONT(slug)}</p>
-          <a className="b-hero-leer" href="#b-leer">Empezar a leer <span aria-hidden="true">↓</span></a>
-        </div>
+        <figure className="b-cartel-mapa" style={{ '--ar': cartel?.ar ?? 1 } as React.CSSProperties}>
+          <img src={`/historias/${slug}/cartel-mapa.svg`} alt={cartel?.etiquetas.length ? `Mapa de ${pais} con el recorrido en bicicleta de ${cartel.etiquetas[0].t} a ${cartel.etiquetas[1].t}` : `Mapa de ${pais}`} fetchPriority="high" />
+          {cartel?.etiquetas.map((e, k) => <span key={k} className={'b-cartel-et' + (e.izq ? ' izq' : '')} style={{ left: e.x + '%', top: e.y + '%' }} aria-hidden="true">{e.t}</span>)}
+        </figure>
+        <svg className="b-cartel-borde" viewBox="0 0 1440 46" preserveAspectRatio="none" aria-hidden="true"><path d="M0,46 L0,23 C120,34 220,12 360,22 C520,34 640,10 800,24 C960,36 1080,12 1220,22 C1320,30 1390,18 1440,22 L1440,46Z" /></svg>
       </header>
 
       <div className="b-rejilla">

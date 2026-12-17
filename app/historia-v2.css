@@ -182,3 +182,21 @@
 .hv3 .b-destacado--oscuro{background:var(--bosque)}
 .hv3 .b-destacado--oscuro:before{color:var(--arena-2)}
 .hv3 .b-destacado--oscuro p{color:#f3efe6}
+
+/* cabecera «cartel» (17/12/2026): papel con veta finísima, título a la izquierda y el país con su relieve y el recorrido */
+.hv3 .b-cartel{position:relative;overflow:hidden;background:#f4efe4;color:var(--t);display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);align-items:center;gap:clamp(24px,4vw,72px);padding:clamp(40px,6vw,88px) clamp(20px,6vw,96px) clamp(78px,8vw,118px);min-height:min(80vh,760px)}
+.hv3 .b-cartel-fondo{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;pointer-events:none}
+.hv3 .b-cartel-txt{position:relative}
+.hv3 .b-cartel-pre{margin:0 0 10px;font:400 clamp(20px,2.1vw,32px)/1.2 var(--serif);color:var(--t)}
+.hv3 .b-cartel h1{margin:0;color:var(--t);font:800 clamp(56px,8.4vw,150px)/.92 var(--serif);font-variation-settings:"SOFT" 100,"WONK" 1;letter-spacing:-.04em;overflow-wrap:anywhere;hyphens:auto}
+.hv3 .b-cartel-sub{margin:22px 0 0;font:600 13px/1.4 Montserrat,system-ui,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:var(--t)}
+.hv3 .b-cartel-ruta{margin:36px 0 0;font:500 14px/1.4 Montserrat,system-ui,sans-serif;color:var(--t)}
+.hv3 .b-cartel-ruta a{color:inherit;text-underline-offset:3px}
+.hv3 .b-cartel-leer{display:inline-flex;gap:8px;margin-top:14px;padding:12px 20px;border:1.5px solid var(--t);color:var(--t);font:600 14px/1 Montserrat,system-ui,sans-serif;text-decoration:none;background:#faf7ef}
+.hv3 .b-cartel-leer:hover{background:var(--t);color:#faf7ef}
+.hv3 .b-cartel-mapa{--alto:min(64vh,620px);position:relative;margin:0;aspect-ratio:var(--ar);width:min(100%,calc(var(--alto) * var(--ar)));justify-self:center;align-self:center}
+.hv3 .b-cartel-mapa img{display:block;width:100%;height:100%;filter:drop-shadow(0 14px 26px rgba(47,59,51,.12))}
+.hv3 .b-cartel-et{position:absolute;transform:translate(14px,-50%);font:600 clamp(11px,1.05vw,15px)/1 Montserrat,system-ui,sans-serif;color:#2f3b33;white-space:nowrap;text-shadow:0 0 3px #faf7ef,0 0 3px #faf7ef,0 0 6px #faf7ef}
+.hv3 .b-cartel-et.izq{transform:translate(calc(-100% - 14px),-50%)}
+.hv3 .b-cartel-borde{position:absolute;left:0;right:0;bottom:-1px;width:100%;height:46px;fill:var(--papel,#f9f7f2)}
+@media (max-width:860px){.hv3 .b-cartel{grid-template-columns:1fr;min-height:0;padding-top:28px}.hv3 .b-cartel-mapa{--alto:46vh;order:-1;width:min(100%,440px,calc(var(--alto) * var(--ar)))}.hv3 .b-cartel-ruta{margin-top:22px}}

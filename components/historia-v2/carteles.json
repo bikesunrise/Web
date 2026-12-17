@@ -1,0 +1,289 @@
+{
+ "francia": {
+  "ar": 1.011,
+  "tinta": "#394451",
+  "sub": "",
+  "etiquetas": []
+ },
+ "italia": {
+  "ar": 0.939,
+  "tinta": "#4f3a3e",
+  "sub": "",
+  "etiquetas": []
+ },
+ "eslovenia": {
+  "ar": 1.469,
+  "tinta": "#3b4f4a",
+  "sub": "",
+  "etiquetas": []
+ },
+ "croacia": {
+  "ar": 1.144,
+  "tinta": "#374c52",
+  "sub": "",
+  "etiquetas": []
+ },
+ "bosnia": {
+  "ar": 1.016,
+  "tinta": "#4f463b",
+  "sub": "",
+  "etiquetas": []
+ },
+ "montenegro": {
+  "ar": 0.848,
+  "tinta": "#3a414f",
+  "sub": "",
+  "etiquetas": []
+ },
+ "albania": {
+  "ar": 0.475,
+  "tinta": "#513f39",
+  "sub": "",
+  "etiquetas": []
+ },
+ "macedonia-del-norte": {
+  "ar": 1.247,
+  "tinta": "#3a484f",
+  "sub": "",
+  "etiquetas": []
+ },
+ "grecia": {
+  "ar": 0.968,
+  "tinta": "#364754",
+  "sub": "",
+  "etiquetas": []
+ },
+ "turquia": {
+  "ar": 2.167,
+  "tinta": "#514339",
+  "sub": "",
+  "etiquetas": []
+ },
+ "pakistan": {
+  "ar": 1.051,
+  "tinta": "#394350",
+  "sub": "",
+  "etiquetas": []
+ },
+ "la-india": {
+  "ar": 0.969,
+  "tinta": "#544536",
+  "sub": "",
+  "etiquetas": []
+ },
+ "nepal": {
+  "ar": 1.696,
+  "tinta": "#3a454f",
+  "sub": "",
+  "etiquetas": []
+ },
+ "canada": {
+  "ar": 1.363,
+  "tinta": "#3b4f4c",
+  "sub": "Episodios 1–4 · 6 paradas verificadas",
+  "etiquetas": [
+   {
+    "x": 32.76,
+    "y": 67.71,
+    "t": "Calgary",
+    "izq": false
+   },
+   {
+    "x": 31.68,
+    "y": 73.91,
+    "t": "Frontera Canadá–EE. UU.",
+    "izq": false
+   }
+  ]
+ },
+ "estados-unidos": {
+  "ar": 1.785,
+  "tinta": "#573e33",
+  "sub": "Episodios 4–10 · 21 paradas verificadas",
+  "etiquetas": [
+   {
+    "x": 19.98,
+    "y": 9.56,
+    "t": "Kalispell",
+    "izq": false
+   },
+   {
+    "x": 16.25,
+    "y": 65.26,
+    "t": "Julian",
+    "izq": false
+   }
+  ]
+ },
+ "mexico": {
+  "ar": 1.479,
+  "tinta": "#544436",
+  "sub": "Episodios 10–20 · 21 paradas verificadas",
+  "etiquetas": [
+   {
+    "x": 4.61,
+    "y": 5.19,
+    "t": "Tecate",
+    "izq": false
+   },
+   {
+    "x": 80.35,
+    "y": 86.94,
+    "t": "Comitán",
+    "izq": true
+   }
+  ]
+ },
+ "guatemala": {
+  "ar": 0.949,
+  "tinta": "#3a4f45",
+  "sub": "Episodios 20–22 · 7 paradas verificadas",
+  "etiquetas": [
+   {
+    "x": 8.96,
+    "y": 53.28,
+    "t": "La Mesilla",
+    "izq": false
+   },
+   {
+    "x": 53.08,
+    "y": 93.87,
+    "t": "Frontera Guatemala–El Salvador",
+    "izq": false
+   }
+  ]
+ },
+ "el-salvador": {
+  "ar": 1.743,
+  "tinta": "#394d51",
+  "sub": "Episodios 23–25 · 5 paradas verificadas",
+  "etiquetas": [
+   {
+    "x": 24.51,
+    "y": 36.14,
+    "t": "Santa Ana",
+    "izq": false
+   },
+   {
+    "x": 91.89,
+    "y": 82.48,
+    "t": "La Unión",
+    "izq": true
+   }
+  ]
+ },
+ "nicaragua": {
+  "ar": 1.027,
+  "tinta": "#3b4f4d",
+  "sub": "Episodios 25–25 · 3 paradas verificadas",
+  "etiquetas": [
+   {
+    "x": 6.1,
+    "y": 52.95,
+    "t": "Potosí",
+    "izq": false
+   },
+   {
+    "x": 41.27,
+    "y": 81.55,
+    "t": "Rivas",
+    "izq": false
+   }
+  ]
+ },
+ "costa-rica": {
+  "ar": 1.053,
+  "tinta": "#395141",
+  "sub": "Episodios 26–27 · 8 paradas verificadas",
+  "etiquetas": [
+   {
+    "x": 10.58,
+    "y": 6.8,
+    "t": "La Cruz",
+    "izq": false
+   },
+   {
+    "x": 89.22,
+    "y": 82.89,
+    "t": "Paso Canoas",
+    "izq": true
+   }
+  ]
+ },
+ "panama": {
+  "ar": 2.23,
+  "tinta": "#394f51",
+  "sub": "Episodios 27–27 · 4 paradas verificadas",
+  "etiquetas": [
+   {
+    "x": 12.66,
+    "y": 49.33,
+    "t": "David",
+    "izq": false
+   },
+   {
+    "x": 59.53,
+    "y": 29.18,
+    "t": "Ciudad de Panamá",
+    "izq": false
+   }
+  ]
+ },
+ "colombia": {
+  "ar": 0.744,
+  "tinta": "#3a4f3a",
+  "sub": "Episodios 28–35 · 22 paradas verificadas",
+  "etiquetas": [
+   {
+    "x": 30.13,
+    "y": 37.92,
+    "t": "Medellín",
+    "izq": false
+   },
+   {
+    "x": 17.29,
+    "y": 66.25,
+    "t": "Pasto",
+    "izq": false
+   }
+  ]
+ },
+ "ecuador": {
+  "ar": 0.893,
+  "tinta": "#3a484f",
+  "sub": "Episodios 35–38 · 12 paradas verificadas",
+  "etiquetas": [
+   {
+    "x": 56.34,
+    "y": 12.43,
+    "t": "Tulcán",
+    "izq": false
+   },
+   {
+    "x": 15.37,
+    "y": 74.89,
+    "t": "Huaquillas",
+    "izq": false
+   }
+  ]
+ },
+ "peru": {
+  "ar": 0.705,
+  "tinta": "#524837",
+  "sub": "Episodios 38–41 · 7 paradas verificadas",
+  "etiquetas": [
+   {
+    "x": 10.74,
+    "y": 21.14,
+    "t": "Tumbes",
+    "izq": false
+   },
+   {
+    "x": 27.71,
+    "y": 41.57,
+    "t": "Laguna cerca de Cajabamba",
+    "izq": false
+   }
+  ]
+ }
+}
