@@ -1,8 +1,14 @@
 // Despliegue en Cloudflare Workers (web estática exportada por Next.js en out/).
 // not_found_handling sirve out/404.html con código 404 en las direcciones que no existen.
+// routes conecta el dominio propio; www redirige a bikesunrise.com con una Redirect Rule de Cloudflare.
 {
   "name": "web",
   "compatibility_date": "2026-11-01",
+  "workers_dev": true,
+  "routes": [
+    { "pattern": "bikesunrise.com", "custom_domain": true },
+    { "pattern": "www.bikesunrise.com", "custom_domain": true }
+  ],
   "assets": {
     "directory": "./out",
     "not_found_handling": "404-page",
