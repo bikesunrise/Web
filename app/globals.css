@@ -605,18 +605,25 @@ main:not(.illustrated-story) .magazine-body .editorial-chapter>header .chapter-n
 .illustrated-story .editorial-chapter:has(+.editorial-chapter:nth-child(4n+4)){--siguiente:#294638}
 .illustrated-story .editorial-chapter:last-child{--siguiente:#f9f7f2}
 .illustrated-story .editorial-chapter::after{background:var(--siguiente,#f9f7f2)}
-.illustrated-story .editorial-chapter:is(:has(+.editorial-chapter),:last-child){background-image:linear-gradient(to bottom,transparent calc(100% - 140px),color-mix(in srgb,var(--siguiente) 70%,transparent) 100%),var(--veta-cap,none);background-size:auto,1000px;background-repeat:no-repeat,repeat}
+.illustrated-story .editorial-chapter:is(:has(+.editorial-chapter),:last-child){background-image:linear-gradient(to bottom,transparent calc(100% - 140px),color-mix(in srgb,var(--siguiente) 70%,transparent) 100%)}
 @media (max-width:760px){.illustrated-story .editorial-chapter{padding-bottom:130px}}
 
-/* Veta orgánica de fondo en los artículos (17/12/2026): baldosa sin costuras (bocetos/portadas-pais/veta_mosaico.py).
-   Cada artículo tiene su color; en los capítulos ilustrados, cada banda el suyo según su fondo. */
-main.article-page[data-veta]{background-repeat:repeat;background-size:1000px}
-main.article-page[data-veta="ocre"]{background-image:url(/images/veta/ocre.svg)}
-main.article-page[data-veta="salvia"]{background-image:url(/images/veta/salvia.svg)}
-main.article-page[data-veta="tierra"]{background-image:url(/images/veta/tierra.svg)}
-main.article-page[data-veta="pizarra"]{background-image:url(/images/veta/pizarra.svg)}
-main.article-page[data-veta="tinta"]{background-image:url(/images/veta/tinta.svg)}
-.illustrated-story .editorial-chapter:nth-child(4n+1){--veta-cap:url(/images/veta/ocre.svg)}
-.illustrated-story .editorial-chapter:nth-child(4n+2){--veta-cap:url(/images/veta/salvia.svg)}
-.illustrated-story .editorial-chapter:nth-child(4n+3){--veta-cap:url(/images/veta/tierra.svg)}
-.illustrated-story .editorial-chapter:nth-child(4n+4){--veta-cap:url(/images/veta/crema.svg)}
+/* Hero de los artículos sin foto (17/12/2026): papel con veta orgánica de un color por artículo
+   (public/images/veta, bocetos/portadas-pais/veta_mosaico.py); texto en la tinta de ese color. */
+.veta-hero{--papel-h:#f3f0e8;--tinta-h:#2f3b33;--acento-h:#8c5b38;background:var(--papel-h);color:var(--tinta-h)}
+.veta-hero[data-veta="ocre"]{--papel-h:#f6efe1;--tinta-h:#5c3c1d;--acento-h:#82572a}
+.veta-hero[data-veta="salvia"]{--papel-h:#eef2ea;--tinta-h:#2b4630;--acento-h:#55724f}
+.veta-hero[data-veta="tierra"]{--papel-h:#f5ece1;--tinta-h:#5e371d;--acento-h:#8c5b38}
+.veta-hero[data-veta="pizarra"]{--papel-h:#edf1f1;--tinta-h:#2b404a;--acento-h:#4c6470}
+.veta-hero[data-veta="tinta"]{--papel-h:#f4f1e9;--tinta-h:#2f3b33;--acento-h:#5d6155}
+.veta-hero:before{display:none}
+.editorial-hero.veta-hero>.article-cover{background-size:1000px;background-repeat:repeat;background-position:center top}
+.veta-hero .breadcrumb,.veta-hero .article-category,.veta-hero p,.veta-hero h1{color:var(--tinta-h)}
+.veta-hero h1{font-weight:800;font-variation-settings:"SOFT" 100,"WONK" 1;letter-spacing:-.04em}
+.veta-hero .article-category{opacity:.85}
+.veta-hero .route-timeline,.veta-hero .route-timeline a{color:var(--tinta-h)}
+.veta-hero .route-timeline small{color:var(--acento-h)}
+.veta-hero .route-timeline li:after{border-top-color:color-mix(in srgb,var(--tinta-h) 35%,transparent)}
+.veta-hero .timeline-node{border-color:color-mix(in srgb,var(--tinta-h) 55%,transparent);background:color-mix(in srgb,var(--papel-h) 80%,#fff)}
+.veta-hero .route-timeline a:hover .timeline-node{background:color-mix(in srgb,var(--acento-h) 16%,var(--papel-h))}
+.veta-hero .route-timeline a:focus-visible{outline-color:var(--acento-h)}
