@@ -6,4 +6,4 @@ export default function RootLayout({children}:{children:React.ReactNode}){
  // Letras del primer pantallazo: se piden antes de leer el CSS.
  preload('/fonts/fraunces.woff2',{as:'font',type:'font/woff2',crossOrigin:'anonymous'});
  preload('/fonts/montserrat-400.woff2',{as:'font',type:'font/woff2',crossOrigin:'anonymous'});
- return <html lang="es"><body><a className="saltar-contenido" href="#contenido">Saltar al contenido</a>{children}</body></html>}
+ return <html lang="es"><body><a className="saltar-contenido" href="#contenido">Saltar al contenido</a>{children}{/* Cloudflare Web Analytics: sin cookies ni datos personales. */}<script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "20902f08d4904ef881e2f80b1f0c5f85"}'></script></body></html>}
