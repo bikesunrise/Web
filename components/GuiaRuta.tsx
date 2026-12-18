@@ -22,6 +22,8 @@ export type Guia = {
   // traza abierta en OpenStreetMap; entonces el mapa muestra solo los segmentos y los lugares.
   track: Punto[];
   segmentos?: Segmento[];
+  // desnivel de las fichas oficiales, si lo hay: sustituye al medido con el modelo del terreno bajo el perfil
+  desnivel_oficial?: { subida: number; bajada: number };
   pois: Poi[];
   ficha: {
     lugar: string;
@@ -106,7 +108,7 @@ function Pestanas({ lista, activa, onElegir }: { lista: { id: string; titulo: st
   );
 }
 
-export function Perfil({ track, pueblos, onKm, km }: { track: Punto[]; pueblos: Poi[]; onKm: (km: number | null) => void; km: number | null }) {
+export function Perfil({ track, pueblos, onKm, km, oficial }: { track: Punto[]; pueblos: Poi[]; onKm: (km: number | null) => void; km: number | null; oficial?: { subida: number; bajada: number } }) {
   const W = 1100, H = 320, IZ = 64, DE = 60, AR = 86, AB = 46; // márgenes: izquierda, derecha, arriba (pueblos), abajo (km)
   const alts = track.map((p) => p[3]);
   const max = Math.max(...alts), min = Math.min(...alts);
@@ -169,8 +171,9 @@ export function Perfil({ track, pueblos, onKm, km }: { track: Punto[]; pueblos: 
         )}
       </svg>
       <figcaption className="gr-perfil-datos">
-        <span><b>{Math.round(alts.slice(1).reduce((s, a, i) => s + Math.max(0, a - alts[i]), 0) / 10) * 10} m</b> de subida</span>
-        <span><b>{Math.round(alts.slice(1).reduce((s, a, i) => s + Math.max(0, alts[i] - a), 0) / 10) * 10} m</b> de bajada</span>
+        {/* con cifras oficiales (rutas de montaña donde el modelo del terreno se queda corto), mandan esas */}
+        <span><b>{oficial ? oficial.subida.toLocaleString('es-ES') : Math.round(alts.slice(1).reduce((s, a, i) => s + Math.max(0, a - alts[i]), 0) / 10) * 10} m</b> de subida{oficial && ' (oficial)'}</span>
+        <span><b>{oficial ? oficial.bajada.toLocaleString('es-ES') : Math.round(alts.slice(1).reduce((s, a, i) => s + Math.max(0, alts[i] - a), 0) / 10) * 10} m</b> de bajada{oficial && ' (oficial)'}</span>
         <span><b>{max} m</b> punto más alto</span>
         <span><b>{min} m</b> punto más bajo</span>
       </figcaption>
@@ -303,7 +306,7 @@ export default function GuiaRuta({ guia, titulo, portada, portadaImg, portadaCre
       <section className="gr-franja" aria-label="Datos de la ruta">
         <div className="gr-franja-in">
           <ul className="gr-stats">
-            {ficha.stats.map(([ic, et, v, nota]) => <li key={et}><span className="gr-st-et">{et}</span><div className="gr-st-v"><Icono n={ic} /><strong className={v.length > 14 ? 'largo' : undefined}>{v}</strong></div>{nota && <small>{nota}</small>}</li>)}
+            {ficha.stats.map(([ic, et, v, nota]) => <li key={et}><span className="gr-st-et">{et}</span><div className="gr-st-v"><Icono n={ic} /><strong className={v.length > 14 || /[^\s–-]{5,}/.test(v) ? 'largo' : undefined}>{v}</strong></div>{nota && <small>{nota}</small>}</li>)}
           </ul>
           {ficha.dificultad && (
             <aside className="gr-tarjeta" aria-label="Dificultad">
@@ -345,7 +348,7 @@ export default function GuiaRuta({ guia, titulo, portada, portadaImg, portadaCre
           </div>
           <div ref={mapaRef} className="gr-mapa" role="region" aria-label="Mapa interactivo de la ruta" />
           {segmentos.length > 0 && <ul className="gr-leyenda">{segmentos.filter((sg, i) => segmentos.findIndex((o) => o.nombre === sg.nombre) === i).map((sg) => <li key={sg.nombre}><i style={{ background: sg.color, opacity: sg.discontinuo ? 0.6 : 1 }} />{sg.nombre}</li>)}</ul>}
-          {hayTraza && <Perfil track={track} pueblos={pois.filter((p) => p.tipo === 'pueblo')} km={km} onKm={setKm} />}
+          {hayTraza && <Perfil track={track} pueblos={pois.filter((p) => p.tipo === 'pueblo')} km={km} onKm={setKm} oficial={guia.desnivel_oficial} />}
           <div className="gr-acciones">
             {ficha.gpx && <a className="gr-boton" href={ficha.gpx} download><Icono n="distancia" />Descargar GPX</a>}
             {ficha.track_oficial && <a className="gr-boton" href={ficha.track_oficial.url} target="_blank" rel="noopener"><Icono n="distancia" />{ficha.track_oficial.texto}</a>}

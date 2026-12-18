@@ -23157,5 +23157,343 @@
         "value": "<a class=\"episode-card\" href=\"https://www.youtube.com/watch?v=2S2n5DTyl9Y\" target=\"_blank\" rel=\"noopener noreferrer\"><img src=\"/images/americas/2S2n5DTyl9Y.jpg\" alt=\"\" loading=\"lazy\"/><span><small>CUADERNO DE AMÉRICA · EPISODIO 41</small><strong>Ver el episodio 41</strong><small>Abrir en YouTube ↗</small></span></a>"
       }
     ]
+  },
+  {
+    "path": "/rutas/transnevada-en-bicicleta",
+    "title": "Transnevada en bicicleta: etapas, mapa, track y guía práctica",
+    "excerpt": "Transnevada en bici: la vuelta a Sierra Nevada en 8 etapas (429 km en verano, 453 km en invierno). Etapas oficiales, mapa, GPX, dónde dormir y normas.",
+    "image": "/images/routes.jpg",
+    "date": "2026-12-18",
+    "kind": "article",
+    "blocks": [
+      {
+        "type": "html",
+        "value": "<p>Bikesunrise · Guía de ruta · Actualizada el 18 de diciembre de 2026</p>"
+      },
+      {
+        "type": "html",
+        "value": "<p><strong>La Transnevada es la vuelta en bicicleta de montaña a Sierra Nevada: una ruta circular y señalizada de casi 450 km que sigue las pistas del perímetro del Parque Nacional, entre 1.500 y 2.000 m de altitud.</strong> La Junta de Andalucía la divide en 8 etapas de 35 a 77 km, con salida y llegada en Güéjar Sierra (Granada). Tiene una versión de verano (429,3 km), que sube hasta unos 2.350 m, y otra de invierno (453,5 km), que va más baja por la solana de Almería.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Guía elaborada con las fichas oficiales de la Junta de Andalucía y datos abiertos (<a href=\"#bsv-fuentes\">ver fuentes</a>). Aquí tienes las etapas con sus cifras oficiales, qué versión elegir, los tramos donde hay que bajarse de la bici, dónde dormir y beber, y las normas del parque.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<div class=\"bs-ficha\"><div><i class=\"bs-i\" data-i=\"distancia\"></i><span>Distancia</span><strong>429–454 km</strong></div><div><i class=\"bs-i\" data-i=\"dias\"></i><span>Días</span><strong>8 etapas</strong></div><div><i class=\"bs-i\" data-i=\"temporada\"></i><span>Época</span><strong>Primavera y otoño</strong></div></div>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Qué es la Transnevada</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Es una ruta para bicicleta de montaña que rodea todo el macizo de Sierra Nevada, en Granada y Almería. Va casi siempre por pistas y caminos de tierra; donde no hay camino, usa carreteras asfaltadas. La diseñó y la señalizó la Junta de Andalucía, que gestiona el Espacio Natural de Sierra Nevada (Parque Nacional y Parque Natural).</p>"
+      },
+      {
+        "type": "html",
+        "value": "<ul><li><strong>Circular:</strong> empieza y acaba en Güéjar Sierra, pero puedes empezar en cualquier pueblo con acceso a la ruta.</li><li><strong>Dos sentidos:</strong> las etapas se describen en el sentido de las agujas del reloj, pero las balizas sirven para ir en los dos.</li><li><strong>Escapatorias:</strong> hay accesos señalizados desde muchos pueblos, que también sirven para abandonar la ruta.</li><li><strong>Rutas de un día:</strong> además de las 8 etapas hay 11 rutas cortas, de 16 a 36 km, para conocer otros rincones de la sierra.</li></ul>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Transnevada: datos clave</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<table><tbody><tr><th>Tipo</th><td>Ruta de bicicleta de montaña (BTT), circular y señalizada</td></tr><tr><th>Inicio y final</th><td>Güéjar Sierra (Granada), a 16 km de Granada</td></tr><tr><th>Distancia</th><td><strong>429,3 km</strong> en la versión de verano y <strong>453,5 km</strong> en la de invierno (la Junta la presenta como «casi 450 km»)</td></tr><tr><th>Desnivel</th><td>Unos +11.270 m en verano y +12.060 m en invierno (suma de las fichas oficiales de cada etapa)</td></tr><tr><th>Altitud</th><td>Entre 880 m (Dílar) y unos 2.350 m (Loma de la Pandera, etapa 4 de verano). En invierno, el punto más alto es de 2.180 m (etapa 7)</td></tr><tr><th>Etapas</th><td>8 etapas de 34,8 a 76,8 km. Las etapas 4 y 5 tienen versión de verano y de invierno</td></tr><tr><th>Días</th><td>De 8 a 15, según Turismo de Andalucía</td></tr><tr><th>Firme</th><td>Pistas y caminos de tierra, con tramos de carretera y de hormigón</td></tr><tr><th>Tramos no ciclables</th><td>Unos 700 m junto al río Lanjarón y unos 200 m en Ermita Vieja (etapa 7): hay que ir a pie</td></tr><tr><th>Señalización</th><td>Balizas homologadas por la asociación IMBA, con la dificultad del tramo, la etapa y la dirección</td></tr><tr><th>Época</th><td>Primavera y otoño. En pleno verano hace calor; en invierno puede haber nieve y hielo en las zonas altas</td></tr><tr><th>Permisos</th><td>Para pedalear no hace falta autorización especial. Para dormir al raso o en tienda, sí hay que avisar antes (ver «Dónde dormir»)</td></tr><tr><th>Cobertura</th><td>Muy limitada y a veces nula en gran parte del recorrido</td></tr></tbody></table>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Fuentes: <a href=\"https://www.juntadeandalucia.es/medioambiente/contenidoExterno/rutasysenderosSierraNevada/recomendaciones-cicloturista.html\" rel=\"noopener noreferrer\">presentación oficial de la Transnevada</a> y fichas de cada etapa (Junta de Andalucía), y <a href=\"https://www.andalucia.org/en/routes-transnevada/\" rel=\"noopener noreferrer\">Turismo de Andalucía</a>. Desnivel y altitudes: los de las fichas oficiales.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Mapa de la Transnevada y track GPX</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p>La línea continua es la versión de verano, completa y circular. La discontinua es la variante de invierno de las etapas 4 y 5, que va por debajo, por la solana de Almería.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<div class=\"bs-mapa-ruta\" data-mapa=\"transnevada-en-bicicleta\"></div>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Pasa el cursor (o el dedo) por el perfil para ver la altitud en cada punto. El track procede de las relaciones de la Transnevada en <a href=\"https://www.openstreetmap.org/relation/2714912\" rel=\"noopener noreferrer\">OpenStreetMap</a> (© colaboradores de OpenStreetMap) y las altitudes, del modelo EU-DEM de 25 m: por eso la distancia y el desnivel medidos no coinciden al metro con los oficiales. Úsalo como referencia y sigue siempre las balizas.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Etapas de la Transnevada</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Estas son las etapas oficiales, en el sentido de las agujas del reloj. La dificultad es la que da la Junta con el color de su ficha: azul (fácil) o roja (difícil).</p>"
+      },
+      {
+        "type": "html",
+        "value": "<table><thead><tr><th>Etapa</th><th>Recorrido</th><th>Km</th><th>Desnivel</th><th>Altitud máx.</th><th>Dificultad</th></tr></thead><tbody><tr><td>1</td><td>Güéjar Sierra – Lugros</td><td>52,2</td><td>+1.560 / −1.420 m</td><td>1.890 m</td><td>Difícil</td></tr><tr><td>2</td><td>Lugros – Abrigo de la Solana (Aldeire)</td><td>45,5</td><td>+1.100 / −690 m</td><td>1.780 m</td><td>Fácil</td></tr><tr><td>3</td><td>Abrigo de la Solana – Collado del Espino (Ohanes)</td><td>76,8</td><td>+1.860 / −1.630 m</td><td>1.910 m</td><td>Difícil</td></tr><tr><td>4 verano</td><td>Collado del Espino – Puerto de la Ragua</td><td>34,8</td><td>+810 / −640 m</td><td>2.350 m</td><td>Fácil</td></tr><tr><td>4 invierno</td><td>Collado del Espino – Posada de los Arrieros (Bayárcal)</td><td>62,6</td><td>+1.550 / −1.670 m</td><td>2.040 m</td><td>Difícil</td></tr><tr><td>5 verano</td><td>Puerto de la Ragua – Juviles</td><td>66,6</td><td>+1.060 / −1.760 m</td><td>2.130 m</td><td>Difícil</td></tr><tr><td>5 invierno</td><td>Posada de los Arrieros – Juviles</td><td>63</td><td>+1.110 / −1.560 m</td><td>2.030 m</td><td>Fácil</td></tr><tr><td>6</td><td>Juviles – Casa Forestal de Cáñar</td><td>58,2</td><td>+1.780 / −1.350 m</td><td>1.820 m</td><td>Difícil</td></tr><tr><td>7</td><td>Casa Forestal de Cáñar – Dílar</td><td>51</td><td>+1.580 / −2.400 m</td><td>2.180 m</td><td>Difícil</td></tr><tr><td>8</td><td>Dílar – Güéjar Sierra</td><td>44,2</td><td>+1.520 / −1.310 m</td><td>1.780 m</td><td>Difícil</td></tr></tbody></table>"
+      },
+      {
+        "type": "html",
+        "value": "<p><strong>Ojo con los finales de etapa:</strong> cuatro de ellos no están en un pueblo. Desde el Abrigo de la Solana se baja a Aldeire (volviendo unos 2 km por la pista); desde el Collado del Espino, a Ohanes (14 km de pista y 1,3 km de carretera); desde el Puerto de la Ragua, a Bayárcal o Laroles por carretera, y desde la Casa Forestal de Cáñar, a Cáñar (9,8 km de pista). Esos kilómetros no están en la tabla.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h3>Etapa 1: Güéjar Sierra – Lugros (52,2 km)</h3>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Empieza con una larga subida por el camino asfaltado de Padules hasta el Collado del Alguacil (1.890 m), el techo del día. Después baja por arenales de dolomía hasta Tocón, sigue por la carretera GR-3201 hasta el Puerto de los Blancares y vuelve a la tierra. Pasa por Fuente Alta y el Mirador de Peña Bermeja, roza La Peza y llega a Lugros por la Cañada Real de los Potros y la carretera GR-4105.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h3>Etapa 2: Lugros – Abrigo de la Solana (45,5 km)</h3>"
+      },
+      {
+        "type": "html",
+        "value": "<p>La más fácil según la Junta. Va por asfalto y tierra hasta Cogollos de Guadix, el último pueblo de la etapa, y entra en el pinar por la Casa Forestal de Cogollos (fuente y área recreativa). Desde el Mirador de Jérez del Marquesado se ven las antiguas minas de Alquife. Sigue por pistas forestales, con el Área Recreativa de La Tizná y el Mirador de Lanteira, hasta el aprisco del Abrigo de la Solana.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h3>Etapa 3: Abrigo de la Solana – Collado del Espino (76,8 km)</h3>"
+      },
+      {
+        "type": "html",
+        "value": "<p>La más larga y sin pueblos en el trazado. Cruza la carretera A-337 del Puerto de la Ragua (con mucha precaución) y entra en Almería por el Collado Arenas. Tiene fuentes (Junta de los Ríos, El Rosal, Paredes), pasa junto al Albergue El Ubeire y el Aula de Naturaleza Paredes, y acaba con la parte más dura: la subida final al Área Recreativa del Collado del Espino. Los pueblos (Dólar, Huéneja, Fiñana, Abrucena, Ohanes) quedan abajo, por pistas de acceso.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h3>Etapa 4 de verano: Collado del Espino – Puerto de la Ragua (34,8 km)</h3>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Corta, pero es la más alta de la ruta. Sube por una pista de firme irregular hasta el Peñón de la Polarda y llega a la Loma de la Pandera, a unos 2.350 m. Pasa por la Laguna Seca y el Ventisquero Sanjuanero, donde puede quedar nieve, y cruza el barranco de Ohanes, donde el deshielo puede abrir cárcavas. La Junta indica que, si algo impide seguir, se puede bajar a la variante de invierno por cualquier desvío de la izquierda.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h3>Etapa 4 de invierno: Collado del Espino – Posada de los Arrieros (62,6 km)</h3>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Va por debajo de la de verano, entre pinares y encinares: Fuente Gutiérrez, el poblado minero abandonado de Beires, el barranco de la Majada de las Vacas y el Mirador de Mosquera. Tiene dos subidas fuertes, una de ellas por un cortafuegos. Termina por la carretera AL-5402 en la Posada de los Arrieros. Hay bajadas a Laujar de Andarax, Paterna del Río y Bayárcal.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h3>Etapa 5 de verano: Puerto de la Ragua – Juviles (66,6 km)</h3>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Sale del puerto por un carril entre pinos y baja hasta unirse con la variante de invierno. Desde ahí cruza los valles de la Alpujarra: ríos Laroles (área recreativa), Nechite, Válor, Mecina, Grande y Chico. Pasa por la Fuente de la Piedra del Gitano y la cascada del Área Recreativa de Las Chorreras, y acaba con un descenso largo hasta la carretera A-7208, que lleva a Juviles.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h3>Etapa 5 de invierno: Posada de los Arrieros – Juviles (63 km)</h3>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Empieza por carretera: un tramo de la AL-5402 y después la A-337, en bajada, hasta el punto kilométrico 16,2, donde sale una pista a la derecha. Poco después se une al trazado de verano y sigue igual hasta Juviles.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h3>Etapa 6: Juviles – Casa Forestal de Cáñar (58,2 km)</h3>"
+      },
+      {
+        "type": "html",
+        "value": "<p>La más alpujarreña. Va por la carretera A-4130, estrecha y en subida, hasta el Portichuelo de Cástaras y Trevélez; desde allí, una pista en zigzag muy dura. Cerca del barranco de la Bina suele caer piedra de la ladera. Después llegan el Mirador del Barranco de los Alisos, el Área Recreativa de Pórtugos y el Mirador Tajo del Ángel, y se baja por Capileira, Bubión y Pampaneira hasta el río Poqueira. Termina con otra subida dura por pista hasta la Casa Forestal de Cáñar.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h3>Etapa 7: Casa Forestal de Cáñar – Dílar (51 km)</h3>"
+      },
+      {
+        "type": "html",
+        "value": "<p>La única etapa con tramos a pie (ver más abajo). Baja al valle del río Lanjarón, que se cruza andando, sube a la Casa Forestal de Tello y sigue por la Loma de Lecrín, quemada en el incendio de 2005, hasta la Rinconada de Nigüelas, a los pies del Cerro del Caballo. Después cruza el río Dúrcal, sube por un carril muy arenoso hasta Montellano y baja por el valle del río Dílar.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h3>Etapa 8: Dílar – Güéjar Sierra (44,2 km)</h3>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Sale entre olivos y almendros y entra en el Parque Natural por Gójar. Un cortafuegos de suelo arcilloso puede complicarse con lluvia. Pasa por la urbanización Cumbres Verdes, el Puente de los Siete Ojos y la Casa Forestal de La Cortijuela (jardín botánico y fuente), vadea el río Monachil y sube por la carretera de Sierra Nevada hasta el Centro de Visitantes El Dornajo. Acaba bajando al río Genil por los túneles del antiguo tranvía de Sierra Nevada y subiendo a Güéjar Sierra.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Verano o invierno: qué versión elegir</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Las dos versiones solo cambian en las etapas 4 y 5, en el lado de Almería. La de verano va más alta, cerca de la divisoria de la sierra, y es 24 km más corta. La de invierno va más baja, por la solana, para evitar la nieve.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<table><thead><tr><th></th><th>Versión de verano</th><th>Versión de invierno</th></tr></thead><tbody><tr><td>Distancia total</td><td>429,3 km</td><td>453,5 km</td></tr><tr><td>Desnivel positivo (suma oficial)</td><td>Unos +11.270 m</td><td>Unos +12.060 m</td></tr><tr><td>Punto más alto</td><td>Unos 2.350 m (Loma de la Pandera)</td><td>2.180 m (etapa 7)</td></tr><tr><td>Etapas 4 y 5</td><td>Collado del Espino – Puerto de la Ragua – Juviles (101,4 km)</td><td>Collado del Espino – Posada de los Arrieros – Juviles (125,6 km)</td></tr><tr><td>Cuándo</td><td>Cuando no hay nieve en las zonas altas</td><td>Meses fríos o con nieve por encima de 2.000 m</td></tr></tbody></table>"
+      },
+      {
+        "type": "html",
+        "value": "<p>La Junta no da fechas fijas para cada versión. Antes de salir, mira el estado de la nieve en la <a href=\"https://www.juntadeandalucia.es/medioambiente/portal/documents/d/global/ficha-seguridad-sierra-nevada-pdf\" rel=\"noopener noreferrer\">ficha de seguridad de Sierra Nevada</a> (la última que hemos consultado es del 17 de diciembre de 2026).</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Tramos no ciclables de la Transnevada</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Según la ficha de la etapa 7, hay dos tramos donde no está permitido ir montado:</p>"
+      },
+      {
+        "type": "html",
+        "value": "<ul><li><strong>Río Lanjarón (unos 700 m):</strong> un sendero peatonal estrecho que baja al río, lo cruza por un puente de piedra y madera y sube hasta los antiguos Viveros de Tello. Se prohíbe ir en bici para evitar accidentes con senderistas. La alternativa oficial, «menos aconsejable», es bajar a Lanjarón, cruzar el pueblo y volver a subir por la otra vertiente.</li><li><strong>Ermita Vieja (unos 200 m):</strong> un rodeo a pie alrededor del Aula de Naturaleza, justo antes de cruzar el río Dílar.</li></ul>"
+      },
+      {
+        "type": "html",
+        "value": "<p><strong>Un aviso:</strong> la presentación oficial de la ruta dice que los dos tramos no ciclables están «en la etapa 8», pero la ficha de la etapa 8 no menciona ninguno y la de la etapa 7 describe los dos. En esta guía seguimos las fichas de cada etapa.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<p><strong>Otros pasos delicados:</strong> el cruce de la A-337 en la etapa 3; el barranco de Ohanes en la etapa 4 de verano (cárcavas del deshielo); la caída de piedras en el barranco de la Bina (etapa 6); la nieve o el hielo en la Rinconada de Nigüelas en invierno y a principios de primavera (etapa 7), donde la Junta propone bajar a Nigüelas y subir por la otra vertiente, y el cortafuegos arcilloso de la etapa 8 cuando llueve.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Dónde dormir en la Transnevada</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p>La ruta no tiene una red de albergues propia. Se duerme en los pueblos de final de etapa o bajando a los pueblos cercanos, y en algunos albergues y refugios que aparecen en las fichas oficiales. Algunos no siempre están abiertos: llama antes.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<table><thead><tr><th>Etapa</th><th>Dónde</th><th>Qué dice la ficha oficial</th></tr></thead><tbody><tr><td>1</td><td>Camping Cortijo Balderas (Güéjar Sierra) y Lugros</td><td>Camping junto a la subida de Padules; Lugros es final de etapa</td></tr><tr><td>2</td><td>Aldeire (Hotel Rural Mirador de Aldeire) y Refugio de Postero Alto</td><td>Aldeire está bajando desde el final de etapa; Postero Alto es un refugio guardado, fuera de la ruta</td></tr><tr><td>3</td><td>Albergues El Ubeire y Dehesa de la Hiedra (Fiñana), Aula de Naturaleza Paredes, refugio municipal del Collado del Espino</td><td>Los albergues de Fiñana se reservan llamando al ayuntamiento; el refugio del Collado del Espino es del Ayuntamiento de Ohanes: hay que consultar su estado</td></tr><tr><td>4 y 5</td><td>Albergue del Puerto de la Ragua, casa rural y albergue Monterrey, refugio-vivac de La Polarda</td><td>El albergue de La Ragua «no siempre está abierto»; La Polarda es un refugio abierto de 10 a 12 plazas</td></tr><tr><td>6</td><td>Juviles, Trevélez, Capileira, Bubión, Pampaneira y Cáñar</td><td>Pueblos de la Alpujarra en la ruta o cerca; Cáñar está 9,8 km por debajo del final de etapa</td></tr><tr><td>7 y 8</td><td>Dílar, Güéjar Sierra y Aula de Naturaleza El Aguadero (Padul)</td><td>El Aguadero ofrece alojamiento; Güéjar Sierra tiene oferta de alojamiento y restauración</td></tr></tbody></table>"
+      },
+      {
+        "type": "html",
+        "value": "<h3>Acampada y vivac</h3>"
+      },
+      {
+        "type": "html",
+        "value": "<p>En el Parque Nacional y el Parque Natural de Sierra Nevada <strong>no se permite la acampada libre</strong>. Sí se permite dormir al raso (vivac) o en una tienda ligera solo por la noche, con estas condiciones de la Junta:</p>"
+      },
+      {
+        "type": "html",
+        "value": "<ul><li>Hay que comunicarlo por correo electrónico al parque <strong>con al menos 15 días de antelación</strong> y llevar una copia encima. Los grupos de más de 15 personas o más de 3 tiendas necesitan autorización.</li><li>Una sola noche en el mismo sitio.</li><li>No se puede a menos de 2 km de pueblos, alojamientos o refugios (salvo que el refugio esté lleno), ni en zonas de reserva ni encima de los borreguiles.</li><li>Del 1 de junio al 15 de octubre (peligro alto de incendios) no se puede acampar en zonas arboladas, solo en alta montaña. Y nunca se puede hacer fuego fuera de los lugares habilitados.</li></ul>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Las normas completas y la dirección de correo están en la <a href=\"https://www.juntadeandalucia.es/medioambiente/portal/documents/20151/e46e63e1-f9e6-b742-f86e-1cf2b4e8d314\" rel=\"noopener noreferrer\">hoja de información básica para la visita</a> del Espacio Natural de Sierra Nevada. El parque también tiene una Zona de Acampada Controlada en La Roza (Abrucena), junto a la etapa 3. Si vas a hacer vivac, mira nuestra guía de <a href=\"/acampada-libre/\">acampada libre</a> y el material: <a href=\"/saco-de-dormir-para-bikepacking/\">saco de dormir</a>, <a href=\"/esterilla-de-bikepacking-y-cicloturismo/\">esterilla</a> y <a href=\"/tienda-de-campana-para-cicloturismo/\">tienda</a>.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Agua y comida en ruta</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p>La Junta dice que hay numerosas fuentes en todo el recorrido, pero recomienda llevar siempre agua y algo de comida energética. Las fichas nombran, entre otras, Fuente Alta (etapa 1), la fuente de la Casa Forestal de Cogollos (2), las fuentes de la Junta de los Ríos, El Rosal y Paredes (3), Fuente Gutiérrez (4 de invierno), la Fuente Hoya de la Velesa (4 de verano), la Fuente de la Piedra del Gitano y la de los Prados de Enfrente (5), la Fuente de las Rosas (6) y la de La Cortijuela (8).</p>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Lo difícil es comprar comida: <strong>las etapas 3, 4, 5 y 7 no cruzan ningún pueblo hasta el final</strong> (y la 3 y la 4 ni siquiera acaban en uno), y la 2 solo pasa por Cogollos de Guadix al principio. Los pueblos en el trazado son Güéjar Sierra, Tocón, Lugros, Cogollos de Guadix, Juviles, Trevélez, Capileira, Bubión, Pampaneira y Dílar. Las fuentes de monte no tienen garantía sanitaria: un <a href=\"/herramientas/filtro-de-agua-para-bikepacking/\">filtro de agua</a> te da margen.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Mejor época para la Transnevada</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p>La ficha oficial de la etapa 1 recomienda <strong>primavera y otoño</strong>. La Junta avisa de que las semanas centrales del verano pueden ser calurosas y de que en la alta montaña los cambios bruscos de temperatura son habituales, así que siempre hace falta ropa de abrigo y un impermeable.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<ul><li><strong>Invierno y principio de primavera:</strong> usa la variante de invierno. Puede haber nieve o placas de hielo en la Rinconada de Nigüelas (etapa 7).</li><li><strong>Primavera:</strong> la etapa 4 de verano pasa junto a un ventisquero donde puede quedar nieve.</li><li><strong>Del 1 de junio al 15 de octubre:</strong> peligro alto de incendios. No se puede hacer fuego ni acampar en zonas arboladas.</li></ul>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Cómo llegar a la Transnevada</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p><strong>A Güéjar Sierra (inicio):</strong> está a 16 km de Granada. En coche, por la A-395 (carretera de Sierra Nevada), la GR-4026 hacia Pinos Genil y la SE-53. La ficha oficial indica autobuses desde Granada; consulta horarios en el Consorcio de Transporte Metropolitano del Área de Granada. Granada tiene estación de tren y aeropuerto.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<p><strong>A otros puntos de la ruta</strong> (accesos de las fichas oficiales):</p>"
+      },
+      {
+        "type": "html",
+        "value": "<table><thead><tr><th>Punto</th><th>Cómo se llega</th></tr></thead><tbody><tr><td>Lugros</td><td>A-92, salida 288 (Purullena); después GR-NE-47 y GR-SE-25</td></tr><tr><td>Aldeire</td><td>A-92, salida 312; A-337 hacia La Calahorra y A-4125</td></tr><tr><td>Ohanes (Collado del Espino)</td><td>A-92 hasta Abla y AL-3404. Desde el pueblo, 14 km de pista hasta el Collado</td></tr><tr><td>Puerto de la Ragua y Posada de los Arrieros</td><td>A-337 (La Calahorra–Alpujarra) y AL-5402 hacia Bayárcal</td></tr><tr><td>Juviles</td><td>A-4132 desde Órgiva hasta el Portichuelo de Cástaras y A-4130</td></tr><tr><td>Cáñar</td><td>A-348, A-4132 y A-4201 (5 km de subida). Desde el pueblo, 9,8 km de pista hasta la Casa Forestal</td></tr><tr><td>Dílar</td><td>A-44, salida de Otura, y NO-5; o desde Granada por Ogíjares y Gójar</td></tr></tbody></table>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Normas del Parque Nacional y Natural</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Casi toda la Transnevada va por el Parque Natural y por el límite del Parque Nacional. Estas son las normas que afectan a quien va en bici, según la Junta de Andalucía y el Ministerio para la Transición Ecológica:</p>"
+      },
+      {
+        "type": "html",
+        "value": "<ul><li>Se puede circular en bici por carreteras y pistas abiertas al tráfico, y por pistas con cadena o barrera salvo que una señal lo prohíba.</li><li>No se puede ir en bici campo a través ni por cortafuegos, ni por las sendas y veredas del Parque Nacional, ni por los senderos señalizados como solo peatonales del Parque Natural.</li><li>Las competiciones, marchas y pruebas deportivas necesitan autorización.</li><li>No se permite hacer fuego, la acampada libre, llevar perros sueltos ni dejar basura.</li><li>Cierra los portillos de ganado que abras.</li></ul>"
+      },
+      {
+        "type": "html",
+        "value": "<p><strong>Un aviso:</strong> la hoja de normas actual prohíbe ir en bici por cortafuegos, pero la ficha antigua de la etapa 8 describe un tramo que va «por un cortafuegos» cerca de Gójar. Sigue siempre la señalización que encuentres y, si dudas, pregunta al parque antes de ir.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<p>En caso de accidente o emergencia, llama al <strong>112</strong>.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Qué llevar a la Transnevada</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p>La lista básica de la Junta para la ruta:</p>"
+      },
+      {
+        "type": "html",
+        "value": "<ul><li><strong>Bici y reparación:</strong> herramientas mínimas con tronchacadenas, dos cámaras de repuesto y bomba. Un pinchazo lejos de un pueblo y sin cobertura puede complicar el día.</li><li><strong>Seguridad:</strong> casco y guantes, teléfono móvil, botiquín y un GPS con el track cargado.</li><li><strong>Ropa:</strong> de abrigo siempre, e impermeable y transpirable si el tiempo es inestable.</li><li><strong>Sol:</strong> gafas de sol y crema protectora.</li><li><strong>Agua y comida:</strong> agua de sobra y comida energética (barritas, fruta seca, frutos secos).</li></ul>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Para llevar el equipaje en una ruta de pistas como esta, mira nuestras guías de <a href=\"/bolsas-bikepacking/\">bolsas de bikepacking</a>, <a href=\"/mejores-alforjas-para-bicicleta/\">alforjas</a> y <a href=\"/accesorios-de-seguridad-para-bicicleta/\">accesorios de seguridad</a>, y las <a href=\"/herramientas/mejores-apps-para-cicloturismo-y-bikepacking/\">mejores apps para seguir el track</a>.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Preguntas frecuentes sobre la Transnevada</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<div class=\"bs-faq\"><details><summary>¿Cuántos kilómetros tiene la Transnevada?</summary><div><p>Según las fichas oficiales de la Junta de Andalucía, 429,3 km en la versión de verano y 453,5 km en la de invierno. La propia Junta la presenta como una ruta de «casi 450 km».</p></div></details><details><summary>¿Cuántos días se tarda en hacer la Transnevada?</summary><div><p>La ruta oficial tiene 8 etapas, de 34,8 a 76,8 km. Turismo de Andalucía habla de 8 a 15 días, según el ritmo y las paradas.</p></div></details><details><summary>¿Dónde empieza la Transnevada?</summary><div><p>En Güéjar Sierra (Granada), a 16 km de Granada. Es circular y señalizada en los dos sentidos, así que puedes empezar en cualquier pueblo con acceso a la ruta.</p></div></details><details><summary>¿Está señalizada?</summary><div><p>Sí, con balizas homologadas por la asociación IMBA que indican la dificultad del tramo, la etapa y la dirección. Aun así, la Junta recomienda llevar el track en un GPS.</p></div></details><details><summary>¿Hay que bajarse de la bici en algún tramo?</summary><div><p>Sí, en la etapa 7: unos 700 m para cruzar el río Lanjarón por un sendero peatonal y unos 200 m alrededor del Aula de Naturaleza de Ermita Vieja.</p></div></details><details><summary>¿Se puede acampar en la Transnevada?</summary><div><p>La acampada libre está prohibida en el Parque Nacional y el Parque Natural. El vivac y la acampada nocturna se permiten avisando al parque con 15 días de antelación, una sola noche en cada sitio y con más limitaciones entre el 1 de junio y el 15 de octubre.</p></div></details><details><summary>¿Hace falta permiso para hacer la Transnevada en bici?</summary><div><p>No para pedalear: la ficha oficial dice que no hace falta autorización especial. Sí hay que comunicar el vivac o la acampada nocturna, y los grupos de más de 15 personas o más de 3 tiendas necesitan autorización.</p></div></details></div>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Otras rutas en bici por España</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Si te gustan las rutas largas de pistas, mira la <a href=\"/rutas/ruta-montanas-vacias/\">ruta de las Montañas Vacías</a> y la <a href=\"/rutas/transpirenaica-en-bicicleta/\">Transpirenaica en bicicleta</a>. Para algo más tranquilo en Andalucía, la <a href=\"/rutas/via-verde-de-la-sierra/\">Vía Verde de la Sierra</a>. Tienes más ideas en las <a href=\"/rutas/mejores-rutas-en-espana-para-cicloturismo/\">mejores rutas en España para cicloturismo</a>, y en los <a href=\"/videos-bikesunrise/\">vídeos de Bikesunrise</a> contamos cómo es viajar meses en bici.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h2 id=\"bsv-fuentes\">Fuentes y última actualización</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p><strong>Última revisión:</strong> 18 de diciembre de 2026. La guía se actualiza cuando cambian las fichas o el estado de la ruta.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<ul><li>Junta de Andalucía: <a href=\"https://www.juntadeandalucia.es/medioambiente/contenidoExterno/rutasysenderosSierraNevada/recomendaciones-cicloturista.html\" rel=\"noopener noreferrer\">presentación de la Transnevada</a> y fichas de las etapas <a href=\"https://www.juntadeandalucia.es/medioambiente/contenidoExterno/rutasysenderosSierraNevada/tramo20--1.html\" rel=\"noopener noreferrer\">1</a>, <a href=\"https://www.juntadeandalucia.es/medioambiente/contenidoExterno/rutasysenderosSierraNevada/tramo21--2.html\" rel=\"noopener noreferrer\">2</a>, <a href=\"https://www.juntadeandalucia.es/medioambiente/contenidoExterno/rutasysenderosSierraNevada/tramo22-3.html\" rel=\"noopener noreferrer\">3</a>, <a href=\"https://www.juntadeandalucia.es/medioambiente/contenidoExterno/rutasysenderosSierraNevada/tramo23v-4v.html\" rel=\"noopener noreferrer\">4 de verano</a>, <a href=\"https://www.juntadeandalucia.es/medioambiente/contenidoExterno/rutasysenderosSierraNevada/tramo23i--4i.html\" rel=\"noopener noreferrer\">4 de invierno</a>, <a href=\"https://www.juntadeandalucia.es/medioambiente/contenidoExterno/rutasysenderosSierraNevada/tramo24v--5v.html\" rel=\"noopener noreferrer\">5 de verano</a>, <a href=\"https://www.juntadeandalucia.es/medioambiente/contenidoExterno/rutasysenderosSierraNevada/tramo24i---5i.html\" rel=\"noopener noreferrer\">5 de invierno</a>, <a href=\"https://www.juntadeandalucia.es/medioambiente/contenidoExterno/rutasysenderosSierraNevada/tramo25--6.html\" rel=\"noopener noreferrer\">6</a>, <a href=\"https://www.juntadeandalucia.es/medioambiente/contenidoExterno/rutasysenderosSierraNevada/tramo26--7.html\" rel=\"noopener noreferrer\">7</a> y <a href=\"https://www.juntadeandalucia.es/medioambiente/contenidoExterno/rutasysenderosSierraNevada/tramo-27--8.html\" rel=\"noopener noreferrer\">8</a>: recorrido, distancias, desnivel, altitudes, dificultad, accesos y equipamientos.</li><li>Espacio Natural de Sierra Nevada: <a href=\"https://www.juntadeandalucia.es/medioambiente/portal/documents/20151/e46e63e1-f9e6-b742-f86e-1cf2b4e8d314\" rel=\"noopener noreferrer\">información básica para la visita</a> (acampada, vivac y bicicletas) y <a href=\"https://www.juntadeandalucia.es/medioambiente/portal/documents/d/global/ficha-seguridad-sierra-nevada-pdf\" rel=\"noopener noreferrer\">ficha de seguridad semanal</a>.</li><li>Ministerio para la Transición Ecológica: <a href=\"https://www.miteco.gob.es/es/parques-nacionales-oapn/red-parques-nacionales/parques-nacionales/sierra-nevada/guia-visitante/normas-recomendaciones.html\" rel=\"noopener noreferrer\">normas de visita del Parque Nacional de Sierra Nevada</a>.</li><li><a href=\"https://www.andalucia.org/en/routes-transnevada/\" rel=\"noopener noreferrer\">Turismo de Andalucía</a>: duración orientativa (8 a 15 días).</li><li>OpenStreetMap: relaciones de la Transnevada en <a href=\"https://www.openstreetmap.org/relation/2714912\" rel=\"noopener noreferrer\">verano</a> y <a href=\"https://www.openstreetmap.org/relation/2714913\" rel=\"noopener noreferrer\">invierno</a> (© colaboradores de OpenStreetMap, ODbL), para el mapa y el GPX.</li></ul>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Las fichas de la Junta son antiguas y no llevan fecha. Antes de salir, confirma con el parque el estado de las pistas y de los refugios. Si has hecho la ruta hace poco y ves algún cambio, avísanos para actualizar la guía.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<p><strong>¿Preparando tu próxima ruta en bici?</strong></p>"
+      }
+    ]
   }
 ]
