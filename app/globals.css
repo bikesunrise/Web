@@ -527,10 +527,11 @@ h2,.atlas-heading h2,.section-opening h2,.mission h2,.story-copy h2,.gear-item h
 /* El fondo vectorial (MapLibre) dibuja un lienzo algo mayor que el mapa: que no ensanche la página */
 .gr-mapa,.bs-mapa-ruta-map{overflow:hidden;contain:paint}
 
-/* Subtítulos de toda la web (H2 y H3): Firjar 700. Va con !important porque cada plantilla traía su
-   propia letra para los subtítulos; el H1 de las portadas sigue en Fraunces. */
-:root{--subtitulos:'Firjar',Montserrat,system-ui,sans-serif}
-h2,h3{font-family:var(--subtitulos)!important;font-weight:700!important;font-variation-settings:normal!important;letter-spacing:-.01em!important;font-style:normal!important}
+/* Subtítulos de toda la web (H2 y H3): Fraunces 600 suave, la familia del H1 de las portadas pero sin
+   sus formas «wonky» (el Àlex encontró Firjar demasiado agresiva, 21/12/2026). Va con !important porque
+   cada plantilla traía su propia letra para los subtítulos. */
+:root{--subtitulos:'Fraunces',Georgia,serif;--subtitulos-ejes:'SOFT' 100,'WONK' 0,'opsz' 72}
+h2,h3{font-family:var(--subtitulos)!important;font-weight:600!important;font-variation-settings:var(--subtitulos-ejes)!important;letter-spacing:-.015em!important;font-style:normal!important}
 /* Crédito de la foto de portada (licencias libres de Wikimedia Commons) */
 .hero-credito{position:absolute;right:14px;bottom:12px;z-index:3;max-width:min(70%,520px);padding:3px 8px;background:rgba(20,30,24,.55);color:#f4efe6;font:500 11px/1.35 Montserrat,sans-serif;text-decoration:none;text-align:right}
 .hero-credito:hover{background:rgba(20,30,24,.8);text-decoration:underline}
@@ -638,7 +639,7 @@ main:not(.illustrated-story) .magazine-body .editorial-chapter>header .chapter-n
 .mc-curva--m{stroke:#6f6c5e;stroke-opacity:.6;stroke-width:.95px}
 .mc-ficha{position:absolute;top:22px;left:24px;z-index:1;background:transparent;padding:0;max-width:min(380px,calc(100% - 36px))}
 .mc--vertical .mc-ficha{position:static;max-width:none;margin:16px 16px 4px}
-.mc-titulo{margin:0 0 8px;font:700 19px/1.15 Firjar,Montserrat,sans-serif;color:#1f2a24}
+.mc-titulo{margin:0 0 8px;font:600 20px/1.15 Fraunces,Georgia,serif;font-variation-settings:'SOFT' 100,'WONK' 0,'opsz' 72;letter-spacing:-.01em;color:#1f2a24}
 .mc-ficha dl{display:flex;gap:22px;margin:0}
 .mc-ficha dl div{min-width:0}
 .mc-ficha dt{white-space:nowrap;font:500 10.5px/1.2 Montserrat,sans-serif;letter-spacing:.06em;text-transform:uppercase;color:#6b7068}

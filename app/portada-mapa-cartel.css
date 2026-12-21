@@ -52,3 +52,6 @@
 .pv2 .mapa-caja .atlas-mundo[data-vista="pais"] .am-relieve.foco{opacity:1}
 .pv2 .mapa-caja .am-curva{fill:none;stroke:#a7a290;stroke-opacity:.5;stroke-width:.55px;vector-effect:non-scaling-stroke;stroke-linejoin:round}
 .pv2 .mapa-caja .am-curva--m{stroke:#6f6c5e;stroke-opacity:.6;stroke-width:.9px}
+
+/* Subtítulos de la portada con la misma letra que el resto (portada-v2.css, generado, fija 700 y sin ejes) */
+.pv2 h2,.pv2 h3{font-weight:600!important;font-variation-settings:var(--subtitulos-ejes)!important;letter-spacing:-.015em!important}
