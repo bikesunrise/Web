@@ -55,3 +55,13 @@
 
 /* Subtítulos de la portada con la misma letra que el resto (portada-v2.css, generado, fija 700 y sin ejes) */
 .pv2 h2,.pv2 h3{font-weight:600!important;font-variation-settings:var(--subtitulos-ejes)!important;letter-spacing:-.015em!important}
+
+/* Nombres del zoom de país en su sitio real (portada-v2/lugares.ts): punto pequeño y nombre corto al lado,
+   como en el cartel de referencia. Sustituyen a los rótulos del atlas ilustrado, que se apartaban de su sitio. */
+.pv2 .mapa-caja .am-rotulos{display:none}
+.pv2 .mapa-caja .am-lugares{opacity:0;transition:opacity .4s;pointer-events:none}
+.pv2 .mapa-caja .atlas-mundo[data-vista="pais"] .am-lugares.foco{opacity:1}
+.pv2 .mapa-caja .am-lugares circle{r:calc(var(--u,1)*2.6px);fill:#2f3b33;stroke:#f4f3ee;stroke-width:1.2px;vector-effect:non-scaling-stroke}
+.pv2 .mapa-caja .am-lugar{font-family:Montserrat,sans-serif;font-weight:500;font-size:calc(var(--u,1)*11px);fill:#2f3b33;paint-order:stroke;stroke:#f4f3ee;stroke-width:calc(var(--u,1)*3px);stroke-linejoin:round}
+.pv2 .mapa-caja .am-lugar--agua{font-style:italic;font-size:calc(var(--u,1)*10.5px);fill:#56727d;letter-spacing:.02em}
+.pv2 .mapa-caja .atlas-mundo[data-vista="pais"] .am-detalle.foco .am-rio{display:inline;stroke:#7f9aa5;stroke-opacity:.6;stroke-width:1px;stroke-dasharray:none}
