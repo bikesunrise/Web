@@ -46,3 +46,9 @@
 .pv2 .mapa-caja .am-bici-ico{stroke:#2f3b33}
 /* sin el latido de los puntos (portada-v2 lo pone con un selector más fuerte y engorda el borde) */
 .pv2 .mapa-caja .atlas-mundo[data-vista] .am-punto{animation:none}
+
+/* relieve real al acercarse a un país (components/portada-v2/relieve.ts) */
+.pv2 .mapa-caja .am-relieve{opacity:0;transition:opacity .6s;pointer-events:none}
+.pv2 .mapa-caja .atlas-mundo[data-vista="pais"] .am-relieve.foco{opacity:1}
+.pv2 .mapa-caja .am-curva{fill:none;stroke:#a7a290;stroke-opacity:.5;stroke-width:.55px;vector-effect:non-scaling-stroke;stroke-linejoin:round}
+.pv2 .mapa-caja .am-curva--m{stroke:#6f6c5e;stroke-opacity:.6;stroke-width:.9px}

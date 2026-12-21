@@ -3,6 +3,7 @@
 import { useEffect, useRef } from 'react';
 import { contenido } from './portada-v2/contenido';
 import { iniciaAtlas } from './portada-v2/atlas';
+import { iniciaRelieve } from './portada-v2/relieve';
 
 export default function PortadaV2() {
   const ref = useRef<HTMLDivElement>(null);
@@ -16,7 +17,9 @@ export default function PortadaV2() {
       const hueco = ref.current?.querySelector('#pv2-atlas');
       if (!vivo || !ref.current || !hueco) return;
       hueco.innerHTML = svg;
-      fin = iniciaAtlas(ref.current, datos);
+      const finAtlas = iniciaAtlas(ref.current, datos);
+      const finRelieve = iniciaRelieve(ref.current);
+      fin = () => { finAtlas?.(); finRelieve(); };
     });
     return () => {
       vivo = false;

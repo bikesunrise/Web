@@ -117,6 +117,9 @@ function datosCartel(stats: [string, string, string, string][]): [string, string
   return quiero.map((ic) => stats.find((s) => s[0] === ic)).filter((s): s is [string, string, string, string] => !!s && s[2].length <= 18).map((s) => [s[1], s[2]]);
 }
 
+// colores de la pendiente en el perfil: [hasta este %, color, rótulo]
+const PENDIENTES: [number, string, string][] = [[3, '#6fae55', 'hasta 3 %'], [6, '#e6b417', '3-6 %'], [9, '#ee7a1a', '6-9 %'], [Infinity, '#d2302a', 'más de 9 %']];
+
 export function Perfil({ track, pueblos, onKm, km, oficial }: { track: Punto[]; pueblos: Poi[]; onKm: (km: number | null) => void; km: number | null; oficial?: { subida: number; bajada: number } }) {
   const W = 1100, H = 320, IZ = 64, DE = 60, AR = 86, AB = 46; // márgenes: izquierda, derecha, arriba (pueblos), abajo (km)
   const alts = track.map((p) => p[3]);
@@ -127,6 +130,20 @@ export function Perfil({ track, pueblos, onKm, km, oficial }: { track: Punto[]; 
   const y = (a: number) => AR + (1 - (a - base) / (top - base)) * (H - AR - AB);
   const linea = track.map((p, i) => `${i && !(p[2] === track[i - 1][2] && p[0] !== track[i - 1][0]) ? 'L' : 'M'}${x(p[2]).toFixed(1)},${y(p[3]).toFixed(1)}`).join('');
   const area = `${linea}L${x(total).toFixed(1)},${H - AB}L${x(0)},${H - AB}Z`;
+  // la línea del perfil se colorea por la pendiente media en ~400 m (como Ride with GPS), en tramos del mismo color
+  const tramos: { c: number; d: string }[] = [];
+  for (let i = 1, j = 0; i < track.length; i++) {
+    const p = track[i], q = track[i - 1];
+    if (p[2] === q[2] && p[0] !== q[0]) continue; // hueco en la traza
+    while (j < track.length - 1 && track[j][2] < q[2] - 0.2) j++;
+    let f = i; while (f < track.length - 1 && track[f][2] < q[2] + 0.2) f++;
+    const dk = track[f][2] - track[j][2];
+    const pend = dk > 0.05 ? Math.abs((track[f][3] - track[j][3]) / (dk * 10)) : 0;
+    const c = PENDIENTES.findIndex(([tope]) => pend < tope);
+    const seg = `M${x(q[2]).toFixed(1)},${y(q[3]).toFixed(1)}L${x(p[2]).toFixed(1)},${y(p[3]).toFixed(1)}`;
+    const ult = tramos[tramos.length - 1];
+    if (ult && ult.c === c) ult.d += `L${x(p[2]).toFixed(1)},${y(p[3]).toFixed(1)}`; else tramos.push({ c, d: seg });
+  }
   const alto = track.reduce((a, b) => (b[3] > a[3] ? b : a));
   const cerca = km == null ? null : track.reduce((a, b) => (Math.abs(b[2] - km) < Math.abs(a[2] - km) ? b : a));
   const pueblo = cerca ? pueblos.reduce((a, b) => (Math.abs(b.km - cerca[2]) < Math.abs(a.km - cerca[2]) ? b : a), pueblos[0]) : null;
@@ -155,7 +172,7 @@ export function Perfil({ track, pueblos, onKm, km, oficial }: { track: Punto[]; 
     <figure className="gr-perfil-fig">
       <svg ref={ref} className="gr-perfil" viewBox={`0 0 ${W} ${H}`} onPointerMove={mover} onPointerDown={mover} onPointerLeave={() => onKm(null)} role="img" aria-label={`Perfil de desnivel: de ${alts[0]} m a ${alts[alts.length - 1]} m, punto más alto ${alto[3]} m en el km ${alto[2].toFixed(0)}`}>
         <defs>
-          <linearGradient id="gr-relleno" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stopColor="#b55332" stopOpacity=".42" /><stop offset="1" stopColor="#b55332" stopOpacity=".04" /></linearGradient>
+          <linearGradient id="gr-relleno" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stopColor="#f04e1b" stopOpacity=".26" /><stop offset="1" stopColor="#f04e1b" stopOpacity=".03" /></linearGradient>
         </defs>
         {marcas.map((a) => <g key={a} className="gr-p-rej"><line x1={IZ} x2={W - DE} y1={y(a)} y2={y(a)} /><text x={IZ - 10} y={y(a) + 4} textAnchor="end">{a} m</text></g>)}
         {kms.map((k) => <g key={k} className="gr-p-km"><line x1={x(k)} x2={x(k)} y1={H - AB} y2={H - AB + 6} />{k % rotulo === 0 && <text x={x(k)} y={H - AB + 22} textAnchor="middle">{k} km</text>}</g>)}
@@ -166,7 +183,7 @@ export function Perfil({ track, pueblos, onKm, km, oficial }: { track: Punto[]; 
           </g>
         ))}
         <path d={area} fill="url(#gr-relleno)" />
-        <path d={linea} fill="none" stroke="#b55332" strokeWidth="3" strokeLinejoin="round" strokeLinecap="round" />
+        {tramos.map((t, i) => <path key={i} d={t.d} fill="none" stroke={PENDIENTES[t.c][1]} strokeWidth="3.4" strokeLinejoin="round" strokeLinecap="round" />)}
         <line x1={IZ} x2={W - DE} y1={H - AB} y2={H - AB} stroke="#1f3328" strokeWidth="1.5" />
         <g className="gr-p-alto"><circle cx={x(alto[2])} cy={y(alto[3])} r="5" /><text x={x(alto[2]) + 10} y={y(alto[3]) - 8}>{alto[3]} m</text></g>
         {cerca && (
@@ -185,6 +202,7 @@ export function Perfil({ track, pueblos, onKm, km, oficial }: { track: Punto[]; 
         <span><b>{oficial ? oficial.bajada.toLocaleString('es-ES') : Math.round(alts.slice(1).reduce((s, a, i) => s + Math.max(0, alts[i] - a), 0) / 10) * 10} m</b> de bajada{oficial && ' (oficial)'}</span>
         <span><b>{max} m</b> punto más alto</span>
         <span><b>{min} m</b> punto más bajo</span>
+        <span className="gr-pendientes" aria-label="Colores de la pendiente">{PENDIENTES.map(([, color, rot]) => <i key={rot}><s style={{ background: color }} />{rot}</i>)}</span>
       </figcaption>
     </figure>
   );
@@ -208,8 +226,8 @@ function Galeria({ fotos }: { fotos: Foto[] }) {
   );
 }
 
-export default function GuiaRuta({ guia, titulo, portada, portadaImg, portadaCredito, faqHtml, conclusionHtml, relacionadas }: {
-  guia: Guia; titulo: string; portada: string; portadaImg?: { src: string; srcSet?: string; sizes: string; width?: number; height?: number }; portadaCredito?: { credito: string; enlace: string; alt: string }; faqHtml?: string; conclusionHtml?: string; relacionadas: Relacionada[];
+export default function GuiaRuta({ clave, guia, titulo, portada, portadaImg, portadaCredito, faqHtml, conclusionHtml, relacionadas }: {
+  clave?: string; guia: Guia; titulo: string; portada: string; portadaImg?: { src: string; srcSet?: string; sizes: string; width?: number; height?: number }; portadaCredito?: { credito: string; enlace: string; alt: string }; faqHtml?: string; conclusionHtml?: string; relacionadas: Relacionada[];
 }) {
   const { track, pois, ficha } = guia;
   const segmentos = useMemo(() => guia.segmentos ?? [], [guia.segmentos]);
@@ -360,7 +378,7 @@ export default function GuiaRuta({ guia, titulo, portada, portadaImg, portadaCre
             <button type="button" aria-pressed={vista === 'cartel'} onClick={() => setVista('cartel')}>La ruta entera</button>
             <button type="button" aria-pressed={vista === 'detalle'} onClick={() => setVista('detalle')}>Mapa detallado</button>
           </div>}
-          {vista === 'cartel' && <MapaCartel titulo={nombreCorto(titulo)} datos={cartelDatos} track={track} segmentos={segmentos} pueblos={cartelPueblos} km={km} />}
+          {vista === 'cartel' && <MapaCartel clave={clave} titulo={nombreCorto(titulo)} datos={cartelDatos} track={track} segmentos={segmentos} pueblos={cartelPueblos} km={km} />}
           {vista === 'detalle' && <div className="gr-capas" role="group" aria-label="Qué mostrar en el mapa">
             {tipos.map((t) => (
               <button key={t} type="button" aria-pressed={visibles.includes(t)} onClick={() => setVisibles((v) => (v.includes(t) ? v.filter((x) => x !== t) : [...v, t]))}>
