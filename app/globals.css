@@ -627,3 +627,26 @@ main:not(.illustrated-story) .magazine-body .editorial-chapter>header .chapter-n
 .veta-hero .timeline-node{border-color:color-mix(in srgb,var(--tinta-h) 55%,transparent);background:color-mix(in srgb,var(--papel-h) 80%,#fff)}
 .veta-hero .route-timeline a:hover .timeline-node{background:color-mix(in srgb,var(--acento-h) 16%,var(--papel-h))}
 .veta-hero .route-timeline a:focus-visible{outline-color:var(--acento-h)}
+/* Mapa «cartel» de las guías: la ruta entera en lima sobre papel con un paisaje casi invisible */
+.gr-vistas{display:inline-flex;margin:0 0 14px;border:1.5px solid var(--gr-linea,#c9c4b2)}
+.gr-vistas button{border:0;background:transparent;padding:9px 16px;font:600 12px Montserrat,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:#4a5a4f;cursor:pointer}
+.gr-vistas button[aria-pressed=true]{background:#2f3b33;color:#fff}
+.gr-vistas button:focus-visible{outline:2px solid #b55332;outline-offset:2px}
+.mc{position:relative;background:#f4f3ee;border:1px solid var(--gr-linea,#c9c4b2);overflow:hidden;isolation:isolate}
+.mc:before{content:"";position:absolute;inset:0;z-index:-1;background:url('/images/mapa-fondo.webp') center bottom/cover no-repeat;opacity:.13;filter:saturate(.7) blur(1px)}
+.mc svg{display:block;width:100%;height:auto}
+.mc-titulo{font:700 46px Firjar,Montserrat,sans-serif;letter-spacing:.01em;fill:#2f3b33}
+.mc-sub{font:600 22px Montserrat,sans-serif;letter-spacing:.14em;fill:#2f3b33}
+.mc-dato{font:500 19px Montserrat,sans-serif;letter-spacing:.16em;fill:#5d665f}
+.mc-dato tspan{font-weight:600;letter-spacing:.04em;fill:#2f3b33}
+.mc--vertical .mc-titulo{font-size:40px}.mc--vertical .mc-sub{font-size:19px}.mc--vertical .mc-dato{font-size:17px}
+.mc-halo{fill:none;stroke:#2f3b33;stroke-opacity:.35;stroke-width:6;stroke-linejoin:round;stroke-linecap:round}
+.mc-linea{fill:none;stroke:#d2ee3c;stroke-width:3.4;stroke-linejoin:round;stroke-linecap:round}
+.mc-seg{fill:none;stroke:#2f3b33;stroke-opacity:.45;stroke-width:2;stroke-linejoin:round}
+.mc-seg--disc{stroke-dasharray:7 6}
+.mc-ini{fill:#2f3b33}.mc-fin{fill:#d2ee3c;stroke:#2f3b33;stroke-width:2}
+.mc-aro{fill:none;stroke:#2f3b33;stroke-opacity:.55;stroke-width:1.5}
+.mc-punto{fill:#d2ee3c;stroke:#2f3b33;stroke-width:1.5}
+.mc-lugar text{font:600 17px Montserrat,sans-serif;letter-spacing:.12em;fill:#2f3b33;paint-order:stroke;stroke:#f4f3ee;stroke-width:4px;stroke-linejoin:round}
+.mc--vertical .mc-lugar text{font-size:17px}
+.mc-cursor{fill:#b55332;stroke:#fff;stroke-width:3}

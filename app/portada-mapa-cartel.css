@@ -1,0 +1,48 @@
+/* Mapa de la portada en estilo «cartel» (referencia del Àlex, 21/12/2026): el mundo entero muy tenue,
+   la ruta como una línea lima con halo oscuro, países rotulados en mayúsculas y un paisaje casi
+   invisible de fondo. Sin dibujos (árboles, olas, cartela, brújula). Se carga después de
+   portada-v2.css, que es generado: aquí solo se sobrescribe, no se toca el generador. */
+.pv2 .mapa-caja{--tv:#2f3b33;--na:#2f3b33;--pp:#f4f3ee;--lima:#d2ee3c;
+  background:#f4f3ee;box-shadow:none;border:1px solid #c9c4b2;border-radius:0;isolation:isolate}
+.pv2 .mapa-caja:before{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;
+  background:url('/images/mapa-fondo.webp') center bottom/cover no-repeat;opacity:.13;filter:saturate(.7) blur(1px)}
+.pv2 .mapa-caja:after{display:none}
+.pv2 .mapa-caja .mapa-rollo{background:transparent;box-shadow:none}
+
+/* fuera los dibujos y adornos */
+.pv2 .mapa-caja .am-fondo,.pv2 .mapa-caja .am-mar,.pv2 .mapa-caja .am-cartela,.pv2 .mapa-caja .am-detalle .il,
+.pv2 .mapa-caja .am-detalle use,.pv2 .mapa-caja .am-mano,.pv2 .mapa-caja .am-rio,.pv2 .mapa-caja .am-lago-in{display:none}
+.pv2 .mapa-caja .am-lago{fill:transparent;stroke:#2f3b33;stroke-opacity:.18;stroke-width:.8px}
+
+/* tierra: solo un contorno muy suave; los países del viaje, apenas un tono más */
+.pv2 .mapa-caja .am-otros{fill:rgba(47,59,51,.015);stroke:#2f3b33;stroke-opacity:.14;stroke-width:.7px}
+.pv2 .mapa-caja .am-tierra{fill:rgba(47,59,51,.035);stroke:#2f3b33;stroke-opacity:.26;stroke-width:.9px}
+.pv2 .mapa-caja .am-tierra:hover{fill:rgba(210,238,60,.22)}
+.pv2 .mapa-caja .am-tierra.activa{fill:rgba(210,238,60,.32)}
+
+/* la ruta */
+.pv2 .mapa-caja .am-halo-ruta{stroke:#2f3b33;stroke-opacity:.35;stroke-width:6px}
+.pv2 .mapa-caja .am-tinta{stroke:var(--lima);stroke-width:3.4px}
+.pv2 .mapa-caja .am-salto{stroke:#2f3b33;stroke-opacity:.55;stroke-width:2.6px;stroke-dasharray:.1 7}
+.pv2 .mapa-caja .am-paradas circle{fill:var(--lima);stroke:#2f3b33;stroke-width:1.2px}
+
+/* países: punto lima con aro fino y nombre en mayúsculas */
+.pv2 .mapa-caja .am-zona{fill:transparent}
+.pv2 .mapa-caja .am-punto{r:5.5px;fill:var(--lima);stroke:#2f3b33;stroke-width:1.4px;vector-effect:non-scaling-stroke;animation:none}
+.pv2 .mapa-caja .am-pais .am-zona{r:11px;fill:none;stroke:#2f3b33;stroke-opacity:.5;stroke-width:1px;vector-effect:non-scaling-stroke}
+.pv2 .mapa-caja .am-pais:hover .am-punto,.pv2 .mapa-caja .am-pais:focus-visible .am-punto,.pv2 .mapa-caja .am-pais.activo .am-punto{fill:#b55332}
+.pv2 .mapa-caja .am-guia{stroke:#2f3b33;stroke-opacity:.35;stroke-width:1px}
+.pv2 .mapa-caja .am-nombre{font:600 15px/1 Montserrat,sans-serif;letter-spacing:.14em;fill:#2f3b33;stroke:#f4f3ee;stroke-width:4px}
+.pv2 .mapa-caja .am-pais:hover .am-nombre,.pv2 .mapa-caja .am-pais.activo .am-nombre{fill:#2f3b33}
+
+/* rótulos de continentes y océanos, discretos */
+.pv2 .mapa-caja .am-cont{font:600 13px/1 Montserrat,sans-serif;letter-spacing:.32em;text-transform:uppercase;fill:#5d665f;font-style:normal}
+.pv2 .mapa-caja .am-oceano{font:500 9.5px/1 Montserrat,sans-serif;letter-spacing:.4em;fill:#5d665f;opacity:.45}
+.pv2 .mapa-caja .am-rot{fill:#5d665f}
+.pv2 .mapa-caja .am-agua{font-family:Montserrat,sans-serif;font-style:normal;letter-spacing:.2em;fill:#5d665f}
+
+/* la bici que recorre el viaje, en la misma tinta */
+.pv2 .mapa-caja .am-halo{fill:#f4f3ee;stroke:#2f3b33;stroke-width:1.6px}
+.pv2 .mapa-caja .am-bici-ico{stroke:#2f3b33}
+/* sin el latido de los puntos (portada-v2 lo pone con un selector más fuerte y engorda el borde) */
+.pv2 .mapa-caja .atlas-mundo[data-vista] .am-punto{animation:none}

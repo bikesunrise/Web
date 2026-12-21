@@ -1,6 +1,7 @@
 import Header from '@/components/Header';
 import PortadaV2 from '@/components/PortadaV2';
 import './portada-v2.css';
+import './portada-mapa-cartel.css';
 import type { Metadata } from 'next';
 import DatosEstructurados from '@/components/DatosEstructurados';
 import { EDITOR, SITIO } from '@/lib/seo';

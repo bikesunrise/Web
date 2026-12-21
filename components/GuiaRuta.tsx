@@ -11,6 +11,7 @@ import 'maplibre-gl/dist/maplibre-gl.css';
 import { fondoMapa } from '@/lib/mapaBase';
 import { ICONOS, conIconos } from '@/lib/iconos';
 import { nivelarHtml } from '@/lib/titulos';
+import MapaCartel from './MapaCartel';
 
 export type Punto = [number, number, number, number]; // lat, lon, km, altitud
 export type Poi = { tipo: string; nombre: string; km: number; // en guías sin traza puede venir null
@@ -108,6 +109,14 @@ function Pestanas({ lista, activa, onElegir }: { lista: { id: string; titulo: st
   );
 }
 
+// Nombre de la ruta para el mapa cartel: sin el subtítulo SEO ni «en bicicleta».
+const nombreCorto = (t: string) => t.split(':')[0].replace(/\s+en (bicicleta|bici)\b.*$/i, '').trim();
+// Datos del bloque del cartel: distancia, desnivel y días, si caben en una línea.
+function datosCartel(stats: [string, string, string, string][]): [string, string][] {
+  const quiero = ['distancia', 'subida', 'dias'];
+  return quiero.map((ic) => stats.find((s) => s[0] === ic)).filter((s): s is [string, string, string, string] => !!s && s[2].length <= 18).map((s) => [s[1], s[2]]);
+}
+
 export function Perfil({ track, pueblos, onKm, km, oficial }: { track: Punto[]; pueblos: Poi[]; onKm: (km: number | null) => void; km: number | null; oficial?: { subida: number; bajada: number } }) {
   const W = 1100, H = 320, IZ = 64, DE = 60, AR = 86, AB = 46; // márgenes: izquierda, derecha, arriba (pueblos), abajo (km)
   const alts = track.map((p) => p[3]);
@@ -203,7 +212,7 @@ export default function GuiaRuta({ guia, titulo, portada, portadaImg, portadaCre
   guia: Guia; titulo: string; portada: string; portadaImg?: { src: string; srcSet?: string; sizes: string; width?: number; height?: number }; portadaCredito?: { credito: string; enlace: string; alt: string }; faqHtml?: string; conclusionHtml?: string; relacionadas: Relacionada[];
 }) {
   const { track, pois, ficha } = guia;
-  const segmentos = guia.segmentos ?? [];
+  const segmentos = useMemo(() => guia.segmentos ?? [], [guia.segmentos]);
   const hayTraza = track.length > 1;
   const mapaRef = useRef<HTMLDivElement>(null);
   const marcador = useRef<any>(null);
@@ -213,10 +222,18 @@ export default function GuiaRuta({ guia, titulo, portada, portadaImg, portadaCre
   const tipos = useMemo(() => Object.keys(TIPO).filter((t) => pois.some((p) => p.tipo === t)), [pois]);
   const [visibles, setVisibles] = useState<string[]>(['pueblo', 'taller', 'camping', 'albergue', 'mirador']);
   const [filtro, setFiltro] = useState('pueblo');
+  // «cartel»: la ruta entera, minimalista; «detalle»: Leaflet con fondo, zoom y lugares
+  // sin traza ni tramos (solo pueblos sueltos) el cartel no dice nada: va directo al mapa detallado
+  const hayCartel = hayTraza || segmentos.length > 0;
+  // memorizados: el cartel no se recalcula al mover el cursor por el perfil
+  const cartelDatos = useMemo(() => datosCartel(ficha.stats), [ficha.stats]);
+  const cartelPueblos = useMemo(() => pois.filter((p) => p.tipo === 'pueblo' && p.nombre), [pois]);
+  const [vista, setVista] = useState<'cartel' | 'detalle'>(hayCartel ? 'cartel' : 'detalle');
 
   useEffect(() => {
     let mapa: any;
     (async () => {
+      if (vista !== 'detalle') return;
       const L = (await import('leaflet')).default;
       if (!mapaRef.current || (mapaRef.current as any)._leaflet_id) return;
       mapa = L.map(mapaRef.current, { scrollWheelZoom: false, zoomSnap: 0.25 });
@@ -273,8 +290,8 @@ export default function GuiaRuta({ guia, titulo, portada, portadaImg, portadaCre
       (mapaRef.current as any).__mapa = mapa;
       setVisibles((v) => [...v]);
     })();
-    return () => { if (mapa) mapa.remove(); };
-  }, [track, pois]);
+    return () => { if (mapa) mapa.remove(); marcador.current = null; };
+  }, [track, pois, vista]);
 
   useEffect(() => {
     const mapa = (mapaRef.current as any)?.__mapa;
@@ -339,14 +356,19 @@ export default function GuiaRuta({ guia, titulo, portada, portadaImg, portadaCre
       <section className="gr-mapa-sec" aria-label="Mapa y GPS">
         <Cinta>Mapa y GPS</Cinta>
         <div className="gr-ancho">
-          <div className="gr-capas" role="group" aria-label="Qué mostrar en el mapa">
+          {hayCartel && <div className="gr-vistas" role="group" aria-label="Tipo de mapa">
+            <button type="button" aria-pressed={vista === 'cartel'} onClick={() => setVista('cartel')}>La ruta entera</button>
+            <button type="button" aria-pressed={vista === 'detalle'} onClick={() => setVista('detalle')}>Mapa detallado</button>
+          </div>}
+          {vista === 'cartel' && <MapaCartel titulo={nombreCorto(titulo)} datos={cartelDatos} track={track} segmentos={segmentos} pueblos={cartelPueblos} km={km} />}
+          {vista === 'detalle' && <div className="gr-capas" role="group" aria-label="Qué mostrar en el mapa">
             {tipos.map((t) => (
               <button key={t} type="button" aria-pressed={visibles.includes(t)} onClick={() => setVisibles((v) => (v.includes(t) ? v.filter((x) => x !== t) : [...v, t]))}>
                 <i style={{ background: TIPO[t].color }} />{TIPO[t].nombre} <span>{pois.filter((p) => p.tipo === t).length}</span>
               </button>
             ))}
-          </div>
-          <div ref={mapaRef} className="gr-mapa" role="region" aria-label="Mapa interactivo de la ruta" />
+          </div>}
+          {vista === 'detalle' && <div ref={mapaRef} className="gr-mapa" role="region" aria-label="Mapa interactivo de la ruta" />}
           {segmentos.length > 0 && <ul className="gr-leyenda">{segmentos.filter((sg, i) => segmentos.findIndex((o) => o.nombre === sg.nombre) === i).map((sg) => <li key={sg.nombre}><i style={{ background: sg.color, opacity: sg.discontinuo ? 0.6 : 1 }} />{sg.nombre}</li>)}</ul>}
           {hayTraza && <Perfil track={track} pueblos={pois.filter((p) => p.tipo === 'pueblo')} km={km} onKm={setKm} oficial={guia.desnivel_oficial} />}
           <div className="gr-acciones">
