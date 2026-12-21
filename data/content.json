@@ -11593,147 +11593,295 @@
   },
   {
     "path": "/rutas/camino-del-cid-en-bicicleta",
-    "title": "Camino del Cid en bicicleta",
-    "excerpt": "Descubre el Camino del Cid en bicicleta: etapas, consejos y qué ver en esta histórica ruta. Una experiencia única de cicloturismo en España.",
+    "title": "Camino del Cid en bicicleta: etapas, mapa, tracks y guía práctica",
+    "excerpt": "Camino del Cid en bici: 1.485 km señalizados de Burgos a Orihuela en 7 rutas y 25 etapas. Etapas oficiales, mapa, tracks, salvoconducto y mejor época.",
     "image": "/images/content/5d93d19eb672c9eb.jpg",
-    "date": "2025-01-16",
+    "date": "2026-12-21",
     "kind": "article",
     "blocks": [
       {
         "type": "html",
-        "value": "<p>  Camino del Cid en bicicleta</p>"
+        "value": "<p>Bikesunrise · Guía de ruta · Actualizada el 21 de diciembre de 2026</p>"
       },
       {
         "type": "html",
-        "value": "<p>Si estás en busca de una ruta histórica que te ofrezca paisajes impresionantes y una esencia épica, e<strong>l Camino del Cid en bicicleta es una de <a href=\"/rutas/mejores-rutas-en-espana-para-cicloturismo/\">las mejores elecciones en España</a> para <a href=\"/viajar-en-bicicleta/\">viajar en bicicleta</a></strong>. Esta ruta sigue los pasos del legendario Cid Campeador, llevándote a través de castillos, encantadores pueblos medievales y terrenos perfectos para cicloturistas y amantes del MTB.</p>"
+        "value": "<p><strong>El Camino del Cid en bicicleta es una ruta señalizada de BTT que cruza España de Burgos a Alicante siguiendo el Cantar de mio Cid: 1.485 km por caminos rurales y senderos, repartidos en 7 rutas que se pueden hacer enteras o por separado.</strong> La línea principal va de Vivar del Cid (Burgos) a Orihuela (Alicante): unos 1.386 km en 25 etapas, por Soria, Guadalajara, Zaragoza, Teruel, Castellón y Valencia. Ojo: acaba en Orihuela, no en la ciudad de Alicante.</p>"
       },
       {
         "type": "html",
-        "value": "<div class=\"bs-ficha\"><div><i class=\"bs-i\" data-i=\"distancia\"></i><span>Distancia</span><strong>Unos 1.400 km</strong></div><div><i class=\"bs-i\" data-i=\"mapa\"></i><span>Empieza en</span><strong>Burgos</strong></div><div><i class=\"bs-i\" data-i=\"temporada\"></i><span>Época</span><strong>Primavera y otoño</strong></div></div>"
+        "value": "<p>Guía elaborada con los datos del Consorcio Camino del Cid y sus topoguías BTT (<a href=\"#bsv-fuentes\">ver fuentes</a>). Aquí tienes las rutas y las etapas con sus cifras oficiales, las más duras, qué bici llevar, el salvoconducto, la mejor época y cómo mover la bici al principio y al final.</p>"
       },
       {
         "type": "html",
-        "value": "<p>En este artículo, <strong>te presento una guía completa que incluye todas las etapas del camino del cid en bicicleta, mapas, consejos sobre el equipo y experiencias reales</strong>, para que puedas disfrutar al máximo de este increíble recorrido.</p>"
+        "value": "<div class=\"bs-ficha\"><div><i class=\"bs-i\" data-i=\"distancia\"></i><span>Distancia</span><strong>1.485 km</strong></div><div><i class=\"bs-i\" data-i=\"dias\"></i><span>Días</span><strong>25 etapas</strong></div><div><i class=\"bs-i\" data-i=\"temporada\"></i><span>Época</span><strong>Primavera y otoño</strong></div></div>"
       },
       {
         "type": "html",
-        "value": "<h2>  ¿Por qué recorrer el  Camino del Cid en bicicleta?</h2>"
+        "value": "<h2>Qué es el Camino del Cid</h2>"
       },
       {
         "type": "html",
-        "value": "<p>El Camino del Cid es una ruta cultural y turística que sigue los pasos de Rodrigo Díaz de Vivar, conocido como el Cid Campeador. Esta figura histórica, inmortalizada en el famoso poema <strong><a href=\"https://es.wikipedia.org/wiki/Cantar_de_mio_Cid\" rel=\"noopener noreferrer\">“Cantar de mio Cid”</a></strong>, dejó un legado que atraviesa pueblos, fortalezas y paisajes naturales emblemáticos.</p>"
+        "value": "<p>Es un itinerario cultural que sigue los lugares del Cantar de mio Cid y de la historia de Rodrigo Díaz de Vivar. Lo gestiona el Consorcio Camino del Cid, formado por las diputaciones de las ocho provincias por las que pasa: Burgos, Soria, Guadalajara, Zaragoza, Teruel, Castellón, Valencia y Alicante. Como es un camino literario, no va en línea recta: el poema lleva al Cid por lugares muy separados, y por eso es tan largo y tiene tantas curvas.</p>"
       },
       {
         "type": "html",
-        "value": "<h3>Características principales de la ruta</h3>"
+        "value": "<p>Se puede hacer a pie (es el sendero de gran recorrido GR 160), en bici de montaña, en gravel y en bici de carretera. Esta guía se centra en la <strong>ruta BTT</strong>, la señalizada para bicicleta:</p>"
       },
       {
         "type": "html",
-        "value": "<ul><li><strong>Distancia total:</strong> Aproximadamente 1.400 km, divididos en varias etapas.</li><li><strong>Modalidades:</strong> Puedes elegir entre la versión BTT (especial para bicicletas de montaña) o cicloturismo clásico con alforjas.</li><li><strong>Dificultad:</strong> Varía según el tramo, desde zonas llanas hasta etapas con desniveles pronunciados.</li><li><strong>Terreno:</strong> Senderos, caminos rurales, vías asfaltadas y tramos señalizados.</li><li><strong>Temporada ideal:</strong> Primavera y otoño son las mejores estaciones para disfrutar del clima y los paisajes.</li></ul>"
+        "value": "<ul><li><strong>7 rutas unidas entre sí</strong>, de 49 a 313 km: cinco forman la línea principal y dos son ramales cortos.</li><li><strong>El 86 % va por el camino senderista</strong> y el 14 % por alternativas para bici, señalizadas con la supervisión de IMBA España, que evitan los tramos a pie más difíciles.</li><li>Va sobre todo por caminos rurales y senderos, con algún carril bici y carreteras secundarias con poco tráfico.</li><li>No es técnica, pero los caminos son muy variados: pistas de buen firme, caminos con piedra suelta y senderos.</li></ul>"
       },
       {
         "type": "html",
-        "value": "<h2>  Etapas del Camino <br>del Cid en bicicleta</h2>"
+        "value": "<h2>Camino del Cid en bici: datos clave</h2>"
       },
       {
         "type": "html",
-        "value": "<p>El <em>Camino del Cid</em> cuenta con varias opciones según el tipo de ciclista. Se pueden recorrer las rutas en <strong>modalidad cicloturista (asfalto y pistas fáciles)</strong> o en <strong>modalidad MTB/BTT (caminos técnicos y más exigentes)</strong>.</p>"
+        "value": "<table><tbody><tr><th>Tipo</th><td>Ruta de bicicleta de montaña (BTT), lineal y señalizada</td></tr><tr><th>Inicio y final</th><td>Vivar del Cid (Burgos) y Orihuela (Alicante)</td></tr><tr><th>Distancia</th><td><strong>1.485 km</strong> en total según el Consorcio. La línea principal, de Vivar del Cid a Orihuela, son unos <strong>1.386 km</strong></td></tr><tr><th>Desnivel</th><td>Unos +16.570 / −17.420 m en la línea principal (suma de las topoguías BTT)</td></tr><tr><th>Etapas</th><td>25 en la línea principal, de 13 a 79 km, agrupadas en 5 rutas de 4 a 6 días</td></tr><tr><th>Ramales</th><td>Ramal de Álvar Fáñez (70,6 km, 1 día) y Anillo de Gallocanta (48,6 km, 2 días)</td></tr><tr><th>Firme</th><td>Caminos rurales y senderos, con tramos de carril bici y de carretera secundaria</td></tr><tr><th>Señalización</th><td>La del sendero GR 160 y, en las alternativas para bici, señales MTB supervisadas por IMBA España</td></tr><tr><th>Época</th><td>Mediados de abril a principios de julio, octubre y principios de noviembre</td></tr><tr><th>Credencial</th><td>Salvoconducto gratuito, con sellos en cada pueblo</td></tr><tr><th>Edad</th><td>El Consorcio no lo recomienda con menores de 13 años</td></tr></tbody></table>"
       },
       {
         "type": "html",
-        "value": "<p>A continuación, te mostramos una tabla con las <strong>etapas del camino del cid en bicicleta recomendadas para cicloturismo</strong>:</p>"
+        "value": "<p><strong>Un aviso sobre los kilómetros:</strong> el Consorcio da 1.485 km para la red BTT, pero si sumas las fichas de sus 7 rutas salen unos 1.506 km. La diferencia está en los enlaces entre rutas y en las variantes de algunas etapas. En esta guía usamos los kilómetros de cada ficha.</p>"
       },
       {
         "type": "html",
-        "value": "<table>\n    <thead>\n      <tr>\n        <th>Etapa</th>\n        <th>Origen - Destino</th>\n        <th>Distancia (km)</th>\n        <th>Dificultad</th>\n      </tr>\n    </thead>\n    <tbody>\n      <tr>\n        <td>1</td>\n        <td>Burgos - Santo Domingo de Silos</td>\n        <td>80 km</td>\n        <td>Media</td>\n      </tr>\n      <tr>\n        <td>2</td>\n        <td>Santo Domingo de Silos - Langa de Duero</td>\n        <td>75 km</td>\n        <td>Media</td>\n      </tr>\n      <tr>\n        <td>3</td>\n        <td>Langa de Duero - El Burgo de Osma</td>\n        <td>60 km</td>\n        <td>Baja</td>\n      </tr>\n      <tr>\n        <td>4</td>\n        <td>El Burgo de Osma - Berlanga de Duero</td>\n        <td>50 km</td>\n        <td>Baja</td>\n      </tr>\n      <tr>\n        <td>5</td>\n        <td>Berlanga de Duero - Atienza</td>\n        <td>65 km</td>\n        <td>Media</td>\n      </tr>\n      <tr>\n        <td>6</td>\n        <td>Atienza - Sigüenza</td>\n        <td>70 km</td>\n        <td>Media</td>\n      </tr>\n      <tr>\n        <td>7</td>\n        <td>Sigüenza - Maranchón</td>\n        <td>85 km</td>\n        <td>Alta</td>\n      </tr>\n    </tbody>\n  </table>"
+        "value": "<h2>Mapa del Camino del Cid y tracks</h2>"
       },
       {
         "type": "html",
-        "value": "<ul><li><strong>Etapas más cortas:</strong> Las primeras son ideales para adaptarte al ritmo de la ruta.</li><li><strong>Zonas de alta dificultad:</strong> Entre Medinaceli y Molina de Aragón, y en la Sierra de Javalambre, debido a los desniveles.</li><li><strong>Opciones flexibles:</strong> Puedes ajustar las distancias según tu nivel, combinando o dividiendo etapas.</li></ul>"
+        "value": "<p>El mapa muestra la línea principal de la ruta BTT, de Vivar del Cid a Orihuela, con los tracks oficiales del Consorcio. Pasa el cursor (o el dedo) por el perfil para ver la altitud en cada punto.</p>"
       },
       {
         "type": "html",
-        "value": "<h3>Mapa del Camino del Cid en bicicleta</h3>"
+        "value": "<p>Entre Tierras de Frontera y Las Tres Taifas hay dos opciones: la primera ruta llega hasta Calatayud y la segunda empieza en Ateca, 16,6 km antes por el mismo camino. En el mapa la línea sigue por Ateca, sin la variante de Calatayud.</p>"
       },
       {
         "type": "html",
-        "value": "<h2> Alojamiento   en el Camino del Cid</h2>"
+        "value": "<p>Los tracks oficiales (GPX, KMZ y TRK) y las topoguías en PDF se descargan gratis en el <a href=\"https://www.caminodelcid.org/area-descarga\" rel=\"noopener noreferrer\">área de descarga del Consorcio</a>. También están en su app de viaje, gratuita para iOS y Android, que funciona sin cobertura.</p>"
       },
       {
         "type": "html",
-        "value": "<p>Existen diversas opciones de hospedaje según tu estilo de viaje:</p>"
+        "value": "<h2>Rutas BTT del Camino del Cid</h2>"
       },
       {
         "type": "html",
-        "value": "<ul><li><strong>Hoteles y hostales</strong> en ciudades grandes como Burgos y Sigüenza.</li><li><strong>Casas rurales y albergues</strong> en pueblos más pequeños.</li><li><strong>Camping y vivac</strong> para los más aventureros.</li></ul>"
+        "value": "<p>La línea principal se divide en cinco rutas. Cada una tiene su topoguía y se puede hacer por separado. La dificultad es la que da el Consorcio para cada ruta.</p>"
       },
       {
         "type": "html",
-        "value": "<p>En el siguiente mapa interactivo, podrás ver donde hay alojamiento disponible para el camino del cid en bicicleta.</p>"
+        "value": "<table><thead><tr><th>Ruta</th><th>Km</th><th>Días</th><th>Subida</th><th>Dificultad</th></tr></thead><tbody><tr><td><strong>El Destierro</strong><br>Vivar del Cid – Atienza</td><td>296,5</td><td>6</td><td>+4.180 m</td><td>Baja-media</td></tr><tr><td><strong>Tierras de Frontera</strong><br>Atienza – Ateca o Calatayud</td><td>277,9</td><td>5</td><td>+3.160 m</td><td>—</td></tr><tr><td><strong>Las Tres Taifas</strong><br>Ateca o Calatayud – Cella</td><td>312,3</td><td>6</td><td>+4.550 m</td><td>Media</td></tr><tr><td><strong>La Conquista de Valencia</strong><br>Cella – Valencia</td><td>250,7</td><td>4</td><td>+2.950 m</td><td>Media</td></tr><tr><td><strong>La Defensa del Sur</strong><br>Valencia – Orihuela</td><td>249</td><td>4</td><td>+1.730 m</td><td>Media-baja</td></tr></tbody></table>"
       },
       {
         "type": "html",
-        "value": "<table>\n    <thead>\n      <tr>\n        <th>Tipo de alojamiento</th>\n        <th>Descripción</th>\n        <th>Ejemplo de costo diario</th>\n      </tr>\n    </thead>\n    <tbody>\n      <tr>\n        <td>Hostales y albergues</td>\n        <td>Asequibles y adaptados a cicloturistas, algunos con zona de lavado de bicicletas.</td>\n        <td>20-40 €</td>\n      </tr>\n      <tr>\n        <td>Alojamientos rurales</td>\n        <td>Perfectos para disfrutar del ambiente local y descansar cómodamente.</td>\n        <td>40-70 €</td>\n      </tr>\n      <tr>\n        <td>Campings</td>\n        <td>Ideales para quienes viajan con presupuesto ajustado y prefieren dormir al aire libre.</td>\n        <td>10-20 €</td>\n      </tr>\n      <tr>\n        <td>Acampada Libre</td>\n        <td>Aconsejable para reducir el coste del viaje en bicicleta por el Camino del Cid</td>\n        <td>7-10 €</td>\n      </tr>\n    </tbody>\n  </table>"
+        "value": "<p>La ficha web de Tierras de Frontera no da una dificultad general; por etapas, la topoguía las pone entre baja y media.</p>"
       },
       {
         "type": "html",
-        "value": "<p>Reserva con antelación, <strong>especialmente en temporada alta</strong>, para garantizar tu plaza.</p>"
+        "value": "<ul><li><strong>El Destierro:</strong> Castilla en estado puro, entre cereal, sabinares y pinares, por los valles del Arlanza y del Duero. Pasa por San Pedro de Cardeña, Santo Domingo de Silos, el desfiladero de La Yecla y el castillo de Gormaz, del que el Cid fue alcaide.</li><li><strong>Tierras de Frontera:</strong> la antigua frontera entre Castilla y los reinos musulmanes: Atienza, Sigüenza, el páramo y el valle del Jalón, con castillos y pueblos amurallados.</li><li><strong>Las Tres Taifas:</strong> la más montañosa, por las sierras de Zaragoza, Guadalajara y Teruel. Une cuatro recintos amurallados: Calatayud, Daroca, Molina de Aragón y Albarracín.</li><li><strong>La Conquista de Valencia:</strong> de Cella a Jérica tiene algunos de los tramos más exigentes de todo el Camino, con muchos senderos de media montaña; desde Jérica baja hacia el mar por la Vía Verde de Ojos Negros, Sagunto y Valencia.</li><li><strong>La Defensa del Sur:</strong> mucho contraste: caminos de huerta y vías verdes asfaltadas junto a la Albufera, y senderos en la sierra de Mariola, hasta Orihuela.</li></ul>"
       },
       {
         "type": "html",
-        "value": "<figure>\n\t\t\t\t\t<img src=\"/images/content/e4a2179eaf37c505.jpg\" loading=\"lazy\" alt=\"camino del cid en bicicleta etapas\">\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t</figure>"
+        "value": "<h2>Etapas del Camino del Cid en bicicleta</h2>"
       },
       {
         "type": "html",
-        "value": "<h2> Consejos para recorrer   el Camino del Cid en bici</h2>"
+        "value": "<p>Estas son las 25 etapas BTT de la línea principal. Los kilómetros son los de la web del Consorcio; la subida y el IBP (un índice de esfuerzo: cuanto más alto, más dura la etapa) son los de las topoguías BTT, que también dan la bajada y la dificultad física y técnica de cada etapa.</p>"
       },
       {
         "type": "html",
-        "value": "<h3>Mejor época para hacer la ruta</h3>"
+        "value": "<h3>El Destierro</h3>"
       },
       {
         "type": "html",
-        "value": "<p>La mejor época para hacer el <em>Camino del Cid en bicicleta</em> es <strong>primavera y otoño</strong>, cuando las temperaturas son suaves y los paisajes están más verdes.</p>"
+        "value": "<table><thead><tr><th>Etapa</th><th>Recorrido</th><th>Km</th><th>Subida</th><th>IBP</th></tr></thead><tbody><tr><td>1</td><td>Vivar del Cid – Burgos</td><td>13,1</td><td>+70 m</td><td>6</td></tr><tr><td>2</td><td>Burgos – Santo Domingo de Silos</td><td>63,6</td><td>+1.150 m</td><td>111</td></tr><tr><td>3</td><td>Santo Domingo de Silos – Langa de Duero</td><td>61,5</td><td>+880 m</td><td>64</td></tr><tr><td>4</td><td>Langa de Duero – El Burgo de Osma</td><td>63,4</td><td>+600 m</td><td>46</td></tr><tr><td>5</td><td>El Burgo de Osma – Berlanga de Duero</td><td>42,9</td><td>+540 m</td><td>60</td></tr><tr><td>6</td><td>Berlanga de Duero – Atienza</td><td>52</td><td>+925 m</td><td>81</td></tr></tbody></table>"
       },
       {
         "type": "html",
-        "value": "<h3>Preparación física y técnica</h3>"
+        "value": "<h3>Tierras de Frontera</h3>"
       },
       {
         "type": "html",
-        "value": "<ul><li>Entrenar previamente en rutas con desnivel.</li><li>Usar bicicleta de gravel o MTB según el tipo de camino elegido.</li><li>Llevar alforjas ligeras para no sobrecargar la bici.</li></ul>"
+        "value": "<table><thead><tr><th>Etapa</th><th>Recorrido</th><th>Km</th><th>Subida</th><th>IBP</th></tr></thead><tbody><tr><td>7</td><td>Atienza – Jadraque</td><td>46,7</td><td>+430 m</td><td>31</td></tr><tr><td>8</td><td>Jadraque – Sigüenza</td><td>45,5</td><td>+780 m</td><td>47</td></tr><tr><td>9</td><td>Sigüenza – Maranchón</td><td>52,6</td><td>+800 m</td><td>45</td></tr><tr><td>10</td><td>Maranchón – Arcos de Jalón</td><td>54,2</td><td>+730 m</td><td>38</td></tr><tr><td>11</td><td>Arcos de Jalón – Ateca (o Calatayud)</td><td>62,6 (79)</td><td>+390 m (+420)</td><td>35 (42)</td></tr></tbody></table>"
       },
       {
         "type": "html",
-        "value": "<h3>¿Qué ver en el Camino del Cid?</h3>"
+        "value": "<h3>Las Tres Taifas</h3>"
       },
       {
         "type": "html",
-        "value": "<p>A lo largo de las etapas del camino del cid en bicicleta, encontrarás monumentos y paisajes impresionantes:</p>"
+        "value": "<table><thead><tr><th>Etapa</th><th>Recorrido</th><th>Km</th><th>Subida</th><th>IBP</th></tr></thead><tbody><tr><td>12</td><td>Ateca (o Calatayud) – Daroca</td><td>60 (65)</td><td>+850 m (+820)</td><td>82 (85)</td></tr><tr><td>13</td><td>Daroca – Monreal del Campo</td><td>49</td><td>+270 m</td><td>30</td></tr><tr><td>14</td><td>Monreal del Campo – Molina de Aragón</td><td>60,1</td><td>+680 m</td><td>54</td></tr><tr><td>15</td><td>Molina de Aragón – Checa</td><td>66,3</td><td>+1.550 m</td><td>144</td></tr><tr><td>16</td><td>Checa – Albarracín</td><td>50,8</td><td>+845 m</td><td>75</td></tr><tr><td>17</td><td>Albarracín – Cella (o Teruel)</td><td>20,7 (44)</td><td>+320 m (+350)</td><td>44 (54)</td></tr></tbody></table>"
       },
       {
         "type": "html",
-        "value": "<ul><li><strong>Castillo de Atienza</strong> (Guadalajara)</li><li><strong>Ciudad amurallada de Sigüenza</strong></li><li><strong>El Burgo de Osma y su catedral</strong></li><li><strong>Monasterio de Santo Domingo de Silos</strong></li></ul>"
+        "value": "<h3>La Conquista de Valencia</h3>"
       },
       {
         "type": "html",
-        "value": "<h3>Equipo recomendado</h3>"
+        "value": "<table><thead><tr><th>Etapa</th><th>Recorrido</th><th>Km</th><th>Subida</th><th>IBP</th></tr></thead><tbody><tr><td>18</td><td>Cella – La Puebla de Valverde</td><td>52</td><td>+540 m</td><td>30</td></tr><tr><td>19</td><td>La Puebla de Valverde – Puebla de Arenoso</td><td>61,5</td><td>+700 m</td><td>69</td></tr><tr><td>20</td><td>Puebla de Arenoso – Navajas</td><td>60,3</td><td>+1.500 m</td><td>164</td></tr><tr><td>21</td><td>Navajas – Valencia</td><td>77</td><td>+190 m</td><td>30</td></tr></tbody></table>"
       },
       {
         "type": "html",
-        "value": "<ul><li><a href=\"/bicicleta-de-cicloturismo/\"><strong>Bicicleta de cicloturismo</strong>:</a> Capaz de soportar largos trayectos y terrenos mixtos.</li><li><strong><a href=\"/mejores-alforjas-para-bicicleta/\">Alforjas impermeables:</a></strong> Necesarias para proteger tus pertenencias.</li><li><strong>Herramientas básicas</strong>: Cámara de repuesto, bomba de aire y llaves Allen.</li><li><strong><a href=\"/tienda-de-campana-para-cicloturismo/\">Tienda de campaña</a></strong></li><li><strong><a href=\"/saco-de-dormir-para-bikepacking/\">Saco de dormir</a></strong></li><li><strong><a href=\"/esterilla-de-bikepacking-y-cicloturismo/\">Esterilla</a></strong></li></ul>"
+        "value": "<h3>La Defensa del Sur</h3>"
       },
       {
         "type": "html",
-        "value": "<div class=\"bs-caja bs-caja--experiencia\"><p class=\"bs-caja-t\"><i class=\"bs-i\" data-i=\"experiencia\"></i>Mi conclusión</p><p>Estos elementos te permitirán disfrutar del recorrido con mayor seguridad y comodidad.</p><p>Si buscas una aventura con historia, paisajes y cultura, esta ruta es perfecta para ti. <strong>Tanto si eres cicloturista como biker de MTB, el Camino del Cid en bici ofrece una experiencia única</strong> llena de desafíos y momentos inolvidables.</p></div>"
+        "value": "<table><thead><tr><th>Etapa</th><th>Recorrido</th><th>Km</th><th>Subida</th><th>IBP</th></tr></thead><tbody><tr><td>22</td><td>Valencia – Xàtiva</td><td>70,6</td><td>+120 m</td><td>30</td></tr><tr><td>23</td><td>Xàtiva – Banyeres de Mariola</td><td>53,1</td><td>+1.130 m</td><td>113</td></tr><tr><td>24</td><td>Banyeres de Mariola – Novelda</td><td>63,1</td><td>+345 m</td><td>54</td></tr><tr><td>25</td><td>Novelda – Orihuela</td><td>62,2</td><td>+130 m</td><td>29</td></tr></tbody></table>"
       },
       {
         "type": "html",
-        "value": "<h2> Preguntas frecuentes\n acerca del Camino del Cid en bicicleta</h2>"
+        "value": "<p>Entre paréntesis, la variante oficial: la etapa 11 puede acabar en Ateca o seguir hasta Calatayud, la 12 puede salir de cualquiera de las dos y la 17 puede acabar en Cella o en Teruel. La etapa 1 es un prólogo corto para llegar a Burgos desde el pueblo natal del Cid.</p>"
       },
       {
         "type": "html",
-        "value": "<div class=\"bs-faq\"><details><summary>¿Es posible hacer el Camino del Cid en bicicleta de carretera?</summary><div><p>Sí, pero debes seguir la ruta adaptada para cicloturismo, evitando los tramos de MTB.</p></div></details><details><summary>¿Se puede acampar durante la ruta?</summary><div><p>Sí, pero se recomienda pernoctar en áreas habilitadas o campings.</p></div></details><details><summary>¿Cómo es la señalización del Camino del Cid para ciclistas?</summary><div><p>El <em>Camino del Cid en bicicleta</em> cuenta con una buena señalización en la mayoría de sus tramos, especialmente en la ruta cicloturista. Sin embargo, en algunas zonas rurales la señalización puede ser escasa, por lo que se recomienda llevar un <strong>mapa del Camino del Cid en bicicleta</strong> o un GPS con los tracks descargados.</p></div></details><details><summary>¿Qué equipo necesito para hacer el Camino del Cid en bicicleta?</summary><div><p>Para recorrer el <em>Camino del Cid en bicicleta</em>, es esencial llevar:</p><ul><li><strong>Bicicleta adecuada</strong>: gravel, MTB o híbrida según la ruta elegida.</li><li><strong>Alforjas ligeras</strong> con lo imprescindible: ropa, herramientas y repuestos.</li><li><strong>Agua y snacks</strong> para los tramos sin servicios cercanos.</li><li><strong>GPS o mapa</strong> para evitar perderse en zonas menos señalizadas.</li></ul></div></details></div>"
+        "value": "<h2>Las etapas más duras</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Según el IBP de las topoguías, estas son las cuatro etapas más exigentes de la línea principal. Conviene planificarlas con tiempo y sin prisa:</p>"
+      },
+      {
+        "type": "html",
+        "value": "<ul><li><strong>Puebla de Arenoso – Navajas (etapa 20), IBP 164:</strong> la más dura de todo el Camino, con +1.500 m y dificultad física muy alta y técnica alta.</li><li><strong>Molina de Aragón – Checa (etapa 15), IBP 144:</strong> 66,3 km y +1.550 m por la serranía de Guadalajara.</li><li><strong>Xàtiva – Banyeres de Mariola (etapa 23), IBP 113:</strong> +1.130 m de subida casi seguida hacia la sierra de Mariola.</li><li><strong>Burgos – Santo Domingo de Silos (etapa 2), IBP 111:</strong> la primera etapa larga, con dificultad física y técnica alta.</li></ul>"
+      },
+      {
+        "type": "html",
+        "value": "<p>En el otro extremo, hay etapas muy llanas: Valencia – Xàtiva (+120 m), Novelda – Orihuela (+130 m) o Navajas – Valencia, casi todo en bajada.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Qué bici llevar: BTT, gravel o carretera</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p>El Consorcio tiene tres trazados para bici. Elige según tu bici y el tipo de viaje:</p>"
+      },
+      {
+        "type": "html",
+        "value": "<table><thead><tr><th></th><th>BTT</th><th>Gravel</th><th>Carretera</th></tr></thead><tbody><tr><td>Trazado</td><td>Caminos rurales y senderos</td><td>Mezcla de la ruta BTT y de carreteras secundarias</td><td>Carreteras secundarias, en general con poco tráfico</td></tr><tr><td>Señalizado</td><td>Sí</td><td>No: hay que seguir el track o la app</td><td>Sí, con lamas en las carreteras</td></tr><tr><td>Distancia</td><td>1.485 km (7 rutas)</td><td>Unos 1.540 km (7 rutas)</td><td>Unos 2.000 km (10 rutas)</td></tr><tr><td>Bici</td><td>BTT; también híbrida o trekking con cubiertas de tacos</td><td>Gravel</td><td>Híbrida, trekking o gravel</td></tr></tbody></table>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Con una híbrida o de trekking se puede seguir la ruta BTT, pero según el Consorcio te tocará bajarte en las subidas muy empinadas o pedregosas e ir más despacio en las bajadas difíciles. El trazado gravel evita los tramos BTT más difíciles; por ruta, entre la mitad y tres cuartas partes van por asfalto.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Para el equipaje en una ruta de caminos como esta, mira nuestras guías de <a href=\"/bolsas-bikepacking/\">bolsas de bikepacking</a> y de <a href=\"/mejores-alforjas-para-bicicleta/\">alforjas</a>.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Señalización y tracks</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Todo el Camino está señalizado. En la parte senderista verás las marcas blancas y rojas del GR 160 (o blancas y amarillas de un PR, o dos bandas rojas en los senderos no homologados), con postes, balizas y estacas con el logo del Consorcio. Las alternativas para bici llevan señales MTB internacionales.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<p>El Consorcio revisa la señalización cada año, con unas 2.500 a 3.000 intervenciones, pero avisa de que algunas señales desaparecen por la lluvia, el vandalismo, la hierba alta o las máquinas agrícolas. <strong>Donde más fácil es perderse es dentro de los pueblos</strong>, así que lleva siempre el track y la topoguía. En los cascos urbanos puede haber calles de sentido único: si vas en contra, bájate de la bici y camina por la acera. Mira nuestra selección de las <a href=\"/herramientas/mejores-apps-para-cicloturismo-y-bikepacking/\">mejores apps para seguir el track</a>.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>El salvoconducto del Camino del Cid</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p>El salvoconducto es la credencial del Camino del Cid, como la del Camino de Santiago: un cuadernillo donde se ponen los sellos de los pueblos por los que pasas. Cada sello recuerda un hecho histórico o legendario del lugar.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<ul><li><strong>Es gratis</strong> y se recoge en las oficinas de turismo del Camino y en el Consorcio.</li><li>Con <strong>cuatro sellos de cada una de las ocho provincias</strong> consigues gratis el documento acreditativo del Camino del Cid.</li><li>Hay más de 300 puntos de sellado (oficinas de turismo, ayuntamientos, alojamientos y comercios).</li><li>Desde junio de 2025 existe también el salvoconducto digital, en la app oficial.</li></ul>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Mejor época para el Camino del Cid en bici</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Según el Consorcio, los mejores meses son <strong>de mediados de abril a principios de julio, octubre y principios de noviembre</strong>. En verano se puede ir, pero recomienda salir muy temprano por el calor de mediodía.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<ul><li><strong>Frío:</strong> el tramo de Calamocha, Molina de Aragón y Albarracín (Las Tres Taifas) está en el llamado «triángulo del frío», uno de los lugares con inviernos más fríos de España.</li><li><strong>Invierno:</strong> las dos rutas que el Consorcio recomienda en esa época son La Defensa del Sur (Valencia–Orihuela), de clima suave, y el Anillo de Gallocanta, muy frío pero con las grullas en la laguna.</li><li>Cada topoguía incluye una tabla con temperaturas, lluvia y horas de luz de la zona.</li></ul>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Dónde dormir, agua y comida</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p>No hay una red de albergues propia: se duerme en los pueblos de final de etapa, en hoteles, casas rurales, albergues y campings. El Consorcio publica para cada ruta un listado de alojamientos y uno de taxis en su <a href=\"https://www.caminodelcid.org/area-descarga\" rel=\"noopener noreferrer\">área de descarga</a>, y su app marca unos 4.500 puntos (alojamientos, lugares que ver y puntos de sellado).</p>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Algo que repite el Consorcio: en muchos tramos <strong>pasarás horas sin ver a nadie</strong> y hay pueblos muy pequeños sin servicios. Lleva siempre agua y algo de comer, y reserva el alojamiento con antelación en los finales de etapa con pocos pueblos. Un <a href=\"/herramientas/filtro-de-agua-para-bikepacking/\">filtro de agua</a> te da margen.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Si piensas acampar, recuerda que la acampada libre depende de cada comunidad autónoma y de cada espacio natural: mira nuestra guía de <a href=\"/acampada-libre/\">acampada libre</a> y el material: <a href=\"/saco-de-dormir-para-bikepacking/\">saco de dormir</a>, <a href=\"/esterilla-de-bikepacking-y-cicloturismo/\">esterilla</a> y <a href=\"/tienda-de-campana-para-cicloturismo/\">tienda</a>.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Cómo llegar y volver con la bici</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p><strong>Al inicio:</strong> la ruta empieza en Vivar del Cid, a 13 km de Burgos por la primera etapa. Burgos tiene estación de tren y de autobuses; muchos ciclistas empiezan directamente en la ciudad.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<p><strong>Al final:</strong> Orihuela tiene estación de tren y está a unos 60 km de Alicante.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<p><strong>Llevar o enviar la bici:</strong> el Consorcio mantiene una lista de empresas de transporte de bicis y equipajes (la última versión es del 25 de noviembre de 2025). Incluye, entre otras, comparadores de envíos como Packlink, empresas de cicloturismo como Bicigrino, Ferrebike (San Esteban de Gormaz) o Mucuterra (Teruel), y empresas de envío de bicis como Sinmaletas o Bulletbike. La lista completa, con contactos, está en el <a href=\"https://www.caminodelcid.org/area-descarga\" rel=\"noopener noreferrer\">área de descarga</a>. Antes de coger un tren o un autobús, consulta las condiciones para bicis de cada compañía, porque cambian.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Qué llevar</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<ul><li><strong>Navegación:</strong> el track en el GPS o el móvil, y la topoguía de la ruta. La app oficial funciona sin cobertura.</li><li><strong>Reparación:</strong> el kit básico que pide el Consorcio: cámaras o kit tubeless, bomba, desmontables, multiherramienta y tronchacadenas.</li><li><strong>Agua y comida:</strong> siempre algo de reserva, por los tramos largos sin servicios.</li><li><strong>Ropa:</strong> de abrigo para las mañanas en las parameras y sierras, y protección para el sol.</li><li><strong>El salvoconducto</strong>, si quieres coleccionar sellos.</li></ul>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Y para ir más seguro por las carreteras secundarias, mira los <a href=\"/accesorios-de-seguridad-para-bicicleta/\">accesorios de seguridad para bicicleta</a>.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Preguntas frecuentes sobre el Camino del Cid en bici</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<div class=\"bs-faq\"><details><summary>¿Cuántos kilómetros tiene el Camino del Cid en bicicleta?</summary><div><p>La red BTT tiene 1.485 km según el Consorcio Camino del Cid. La línea principal, de Vivar del Cid (Burgos) a Orihuela (Alicante), son unos 1.386 km; el resto son dos ramales cortos.</p></div></details><details><summary>¿Cuántos días se tarda?</summary><div><p>La línea principal tiene 25 etapas, de 13 a 79 km, así que unas 3 o 4 semanas a ritmo de cicloturismo. Se puede hacer por partes: cada una de las cinco rutas dura de 4 a 6 días.</p></div></details><details><summary>¿Dónde empieza y dónde termina?</summary><div><p>Empieza en Vivar del Cid, el pueblo natal del Cid, a 13 km de Burgos, y termina en Orihuela (Alicante). No llega a la ciudad de Alicante.</p></div></details><details><summary>¿Está señalizado para bicis?</summary><div><p>Sí. El 86 % va por el sendero GR 160, con sus marcas blancas y rojas, y el 14 % por alternativas para bici con señales MTB. El trazado gravel no está señalizado.</p></div></details><details><summary>¿Es muy duro?</summary><div><p>No es técnico, pero tiene etapas exigentes por las sierras de Guadalajara, Teruel y Castellón. La más dura es Puebla de Arenoso – Navajas. El Consorcio no lo recomienda con menores de 13 años.</p></div></details><details><summary>¿Se puede hacer con bici de gravel o de carretera?</summary><div><p>Sí. El Consorcio tiene un trazado gravel, que no está señalizado y se sigue con el track, y una red de rutas de carretera de unos 2.000 km, señalizada.</p></div></details><details><summary>¿Qué es el salvoconducto?</summary><div><p>La credencial del Camino del Cid. Es gratis, se recoge en las oficinas de turismo y se sella en los pueblos. Con cuatro sellos de cada una de las ocho provincias obtienes el documento acreditativo.</p></div></details></div>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Otras rutas en bici por España</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p>La etapa de Cella a La Puebla de Valverde va por la <a href=\"/rutas/via-verde-ojos-negros/\">Vía Verde de Ojos Negros</a>, que también puedes hacer entera hasta el mar. Cerca de Albarracín pasa la <a href=\"/rutas/ruta-montanas-vacias/\">ruta de las Montañas Vacías</a>, y si buscas otra gran travesía de pistas, mira la <a href=\"/rutas/transnevada-en-bicicleta/\">Transnevada</a> o la <a href=\"/rutas/transpirenaica-en-bicicleta/\">Transpirenaica</a>. Tienes más ideas en las <a href=\"/rutas/mejores-rutas-en-espana-para-cicloturismo/\">mejores rutas en España para cicloturismo</a>, y en los <a href=\"/videos-bikesunrise/\">vídeos de Bikesunrise</a> contamos cómo es viajar meses en bici.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h2 id=\"bsv-fuentes\">Fuentes y última actualización</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p><strong>Última revisión:</strong> 21 de diciembre de 2026. La guía se actualiza cuando cambian los datos del Consorcio o el estado de la ruta.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<ul><li>Consorcio Camino del Cid: <a href=\"https://www.caminodelcid.org/el-camino-del-cid/rutas-btt-mtb\" rel=\"noopener noreferrer\">rutas BTT</a> (1.485 km, 7 rutas, 86 % por el camino senderista) y fichas de <a href=\"https://www.caminodelcid.org/las-rutas/el-destierro-btt-mtb-553418\" rel=\"noopener noreferrer\">El Destierro</a>, <a href=\"https://www.caminodelcid.org/las-rutas/tierras-de-frontera-btt-mtb-553918\" rel=\"noopener noreferrer\">Tierras de Frontera</a>, <a href=\"https://www.caminodelcid.org/las-rutas/las-tres-taifas-btt-mtb-553618\" rel=\"noopener noreferrer\">Las Tres Taifas</a>, <a href=\"https://www.caminodelcid.org/las-rutas/la-conquista-de-valencia-btt-mtb-554118\" rel=\"noopener noreferrer\">La Conquista de Valencia</a>, <a href=\"https://www.caminodelcid.org/las-rutas/la-defensa-del-sur-btt-mtb-553518\" rel=\"noopener noreferrer\">La Defensa del Sur</a>, <a href=\"https://www.caminodelcid.org/las-rutas/ramal-de-alvar-fanez-btt-mtb-553718\" rel=\"noopener noreferrer\">el Ramal de Álvar Fáñez</a> y <a href=\"https://www.caminodelcid.org/las-rutas/anillo-de-gallocanta-btt-mtb-553218\" rel=\"noopener noreferrer\">el Anillo de Gallocanta</a>: recorrido, kilómetros, días y dificultad.</li><li>Topoguías BTT de las cinco rutas (septiembre de 2019) y tracks oficiales, en el <a href=\"https://www.caminodelcid.org/area-descarga\" rel=\"noopener noreferrer\">área de descarga</a>: desnivel, dificultad física y técnica e IBP de cada etapa.</li><li>Consorcio Camino del Cid: <a href=\"https://www.caminodelcid.org/el-camino-del-cid/rutas-gravel\" rel=\"noopener noreferrer\">rutas gravel</a>, <a href=\"https://www.caminodelcid.org/el-camino-del-cid/rutas-cicloturistas-carretera\" rel=\"noopener noreferrer\">rutas de carretera</a>, <a href=\"https://www.caminodelcid.org/info-viaje/senalizacion\" rel=\"noopener noreferrer\">señalización</a>, <a href=\"https://www.caminodelcid.org/info-viaje/salvoconducto\" rel=\"noopener noreferrer\">salvoconducto</a> y <a href=\"https://www.caminodelcid.org/info-viaje/preguntas-frecuentes-faq\" rel=\"noopener noreferrer\">preguntas frecuentes</a> (época, dificultad y edad recomendada).</li><li>Consorcio Camino del Cid: listado de empresas de traslado de bicicletas y equipajes, actualizado el 25 de noviembre de 2025.</li></ul>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Las topoguías BTT son de 2019 y algunos tramos pueden haber cambiado. Antes de salir, descarga los tracks actualizados del Consorcio. Si has hecho la ruta hace poco y ves algún cambio, avísanos para actualizar la guía.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<p><strong>¿Preparando tu próxima ruta en bici?</strong></p>"
       }
     ]
   },

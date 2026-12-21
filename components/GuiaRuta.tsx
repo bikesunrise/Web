@@ -30,6 +30,8 @@ export type Guia = {
     lugar: string;
     gpx?: string;
     track_oficial?: { texto: string; url: string };
+    // de dónde salen la traza y las altitudes, si no es de OpenStreetMap (p. ej. tracks oficiales)
+    fuente_traza?: string;
     stats: [string, string, string, string][];
     // nota: de dónde sale la valoración (por defecto, «Valoración de Bikesunrise»)
     dificultad?: { total: number; partes: [string, number, string][]; nota?: string };
@@ -151,7 +153,10 @@ export function Perfil({ track, pueblos, onKm, km, oficial }: { track: Punto[]; 
   // separados al menos 9 km, o una undécima parte de la ruta en las largas, para que no se pisen
   const hueco = Math.max(9, total / 11);
   const fijos = pueblos.filter((p, i) => i === 0 || i === pueblos.length - 1 || p.fijo || p.nombre === 'Girona');
-  const rotulos: Poi[] = [...fijos];
+  // salida y llegada siempre; un fijo pegado a una de ellas (menos de medio hueco) se salta para no pisarse
+  const extremos: Poi[] = [pueblos[0], pueblos[pueblos.length - 1]].filter(Boolean);
+  const rotulos: Poi[] = [...extremos];
+  for (const p of fijos) if (!rotulos.includes(p) && extremos.every((r) => Math.abs(r.km - p.km) >= hueco / 2)) rotulos.push(p);
   for (const p of pueblos) if (rotulos.every((r) => Math.abs(r.km - p.km) >= hueco)) rotulos.push(p);
   rotulos.sort((a, b) => a.km - b.km);
   const corto = (n: string) => n.replace(/^Sant /, 'St. ');
@@ -179,7 +184,8 @@ export function Perfil({ track, pueblos, onKm, km, oficial }: { track: Punto[]; 
         {rotulos.map((p) => (
           <g key={p.nombre} className="gr-p-pueblo">
             <line x1={x(p.km)} x2={x(p.km)} y1={AR - 6} y2={H - AB} />
-            {p.km > total * 0.85 ? <text textAnchor="end" transform={`translate(${x(p.km) - 3},${AR - 10}) rotate(35)`}>{corto(p.nombre)}</text> : <text transform={`translate(${x(p.km) + 3},${AR - 10}) rotate(-35)`}>{corto(p.nombre)}</text>}
+            {/* se gira hacia la izquierda solo si hacia la derecha se saldría del perfil (así no se cruzan) */}
+            {x(p.km) + 3 + corto(p.nombre).length * 8.4 * 0.82 > W - 4 ? <text textAnchor="end" transform={`translate(${x(p.km) - 3},${AR - 10}) rotate(35)`}>{corto(p.nombre)}</text> : <text transform={`translate(${x(p.km) + 3},${AR - 10}) rotate(-35)`}>{corto(p.nombre)}</text>}
           </g>
         ))}
         <path d={area} fill="url(#gr-relleno)" />
@@ -394,7 +400,7 @@ export default function GuiaRuta({ clave, guia, titulo, portada, portadaImg, por
             {ficha.track_oficial && <a className="gr-boton" href={ficha.track_oficial.url} target="_blank" rel="noopener"><Icono n="distancia" />{ficha.track_oficial.texto}</a>}
             <Link className="gr-boton gr-boton--claro" href="/contacto/"><Icono n="aviso" />Avisar de un cambio en la ruta</Link>
           </div>
-          <p className="gr-fuente">{hayTraza ? 'Pasa el dedo o el ratón por el perfil para ver el punto en el mapa. Traza: © colaboradores de OpenStreetMap (ODbL). Altitudes: EU-DEM.' : 'Lugares y tramos: © colaboradores de OpenStreetMap (ODbL).'}</p>
+          <p className="gr-fuente">{hayTraza ? `Pasa el dedo o el ratón por el perfil para ver el punto en el mapa. ${ficha.fuente_traza ?? 'Traza: © colaboradores de OpenStreetMap (ODbL). Altitudes: EU-DEM.'}` : 'Lugares y tramos: © colaboradores de OpenStreetMap (ODbL).'}</p>
         </div>
       </section>
 
