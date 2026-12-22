@@ -1,11 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="Bikesunrise" xmlns="http://www.topografix.com/GPX/1/1">
   <metadata>
-    <name>Via de la plata en bicicleta</name>
+    <name>Vía de la Plata en bicicleta: etapas, mapa, km y guía práctica</name>
     <desc>Traza de OpenStreetMap (© colaboradores de OpenStreetMap, ODbL). Altitudes: EU-DEM vía OpenTopoData. Bikesunrise.</desc>
     <copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
   </metadata>
-  <trk><name>Via de la plata en bicicleta</name><trkseg>
+  <trk><name>Vía de la Plata en bicicleta: etapas, mapa, km y guía práctica</name><trkseg>
       <trkpt lat="37.38665" lon="-5.99416"><ele>15</ele></trkpt>
       <trkpt lat="37.38886" lon="-5.99861"><ele>14</ele></trkpt>
       <trkpt lat="37.38573" lon="-6.00293"><ele>13</ele></trkpt>

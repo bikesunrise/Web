@@ -13811,123 +13811,287 @@
   },
   {
     "path": "/rutas/via-de-la-plata-en-bicicleta",
-    "title": "Via de la plata en bicicleta",
-    "excerpt": "Descubre cómo recorrer la Vía de la Plata en bicicleta: etapas, consejos, equipamiento y experiencias en una guía completa para cicloturistas",
+    "title": "Vía de la Plata en bicicleta: etapas, mapa, km y guía práctica",
+    "excerpt": "Vía de la Plata en bici: 980 km de Sevilla a Santiago. Plan de 15 días, las 38 etapas oficiales, mapa, albergues, credencial y mejor época.",
     "image": "/images/content/937c4fd9f3d7c424.jpg",
-    "date": "2025-01-16",
+    "date": "2026-12-21",
     "kind": "article",
     "blocks": [
       {
         "type": "html",
-        "value": "<p>Vía de la Plata en bicicleta</p>"
+        "value": "<p>Bikesunrise · Guía de ruta · Actualizada el 21 de diciembre de 2026</p>"
       },
       {
         "type": "html",
-        "value": "<p>Recorrer la Vía de la Plata en bicicleta no es solo un reto físico; <strong>es una travesía que te sumerge en la historia, la naturaleza y la cultura de España</strong>. Esta antigua calzada romana, que une Sevilla con Santiago de Compostela, brinda una experiencia inolvidable para los cicloturistas y los entusiastas del <strong><a href=\"/viajar/bikepacking/\">bikepacking</a></strong>. Si anhelas una aventura única, ¡este es el lugar perfecto para comenzar!</p>"
+        "value": "<p><strong>La Vía de la Plata en bicicleta va de Sevilla a Santiago de Compostela por el oeste de España: 980 km por el camino jacobeo que siguió la calzada romana, de Andalucía a Galicia pasando por Extremadura y Castilla y León.</strong> En bici se hace en unas dos o tres semanas, por pistas de tierra, caminos rurales y tramos de carretera, con albergues de peregrinos en casi todos los finales de etapa.</p>"
       },
       {
         "type": "html",
-        "value": "<div class=\"bs-ficha\"><div><i class=\"bs-i\" data-i=\"distancia\"></i><span>Distancia</span><strong>Unos 1.000 km</strong></div><div><i class=\"bs-i\" data-i=\"mapa\"></i><span>Recorrido</span><strong>De Sevilla a Santiago</strong></div></div>"
+        "value": "<p>Guía elaborada con los datos de la Federación de Asociaciones de Amigos del Camino de Santiago, la Xunta de Galicia, la Oficina del Peregrino y AEMET (<a href=\"#bsv-fuentes\">ver fuentes</a>). Aquí tienes el mapa, un plan de 15 días en bici, las 38 etapas oficiales, las variantes, la credencial, la mejor época y cómo llevar la bici al principio y al final.</p>"
       },
       {
         "type": "html",
-        "value": "<h2>¿Qué es la Vía de la Plata y por qué recorrerla en bicicleta?</h2>"
+        "value": "<div class=\"bs-ficha\"><div><i class=\"bs-i\" data-i=\"distancia\"></i><span>Distancia</span><strong>980 km</strong></div><div><i class=\"bs-i\" data-i=\"dias\"></i><span>Días</span><strong>15 en bici</strong></div><div><i class=\"bs-i\" data-i=\"temporada\"></i><span>Época</span><strong>Primavera y otoño</strong></div></div>"
       },
       {
         "type": "html",
-        "value": "<p>La Vía de la Plata en bici es una de las rutas históricas más antiguas de España, creada originalmente por los romanos para unir el sur con el norte. En la actualidad, <strong>se ha transformado en un destino muy popular para caminantes y ciclistas, gracias a la variedad de paisajes que ofrece</strong>, que van desde los campos de olivos en Andalucía hasta las montañas de Galicia.</p>"
+        "value": "<h2>Qué es la Vía de la Plata</h2>"
       },
       {
         "type": "html",
-        "value": "<h3>Ventajas de hacerla en bicicleta</h3>"
+        "value": "<p>La Vía de la Plata fue una calzada romana que unía Mérida (Emerita Augusta) con Astorga (Asturica Augusta). Más tarde la usaron los peregrinos del sur para ir a Santiago, y hoy es uno de los Caminos de Santiago recuperados por las asociaciones jacobeas. El nombre no viene del metal: según la Xunta de Galicia, procede de la palabra árabe con la que se conocía aquella gran vía empedrada.</p>"
       },
       {
         "type": "html",
-        "value": "<ul><li><strong>Velocidad y libertad</strong>: Recorrer en bicicleta permite cubrir más terreno sin perderte los detalles del entorno.</li><li><strong>Reto y satisfacción</strong>: Cada etapa es un desafío que culmina con la sensación de logro al finalizar el día.</li><li><strong>Flexibilidad</strong>: Puedes elegir entre caminos de montaña o carreteras según tu experiencia.</li></ul>"
+        "value": "<p>Como camino a Santiago, la ruta principal sale de Sevilla y sube hacia el norte por Mérida, Cáceres, Salamanca y Zamora. Pasada Zamora hay dos opciones:</p>"
       },
       {
         "type": "html",
-        "value": "<figure>\n\t\t\t\t\t\t\t\t\t\t<img src=\"/images/content/937c4fd9f3d7c424.jpg\" loading=\"lazy\" alt=\"etapas vía de la plata en bicicleta\">\t\t\t\t\t\t\t\t\t\t\t<figcaption>Perfil Via de la plata en bici</figcaption>\n\t\t\t\t\t\t\t\t\t\t</figure>"
+        "value": "<ul><li><strong>Por el Camino Sanabrés</strong> (la ruta principal de esta guía): gira al oeste por Puebla de Sanabria, entra en Galicia y llega a Santiago por Ourense. Son <strong>980,2 km</strong> según la Federación.</li><li><strong>Por Astorga</strong>: sigue al norte por Benavente y La Bañeza hasta Astorga, donde se une al Camino Francés.</li></ul>"
       },
       {
         "type": "html",
-        "value": "<h2>Planificación de la <br>ruta Vía de la Plata en bici</h2>"
+        "value": "<p>En bici no hay un trazado propio señalizado: se sigue el camino a pie, con sus flechas amarillas y sus mojones. La mayor parte se puede rodar, pero hay tramos de piedra suelta, arena o barro donde toca empujar, y de vez en cuando conviene tirar por la carretera que va al lado.</p>"
       },
       {
         "type": "html",
-        "value": "<p>La ruta completa abarca aproximadamente <strong>1,000 km</strong> desde Sevilla hasta Santiago. Sin embargo, <strong>puedes personalizarla según tu tiempo y nivel físico</strong>.</p>"
+        "value": "<h2>Vía de la Plata en bici: datos clave</h2>"
       },
       {
         "type": "html",
-        "value": "<table>\n    <thead>\n      <tr>\n        <th>Tramo</th>\n        <th>Distancia aproximada</th>\n        <th>Tipo de terreno</th>\n        <th>Dificultad</th>\n      </tr>\n    </thead>\n    <tbody>\n      <tr>\n        <td>Sevilla - Mérida</td>\n        <td>200 km</td>\n        <td>Mixto (asfalto y tierra)</td>\n        <td>Moderada</td>\n      </tr>\n      <tr>\n        <td>Mérida - Salamanca</td>\n        <td>300 km</td>\n        <td>Llanuras y colinas</td>\n        <td>Alta</td>\n      </tr>\n      <tr>\n        <td>Salamanca - Zamora</td>\n        <td>100 km</td>\n        <td>Carretera rural</td>\n        <td>Baja</td>\n      </tr>\n      <tr>\n        <td>Zamora - Santiago</td>\n        <td>400 km</td>\n        <td>Montañoso</td>\n        <td>Alta</td>\n      </tr>\n    </tbody>\n  </table>"
+        "value": "<table><tbody><tr><th>Recorrido</th><td>De Sevilla a Santiago de Compostela, por Mérida, Cáceres, Salamanca, Zamora, Puebla de Sanabria y Ourense</td></tr><tr><th>Distancia</th><td><strong>980,2 km</strong> por la ruta principal (Federación). Variantes: por Verín, unos 30 km más; por Astorga, unos 967 km</td></tr><tr><th>Etapas</th><td>38 etapas oficiales a pie, de 14 a 44 km. En bici, unas <strong>15 etapas</strong> de 40 a 85 km</td></tr><tr><th>Desnivel</th><td>Unos +6.900 m de subida en total según el modelo del terreno (suavizado: en la práctica, algo más)</td></tr><tr><th>Punto más alto</th><td>Unos 1.330 m, en la subida a Padornelo, entre Requejo de Sanabria y Lubián</td></tr><tr><th>Firme</th><td>Pistas de tierra, caminos rurales, calzada y tramos de carretera</td></tr><tr><th>Señalización</th><td>Flechas amarillas y mojones del Camino de Santiago (pensada para ir a pie)</td></tr><tr><th>Época</th><td>Primavera (abril–mayo) y otoño (septiembre–octubre). En julio y agosto, calor fuerte en Andalucía y Extremadura</td></tr><tr><th>Alojamiento</th><td>Albergues de peregrinos con credencial, hostales y hoteles. La Federación lista 182 albergues y lugares de acogida en la ruta y sus variantes</td></tr><tr><th>Compostela</th><td>En bici, hay que recorrer al menos los últimos 200 km con dos sellos al día</td></tr></tbody></table>"
       },
       {
         "type": "html",
-        "value": "<h3>Mejor época para recorrer la Vía de la Plata en bicicleta</h3>"
+        "value": "<p><strong>Un aviso sobre los kilómetros:</strong> cada fuente da una cifra. La Federación suma 980,2 km por la ruta principal; el track del mapa, sacado de OpenStreetMap, se queda en 953 km porque ataja algunas variantes; y es habitual leer «unos 1.000 km». En esta guía usamos los kilómetros de la Federación para las etapas.</p>"
       },
       {
         "type": "html",
-        "value": "<p>La elección de la temporada es clave para disfrutar de la ruta:</p>"
+        "value": "<h2>Mapa y track de la Vía de la Plata</h2>"
       },
       {
         "type": "html",
-        "value": "<ul><li><strong>Primavera (abril-mayo)</strong>: Paisajes verdes, temperaturas suaves. Ideal para disfrutar de la naturaleza.</li><li><strong>Otoño (septiembre-octubre)</strong>: Menos calor y menos aglomeraciones.</li><li><strong>Evitar el verano</strong>: Las altas temperaturas en Andalucía pueden ser agotadoras.</li></ul>"
+        "value": "<p>El mapa muestra la ruta principal, de Sevilla a Santiago por el Camino Sanabrés y Laza, con el trazado del camino a pie de OpenStreetMap. Pasa el cursor (o el dedo) por el perfil para ver la altitud en cada punto. Puedes descargar el GPX para el GPS o el móvil.</p>"
       },
       {
         "type": "html",
-        "value": "<h2>Track de la Vía <br>de la Plata en bicicleta</h2>"
+        "value": "<p>El perfil se lee rápido: hasta Salamanca hay subidas por la Sierra Norte de Sevilla y por el puerto de Béjar, con tramos llanos en Tierra de Barros; luego cruza la meseta casi llana hasta Zamora y Tábara, y la parte de montaña llega al final, en Sanabria y en las sierras de Ourense.</p>"
       },
       {
         "type": "html",
-        "value": "<p>Puedes encontrar los mejores <strong>tracks GPS</strong> en plataformas como <strong>Wikiloc</strong> o aplicaciones de ciclismo como Komoot. Estas herramientas te permitirán planificar cada etapa con precisión y evitar desvíos innecesarios.</p>"
+        "value": "<h2>Plan de 15 días en bici</h2>"
       },
       {
         "type": "html",
-        "value": "<div class=\"bs-caja bs-caja--consejo\"><p class=\"bs-caja-t\"><i class=\"bs-i\" data-i=\"consejo\"></i>Consejo</p><p>Descarga los mapas offline antes de salir, ya que hay tramos sin cobertura.</p></div>"
+        "value": "<p>Las etapas oficiales están pensadas para ir a pie (de 14 a 44 km). En bici, la Oficina del Peregrino calcula una media de unos 70 km al día. Esta es nuestra propuesta: <strong>15 días con una media de 65 km</strong>, juntando etapas oficiales para dormir siempre en un pueblo con albergue.</p>"
       },
       {
         "type": "html",
-        "value": "<h3>Alojamientos Vía de la Plata</h3>"
+        "value": "<table><thead><tr><th>Día</th><th>Recorrido</th><th>Km</th><th>Subida</th><th>Etapas</th></tr></thead><tbody><tr><td>1</td><td>Sevilla – Almadén de la Plata</td><td>69,7</td><td>+650 m</td><td>1–3</td></tr><tr><td>2</td><td>Almadén de la Plata – Fuente de Cantos</td><td>54,7</td><td>+450 m</td><td>4–6</td></tr><tr><td>3</td><td>Fuente de Cantos – Mérida</td><td>85,8</td><td>+100 m</td><td>7–10</td></tr><tr><td>4</td><td>Mérida – Cáceres</td><td>73,5</td><td>+450 m</td><td>11–12</td></tr><tr><td>5</td><td>Cáceres – Galisteo</td><td>70,9</td><td>+400 m</td><td>13–14</td></tr><tr><td>6</td><td>Galisteo – Aldeanueva del Camino</td><td>53,5</td><td>+300 m</td><td>15–16</td></tr><tr><td>7</td><td>Aldeanueva del Camino – San Pedro de Rozados</td><td>69,1</td><td>+900 m</td><td>17–19</td></tr><tr><td>8</td><td>San Pedro de Rozados – El Cubo de la Tierra del Vino</td><td>58,1</td><td>+150 m</td><td>20–21</td></tr><tr><td>9</td><td>El Cubo de la Tierra del Vino – Granja de Moreruela</td><td>74,4</td><td>+200 m</td><td>22–23</td></tr><tr><td>10</td><td>Granja de Moreruela – Rionegro del Puente</td><td>76,5</td><td>+300 m</td><td>24–26</td></tr><tr><td>11</td><td>Rionegro del Puente – Requejo de Sanabria</td><td>52,8</td><td>+350 m</td><td>27–28</td></tr><tr><td>12</td><td>Requejo de Sanabria – A Gudiña</td><td>42,4</td><td>+650 m</td><td>29–30</td></tr><tr><td>13</td><td>A Gudiña – Xunqueira de Ambía</td><td>70,8</td><td>+750 m</td><td>31–32</td></tr><tr><td>14</td><td>Xunqueira de Ambía – A Laxe</td><td>76,8</td><td>+800 m</td><td>33–36</td></tr><tr><td>15</td><td>A Laxe – Santiago de Compostela</td><td>51,2</td><td>+400 m</td><td>37–38</td></tr></tbody></table>"
       },
       {
         "type": "html",
-        "value": "<p>A continuación, encontramos un mapa donde se especifica los diferentes alojamientos disponibles a lo largo de la ruta Vía de la plata en bici. Recuerda que siempre puedes practicar la<strong><a href=\"/acampada-libre/\"> acampada libre</a></strong> para <strong><a href=\"/cuanto-cuesta-viajar-en-bicicleta/\">reducir gastos en tu viaje en bicicleta</a></strong>.</p>"
+        "value": "<p>Los kilómetros son la suma de las etapas oficiales de la Federación. La subida es una estimación nuestra con el modelo del terreno, redondeada: el modelo suaviza las cuestas cortas, así que en la bici notarás algo más. La columna «Etapas» indica qué etapas a pie junta cada día.</p>"
       },
       {
         "type": "html",
-        "value": "<h2>Etapas Vía de <br>la Plata en bicicleta</h2>"
+        "value": "<ul><li><strong>Los días más duros</strong> son el 7 (de Aldeanueva del Camino a San Pedro de Rozados, con el puerto de Béjar), el 12 (Sanabria y A Canda, ya en Galicia) y los dos siguientes, por las sierras de Ourense, donde se encadenan subidas y bajadas.</li><li><strong>Los más llanos</strong> son el 3, de Fuente de Cantos a Mérida por Tierra de Barros, y el 8 y el 9, por la meseta entre Salamanca y Zamora.</li><li>Si vas con alforjas cargadas o con poco entrenamiento, añade 2 o 3 días: es fácil partir los días 3, 7 y 14.</li></ul>"
       },
       {
         "type": "html",
-        "value": "<table>\n    <thead>\n      <tr>\n        <th>Etapa</th>\n        <th>Inicio</th>\n        <th>Destino</th>\n        <th>Distancia (km)</th>\n        <th>Descripción</th>\n      </tr>\n    </thead>\n    <tbody>\n      <tr>\n        <td>1</td>\n        <td>Sevilla</td>\n        <td>Guillena</td>\n        <td>23</td>\n        <td>Salida desde Sevilla pasando por el río Guadalquivir y paisajes rurales.</td>\n      </tr>\n      <tr>\n        <td>2</td>\n        <td>Guillena</td>\n        <td>Zafra</td>\n        <td>78</td>\n        <td>Tramo largo con colinas suaves. Destaca la ciudad de Zafra con su casco histórico.</td>\n      </tr>\n      <tr>\n        <td>3</td>\n        <td>Zafra</td>\n        <td>Mérida</td>\n        <td>65</td>\n        <td>Camino entre olivares y viñedos, culminando en la ciudad romana de Mérida.</td>\n      </tr>\n      <tr>\n        <td>4</td>\n        <td>Mérida</td>\n        <td>Cáceres</td>\n        <td>64</td>\n        <td>Ruta con paisajes llanos y llegada a Cáceres, Patrimonio de la Humanidad.</td>\n      </tr>\n      <tr>\n        <td>5</td>\n        <td>Cáceres</td>\n        <td>Plasencia</td>\n        <td>82</td>\n        <td>Etapa exigente con vistas espectaculares al Parque Nacional de Monfragüe.</td>\n      </tr>\n      <tr>\n        <td>6</td>\n        <td>Plasencia</td>\n        <td>Béjar</td>\n        <td>75</td>\n        <td>Cambio a terrenos más montañosos, ideal para amantes de la aventura.</td>\n      </tr>\n      <tr>\n        <td>7</td>\n        <td>Béjar</td>\n        <td>Salamanca</td>\n        <td>58</td>\n        <td>Tramo más tranquilo que culmina en Salamanca, famosa por su universidad y catedral.</td>\n      </tr>\n      <tr>\n        <td>8</td>\n        <td>Salamanca</td>\n        <td>Zamora</td>\n        <td>66</td>\n        <td>Etapa mayoritariamente plana con vistas a campos infinitos de cereal.</td>\n      </tr>\n      <tr>\n        <td>9</td>\n        <td>Zamora</td>\n        <td>Puebla de Sanabria</td>\n        <td>110</td>\n        <td>Etapa larga con ascensos. Puebla de Sanabria, un pueblo medieval impresionante.</td>\n      </tr>\n      <tr>\n        <td>10</td>\n        <td>Puebla de Sanabria</td>\n        <td>A Gudiña</td>\n        <td>78</td>\n        <td>Terreno montañoso con vistas espectaculares y pocos servicios intermedios.</td>\n      </tr>\n      <tr>\n        <td>11</td>\n        <td>A Gudiña</td>\n        <td>Ourense</td>\n        <td>95</td>\n        <td>Descenso y llanuras hasta llegar a Ourense, conocida por sus termas naturales.</td>\n      </tr>\n      <tr>\n        <td>12</td>\n        <td>Ourense</td>\n        <td>Santiago de Compostela</td>\n        <td>110</td>\n        <td>Última etapa, con emoción garantizada al llegar a la Plaza del Obradoiro.</td>\n      </tr>\n    </tbody>\n  </table>"
+        "value": "<h2>Etapas oficiales del Camino</h2>"
       },
       {
         "type": "html",
-        "value": "<h3>Nota sobre las etapas:</h3>"
+        "value": "<p>Estas son las 38 etapas de la ruta principal según la Federación Española de Asociaciones de Amigos del Camino de Santiago, con los kilómetros de cada una y los acumulados desde Sevilla. Te sirven para planificar tus propios días y para saber dónde hay albergue.</p>"
       },
       {
         "type": "html",
-        "value": "<ul><li>Las distancias pueden ajustarse según tu nivel físico. Puedes dividir etapas largas (como la de Zamora a Puebla de Sanabria) en dos jornadas si es necesario.</li><li>Recuerda planificar tu alojamiento con antelación, especialmente en los puntos más turísticos como Mérida, Salamanca o Santiago.</li></ul>"
+        "value": "<h3>Andalucía y Extremadura: Sevilla – Mérida</h3>"
       },
       {
         "type": "html",
-        "value": "<h2>Equipo recomendado para recorrer la Vía de la plata en bici</h2>"
+        "value": "<table><thead><tr><th>Etapa</th><th>Recorrido</th><th>Km</th><th>Desde Sevilla</th></tr></thead><tbody><tr><td>1</td><td>Sevilla – Guillena</td><td>22,5</td><td>22,5</td></tr><tr><td>2</td><td>Guillena – Castilblanco de los Arroyos</td><td>18,8</td><td>41,4</td></tr><tr><td>3</td><td>Castilblanco de los Arroyos – Almadén de la Plata</td><td>28,3</td><td>69,7</td></tr><tr><td>4</td><td>Almadén de la Plata – El Real de la Jara</td><td>14,4</td><td>84,1</td></tr><tr><td>5</td><td>El Real de la Jara – Monesterio</td><td>19,7</td><td>103,8</td></tr><tr><td>6</td><td>Monesterio – Fuente de Cantos</td><td>20,6</td><td>124,4</td></tr><tr><td>7</td><td>Fuente de Cantos – Zafra</td><td>24,5</td><td>148,9</td></tr><tr><td>8</td><td>Zafra – Villafranca de los Barros</td><td>19,5</td><td>168,4</td></tr><tr><td>9</td><td>Villafranca de los Barros – Torremejía</td><td>26,9</td><td>195,3</td></tr><tr><td>10</td><td>Torremejía – Mérida</td><td>14,9</td><td>210,1</td></tr></tbody></table>"
       },
       {
         "type": "html",
-        "value": "<p>Si buscas orientación acerca de que tipo de material de cicloturismo necesitas para recorrer la Vía de la plata en bicicleta, a continuación detallamos en la siguiente lista los diferentes tipos de equipo para viajar en bicicleta.</p>"
+        "value": "<h3>Extremadura y Salamanca: Mérida – Salamanca</h3>"
       },
       {
         "type": "html",
-        "value": "<ul><li><a href=\"/bicicleta-de-cicloturismo/\"><strong>Bicicleta de cicloturismo</strong>:</a> Capaz de soportar largos trayectos y terrenos mixtos.</li><li><strong><a href=\"/mejores-alforjas-para-bicicleta/\">Alforjas impermeables:</a></strong> Necesarias para proteger tus pertenencias.</li><li><strong>Herramientas básicas</strong>: Cámara de repuesto, bomba de aire y llaves Allen.</li><li><strong><a href=\"/tienda-de-campana-para-cicloturismo/\">Tienda de campaña</a></strong></li><li><strong><a href=\"/saco-de-dormir-para-bikepacking/\">Saco de dormir</a></strong></li><li><strong><a href=\"/esterilla-de-bikepacking-y-cicloturismo/\">Esterilla</a></strong></li></ul>"
+        "value": "<table><thead><tr><th>Etapa</th><th>Recorrido</th><th>Km</th><th>Desde Sevilla</th></tr></thead><tbody><tr><td>11</td><td>Mérida – Alcuéscar</td><td>36,2</td><td>246,3</td></tr><tr><td>12</td><td>Alcuéscar – Cáceres</td><td>37,3</td><td>283,6</td></tr><tr><td>13</td><td>Cáceres – Cañaveral</td><td>43,7</td><td>327,3</td></tr><tr><td>14</td><td>Cañaveral – Galisteo</td><td>27,1</td><td>354,5</td></tr><tr><td>15</td><td>Galisteo – Oliva de Plasencia</td><td>28,4</td><td>382,8</td></tr><tr><td>16</td><td>Oliva de Plasencia – Aldeanueva del Camino</td><td>25,1</td><td>408</td></tr><tr><td>17</td><td>Aldeanueva del Camino – Calzada de Béjar</td><td>21,6</td><td>429,6</td></tr><tr><td>18</td><td>Calzada de Béjar – Fuenterroble de Salvatierra</td><td>19,7</td><td>449,3</td></tr><tr><td>19</td><td>Fuenterroble de Salvatierra – San Pedro de Rozados</td><td>27,7</td><td>477,1</td></tr><tr><td>20</td><td>San Pedro de Rozados – Salamanca</td><td>23,4</td><td>500,5</td></tr></tbody></table>"
       },
       {
         "type": "html",
-        "value": "<h2>Preguntas frecuentes acerca de la Vía de la plata en bicicleta</h2>"
+        "value": "<h3>Zamora y Sanabria: Salamanca – Lubián</h3>"
       },
       {
         "type": "html",
-        "value": "<div class=\"bs-faq\"><details><summary>¿Es necesario un buen nivel físico para recorrer la Vía de la Plata en bicicleta?</summary><div><p>No es obligatorio, pero sí recomendable tener cierta preparación. Puedes adaptarte recorriendo distancias más cortas al principio.</p></div></details><details><summary>¿Qué hacer si la bicicleta sufre una avería durante la ruta?</summary><div><p>Lleva herramientas básicas para reparaciones menores y localiza talleres en ciudades grandes como Mérida o Salamanca.</p></div></details><details><summary>¿Se puede hacer la ruta en bicicleta eléctrica?</summary><div><p>¡Sí! Solo asegúrate de planificar puntos de recarga, ya que no todos los alojamientos ofrecen esta opción.</p></div></details><details><summary>¿Cuánto cuesta recorrer la Vía de la Plata en bici aproximadamente?</summary><div><p>El coste varía según el alojamiento y la comida. Un presupuesto medio puede rondar los <strong>25-50 euros diarios</strong>. Si practicas <strong><a href=\"/acampada-libre/\">la acampada libre</a></strong> y <strong><a href=\"/hornillos-de-cicloturismo/\">cocinas por ti mismo</a></strong>, <strong>es muy probable que tu gasto se reduzca hasta unos 10€ aproximadamente diarios.</strong></p></div></details></div>"
+        "value": "<table><thead><tr><th>Etapa</th><th>Recorrido</th><th>Km</th><th>Desde Sevilla</th></tr></thead><tbody><tr><td>21</td><td>Salamanca – El Cubo de la Tierra del Vino</td><td>34,7</td><td>535,2</td></tr><tr><td>22</td><td>El Cubo de la Tierra del Vino – Zamora</td><td>31,4</td><td>566,6</td></tr><tr><td>23</td><td>Zamora – Granja de Moreruela</td><td>43</td><td>609,6</td></tr><tr><td>24</td><td>Granja de Moreruela – Tábara</td><td>25,4</td><td>635</td></tr><tr><td>25</td><td>Tábara – Santa Marta de Tera</td><td>22,8</td><td>657,8</td></tr><tr><td>26</td><td>Santa Marta de Tera – Rionegro del Puente</td><td>28,3</td><td>686,2</td></tr><tr><td>27</td><td>Rionegro del Puente – Asturianos</td><td>25,9</td><td>712,1</td></tr><tr><td>28</td><td>Asturianos – Requejo de Sanabria</td><td>26,8</td><td>738,9</td></tr><tr><td>29</td><td>Requejo de Sanabria – Lubián</td><td>18,2</td><td>757,1</td></tr></tbody></table>"
+      },
+      {
+        "type": "html",
+        "value": "<h3>Galicia: Lubián – Santiago de Compostela</h3>"
+      },
+      {
+        "type": "html",
+        "value": "<table><thead><tr><th>Etapa</th><th>Recorrido</th><th>Km</th><th>Desde Sevilla</th></tr></thead><tbody><tr><td>30</td><td>Lubián – A Gudiña</td><td>24,2</td><td>781,3</td></tr><tr><td>31</td><td>A Gudiña – Laza</td><td>35,7</td><td>817</td></tr><tr><td>32</td><td>Laza – Xunqueira de Ambía</td><td>35,1</td><td>852,1</td></tr><tr><td>33</td><td>Xunqueira de Ambía – Ourense</td><td>22</td><td>874,1</td></tr><tr><td>34</td><td>Ourense – Cea</td><td>21,4</td><td>895,5</td></tr><tr><td>35</td><td>Cea – O Castro (Dozón)</td><td>14,9</td><td>910,4</td></tr><tr><td>36</td><td>O Castro (Dozón) – A Laxe</td><td>18,5</td><td>929</td></tr><tr><td>37</td><td>A Laxe – Outeiro</td><td>34,5</td><td>963,4</td></tr><tr><td>38</td><td>Outeiro – Santiago de Compostela</td><td>16,8</td><td>980,2</td></tr></tbody></table>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Variantes: Laza, Verín o Astorga</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p>La ruta tiene varias opciones oficiales. Estas son las que más afectan a un viaje en bici:</p>"
+      },
+      {
+        "type": "html",
+        "value": "<table><thead><tr><th>Opción</th><th>Por dónde va</th><th>Distancia</th></tr></thead><tbody><tr><td><strong>Por Laza</strong> (principal)</td><td>A Gudiña – Laza – Xunqueira de Ambía – Ourense</td><td>980,2 km Sevilla–Santiago</td></tr><tr><td><strong>Por Verín</strong></td><td>A Gudiña – Verín – Xinzo de Limia – Allariz – Ourense</td><td>Unos 30 km más que por Laza</td></tr><tr><td><strong>Por Astorga</strong></td><td>Zamora – Benavente – La Bañeza – Astorga, y Camino Francés</td><td>Unos 967 km Sevilla–Santiago</td></tr></tbody></table>"
+      },
+      {
+        "type": "html",
+        "value": "<ul><li><strong>Por Laza o por Verín:</strong> en A Gudiña el camino se divide. Por Laza son 35,7 km hasta Laza y otros 35,1 hasta Xunqueira de Ambía, por la sierra. Por Verín son 42,6 km hasta Verín y luego un terreno más abierto por la Limia, con Xinzo y Allariz. Según la Xunta, el tramo gallego mide 222,5 km por Laza y 253,3 km por Verín.</li><li><strong>Por Astorga:</strong> de Zamora a Astorga son 143,3 km por la ruta principal, y desde Zamora hasta Santiago por esta opción hay 400,7 km, según la Federación. Evita la montaña de Sanabria y Ourense, pero desde Astorga va por el Camino Francés, con muchos más peregrinos.</li></ul>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Qué bici llevar</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p>La Vía de la Plata es un camino pensado para ir a pie, así que lo más cómodo es una bici que aguante tierra y piedra con carga:</p>"
+      },
+      {
+        "type": "html",
+        "value": "<ul><li><strong>Bici de montaña o de trekking</strong> con cubiertas de 40 mm o más: la opción más segura para seguir el camino casi entero.</li><li><strong>Gravel:</strong> va bien en las pistas de Extremadura y la meseta, pero sufrirás en los tramos de piedra suelta y en el barro de Galicia. Prepárate para ir por carretera en algunos tramos.</li><li><strong>Bici de carretera:</strong> solo si haces la ruta por asfalto. La carretera N-630 va de Sevilla a Gijón por el mismo corredor, y la N-525 une Benavente con Ourense y Santiago por Sanabria.</li></ul>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Lleva el equipaje en <a href=\"/mejores-alforjas-para-bicicleta/\">alforjas</a> o en <a href=\"/bolsas-bikepacking/\">bolsas de bikepacking</a>, y deja espacio para dos bidones grandes o una bolsa de agua.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Credencial y Compostela en bici</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Para dormir en los albergues de peregrinos necesitas la <strong>credencial del peregrino</strong>, la oficial de la Catedral de Santiago o una autorizada por ella. Se consigue en la Oficina del Peregrino y en las asociaciones jacobeas y cofradías autorizadas.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Para conseguir la <strong>Compostela</strong> en bici, la Oficina del Peregrino pide:</p>"
+      },
+      {
+        "type": "html",
+        "value": "<ul><li>Recorrer en bici <strong>al menos los últimos 200 km</strong> hasta Santiago.</li><li>Tener <strong>al menos dos sellos por día</strong> en esos 200 km (iglesias, albergues, ayuntamientos, bares…).</li></ul>"
+      },
+      {
+        "type": "html",
+        "value": "<p>En la Vía de la Plata, eso significa empezar como muy tarde en Lubián, que está a 221 km de Santiago según la Federación; A Gudiña ya queda a 197 km. Si haces la ruta entera, sella cada día desde el principio: te ahorrarás dudas al llegar.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Mejor época y clima</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p>La ruta cruza climas muy distintos: empieza en el valle del Guadalquivir y acaba en Galicia. Estas son las temperaturas medias (máxima / mínima) de AEMET en cuatro ciudades del camino:</p>"
+      },
+      {
+        "type": "html",
+        "value": "<table><thead><tr><th>Mes</th><th>Sevilla</th><th>Cáceres</th><th>Salamanca</th><th>Ourense</th></tr></thead><tbody><tr><td>Abril</td><td>23 / 11 °C</td><td>19 / 8 °C</td><td>17 / 4 °C</td><td>20 / 7 °C</td></tr><tr><td>Mayo</td><td>27 / 14 °C</td><td>24 / 12 °C</td><td>21 / 7 °C</td><td>23 / 10 °C</td></tr><tr><td>Junio</td><td>32 / 18 °C</td><td>30 / 16 °C</td><td>27 / 11 °C</td><td>28 / 13 °C</td></tr><tr><td>Julio</td><td>36 / 20 °C</td><td>34 / 19 °C</td><td>30 / 13 °C</td><td>30 / 15 °C</td></tr><tr><td>Septiembre</td><td>32 / 18 °C</td><td>29 / 16 °C</td><td>25 / 10 °C</td><td>28 / 12 °C</td></tr><tr><td>Octubre</td><td>26 / 14 °C</td><td>22 / 12 °C</td><td>19 / 6 °C</td><td>22 / 10 °C</td></tr></tbody></table>"
+      },
+      {
+        "type": "html",
+        "value": "<ul><li><strong>Primavera (abril y mayo)</strong> es la mejor época: buena temperatura en el sur y campos verdes. Las mañanas en la meseta y en Sanabria todavía son frías.</li><li><strong>Otoño (finales de septiembre y octubre)</strong> también funciona, pero en Galicia empieza la lluvia: en Ourense caen de media 112 mm en octubre, frente a 20 mm en julio.</li><li><strong>En julio y agosto</strong>, Sevilla supera de media los 35 °C de máxima y Cáceres los 33 °C. Si vas en verano, sal al amanecer y para a mediodía.</li></ul>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Dónde dormir, agua y comida</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p>La gran ventaja de esta ruta son los <strong>albergues de peregrinos</strong>: municipales, de asociaciones, parroquiales y privados. La Federación lista <a href=\"https://www.caminosantiago.org/cpperegrino/caminos/ifrcaminover.asp?kCamino=ES04a&CaminoId=4&AsociacionId=702\" rel=\"noopener noreferrer\">182 albergues y lugares de acogida</a> en la ruta y sus variantes. Funcionan así:</p>"
+      },
+      {
+        "type": "html",
+        "value": "<ul><li><strong>No se reserva</strong> en los públicos: las plazas se ocupan por orden de llegada.</li><li><strong>Los peregrinos a pie tienen preferencia.</strong> En los albergues públicos de Galicia el orden es: personas con limitaciones físicas, a pie, a caballo, en bici y, por último, con coche de apoyo. La Federación aconseja a los ciclistas parar en los pueblos con más plazas.</li><li>En la red pública de la Xunta de Galicia cuestan <strong>10 € por persona y noche</strong>, abren a las 13:00, cierran a las 22:00 y hay que salir antes de las 8:00. Fuera de Galicia muchos albergues funcionan con donativo o con un precio módico.</li></ul>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Como en bici llegas pronto, lo normal es encontrar sitio. Aun así, en primavera conviene tener a mano un hostal de reserva en los pueblos pequeños.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<p><strong>Agua:</strong> hay tramos largos sin pueblos. Según los kilómetros de la Federación, los más largos entre dos localidades con albergue son el embalse de Alcántara – Cañaveral (32,8 km), Castilblanco de los Arroyos – Almadén de la Plata (28,6 km) y Fuenterroble de Salvatierra – San Pedro de Rozados (27,7 km). Sal siempre con dos bidones llenos y algo de comida, sobre todo en Andalucía y Extremadura. Un <a href=\"/herramientas/filtro-de-agua-para-bikepacking/\">filtro de agua</a> te da margen.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Si prefieres acampar, recuerda que la acampada libre depende de cada comunidad autónoma: mira nuestra guía de <a href=\"/acampada-libre/\">acampada libre</a> y el material: <a href=\"/tienda-de-campana-para-cicloturismo/\">tienda</a>, <a href=\"/saco-de-dormir-para-bikepacking/\">saco de dormir</a> y <a href=\"/esterilla-de-bikepacking-y-cicloturismo/\">esterilla</a>.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Cómo llegar y volver con la bici</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p><strong>Al inicio:</strong> Sevilla tiene estación de tren (Santa Justa), aeropuerto y estación de autobuses. El camino sale de la ciudad hacia Santiponce y Guillena.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<p><strong>Al final:</strong> Santiago de Compostela tiene estación de tren y aeropuerto, con conexiones a Madrid y al resto de España.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<p><strong>La bici en el tren:</strong> según Renfe, todos sus trenes, AVE incluido, admiten la bici desmontada dentro de una funda de 140 × 90 × 40 cm como máximo. Sin desmontar solo se puede en Cercanías, Regionales y Ancho Métrico, y en los Regionales con reserva hace falta un billete extra para la bici, con plazas limitadas. Las condiciones cambian: compruébalas antes de comprar el billete. Otra opción es enviar la bici con una empresa de transporte.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Qué llevar</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<ul><li><strong>La credencial</strong> y un bolígrafo, para pedir los sellos.</li><li><strong>Navegación:</strong> el track en el GPS o el móvil. Las flechas están pensadas para ir a pie y a veces se pierden en los cruces; mira nuestras <a href=\"/herramientas/mejores-apps-para-cicloturismo-y-bikepacking/\">mejores apps para seguir el track</a>.</li><li><strong>Reparación:</strong> cámaras o kit tubeless, bomba, desmontables, multiherramienta, eslabón rápido y pastillas de freno de repuesto para Galicia.</li><li><strong>Agua:</strong> capacidad para 1,5 a 2 litros como mínimo, más en verano.</li><li><strong>Ropa:</strong> protección para el sol en el sur, algo de abrigo para las mañanas de la meseta y Sanabria, y chubasquero para Galicia.</li><li>Para los albergues: saco sábana, chanclas y un candado para la bici.</li></ul>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Y para ir más seguro por las carreteras, mira los <a href=\"/accesorios-de-seguridad-para-bicicleta/\">accesorios de seguridad para bicicleta</a>.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Preguntas frecuentes sobre la Vía de la Plata en bici</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<div class=\"bs-faq\"><details><summary>¿Cuántos kilómetros tiene la Vía de la Plata en bicicleta?</summary><div><p>De Sevilla a Santiago de Compostela por el Camino Sanabrés son 980,2 km según la Federación de Asociaciones de Amigos del Camino de Santiago. Por Astorga y el Camino Francés son unos 967 km.</p></div></details><details><summary>¿Cuántos días se tarda en bici?</summary><div><p>Unos 15 días a una media de 65 km diarios, que es lo que proponemos en esta guía. A ritmo tranquilo o con mucha carga, de 17 a 20 días. Muy en forma y con poco peso, se puede hacer en 10 o 12.</p></div></details><details><summary>¿Dónde empieza y dónde termina?</summary><div><p>Empieza en Sevilla y termina en Santiago de Compostela. Hay una prolongación recuperada desde Cádiz, pero la ruta habitual sale de Sevilla.</p></div></details><details><summary>¿Se puede hacer con bici de gravel?</summary><div><p>Sí, pero en los tramos de piedra suelta y de barro tendrás que ir despacio o tirar por la carretera. Con cubiertas anchas (40 mm o más) se disfruta mucho más.</p></div></details><details><summary>¿Puedo dormir en los albergues yendo en bici?</summary><div><p>Sí, con la credencial del peregrino. Pero los peregrinos a pie tienen preferencia y en los albergues públicos no se reserva: las plazas se dan por orden de llegada.</p></div></details><details><summary>¿Cuál es la mejor época?</summary><div><p>Abril, mayo, finales de septiembre y octubre. En julio y agosto la máxima media pasa de 35 °C en Sevilla; en otoño empieza la lluvia en Galicia.</p></div></details><details><summary>¿Cuántos kilómetros necesito en bici para la Compostela?</summary><div><p>Al menos los últimos 200 km hasta Santiago, con dos sellos al día. En esta ruta, eso es salir de Lubián o antes.</p></div></details></div>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Otras rutas en bici por España</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Si te interesa el Camino de Santiago en bici, mira nuestra guía del <a href=\"/viajar/camino-de-santiago-en-bicicleta/\">Camino de Santiago en bicicleta</a>. Para otra gran travesía de pistas tienes el <a href=\"/rutas/camino-del-cid-en-bicicleta/\">Camino del Cid</a>, la <a href=\"/rutas/transpirenaica-en-bicicleta/\">Transpirenaica</a> o la <a href=\"/rutas/transnevada-en-bicicleta/\">Transnevada</a>, y más ideas en las <a href=\"/rutas/mejores-rutas-en-espana-para-cicloturismo/\">mejores rutas en España para cicloturismo</a>. En los <a href=\"/videos-bikesunrise/\">vídeos de Bikesunrise</a> contamos cómo es viajar meses en bici.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h2 id=\"bsv-fuentes\">Fuentes y última actualización</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p><strong>Última revisión:</strong> 21 de diciembre de 2026. La guía se actualiza cuando cambian los datos oficiales o el estado del camino.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<ul><li>Federación Española de Asociaciones de Amigos del Camino de Santiago: <a href=\"https://www.caminosantiago.org/cpperegrino/caminos/ifrcaminover.asp?kCamino=ES04a&CaminoId=4&AsociacionId=702\" rel=\"noopener noreferrer\">Camino Mozárabe – Vía de la Plata</a> (38 etapas y kilómetros, variantes y albergues) y <a href=\"https://www.caminosantiago.org/cpperegrino/caminos/ifrcaminover.asp?kCamino=ES04b&CaminoId=75&AsociacionId=702\" rel=\"noopener noreferrer\">Vía de la Plata de Zamora a Astorga</a>; <a href=\"https://www.caminosantiago.org/cpperegrino/caminos/normasalbergues.asp\" rel=\"noopener noreferrer\">normas de uso de los albergues</a>.</li><li>Xunta de Galicia: <a href=\"https://www.caminodesantiago.gal/es/planifica/las-rutas/via-de-la-plata\" rel=\"noopener noreferrer\">Vía de la Plata en Galicia</a> (distancias por Laza, Verín y Feces) y <a href=\"https://www.caminodesantiago.gal/es/descubre/el-camino-en-la-actualidad/la-red-de-albergues-publicos\" rel=\"noopener noreferrer\">Red Pública de Albergues</a> (prioridad, precio y horarios).</li><li>Oficina del Peregrino de Santiago: <a href=\"https://oficinadelperegrino.com/preguntas-frecuentes/\" rel=\"noopener noreferrer\">preguntas frecuentes</a> (credencial y requisitos de la Compostela en bici).</li><li>AEMET: <a href=\"https://www.aemet.es/es/serviciosclimaticos/datosclimatologicos/valoresclimatologicos\" rel=\"noopener noreferrer\">valores climatológicos normales</a> de Sevilla Aeropuerto, Cáceres, Salamanca Aeropuerto, Zamora y Ourense (periodo 1981-2010).</li><li>Renfe: <a href=\"https://www.renfe.com/es/es/viajar/informacion-util/equipajes/bicicletas-y-patinetes\" rel=\"noopener noreferrer\">bicicletas en el tren</a> y condiciones de viaje.</li><li>Mapa: trazado del camino a pie en OpenStreetMap (© colaboradores de OpenStreetMap, ODbL) y altitudes del modelo EU-DEM. La subida de cada día de la propuesta es un cálculo nuestro con esa traza.</li></ul>"
+      },
+      {
+        "type": "html",
+        "value": "<p>El camino cambia: hay desvíos por obras y albergues que abren o cierran. Antes de salir, consulta la web de la Federación. Si has hecho la ruta hace poco y ves algún cambio, avísanos para actualizar la guía.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<p><strong>¿Preparando tu próxima ruta en bici?</strong></p>"
       }
     ]
   },
