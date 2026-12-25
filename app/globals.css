@@ -806,3 +806,9 @@ main:not(.illustrated-story) .magazine-body .editorial-chapter>header .chapter-n
  .v27 .modelos{grid-template-columns:1fr}
  .v27 .editorial-chapter{padding:36px 0 4px}
 }
+
+/* Enlaces de modelos (h4 + «Ver en Amazon» / «Ver en la web de la marca») */
+.v27 h4 a{color:inherit;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:4px;text-decoration-color:#c9c2ae}
+.v27 h4 a:hover{text-decoration-color:currentColor}
+.v27 .ver-modelo{display:inline-block;margin-top:8px;font-weight:600;font-size:14px;color:#2f5b45;text-decoration:underline;text-underline-offset:3px}
+.v27 .modelos p .ver-modelo{display:block;width:max-content}
