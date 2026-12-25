@@ -4,6 +4,7 @@ import Link from 'next/link';
 import Header from '@/components/Header';
 import Footer from '@/components/Footer';
 import ArchiveBrowser from '@/components/ArchiveBrowser';
+import { tarjetaDe } from '@/lib/tarjetas';
 import FotoPortada from '@/components/FotoPortada';
 import { aMedida, srcsetDe, medidas } from '@/lib/imagenes';
 import DatosEstructurados from '@/components/DatosEstructurados';
@@ -47,7 +48,7 @@ async function Pagina({params}:Props){const {slug}=await params;const path='/'+s
  const illustratedStory=entry.kind==='journey'||path.startsWith('/rutas/')||path.startsWith('/eurovelo/');
  const intro=path==='/viajar-en-bicicleta'?'Todo lo que necesitas para viajar en bicicleta: cómo preparar tu primera ruta, elegir el material y organizar la vida en el camino.':entry.excerpt;
  const related=entries.filter(x=>x.path!==path && x.kind==='article' && x.path.split('/')[1]===path.split('/')[1]).slice(0,3);
- if(isArchive)return <><Header/><main id="contenido" className="inner-page archive-page"><section className="archive-hero editorial-hero hx" data-hx={tonoDe(path)}><div><span className="section-kicker">BIKESUNRISE / EXPLORAR</span><h1>{entry.title}</h1><p>{entry.excerpt || 'Experiencias reales, rutas para descubrir y conocimiento acumulado en el camino.'}</p></div><PatronHex/></section><div className="archive-content"><ArchiveBrowser items={archiveItems(path).map(x=>({path:x.path,title:x.title,excerpt:x.excerpt,coverage:!!x.coverage,img:aMedida(imageFor(x),800)}))} showFilters={path==='/blog'}/></div></main><Footer/></>;
+ if(isArchive)return <><Header/><main id="contenido" className="inner-page archive-page"><section className="archive-hero editorial-hero hx" data-hx={tonoDe(path)}><div><span className="section-kicker">BIKESUNRISE / EXPLORAR</span><h1>{entry.title}</h1><p>{entry.excerpt || 'Experiencias reales, rutas para descubrir y conocimiento acumulado en el camino.'}</p></div><PatronHex/></section><div className="archive-content"><ArchiveBrowser items={archiveItems(path).map(tarjetaDe)} showFilters={path==='/blog'}/></div></main><Footer/></>;
  if(GUIAS[path]){const vals=entry.blocks.map(b=>typeof b.value==='string'?b.value:'');const dato=(g:typeof GUIAS[string],n:string)=>g.ficha.stats.find(s=>s[0]===n)?.[2];
   // más rutas: primero las otras guías (con su lugar y dos datos), luego el resto de artículos de rutas
   const rel=entries.filter(x=>x.path!==path&&x.kind==='article'&&x.path.startsWith('/rutas/')).sort((a,b)=>(GUIAS[b.path]?1:0)-(GUIAS[a.path]?1:0)).slice(0,4).map(x=>{const g=GUIAS[x.path];return {path:x.path,title:x.title,image:aMedida(imageFor(x),400),lugar:g?.ficha.lugar,datos:g?[dato(g,'distancia'),((d)=>d&&/^(de )?\d+( (a|o) \d+)?$/i.test(d.trim())?d+' días':d)(dato(g,'dias'))].filter((d):d is string=>!!d):[]}});

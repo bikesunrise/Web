@@ -812,3 +812,26 @@ main:not(.illustrated-story) .magazine-body .editorial-chapter>header .chapter-n
 .v27 h4 a:hover{text-decoration-color:currentColor}
 .v27 .ver-modelo{display:inline-block;margin-top:8px;font-weight:600;font-size:14px;color:#2f5b45;text-decoration:underline;text-underline-offset:3px}
 .v27 .modelos p .ver-modelo{display:block;width:max-content}
+
+/* Listado «cuaderno» (propuesta E, 25/12/2026): tres columnas y todas las fotos del mismo tamaño (3:2) */
+.cuaderno{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:56px 34px;align-items:start}
+.cq-item{display:flex;flex-direction:column;min-width:0;color:#22352b;text-decoration:none}
+.cq-item figure{position:relative;margin:0 0 18px}
+.cq-item figure>img:first-child{display:block;width:100%;aspect-ratio:3/2;object-fit:cover;object-position:center;border-radius:3px 34px 3px 34px;background:#e4e0d2;filter:saturate(.88);transition:filter .3s}
+.cq-item:nth-child(3n+2) figure>img:first-child{border-radius:34px 3px 34px 3px}
+.cq-item:hover figure>img:first-child{filter:none}
+.cq-mapa{position:absolute;right:-8px;bottom:-14px;width:84px;height:84px;padding:10px;object-fit:contain;background:#f6f3ea;border:1px solid #fff;border-radius:50%;box-shadow:0 6px 16px -8px #2a3a2f66}
+.cq-k{display:flex;align-items:center;gap:8px;margin:0 0 8px;font:600 12px/1.4 Montserrat,sans-serif;color:#6b715f}
+.cq-k:before{content:'';width:7px;height:7px;border-radius:50%;background:#9a4a2f;flex:none}
+.cq-item h2{margin:0;font-family:var(--display);font-weight:600;font-variation-settings:'SOFT' 100,'WONK' 0;font-size:24px;line-height:1.18;letter-spacing:-.02em;color:#22352b}
+.cq-ruta{display:flex;flex-wrap:wrap;align-items:center;gap:2px 10px;margin:10px 0 0;font-size:13px;color:#4b574d}
+.cq-ruta svg{width:46px;height:8px;flex:none;fill:none;stroke:#9a4a2f;stroke-width:1.4}
+.cq-ex{margin:10px 0 0;font-size:14px;line-height:1.7;color:#56615a;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.cq-leer{align-self:flex-start;margin-top:14px;font-weight:600;font-size:14px;border-bottom:1px solid #9a4a2f}
+.cq-leer b{display:inline-block;margin-left:4px;color:#9a4a2f;font-weight:600;transition:transform .3s}
+.cq-item:hover .cq-leer b{transform:translateX(4px)}
+.archive-browser .load-more{display:block;margin:64px auto 0;padding:13px 26px;border:1px solid #22352b;border-radius:3px 18px 3px 18px;background:none;box-shadow:none;color:#22352b;font:600 14px Montserrat,sans-serif;letter-spacing:0;text-transform:none;cursor:pointer}
+.archive-browser .load-more:hover{background:#22352b;color:#f6f3ea}
+@media(max-width:900px){.cuaderno{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:640px){.cuaderno{grid-template-columns:1fr;gap:46px}.cq-item:nth-child(3n+2) figure>img:first-child{border-radius:3px 34px 3px 34px}}
+.cq-ruta span{white-space:nowrap}

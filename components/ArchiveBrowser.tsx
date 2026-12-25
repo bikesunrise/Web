@@ -2,7 +2,7 @@
 import { useMemo,useState } from 'react';
 import Link from 'next/link';
 import { category } from '@/lib/categoria';
-export type Tarjeta = { path: string; title: string; excerpt: string; coverage: boolean; img: string };
+export type Tarjeta = { path: string; title: string; excerpt: string; coverage: boolean; img: string; alt?: string; mapa?: string; episodios?: string; de?: string; a?: string };
 export default function ArchiveBrowser({items,showFilters=false}:{items:Tarjeta[];showFilters?:boolean}){
  const [query,setQuery]=useState(''); const [filter,setFilter]=useState('Todo'); const [visibleCount,setVisibleCount]=useState(18);
  const options=['Todo','América','Expedición','Ruta','Guía','Reseña','EuroVelo','Herramientas','Seguros'];
@@ -13,9 +13,14 @@ export default function ArchiveBrowser({items,showFilters=false}:{items:Tarjeta[
  }), [items,filter,query]);
  return <div className="archive-browser">
   <div className="archive-controls"><div className="archive-tabs" aria-label="Filtrar contenidos">{showFilters&&options.map(o=><button key={o} aria-pressed={filter===o} className={filter===o?'active':''} onClick={()=>{setFilter(o);setVisibleCount(18)}}>{o}</button>)}</div><label className="archive-search"><span className="sr-only">Buscar contenidos</span><input value={query} onChange={e=>{setQuery(e.target.value);setVisibleCount(18)}} placeholder="Buscar historias y guías" type="search"/></label></div>
-  {filtered.length?<div className="story-grid editorial-trail">{filtered.slice(0,visibleCount).map((item,i)=><Link className={'story-card '+(i%7===0?'story-card--large':'')} href={item.path+'/' } key={item.path}>
-   <div className="story-image" style={{backgroundImage:`url("${item.img}")`}} role="img" aria-label={item.title}/><div className="story-copy"><span>{category(item.path)}</span><h2>{item.title}</h2><p>{item.excerpt || 'Una historia de Bikesunrise para seguir explorando sobre dos ruedas.'}</p><span className="glass-link">Explorar la historia <b aria-hidden="true">↗</b></span></div>
+  {filtered.length?<div className="cuaderno">{filtered.slice(0,visibleCount).map(item=><Link className="cq-item" href={item.path+'/'} key={item.path}>
+   <figure><img src={item.img} alt={item.alt||item.title} loading="lazy" decoding="async"/>{item.mapa&&<img className="cq-mapa" src={item.mapa} alt="" aria-hidden="true" loading="lazy"/>}</figure>
+   <p className="cq-k">{category(item.path)}{item.episodios&&<> · {item.episodios}</>}</p>
+   <h2>{item.title}</h2>
+   {item.de&&item.a&&<p className="cq-ruta"><span>{item.de}</span><svg viewBox="0 0 60 8" aria-hidden="true"><path d="M1 4 C10 1 16 7 25 4 S40 1 49 4 S56 6 59 4"/></svg><span>{item.a}</span></p>}
+   <p className="cq-ex">{item.excerpt || 'Una historia de Bikesunrise para seguir explorando sobre dos ruedas.'}</p>
+   <span className="cq-leer">Leer <b aria-hidden="true">›</b></span>
   </Link>)}</div>:<p className="empty-state">No hay resultados para esta búsqueda.</p>}
-  {filtered.length>visibleCount&&<button className="load-more" onClick={()=>setVisibleCount(n=>n+18)}>CARGAR MÁS HISTORIAS ↓</button>}
+  {filtered.length>visibleCount&&<button className="load-more" onClick={()=>setVisibleCount(n=>n+18)}>Ver más historias</button>}
  </div>
 }
