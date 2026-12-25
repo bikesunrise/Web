@@ -127,8 +127,6 @@ export default function HistoriaV2({ entry }: { entry: Entry }) {
   const i = ORDEN.indexOf(slug);
   const sig = ORDEN[i + 1];
   const ant = i > 1 ? ORDEN[i - 1] : '';
-  const portadaDe = (s2: string) => (fotosAmerica as Record<string, { hero: Foto }>)[s2]?.hero.src
-    || imageFor(byPath.get(`/viajes/viajar-en-bicicleta-por-${s2}`) || entry);
   // el resto de países del viaje, en orden, para el lateral
   const vecinas = ORDEN.filter((s2) => s2 && s2 !== slug);
   // fotos: la primera de cada capítulo va a lo ancho tras el primer párrafo; la segunda, emparejada con otra
@@ -264,8 +262,8 @@ export default function HistoriaV2({ entry }: { entry: Entry }) {
 
           <section className="b-tarjeta b-mas" aria-labelledby="b-mas">
             <h2 id="b-mas">El resto del viaje</h2>
-            <div className="b-teselas">{vecinas.map((s2) => (
-              <Link key={s2} href={`/viajes/viajar-en-bicicleta-por-${s2}/`} className="b-tesela"><img src={portadaDe(s2)} alt="" loading="lazy" /><span>{NOMBRES[s2]}</span></Link>
+            <div className="b-sellos">{vecinas.map((s2) => (
+              <Link key={s2} href={`/viajes/viajar-en-bicicleta-por-${s2}/`} className="b-sello-enlace" aria-label={`Historia de ${NOMBRES[s2]}`}><span className="pv2 b-sello-mini" data-sello={s2}>{NOMBRES[s2]}</span></Link>
             ))}</div>
           </section>
 

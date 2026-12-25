@@ -4,16 +4,16 @@
 // por el momento del viaje. En el móvil se pliega en un desplegable; en escritorio está siempre abierto.
 import { useEffect, useRef } from 'react';
 import Link from 'next/link';
-import { Backpack, Tent, CookingPot, Shirt, Bike, Compass } from 'lucide-react';
+import IconoDisco from '@/components/IconoDisco';
 import tipos from '@/data/material-tipos.json';
 
 const GRUPOS = [
-  { titulo: 'Llevar el equipaje', Icon: Backpack, cats: ['Bolsas de bikepacking', 'Alforjas', 'Portaequipajes', 'Bolsas de horquilla y cargo cages', 'Mochilas y riñoneras', 'Remolques'] },
-  { titulo: 'Dormir fuera', Icon: Tent, cats: ['Tiendas de campaña', 'Sacos de dormir', 'Esterillas y almohadas', 'Organización y campamento'] },
-  { titulo: 'Comer y beber', Icon: CookingPot, cats: ['Cocina', 'Agua'] },
-  { titulo: 'Vestirse', Icon: Shirt, cats: ['Ropa de pedalear', 'Calzado y casco', 'Ropa, cuidado y botiquín'] },
-  { titulo: 'La bici', Icon: Bike, cats: ['Sillines y pedales', 'Componentes', 'Neumáticos y cámaras', 'Reparación de pinchazos', 'Mecánica y mantenimiento', 'Accesorios para la bici'] },
-  { titulo: 'Luz, energía y ruta', Icon: Compass, cats: ['Luces y frontales', 'Dinamo y carga', 'Energía y navegación', 'Seguridad y antirrobo', 'Grabación del viaje', 'Libros y guías de ruta'] },
+  { titulo: 'Llevar el equipaje', icono: 'peso', cats: ['Bolsas de bikepacking', 'Alforjas', 'Portaequipajes', 'Bolsas de horquilla y cargo cages', 'Mochilas y riñoneras', 'Remolques'] },
+  { titulo: 'Dormir fuera', icono: 'dormir', cats: ['Tiendas de campaña', 'Sacos de dormir', 'Esterillas y almohadas', 'Organización y campamento'] },
+  { titulo: 'Comer y beber', icono: 'cocina', cats: ['Cocina', 'Agua'] },
+  { titulo: 'Vestirse', icono: 'ropa', cats: ['Ropa de pedalear', 'Calzado y casco', 'Ropa, cuidado y botiquín'] },
+  { titulo: 'La bici', icono: 'bici', cats: ['Sillines y pedales', 'Componentes', 'Neumáticos y cámaras', 'Reparación de pinchazos', 'Mecánica y mantenimiento', 'Accesorios para la bici'] },
+  { titulo: 'Luz, energía y ruta', icono: 'resumen', cats: ['Luces y frontales', 'Dinamo y carga', 'Energía y navegación', 'Seguridad y antirrobo', 'Grabación del viaje', 'Libros y guías de ruta'] },
 ];
 const TIPO = new Map(tipos.map((t) => [t.categoria, t]));
 export const ORDEN = GRUPOS.flatMap((g) => g.cats);
@@ -47,12 +47,12 @@ export default function FiltroMaterial({ actual, cuentas, total, onSelect }: Pro
       <summary><span>Categoría</span><strong>{etiqueta}</strong></summary>
       <nav aria-label="Categorías de material">
         <Fila cat="Todo" texto="Todo el material" n={total} />
-        {GRUPOS.map(({ titulo, Icon, cats }) => {
+        {GRUPOS.map(({ titulo, icono, cats }) => {
           const presentes = cats.filter((c) => cuentas[c]);
           if (!presentes.length) return null;
           return (
             <section key={titulo} className="filtro-grupo">
-              <h2 className="filtro-titulo"><Icon size={17} strokeWidth={1.6} aria-hidden="true" />{titulo}</h2>
+              <h2 className="filtro-titulo"><IconoDisco n={icono} size={24} />{titulo}</h2>
               {presentes.map((c) => <Fila key={c} cat={c} texto={TIPO.get(c)?.h1 ?? c} n={cuentas[c]} />)}
             </section>
           );

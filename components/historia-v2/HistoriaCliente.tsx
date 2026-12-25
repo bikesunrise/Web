@@ -66,6 +66,11 @@ export default function HistoriaCliente({ slug, sig }: { slug: string; sig: stri
       const j = D.paises.findIndex((q) => q.slug === sig);
       const s2 = document.getElementById('hv2-sig');
       if (s2 && j >= 0) s2.innerHTML = pasaporte(D.paises[j], j, 's');
+      // el resto del viaje: el sello de cada país en lugar de su foto
+      document.querySelectorAll<HTMLElement>('[data-sello]').forEach((el) => {
+        const k = D.paises.findIndex((q) => q.slug === el.dataset.sello);
+        if (k >= 0) el.innerHTML = pasaporte(D.paises[k], k, 'r');
+      });
     });
 
     // línea punteada entre capítulos (como el mapa de la portada): pasa por los márgenes y se dibuja al bajar

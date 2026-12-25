@@ -45,7 +45,7 @@ export type Guia = {
     fotos: Foto[];
   };
 };
-export type Relacionada = { path: string; title: string; image: string };
+export type Relacionada = { path: string; title: string; image: string; lugar?: string; datos?: string[] };
 
 const TIPO: Record<string, { nombre: string; icono: string; color: string }> = {
   pueblo: { nombre: 'Pueblos', icono: 'mapa', color: '#294334' },
@@ -345,18 +345,25 @@ export default function GuiaRuta({ clave, guia, titulo, portada, portadaImg, por
       </header>
 
       <section className="gr-franja" aria-label="Datos de la ruta">
-        <div className="gr-franja-in">
-          <ul className="gr-stats">
-            {ficha.stats.map(([ic, et, v, nota]) => <li key={et}><span className="gr-st-et">{et}</span><div className="gr-st-v"><Icono n={ic} /><strong className={v.length > 14 || /[^\s–-]{5,}/.test(v) ? 'largo' : undefined}>{v}</strong></div>{nota && <small>{nota}</small>}</li>)}
-          </ul>
+        <div className={'gr-ficha' + (ficha.dificultad ? '' : ' gr-ficha--sola')}>
+          <dl className="gr-datos">
+            {ficha.stats.map(([ic, et, v, nota]) => (
+              <div className="gr-dato" key={et}>
+                <dt><Icono n={ic === 'mapa' && /tipo/i.test(et) ? 'tipo' : ic} />{et}</dt>
+                <dd>{v}{nota && <small>{nota}</small>}</dd>
+              </div>
+            ))}
+          </dl>
           {ficha.dificultad && (
-            <aside className="gr-tarjeta" aria-label="Dificultad">
-              <p className="gr-tarjeta-k">Dificultad</p>
-              <p className="gr-tarjeta-n"><strong>{ficha.dificultad!.total}</strong>/10</p>
-              <ul>{ficha.dificultad!.partes.map(([n, v, et]) => <li key={n}><span>{n}</span><b>{v}</b><em>{et}</em></li>)}</ul>
-              <p className="gr-tarjeta-nota">{ficha.dificultad!.nota || 'Valoración de Bikesunrise'}</p>
+            <aside className="gr-dif" aria-label="Dificultad">
+              <p className="gr-dif-k">Dificultad</p>
+              <p className="gr-dif-n"><strong>{ficha.dificultad!.total}</strong><span>/10</span></p>
+              <ul className="gr-escalas">{ficha.dificultad!.partes.map(([n, v, et]) => (
+                <li key={n}><span>{n}</span><span className="gr-escala" role="img" aria-label={`${v} de 10`}>{Array.from({ length: 10 }, (_, k) => <i key={k} className={k < Number(v) ? 'on' : undefined} />)}</span><em>{et}</em></li>
+              ))}</ul>
             </aside>
           )}
+          <p className="gr-ficha-nota">{ficha.dificultad?.nota || 'Valoración de Bikesunrise'}</p>
         </div>
       </section>
 
@@ -423,9 +430,13 @@ export default function GuiaRuta({ clave, guia, titulo, portada, portadaImg, por
         {conclusionHtml && <Html className="rich-block bs-bloque" html={conclusionHtml} />}
         <p className="gr-aviso"><em>Antes de salir:</em> esta guía es una ayuda para planificar, no una garantía. Comprueba el estado de la vía, el tiempo y los cierres en las webs oficiales, respeta la señalización y la normativa de cada tramo y viaja con el material adecuado. Si haces la ruta, lo haces bajo tu responsabilidad.</p>
         {relacionadas.length > 0 && (
-          <section className="gr-mas" aria-labelledby="gr-mas-t">
+          <section className="gr-mas indice-rel" aria-labelledby="gr-mas-t">
             <h2 id="gr-mas-t">Más rutas</h2>
-            <div>{relacionadas.map((r) => <Link key={r.path} href={r.path + '/'}><img src={r.image} alt="" loading="lazy" /><span>Ruta</span><strong>{r.title}</strong></Link>)}</div>
+            <div className="indice-rel-lista">{relacionadas.map((r) => (
+              <Link className="indice-fila" key={r.path} href={r.path + '/'}><img src={r.image} alt="" loading="lazy" decoding="async" />
+                <span className="indice-txt"><strong>{r.title}</strong>{r.lugar ? <span className="indice-lugar">{r.lugar}</span> : <span className="indice-lugar">Ruta</span>}{!!r.datos?.length && <span className="indice-datos">{r.datos.map((d) => <span key={d}>{d}</span>)}</span>}</span>
+                <span className="indice-flecha" aria-hidden="true">→</span></Link>
+            ))}</div>
           </section>
         )}
         {faqHtml && <section className="gr-faq" aria-labelledby="gr-faq-t"><h2 id="gr-faq-t">Preguntas frecuentes</h2><Html className="rich-block" html={faqHtml} /></section>}

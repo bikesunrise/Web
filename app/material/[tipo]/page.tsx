@@ -5,7 +5,7 @@ import { titulo } from '@/lib/seo';
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
-import { Backpack, Camera, Tent, Bike } from 'lucide-react';
+import IconoDisco from '@/components/IconoDisco';
 import Header from '@/components/Header';
 import Footer from '@/components/Footer';
 import { catalogo as gear } from '@/lib/material';
@@ -34,7 +34,7 @@ export default async function TipoMaterial({ params }: Props) {
   if (!t) notFound();
   // primero lo que tiene foto y enlace, después el resto
   const items = gear.filter((p) => p.category === t.categoria).sort((a, b) => Number(!!b.image) - Number(!!a.image));
-  const Icon = t.categoria.includes('campaña') ? Tent : t.categoria.includes('Grabación') ? Camera : t.categoria.includes('bici') || t.categoria === 'Componentes' ? Bike : Backpack;
+  const ic = t.categoria.includes('campaña') ? 'dormir' : t.categoria.includes('Grabación') ? 'camara' : t.categoria.includes('bici') || t.categoria === 'Componentes' ? 'bici' : 'peso';
   const cuentas: Record<string, number> = {};
   gear.forEach((p) => { cuentas[p.category] = (cuentas[p.category] || 0) + 1; });
   const leer = t.relacionados.map((p) => byPath.get(p)).filter(Boolean);
@@ -62,7 +62,7 @@ export default async function TipoMaterial({ params }: Props) {
                 <article key={p.title} className="gear-item">
                   <div className="gear-object">
                     <span>{String(i + 1).padStart(2, '0')}</span>
-                    {p.image ? <img src={p.image} alt={p.title} loading="lazy" /> : <Icon size={40} strokeWidth={0.8} />}
+                    {p.image ? <img src={p.image} alt={p.title} loading="lazy" /> : <IconoDisco n={ic} size={40} />}
                   </div>
                   <small>{p.category}</small>
                   <h2>{p.title}</h2>

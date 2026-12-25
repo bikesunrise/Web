@@ -200,3 +200,13 @@
 .hv3 .b-cartel-et.izq{transform:translate(calc(-100% - 14px),-50%)}
 .hv3 .b-cartel-borde{position:absolute;left:0;right:0;bottom:-1px;width:100%;height:46px;fill:var(--papel,#f9f7f2)}
 @media (max-width:860px){.hv3 .b-cartel{grid-template-columns:1fr;min-height:0;padding-top:28px}.hv3 .b-cartel-mapa{--alto:46vh;order:-1;width:min(100%,440px,calc(var(--alto) * var(--ar)))}.hv3 .b-cartel-ruta{margin-top:22px}}
+
+/* El resto del viaje con los sellos de pasaporte (25/12/2026) */
+.hv3 .b-sellos{display:grid;grid-template-columns:1fr 1fr;gap:4px 8px}
+.hv3 .b-sello-enlace{display:grid;place-items:center;padding:6px 2px;border-radius:8px;color:inherit;text-decoration:none;transition:background .25s}
+.hv3 .b-sello-enlace:hover{background:rgba(60,50,30,.06)}
+.hv3 .b-sello-enlace:focus-visible{outline:2px solid #b55332;outline-offset:2px}
+.hv3 .b-sello-mini{display:grid;place-items:center;width:100%;min-height:78px;font:700 15px/1.1 var(--serif);text-align:center}
+.hv3 .b-sello-mini .pasaporte{width:100%;max-width:150px;height:auto;aspect-ratio:4/3}
+.hv3 .b-sello-enlace:hover .pasaporte{transform:scale(1.06) rotate(-1.5deg)}
+.hv3 .b-sello-mini .p-nombre{stroke:#fbf8f1}
