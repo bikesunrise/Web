@@ -757,3 +757,52 @@ main:not(.illustrated-story) .magazine-body .editorial-chapter>header .chapter-n
 .hv3 .b-cartel .hx-patron{background:color-mix(in srgb,var(--t) 26%,transparent);z-index:-1}
 @media(max-width:900px){.hx-patron{-webkit-mask-size:1600px 800px;mask-size:1600px 800px;-webkit-mask-repeat:repeat;mask-repeat:repeat}
  .gr-portada.hx{min-height:440px}}
+/* Maquetación 2027 de los artículos (contenido/maquetacion-2027/REGLAS.md): una columna de lectura,
+   fotos según su tamaño real (ancha, columna, lateral o centrada), listas sin caja y ritmo vertical fijo. */
+.magazine-body.v27{font-size:17px;line-height:1.75;color:#33443a}
+.v27 .editorial-chapter{padding:48px 0 8px}
+.v27 .editorial-chapter.chapter-intro{padding-top:28px}
+.v27 .editorial-chapter>header{max-width:700px;margin:0 auto 26px;gap:16px}
+.v27 .editorial-chapter h2{font-size:clamp(28px,3.2vw,40px);line-height:1.14}
+.v27 .reading-column{max-width:700px;margin:0 auto;display:flow-root}
+.v27 .reading-column>p,.v27 .reading-column>.rich-block>p{margin:0 0 22px}
+.v27 .reading-column h3{font-size:clamp(22px,2.3vw,27px);line-height:1.22;margin:38px 0 12px}
+.v27 .reading-column h4{font-family:var(--display);font-weight:600;font-variation-settings:'SOFT' 100,'WONK' 0;font-size:20px;line-height:1.3;margin:28px 0 8px;color:#294334}
+.v27 .chapter-intro .reading-column:first-child>p:first-of-type{font-size:19px;line-height:1.7;color:#294334}
+.v27 .chapter-intro .reading-column:first-child>p:first-of-type:first-letter{float:left;font-family:var(--display);font-weight:600;font-size:64px;line-height:.86;margin:8px 10px 0 0;color:#345343}
+/* fotos */
+.v27 .foto{margin:32px auto}
+.v27 .foto figure{margin:0}
+.v27 .foto img{display:block;width:100%;height:auto}
+.v27 .foto-ancha{width:min(100%,960px,var(--w,960px))}
+.v27 .foto-ancha img{border-radius:4px 30px 4px 30px}
+.v27 .foto-columna{width:min(100%,var(--w,700px))}
+.v27 .foto-columna img{border-radius:4px 26px 4px 26px}
+.v27 .foto-centrada{width:min(100%,420px,var(--w,420px))}
+.v27 .foto-centrada img,.v27 .foto-lateral img{border-radius:4px 22px 4px 22px}
+.v27 .foto-lateral{width:min(42%,320px,var(--w,320px));margin:6px 0 18px 30px;float:right;clear:right}
+.v27 .foto-lateral.foto-i{float:left;clear:left;margin:6px 30px 18px 0}
+.v27 .story-gallery{max-width:960px;margin:32px auto}
+/* listas sin caja */
+.v27 .lista{margin:6px 0 26px}
+.v27 .lista ul,.v27 .lista ol{margin:0;padding:0 0 0 22px}
+.v27 .lista li{padding:6px 0 6px 4px;margin:0}
+.v27 .lista li+li{border-top:1px solid #30452e14}
+.v27 .lista li::marker{color:#a36544}
+.v27 .lista ul{list-style:none;padding-left:0}
+.v27 .lista ul>li{position:relative;padding-left:22px}
+.v27 .lista ul>li:before{content:'';position:absolute;left:2px;top:17px;width:7px;height:7px;border:1.5px solid #a36544;border-radius:50%}
+/* modelos sueltos agrupados */
+.v27 .modelos{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin:18px 0 30px}
+.v27 .modelos>div{padding:18px 20px;background:#f6f3ea;border:1px solid #fff;border-radius:4px 18px 4px 18px;box-shadow:0 10px 22px -18px #2a3a2f55}
+.v27 .modelos h4{margin:0 0 6px;font-size:18px}
+.v27 .modelos p{margin:0;font-size:14.5px;line-height:1.6;color:#56615a}
+/* tablas, cajas y tarjetas con el mismo ritmo */
+.v27 .table-scroll,.v27 .bs-bloque{margin:32px 0}
+.v27 .chapter-cards{margin:26px 0 32px}
+@media(max-width:640px){
+ .magazine-body.v27{font-size:16px}
+ .v27 .foto-lateral,.v27 .foto-lateral.foto-i{float:none;width:min(100%,var(--w,100%));margin:24px auto}
+ .v27 .modelos{grid-template-columns:1fr}
+ .v27 .editorial-chapter{padding:36px 0 4px}
+}
