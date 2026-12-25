@@ -736,3 +736,24 @@ main:not(.illustrated-story) .magazine-body .editorial-chapter>header .chapter-n
 .gear-object>.bs-ico{position:absolute;top:auto;left:auto;z-index:0}
 .gear-object:has(img[data-loaded="true"]:not([style*="display: none"]))>.bs-ico{display:none}
 .filtro-grupo .filtro-titulo .bs-ico{color:inherit}
+/* Cabeceras con patrón hexagonal fino (25/12/2026): todas menos la portada.
+   hex-fino.svg es una máscara; el fondo y la línea salen del tono corporativo (lib/tonos.ts). */
+.hx{--hx-fondo:#20382d;--hx-linea:rgba(240,236,224,.34);background:var(--hx-fondo)!important;color:#fff}
+.hx[data-hx="teja"]{--hx-fondo:#7a3624;--hx-linea:rgba(250,232,218,.30)}
+.hx[data-hx="pizarra"]{--hx-fondo:#26404c;--hx-linea:rgba(228,238,242,.30)}
+.hx[data-hx="oliva"]{--hx-fondo:#4a4924;--hx-linea:rgba(242,240,220,.30)}
+.hx[data-hx="tierra"]{--hx-fondo:#5a3820;--hx-linea:rgba(246,232,214,.30)}
+.hx-patron{position:absolute;inset:0;z-index:-2;pointer-events:none;background:var(--hx-linea);-webkit-mask:url('/images/patrones/hex-fino.svg') center/cover no-repeat;mask:url('/images/patrones/hex-fino.svg') center/cover no-repeat}
+.editorial-hero.hx:before{display:none}
+.hx .breadcrumb,.hx .article-category,.hx .section-kicker{color:#f3ecdc}
+.hx p,.hx h1{color:#fff}
+.hx .route-timeline,.hx .route-timeline a,.hx .timeline-label{color:#f3ecdc}
+/* guías: ya sin foto, cabecera más baja con el título abajo */
+.gr-portada.hx{min-height:min(64vh,600px);isolation:isolate}
+.gr-portada.hx::after{display:none}
+.gr-portada.hx h1{text-shadow:none}
+/* historias: papel claro, hexágonos en la tinta del país */
+.hv3 .b-cartel{isolation:isolate}
+.hv3 .b-cartel .hx-patron{background:color-mix(in srgb,var(--t) 26%,transparent);z-index:-1}
+@media(max-width:900px){.hx-patron{-webkit-mask-size:1600px 800px;mask-size:1600px 800px;-webkit-mask-repeat:repeat;mask-repeat:repeat}
+ .gr-portada.hx{min-height:440px}}

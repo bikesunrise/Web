@@ -2,6 +2,7 @@
 // El contenido sale de data/content.json; en América las fotos son fotogramas 4K reales de los vídeos
 // (components/historia-v2/fotos.json, generado por bocetos/historias-v2/exportar_fotos.py).
 import fs from 'node:fs';
+import PatronHex from './PatronHex';
 import path from 'node:path';
 import Link from 'next/link';
 import type React from 'react';
@@ -176,7 +177,7 @@ export default function HistoriaV2({ entry }: { entry: Entry }) {
       <div dangerouslySetInnerHTML={{ __html: filtroTinta }} />
       {/* cabecera «cartel» (bocetos/portadas-pais/generar.py): silueta del país con relieve y el recorrido verificado */}
       <header className="b-cartel" style={{ '--t': cartel?.tinta ?? '#2f3b33' } as React.CSSProperties}>
-        <img className="b-cartel-fondo" src="/historias/fondo-veta.svg" alt="" aria-hidden="true" />
+        <PatronHex />
         <div className="b-cartel-txt">
           <p className="b-cartel-pre" aria-hidden="true">Viajar en bicicleta por</p>
           <h1><span className="sr-only">Viajar en bicicleta por </span>{pais}</h1>

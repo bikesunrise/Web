@@ -6,6 +6,8 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
 import IconoDisco from '@/components/IconoDisco';
+import PatronHex from '@/components/PatronHex';
+import { tonoDe } from '@/lib/tonos';
 import Header from '@/components/Header';
 import Footer from '@/components/Footer';
 import { catalogo as gear } from '@/lib/material';
@@ -42,13 +44,13 @@ export default async function TipoMaterial({ params }: Props) {
     <>
       <Header />
       <main id="contenido" className="inner-page archive-page">
-        <section className="archive-hero editorial-hero topographic-hero patron-hero">
+        <section className="archive-hero editorial-hero hx" data-hx={tonoDe('/material/' + tipo)}>
           <div>
             <span className="section-kicker"><Link href="/material-para-bikepacking/">MATERIAL</Link> / {t.h1.toUpperCase()}</span>
             <h1>{t.h1}</h1>
             <p>{t.intro}</p>
           </div>
-          <div className="archive-hero-photo" style={{ backgroundImage: "url('/images/patrones/material.svg')" }} />
+          <PatronHex />
         </section>
         <div className="gear-layout tipo-layout">
           <aside className="gear-filter">

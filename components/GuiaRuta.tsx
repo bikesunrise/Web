@@ -5,6 +5,7 @@
 // con perfil y descarga del GPX · pestañas · aviso de uso · más rutas · preguntas frecuentes.
 // Datos en data/guias/<ruta>.json; mapa con Leaflet y fondo Positron de OpenFreeMap (lib/mapaBase.ts).
 import { useEffect, useMemo, useRef, useState } from 'react';
+import PatronHex from './PatronHex';
 import Link from 'next/link';
 import 'leaflet/dist/leaflet.css';
 import 'maplibre-gl/dist/maplibre-gl.css';
@@ -232,8 +233,8 @@ function Galeria({ fotos }: { fotos: Foto[] }) {
   );
 }
 
-export default function GuiaRuta({ clave, guia, titulo, portada, portadaImg, portadaCredito, faqHtml, conclusionHtml, relacionadas }: {
-  clave?: string; guia: Guia; titulo: string; portada: string; portadaImg?: { src: string; srcSet?: string; sizes: string; width?: number; height?: number }; portadaCredito?: { credito: string; enlace: string; alt: string }; faqHtml?: string; conclusionHtml?: string; relacionadas: Relacionada[];
+export default function GuiaRuta({ tono, clave, guia, titulo, portada, portadaImg, portadaCredito, faqHtml, conclusionHtml, relacionadas }: {
+  tono?: string; clave?: string; guia: Guia; titulo: string; portada: string; portadaImg?: { src: string; srcSet?: string; sizes: string; width?: number; height?: number }; portadaCredito?: { credito: string; enlace: string; alt: string }; faqHtml?: string; conclusionHtml?: string; relacionadas: Relacionada[];
 }) {
   const { track, pois, ficha } = guia;
   const segmentos = useMemo(() => guia.segmentos ?? [], [guia.segmentos]);
@@ -334,15 +335,14 @@ export default function GuiaRuta({ clave, guia, titulo, portada, portadaImg, por
   const lista = pois.filter((p) => p.tipo === filtro && (p.nombre || filtro === 'agua'));
   return (
     <div className="guia-ruta">
-      <header className="gr-portada">
-        {portadaImg ? <img className="foto-portada" {...portadaImg} alt={portadaCredito?.alt || ''} fetchPriority="high" decoding="async" /> : <div className="foto-portada" style={{ backgroundImage: `url('${portada}')`, backgroundSize: 'cover', backgroundPosition: 'center' }} />}
+      <header className="gr-portada hx" data-hx={tono}>
+        <PatronHex />
         <div className="gr-portada-txt">
           <Link className="gr-volver" href="/rutas/">← Rutas</Link>
           <h1>{titulo}</h1>
           <p className="gr-lugar"><Icono n="mapa" />{ficha.lugar}</p>
         </div>
-        {portadaCredito && <a className="hero-credito" href={portadaCredito.enlace} target="_blank" rel="noopener">Foto: {portadaCredito.credito}</a>}
-      </header>
+        </header>
 
       <section className="gr-franja" aria-label="Datos de la ruta">
         <div className={'gr-ficha' + (ficha.dificultad ? '' : ' gr-ficha--sola')}>
