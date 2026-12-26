@@ -208,5 +208,5 @@ export function iniciaAtlas(raiz, D) {
   elige(inicio, false);
   if (movil.matches) { caja = continente(P[inicio].reg); tam = tamCont(); svg.dataset.vista = vista = 'cont'; pinta(); verContinente(P[inicio].reg); }
 
-  return () => { para(); cancelAnimationFrame(cuadro); ro.disconnect(); tira.innerHTML = ''; };
+  return () => { clearInterval(reloj); reloj = 0; cancelAnimationFrame(cuadro); ro.disconnect(); tira.innerHTML = ''; };
 }

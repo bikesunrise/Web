@@ -835,3 +835,7 @@ main:not(.illustrated-story) .magazine-body .editorial-chapter>header .chapter-n
 @media(max-width:900px){.cuaderno{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:640px){.cuaderno{grid-template-columns:1fr;gap:46px}.cq-item:nth-child(3n+2) figure>img:first-child{border-radius:3px 34px 3px 34px}}
 .cq-ruta span{white-space:nowrap}
+
+/* Material: el icono con disco solo sale si el producto no tiene foto (o la foto falla) */
+.gear-object>.gear-ico{position:absolute;top:auto;left:auto;font-size:inherit}
+.gear-object:has(>img:not([data-error]))>.gear-ico{display:none}
