@@ -5311,107 +5311,115 @@
   },
   {
     "path": "/herramientas/mejores-apps-para-cicloturismo-y-bikepacking",
-    "title": "Mejores apps para cicloturismo y bikepacking",
-    "excerpt": "Descubre las mejores apps para cicloturismo y bikepacking. Planifica rutas, navega sin conexión y encuentra alojamiento con estas herramientas.",
+    "title": "Apps para cicloturismo y bikepacking: las que uso para viajar en bici",
+    "excerpt": "Las apps más útiles para viajar en bici: mapas sin conexión y rutas (MapOut, Komoot, Mapy.com), clima (Windy), dónde dormir (Warmshowers, iOverlander) y emergencias.",
     "image": "/images/content/b99977d88dd608dd.jpg",
-    "date": "2025-01-26",
+    "date": "2026-12-26",
     "kind": "article",
     "blocks": [
       {
         "type": "html",
-        "value": "<p>Mejores apps para <br>cicloturismo y bikepacking</p>"
+        "value": "<div class=\"bs-caja bs-caja--resumen\"><p class=\"bs-caja-t\"><i class=\"bs-i\" data-i=\"resumen\"></i>La respuesta corta</p><p>Para viajar en bici necesitas pocas apps: una de <strong>mapas sin conexión</strong> para planificar y navegar, una del <strong>tiempo</strong> con buen pronóstico de viento y una para encontrar <strong>dónde dormir y coger agua</strong>. Yo diseño casi todas mis rutas con MapOut (solo iPhone y iPad), miro el viento en Windy y busco sitios para dormir en iOverlander y Warmshowers.</p></div>"
       },
       {
         "type": "html",
-        "value": "<p>Cuando te encuentras en medio de un <a href=\"/\"><strong>viaje en bicicleta</strong></a>, enfrentando rutas desconocidas, condiciones climáticas cambiantes o simplemente buscando un lugar para descansar, contar con las herramientas adecuadas puede hacer una gran diferencia. Hoy en día, <strong>las aplicaciones móviles se han vuelto compañeras esenciales</strong> para los entusiastas del cicloturismo y el <strong><a href=\"/viajar/bikepacking/\">bikepacking</a></strong>.</p>"
+        "value": "<p>En medio de un viaje, con una ruta que no conoces o el tiempo cambiando, el móvil es tu copiloto. Estas son las apps que más he usado y para qué sirve cada una.</p>"
       },
       {
         "type": "html",
-        "value": "<p>En este artículo, <strong>descubrirás las mejores aplicaciones para cicloturismo y bikepacking, herramientas diseñadas para planificar rutas, navegar sin conexión, prever el clima y asegurar que tu experiencia sea segura</strong> y memorable. ¡Prepárate para pedalear con más confianza que nunca!</p>"
+        "value": "<figure><img src=\"/images/content/b99977d88dd608dd.jpg\" loading=\"lazy\" alt=\"ruta de cicloturismo planificada en la app MapOut\"></figure>"
       },
       {
         "type": "html",
-        "value": "<h2>¿Por qué son importantes las apps en cicloturismo y bikepacking?</h2>"
+        "value": "<h2>Mapas y rutas</h2>"
       },
       {
         "type": "html",
-        "value": "<p>Viajar en bicicleta no se trata solo de trasladarse de un lugar a otro; es una oportunidad para explorar, adaptarse a los retos y disfrutar del trayecto. Las aplicaciones móviles actúan como tu copiloto digital, <strong>ofreciéndote todo lo necesario para que tu aventura sea fluida y bien organizada</strong>.</p>"
+        "value": "<p><strong><a href=\"https://mapout.app/\" rel=\"nofollow\">MapOut</a></strong>. Es la que uso como principal para diseñar rutas: me deja dibujarlas con libertad y ver el perfil por kilómetros. Funciona sin conexión. Solo está para iPhone y iPad, se compra una vez y no tiene suscripción (<a href=\"https://mapout.app/faq/\" target=\"_blank\" rel=\"noopener\">FAQ de MapOut</a>).</p>"
       },
       {
         "type": "html",
-        "value": "<p>Ya sea que necesites <strong>rutas seguras, mapas sin conexión o lugares donde hospedarte, las apps te ayudan a ahorrar tiempo y a evitar sorpresas</strong>. Además, la capacidad de anticipar cambios en el clima y de comunicarte en caso de emergencia te brinda tranquilidad en todo momento.</p>"
+        "value": "<p><strong><a href=\"https://www.komoot.com/es-es\" rel=\"nofollow\">Komoot</a></strong>. Muy usada para planificar rutas según el tipo de bici y descargar mapas sin conexión. Algunas funciones son de pago.</p>"
       },
       {
         "type": "html",
-        "value": "<figure>\n\t\t\t\t\t\t\t\t\t\t<img src=\"/images/content/b99977d88dd608dd.jpg\" loading=\"lazy\" alt=\"comparativa mejores apps bikepacking\">\t\t\t\t\t\t\t\t\t\t\t<figcaption>Aplicación MapOut</figcaption>\n\t\t\t\t\t\t\t\t\t\t</figure>"
+        "value": "<p><strong><a href=\"https://mapy.com/en/mobilepromo\" rel=\"nofollow\">Mapy.com</a></strong>. Antes Mapy.cz. Mapas de senderismo y ciclismo de todo el mundo con rutas y mapas sin conexión, gratis para Android e iPhone (<a href=\"https://mapy.com/en/mobilepromo\" target=\"_blank\" rel=\"noopener\">Mapy.com</a>). Marca fuentes, restaurantes y rutas señalizadas.</p>"
       },
       {
         "type": "html",
-        "value": "<h2>Mejores apps para <br>cicloturismo y bikepacking</h2>"
+        "value": "<figure><img src=\"/images/content/dafcd0b16244d542.jpg\" loading=\"lazy\" alt=\"mapa de ciclismo en la app Mapy.com\"></figure>"
       },
       {
         "type": "html",
-        "value": "<p>En esta sección, encontrarás un análisis exhaustivo de las aplicaciones más útiles para diversas necesidades practicando cicloturismo y bikepacking: <strong>navegación, planificación de rutas, clima, alojamiento y emergencias</strong>. Explora cada una de ellas y elige las que mejor se adapten a tu aventura.</p>"
+        "value": "<p><strong><a href=\"https://maps.me/\" rel=\"nofollow\">Maps.me</a></strong>. Mapas sin conexión sencillos y con muchos caminos y puntos de interés. Útil como mapa de reserva.</p>"
       },
       {
         "type": "html",
-        "value": "<h3><strong>Aplicaciones de mapas y navegación GPS</strong></h3>"
+        "value": "<p><strong><a href=\"https://www.gaiagps.com/\" rel=\"nofollow\">Gaia GPS</a></strong>. Mapas topográficos muy detallados para terreno complicado. Algunas capas requieren suscripción.</p>"
       },
       {
         "type": "html",
-        "value": "<p>Las apps de mapas y GPS son fundamentales para orientarte durante tu ruta, especialmente en lugares donde no hay señal. Aquí tienes las mejores opciones:</p>"
+        "value": "<p><strong><a href=\"https://ridewithgps.com/\" rel=\"nofollow\">Ride with GPS</a></strong>. Planificador de rutas con navegación y mapas descargables. Las funciones completas son de pago.</p>"
       },
       {
         "type": "html",
-        "value": "<ul><li><p><strong><a href=\"https://www.komoot.com/es-es\" rel=\"noopener noreferrer\">Komoot</a></strong><br>Una de las favoritas de cicloturistas y excursionistas. <b>Komoot permite planificar rutas personalizadas y descargar mapas offline</b> para que nunca te pierdas, incluso en los rincones más remotos. Su integración con datos topográficos y opciones para elegir rutas según el tipo de bicicleta la hace ideal.</p><ul><li><strong>Pros</strong>: Mapas detallados, modo offline, recomendaciones locales.</li><li><strong>Contras</strong>: Algunas funciones avanzadas requieren pago.</li></ul></li><li><p><strong><a href=\"https://maps.me/\" rel=\"noopener noreferrer\">Maps.me</a></strong><br>Perfecta para quienes necesitan mapas offline. Es gratuita, fácil de usar y cuenta con información detallada sobre caminos, senderos y puntos de interés, ideal para ciclistas.</p><ul><li><strong>Pros</strong>: Gratuita, precisa, fácil de usar sin conexión.</li><li><strong>Contras</strong>: No incluye funciones avanzadas de planificación de rutas.</li></ul></li><li><p><strong><a href=\"https://mapout.app/\" rel=\"noopener noreferrer\">MapOut</a></strong><br>Diseñada especialmente para aventureros, <b>esta app destaca por su interfaz minimalista y su capacidad para crear rutas manuales y personalizadas</b>. Es ligera y funciona perfectamente sin conexión.<b> Es la que utilizo yo en mis viajes en bicicleta como principal para diseñar rutas.</b></p><ul><li><strong>Pros</strong>: Simplicidad, mapas personalizables, ideal para montaña.</li><li><strong>Contras</strong>: Solo disponible en iOS.</li></ul></li><li><p><strong><a href=\"https://www.gaiagps.com/\" rel=\"noopener noreferrer\">Gaia GPS</a></strong><br>Si buscas precisión y detalle, Gaia GPS es una de las opciones más completas. Su enfoque en mapas topográficos y su compatibilidad con dispositivos GPS la convierten en una opción ideal para bikepackers experimentados.</p><ul><li><strong>Pros</strong>: Mapas topográficos, ideal para terrenos complejos.</li><li><strong>Contras</strong>: Algunas capas de mapas requieren suscripción.</li></ul></li><li><p><strong><a href=\"https://en.mapy.cz/zakladni?x=15.6252330&amp;y=49.8022514&amp;z=8\" rel=\"noopener noreferrer\">Mapy.cz</a></strong><br>Esta app, menos conocida pero muy potente, ofrece mapas offline con rutas detalladas para ciclistas, incluyendo información sobre la dificultad del terreno. <b>Indica fuentes, restaurantes, rutas marcadas, hospitales y transportes.</b></p><ul><li><strong>Pros</strong>: Totalmente gratuita, mapas muy completos.</li><li><strong>Contras</strong>: Interfaz algo básica en comparación con otras apps.</li></ul></li><li><p><strong><a href=\"https://ridewithgps.com/\" rel=\"noopener noreferrer\">Ride with GPS</a></strong><br>Popular entre ciclistas de carretera y de montaña, esta app ofrece rutas detalladas, análisis de trayectos y mapas descargables.</p><ul><li><strong>Pros</strong>: Funciones sociales y herramientas avanzadas de navegación.</li><li><strong>Contras</strong>: Funciones completas solo disponibles en la versión premium.</li></ul></li></ul>"
+        "value": "<h2>Clima</h2>"
       },
       {
         "type": "html",
-        "value": "<figure>\n\t\t\t\t\t\t\t\t\t\t<img src=\"/images/content/dafcd0b16244d542.jpg\" loading=\"lazy\" alt=\"aplicaciones para cicloturismo y bikepacking\">\t\t\t\t\t\t\t\t\t\t\t<figcaption>Aplicación Mapy.cz</figcaption>\n\t\t\t\t\t\t\t\t\t\t</figure>"
+        "value": "<p><strong><a href=\"https://www.windy.com/\" rel=\"nofollow\">Windy</a></strong>. Pronóstico detallado de viento, lluvia y temperatura. La uso para saber qué días va a ser difícil hacer <a href=\"/acampada-libre/\">acampada libre</a> y conviene buscar un sitio más resguardado.</p>"
       },
       {
         "type": "html",
-        "value": "<h3><strong>Aplicaciones para el clima</strong></h3>"
+        "value": "<p><strong><a href=\"https://www.accuweather.com/\" rel=\"nofollow\">AccuWeather</a></strong>. Predicción por horas y alertas meteorológicas.</p>"
       },
       {
         "type": "html",
-        "value": "<p>Conocer las condiciones climáticas es esencial para evitar sorpresas desagradables en tu viaje. Estas apps te ayudarán a estar siempre preparado:</p>"
+        "value": "<h2>Dónde dormir, agua y servicios</h2>"
       },
       {
         "type": "html",
-        "value": "<ul><li><p><strong><a href=\"https://www.windy.com/\" rel=\"noopener noreferrer\">Windy</a></strong><br>Proporciona información detallada sobre viento, temperatura y lluvias, ideal para planificar rutas largas.</p><ul><li><strong>Pros</strong>: Muy precisa, gráficos intuitivos.</li><li><strong>Contras</strong>: Curva de aprendizaje inicial.</li></ul></li><li><p><a href=\"https://www.accuweather.com/es/es/spain-weather\" rel=\"noopener noreferrer\"><strong>AccuWeather</strong></a><br>Una opción confiable para obtener predicciones precisas y alertas en tiempo real, ideal para cicloturistas.</p><ul><li><strong>Pros</strong>: Alertas climáticas, muy precisa.</li><li><strong>Contras</strong>: Publicidad en la versión gratuita.</li></ul></li></ul>"
+        "value": "<p><strong><a href=\"https://ioverlander.com/\" rel=\"nofollow\">iOverlander</a></strong>. Campings, sitios para dormir, puntos de agua y otros servicios, con datos que aportan los propios viajeros.</p>"
       },
       {
         "type": "html",
-        "value": "<h3><strong>Herramientas de alojamiento y puntos de interés</strong></h3>"
+        "value": "<p><strong><a href=\"https://www.warmshowers.org/\" rel=\"nofollow\">Warmshowers</a></strong>. Comunidad de cicloturistas que alojan gratis a otros cicloturistas. Para unirte hay un registro único de 30 USD, que incluye 30 días de prueba de la app; después la app pide suscripción (<a href=\"https://www.warmshowers.org/faq/\" target=\"_blank\" rel=\"noopener\">FAQ de Warmshowers</a>).</p>"
       },
       {
         "type": "html",
-        "value": "<p>Saber dónde dormir o encontrar agua potable puede ser un reto. Estas apps te ayudarán:</p>"
+        "value": "<h2>Emergencias</h2>"
       },
       {
         "type": "html",
-        "value": "<ul><li><p><strong><a href=\"https://www.warmshowers.org/\" rel=\"noopener noreferrer\">Warm Showers</a></strong><br>Una comunidad global de cicloturistas que ofrece alojamiento gratuito entre usuarios. Perfecta para ahorrar y conocer a otros apasionados del ciclismo.</p><ul><li><strong>Pros</strong>: Comunidad solidaria, gratuita.</li><li><strong>Contras</strong>: Dependes de la disponibilidad de otros usuarios.</li></ul></li><li><p><a href=\"https://ioverlander.com/\" rel=\"noopener noreferrer\"><strong>iOverlander</strong></a><br>Ideal para encontrar campings, puntos de agua potable y otros recursos importantes durante tu ruta.</p><ul><li><strong>Pros</strong>: Datos colaborativos, gratuita.</li><li><strong>Contras</strong>: Interfaz algo básica.</li></ul></li></ul>"
+        "value": "<p><strong><a href=\"https://what3words.com/\" rel=\"nofollow\">What3Words</a></strong>. Da una dirección de tres palabras para cada punto del mapa. Sirve para decir dónde estás con exactitud.</p>"
       },
       {
         "type": "html",
-        "value": "<h2>¿Cuál es la mejor app para tu viaje en bicicleta?</h2>"
+        "value": "<p><strong><a href=\"https://www.cruzroja.es/\" rel=\"nofollow\">Primeros auxilios de Cruz Roja</a></strong>. Guía de primeros auxilios en el móvil. Busca la app de la Cruz Roja de tu país.</p>"
       },
       {
         "type": "html",
-        "value": "<p>En la siguiente tabla, desglosamos las mejores apps para cicloturismo y bikepacking, <strong>las que más he utilizado en algún momento <a href=\"https://www.youtube.com/c/Bikesunrise\" rel=\"noopener noreferrer\">viajando en bicicleta por el mundo</a></strong>. Analiza cuál es para ti en la siguiente comparativa.</p>"
+        "value": "<h2>Qué app usar para cada cosa</h2>"
       },
       {
         "type": "html",
-        "value": "<table>\n    <thead>\n      <tr>\n        <th>App</th>\n        <th>Funciones clave</th>\n        <th>Precio</th>\n        <th>Dispositivos</th>\n        <th>Ideal para</th>\n      </tr>\n    </thead>\n    <tbody>\n      <tr>\n        <td>Komoot</td>\n        <td>Mapas offline, rutas personalizadas</td>\n        <td>Gratis/Premium</td>\n        <td>iOS, Android, Web</td>\n        <td>Exploradores generales</td>\n      </tr>\n      <tr>\n        <td>Maps.me</td>\n        <td>Mapas offline detallados</td>\n        <td>Gratis</td>\n        <td>iOS, Android</td>\n        <td>Navegación offline</td>\n      </tr>\n      <tr>\n        <td>MapOut</td>\n        <td>Mapas personalizables, navegación precisa</td>\n        <td>Pago único (€4.99)</td>\n        <td>iOS</td>\n        <td>Montaña y rutas personalizadas</td>\n      </tr>\n      <tr>\n        <td>Gaia GPS</td>\n        <td>Mapas topográficos avanzados</td>\n        <td>Suscripción (€39.99/año)</td>\n        <td>iOS, Android, Web</td>\n        <td>Terrenos complejos y remotos</td>\n      </tr>\n      <tr>\n        <td>Mapy.cz</td>\n        <td>Mapas offline completos</td>\n        <td>Gratis</td>\n        <td>iOS, Android, Web</td>\n        <td>Navegación en zonas rurales</td>\n      </tr>\n      <tr>\n        <td>Ride with GPS</td>\n        <td>Rutas detalladas, análisis de trayectos</td>\n        <td>Gratis/Premium</td>\n        <td>iOS, Android, Web</td>\n        <td>Ciclistas de carretera</td>\n      </tr>\n      <tr>\n        <td>Strava</td>\n        <td>Comunidad social, análisis de rendimiento</td>\n        <td>Gratis/Premium</td>\n        <td>iOS, Android, Web</td>\n        <td>Ciclistas que buscan retos</td>\n      </tr>\n      <tr>\n        <td>BikeMap</td>\n        <td>Millones de rutas globales</td>\n        <td>Gratis/Premium</td>\n        <td>iOS, Android, Web</td>\n        <td>Exploradores urbanos y rurales</td>\n      </tr>\n      <tr>\n        <td>Windy</td>\n        <td>Pronóstico del viento y clima detallado</td>\n        <td>Gratis</td>\n        <td>iOS, Android, Web</td>\n        <td>Planificación climática</td>\n      </tr>\n      <tr>\n        <td>AccuWeather</td>\n        <td>Alertas meteorológicas precisas</td>\n        <td>Gratis/Premium</td>\n        <td>iOS, Android</td>\n        <td>Cicloturismo en diferentes climas</td>\n      </tr>\n      <tr>\n        <td>Warm Showers</td>\n        <td>Comunidad de hospedaje gratuito</td>\n        <td>Gratis</td>\n        <td>iOS, Android, Web</td>\n        <td>Conexión con cicloturistas</td>\n      </tr>\n      <tr>\n        <td>iOverlander</td>\n        <td>Encuentra campings y puntos de interés</td>\n        <td>Gratis</td>\n        <td>iOS, Android</td>\n        <td>Bikepacking y acampadas</td>\n      </tr>\n      <tr>\n        <td>What3Words</td>\n        <td>Localización exacta para emergencias</td>\n        <td>Gratis</td>\n        <td>iOS, Android, Web</td>\n        <td>Seguridad en cualquier lugar</td>\n      </tr>\n      <tr>\n        <td>First Aid by Red Cross</td>\n        <td>Guía de primeros auxilios</td>\n        <td>Gratis</td>\n        <td>iOS, Android</td>\n        <td>Emergencias médicas básicas</td>\n      </tr>\n    </tbody>\n  </table>"
+        "value": "<table><thead><tr><th>Para</th><th>Apps</th><th>Sin conexión</th></tr></thead><tbody><tr><td>Diseñar rutas</td><td>MapOut, Komoot, Ride with GPS</td><td>Sí</td></tr><tr><td>Navegar por pistas y montaña</td><td>MapOut, Mapy.com, Gaia GPS</td><td>Sí</td></tr><tr><td>Mapa de reserva</td><td>Maps.me, Mapy.com</td><td>Sí</td></tr><tr><td>Viento y lluvia</td><td>Windy, AccuWeather</td><td>No</td></tr><tr><td>Dormir y agua</td><td>iOverlander, Warmshowers</td><td>Depende de la app</td></tr><tr><td>Emergencias</td><td>What3Words, primeros auxilios</td><td>Parcial</td></tr></tbody></table>"
       },
       {
         "type": "html",
-        "value": "<h2>Preguntas frecuentes acerca de las mejores apps para cicloturismo y bikepacking</h2>"
+        "value": "<div class=\"bs-caja bs-caja--consejo\"><p class=\"bs-caja-t\"><i class=\"bs-i\" data-i=\"consejo\"></i>Antes de salir</p><p>Descarga los mapas de la zona con wifi, lleva una batería externa y ten siempre una segunda app de mapas por si la primera falla. Tienes más ideas para preparar el viaje en la guía de <a href=\"/viajar-en-bicicleta/\">viajar en bicicleta</a>.</p></div>"
       },
       {
         "type": "html",
-        "value": "<div class=\"bs-faq\"><details><summary>¿Qué aplicaciones para cicloturismo funcionan sin conexión?</summary><div><p>Apps como MapOut, Maps.me y Mapy.cz permiten descargar mapas y rutas para usarlas sin conexión.</p></div></details><details><summary>¿Cuál es la mejor app para planificar rutas en bicicleta?</summary><div><p>De todas las aplicaciones para cicloturismo y bikepacking que he probado sin duda alguna me quedo con la de MapOut, es la que me da más libertad en cuanto al diseño de la ruta y a la previsualización del perfil de la misma detalladamente por kilómetros. El inconveniente es que solo está disponible para iOs.</p></div></details><details><summary>¿Qué apps incluyen alertas climáticas para cicloturistas?</summary><div><p>Windy y AccuWeather ofrecen alertas meteorológicas detalladas. Windy es perfecta para saber en que días puede resultar difícil practicar <strong><a href=\"/acampada-libre/\">la acampada libre</a></strong> y buscar un refugio más seguro.</p></div></details><details><summary>¿Existen apps gratuitas para cicloturismo y bikepacking?</summary><div><p>Sí, como Maps.me, Mapy.cz y Warm Showers (solo disponible actualmente gratuitamente para web, en aplicación hay que hacer un pago anual), que ofrecen funcionalidades gratuitas.</p></div></details><details><summary>¿Qué app es ideal para emergencias durante un viaje?</summary><div><p>What3Words es perfecta para compartir tu ubicación exacta en situaciones críticas.</p></div></details></div>"
+        "value": "<h2>Preguntas frecuentes sobre apps para cicloturismo</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<div class=\"bs-faq\"><details><summary>¿Qué apps de cicloturismo funcionan sin conexión?</summary><div><p>MapOut, Mapy.com, Maps.me, Komoot y Gaia GPS permiten descargar mapas para usarlos sin conexión.</p></div></details><details><summary>¿Cuál es la mejor app para planificar rutas en bici?</summary><div><p>La que más uso es MapOut: me da libertad para dibujar la ruta y ver el perfil por kilómetros. Solo existe para iPhone y iPad; en Android, Mapy.com o Komoot.</p></div></details><details><summary>¿Qué app usar para el viento y la lluvia?</summary><div><p>Windy, por su pronóstico de viento. Ayuda a decidir qué días conviene evitar la acampada libre.</p></div></details><details><summary>¿Warmshowers es gratis?</summary><div><p>Alojarte es gratis, pero para unirte hay un registro único de 30 USD. La app móvil pide suscripción después de 30 días de prueba.</p></div></details><details><summary>¿Qué app sirve en una emergencia?</summary><div><p>What3Words para dar tu ubicación exacta y una app de primeros auxilios de la Cruz Roja.</p></div></details></div>"
+      },
+      {
+        "type": "html",
+        "value": "<div class=\"bs-caja bs-caja--consejo\"><p class=\"bs-caja-t\"><i class=\"bs-i\" data-i=\"consejo\"></i>Fuentes</p><p>Datos de <a href=\"https://mapout.app/faq/\" target=\"_blank\" rel=\"noopener\">MapOut</a>, <a href=\"https://www.warmshowers.org/faq/\" target=\"_blank\" rel=\"noopener\">Warmshowers</a> y <a href=\"https://mapy.com/en/mobilepromo\" target=\"_blank\" rel=\"noopener\">Mapy.com</a>, consultados el 26/12/2026. Las apps cambian precios y funciones a menudo: compruébalos en la tienda de tu móvil.</p></div>"
       }
     ]
   },
@@ -9428,139 +9436,95 @@
   },
   {
     "path": "/resenas/opiniones-de-la-riverside-touring-520",
-    "title": "Opiniones de la Riverside Touring 520",
-    "excerpt": "Opiniones de la Riverside Touring 520: descubre si esta bici de cicloturismo es la mejor opción calidad-precio. Pros, contras y análisis completo",
+    "title": "Riverside Touring 520: opiniones de la bici de viaje de Decathlon",
+    "excerpt": "Opiniones de la Riverside Touring 520 de Decathlon: para qué viajes sirve, qué carga admite, qué le falta y cuándo compensa más la Touring 920 u otra bici de cicloturismo.",
     "image": "/images/content/3b47709779c2f542.jpg",
-    "date": "2025-04-12",
+    "date": "2026-12-26",
     "kind": "article",
     "blocks": [
       {
         "type": "html",
-        "value": "<p>  Opiniones de la Riverside Touring 520</p>"
+        "value": "<div class=\"bs-caja bs-caja--resumen\"><p class=\"bs-caja-t\"><i class=\"bs-i\" data-i=\"resumen\"></i>La respuesta corta</p><p>La <strong>Riverside Touring 520</strong> es la bici de viaje de entrada de Decathlon, con cuadro de acero. Decathlon la pensó para los primeros viajes por <strong>vías verdes y carriles bici</strong>: está homologada para 170 kg, su portaequipajes carga 40 kg y trae dinamo. Es una buena base para empezar. Para pistas duras o mucho desnivel con carga, mira otras opciones. Ojo: el 26/12/2026 no aparece en la web de Decathlon España, así que comprueba si sigue a la venta.</p></div>"
       },
       {
         "type": "html",
-        "value": "<p>Elegir una bicicleta para viajar puede ser una decisión abrumadora.<strong> Hay tantas opciones, rangos de precios, componentes y promesas de aventura, que encontrar una bici confiable sin arruinarte parece misión imposible</strong>. Si estás buscando una <strong><a href=\"/bicicleta-de-cicloturismo/\">bicicleta de cicloturismo</a></strong> que ofrezca equilibrio entre calidad, durabilidad y precio, es muy probable que te hayas topado con la <strong>Riverside Touring 520</strong>. En este artículo, he recopilado toda la información disponible sobre esta bicicleta: <strong>análisis técnico, ventajas, inconvenientes y lo que opinan quienes ya la han usado</strong>, para ayudarte a decidir si realmente vale la pena.</p>"
+        "value": "<p>Elegir la primera bici para viajar cuesta: hay muchos modelos y precios. La 520 es de las más fáciles de encontrar para empezar, y aquí tienes lo que dice Decathlon de ella, sus límites y con qué compararla. Si todavía estás eligiendo tipo de bici, empieza por la guía de <a href=\"/bicicleta-de-cicloturismo/\">bicicleta de cicloturismo</a>.</p>"
       },
       {
         "type": "html",
-        "value": "<div class=\"bs-caja bs-caja--resumen\"><p class=\"bs-caja-t\"><i class=\"bs-i\" data-i=\"resumen\"></i>En resumen</p><p>Bici de viaje de Decathlon con cuadro de acero, cómoda y preparada para cargar alforjas, por menos de 1.000 €. Pesa bastante y los frenos son mecánicos.</p></div>"
+        "value": "<figure><img src=\"/images/content/3b47709779c2f542.jpg\" loading=\"lazy\" alt=\"Riverside Touring 520 de Decathlon preparada para viajar\"></figure>"
       },
       {
         "type": "html",
-        "value": "<h2> ¿Qué es  la Riverside Touring 520?</h2>"
+        "value": "<h2>Qué es la Riverside Touring 520</h2>"
       },
       {
         "type": "html",
-        "value": "<p>La Riverside Touring 520 es una bicicleta desarrollada por Decathlon, dentro de su línea específica para viajes largos y cicloturismo autosuficiente. Está diseñada para soportar grandes cargas, ofrecer comodidad durante horas de pedaleo y resistir caminos variados.</p>"
+        "value": "<p>Es la bici de viaje de la marca Riverside de Decathlon. En su página de soporte, Decathlon la presenta como la bicicleta ideal para tus primeros viajes, pensada para vías verdes y carriles bici (<a href=\"https://support.decathlon.es/riverside-touring-520-2021\" target=\"_blank\" rel=\"noopener\">soporte de Decathlon</a>).</p>"
       },
       {
         "type": "html",
-        "value": "<p>Es una opción de gama media, <strong>ideal para quienes se inician en el mundo del cicloturismo</strong> o buscan una alternativa económica a las marcas más caras del mercado.</p>"
+        "value": "<table><thead><tr><th></th><th>Según Decathlon</th></tr></thead><tbody><tr><td>Carga total</td><td>Homologada para 170 kg</td></tr><tr><td>Portaequipajes</td><td>Hasta 40 kg</td></tr><tr><td>Anclajes</td><td>33 insertos en cuadro y horquilla; hasta 3 portabidones</td></tr><tr><td>Luz</td><td>Dinamo</td></tr><tr><td>Neumáticos</td><td>Antipinchazos; presión recomendada de 2,5 bar</td></tr><tr><td>Garantía</td><td>De por vida en cuadro, potencia, manillar y portaequipajes</td></tr></tbody></table>"
       },
       {
         "type": "html",
-        "value": "<h3>Principales características técnicas</h3>"
+        "value": "<div class=\"bs-producto\"><a class=\"bs-producto-foto\" href=\"https://www.decathlon.es/es/search?Ntt=riverside%20touring%20520\" target=\"_blank\" rel=\"nofollow noopener\"><img src=\"/images/content/3b47709779c2f542.jpg\" alt=\"Riverside Touring 520\" loading=\"lazy\"></a><div class=\"bs-producto-txt\"><p class=\"bs-producto-k\"><i class=\"bs-i\" data-i=\"ficha\"></i>Para empezar</p><p class=\"bs-producto-n\">Riverside Touring 520</p><ul><li>Acero, homologada para 170 kg</li><li>Portaequipajes de 40 kg y dinamo</li><li>Para vías verdes y primeros viajes</li></ul><a class=\"bs-boton\" href=\"https://www.decathlon.es/es/search?Ntt=riverside%20touring%20520\" target=\"_blank\" rel=\"nofollow noopener\">Ver en la web de Decathlon</a><p class=\"bs-producto-nota\">Comprueba la disponibilidad: el 26/12/2026 no aparecía en la web de Decathlon España.</p></div></div>"
       },
       {
         "type": "html",
-        "value": "<table>\n    <thead>\n      <tr>\n        <th>Componente</th>\n        <th>Detalles técnicos</th>\n      </tr>\n    </thead>\n    <tbody>\n      <tr>\n        <td>Cuadro</td>\n        <td>Acero cromoly, geometría touring, 3 soportes de bidón</td>\n      </tr>\n      <tr>\n        <td>Transmisión</td>\n        <td>Microshift Advent X 1x10 (11-48), plato 36 dientes</td>\n      </tr>\n      <tr>\n        <td>Frenos</td>\n        <td>Disco mecánico TRP Spyre C</td>\n      </tr>\n      <tr>\n        <td>Ruedas</td>\n        <td>700c con buje dinamo delantero</td>\n      </tr>\n      <tr>\n        <td>Cubiertas</td>\n        <td>Vittoria Randonneur 700x40</td>\n      </tr>\n      <tr>\n        <td>Portaequipajes</td>\n        <td>Trasero incluido, compatible con hasta 40 kg</td>\n      </tr>\n      <tr>\n        <td>Peso</td>\n        <td>Aprox. 16 kg sin carga</td>\n      </tr>\n    </tbody>\n  </table>"
+        "value": "<h2>Lo mejor y lo peor</h2>"
       },
       {
         "type": "html",
-        "value": "<figure>\n\t\t\t\t\t<img src=\"/images/content/3b47709779c2f542.jpg\" loading=\"lazy\" alt=\"review de la riverside touring 520\">\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t</figure>"
+        "value": "<div class=\"bs-caja bs-caja--pros\"><p class=\"bs-caja-t\"><i class=\"bs-i\" data-i=\"pros\"></i>Lo mejor</p><ul><li>Lista para viajar: portaequipajes, dinamo y anclajes de serie.</li><li>Carga mucho: 170 kg en total.</li><li>Garantía de por vida en cuadro y portaequipajes.</li><li>Fácil de reparar en cualquier taller de Decathlon.</li></ul></div>"
       },
       {
         "type": "html",
-        "value": "<h2> Pros y contras  de la Riverside Touring 520</h2>"
+        "value": "<div class=\"bs-caja bs-caja--contras\"><p class=\"bs-caja-t\"><i class=\"bs-i\" data-i=\"contras\"></i>Lo peor</p><ul><li>Pensada para vías verdes y carriles bici, no para pistas duras.</li><li>Pesada de mover cuando subes cargado.</li><li>Puede quedarse corta de desarrollos en puertos largos con mucho peso.</li></ul></div>"
       },
       {
         "type": "html",
-        "value": "<h3>Ventajas destacadas</h3>"
+        "value": "<h2>Para quién es</h2>"
       },
       {
         "type": "html",
-        "value": "<ul><li><p>✅ <strong>Comodidad en ruta:</strong> gracias a su geometría relajada y neumáticos anchos.</p></li><li><p>✅ <strong>Gran capacidad de carga:</strong> perfecta para viajar con alforjas pesadas.</p></li><li><p>✅ <strong>Buena relación calidad-precio:</strong> difícil encontrar algo similar por este precio.</p></li><li><p>✅ <strong>Diseño robusto y reparable:</strong> cuadro de acero y componentes comunes.</p></li></ul>"
+        "value": "<ul><li>Para tu primer viaje en bici con alforjas sin gastar mucho.</li><li>Para vías verdes, carriles bici y carreteras secundarias.</li><li>Para quien quiere una bici que salga casi lista de la tienda.</li></ul>"
       },
       {
         "type": "html",
-        "value": "<h3>Puntos a mejorar</h3>"
+        "value": "<p>No es la mejor opción si vas a meterte por pistas rotas o senderos, o si buscas una bici ligera.</p>"
       },
       {
         "type": "html",
-        "value": "<ul><li><p>❌ <strong>Peso elevado:</strong> puede sentirse pesada en subidas o al cargarla.</p></li><li><p>❌ <strong>Frenos mecánicos:</strong> buenos, pero no tan potentes como los hidráulicos.</p></li><li><p>❌ <strong>Desarrollo algo limitado:</strong> el plato único puede quedarse corto en pendientes muy pronunciadas con carga.</p></li></ul>"
+        "value": "<h2>Riverside Touring 520 o Touring 920</h2>"
       },
       {
         "type": "html",
-        "value": "<h2> Opiniones de la Riverside Touring  520 reales de usuarios y expertos</h2>"
+        "value": "<table><thead><tr><th></th><th>Touring 520</th><th>Touring 920</th></tr></thead><tbody><tr><td>Cuadro</td><td>Acero</td><td>Aluminio, horquilla de carbono</td></tr><tr><td>Para</td><td>Vías verdes y carriles bici</td><td>Pistas y bikepacking</td></tr><tr><td>Carga total</td><td>170 kg</td><td>170 kg</td></tr><tr><td>Ruedas</td><td>De viaje, antipinchazos</td><td>29\" con 2,25\"</td></tr></tbody></table>"
       },
       {
         "type": "html",
-        "value": "<h3>Lo que dicen los cicloturistas</h3>"
+        "value": "<p>Si quieres salir más por pistas, la <a href=\"https://www.decathlon.es/es/p/bicicleta-viaje-bikepacking-touring-920-neumaticos-vittoria-terreno/332473/c219c1m8773290\" target=\"_blank\" rel=\"noopener\">Touring 920</a> es la opción de Decathlon pensada para eso. Tienes más modelos de otras marcas en la guía de <a href=\"/bicicleta-de-cicloturismo/\">bicicleta de cicloturismo</a>.</p>"
       },
       {
         "type": "html",
-        "value": "<p>He revisado decenas de foros, blogs y vídeos, y hay un consenso bastante claro: <strong>la Riverside Touring 520 cumple con creces para viajes de corta y media duración</strong>. Usuarios destacan su comodidad, la posibilidad de personalización y lo bien que se comporta cargada. <strong>Muchos la consideran una excelente <a href=\"/viajar-en-bicicleta/\">puerta de entrada al cicloturismo</a>.</strong></p>"
+        "value": "<h2>Consejos antes de comprarla</h2>"
       },
       {
         "type": "html",
-        "value": "<h3>Valoraciones de expertos</h3>"
+        "value": "<ul><li><strong>Prueba la talla</strong> en tienda: es lo que más vas a notar en un viaje largo.</li><li><strong>Revisa los desarrollos</strong> si vas a subir puertos con mucha carga.</li><li><strong>Haz el rodaje de los frenos</strong> antes de salir: Decathlon recomienda 10 frenadas fuertes por freno, de 25 a 5 km/h.</li><li><strong>Completa el equipo</strong> con <a href=\"/mejores-alforjas-para-bicicleta/\">alforjas</a> y, si quieres, un portabultos delantero (mira la guía de <a href=\"/portaequipaje-bicicleta/\">portaequipajes</a>).</li></ul>"
       },
       {
         "type": "html",
-        "value": "<p>En el blog <strong>Con Alforjas</strong>, colocan a la 520 como una opción ideal si tienes presupuesto limitado y quieres empezar a viajar de forma seria. En <strong>Dogpacking Australia</strong>, la describen como “una máquina robusta, perfecta para cruzar continentes si no tienes prisa”, valorando positivamente su durabilidad y versatilidad.</p>"
+        "value": "<h2>Preguntas frecuentes sobre la Riverside Touring 520</h2>"
       },
       {
         "type": "html",
-        "value": "<p><strong>La bicicleta para viajar es importante pero siempre será más importante el espíritu aventurero y viajero que lleves dentro que te empuja a viajar por el mundo en bicicleta.</strong></p>"
+        "value": "<div class=\"bs-faq\"><details><summary>¿Sirve para viajes largos?</summary><div><p>Sí, para viajes por vías verdes, carriles bici y carreteras. Decathlon la homologa para 170 kg y su portaequipajes carga 40 kg.</p></div></details><details><summary>¿Cuánto peso puede llevar?</summary><div><p>Según Decathlon, 170 kg en total (ciclista, bici y equipaje) y hasta 40 kg en el portaequipajes.</p></div></details><details><summary>¿Se puede usar para bikepacking?</summary><div><p>Se puede, pero está pensada para alforjas y terreno fácil. Para pistas y bikepacking, Decathlon tiene la Touring 920.</p></div></details><details><summary>¿Qué presión llevan los neumáticos?</summary><div><p>Decathlon recomienda 2,5 bar, 2 bar si buscas más comodidad y hasta 4 bar en carretera.</p></div></details><details><summary>¿Sigue a la venta?</summary><div><p>El 26/12/2026 no aparecía en la web de Decathlon España. Pregunta en tienda o busca la versión más reciente.</p></div></details></div>"
       },
       {
         "type": "html",
-        "value": "<h2> ¿Para quién es  ideal la Riverside Touring 520?</h2>"
-      },
-      {
-        "type": "html",
-        "value": "<ul><li><p>Para quienes se inician en el cicloturismo y quieren una bici sólida sin gastar 2.000€.</p></li><li><p>Para viajeros que priorizan la comodidad y la capacidad de carga.</p></li><li><p>Para trayectos por carretera y caminos de grava, sin exigencias técnicas extremas.</p></li></ul>"
-      },
-      {
-        "type": "html",
-        "value": "<p><strong>No es la mejor opción si:</strong></p>"
-      },
-      {
-        "type": "html",
-        "value": "<ul><li><p>Buscas velocidad o ligereza.</p></li><li><p>Viajas con mucho desnivel y necesitas mayor rango de desarrollo.</p></li><li><p>Prefieres frenos hidráulicos por mayor precisión.</p></li></ul>"
-      },
-      {
-        "type": "html",
-        "value": "<h2> Comparativa:  <br>Riverside Touring 520 vs 900 vs 920\n</h2>"
-      },
-      {
-        "type": "html",
-        "value": "<table>\n    <thead>\n      <tr>\n        <th>Modelo</th>\n        <th>Transmisión</th>\n        <th>Frenos</th>\n        <th>Cuadro</th>\n        <th>Precio aprox.</th>\n      </tr>\n    </thead>\n    <tbody>\n      <tr>\n        <td>Riverside 520</td>\n        <td>Microshift Advent X 1x10</td>\n        <td>Mecánicos</td>\n        <td>Acero</td>\n        <td>899 €</td>\n      </tr>\n      <tr>\n        <td>Riverside 900</td>\n        <td>Shimano Deore 3x10</td>\n        <td>Hidráulicos</td>\n        <td>Aluminio</td>\n        <td>1.299 €</td>\n      </tr>\n      <tr>\n        <td>Riverside 920</td>\n        <td>Sram GX 1x11</td>\n        <td>Hidráulicos</td>\n        <td>Aluminio</td>\n        <td>1.699 €</td>\n      </tr>\n    </tbody>\n  </table>"
-      },
-      {
-        "type": "html",
-        "value": "<p>💡 <strong>Recomendación:</strong> Si tu presupuesto es ajustado y priorizas la fiabilidad sobre la ligereza, la 520 es ideal. Si ya tienes experiencia y haces rutas largas en terrenos exigentes, la 900 o 920 pueden ofrecerte más versatilidad.</p>"
-      },
-      {
-        "type": "html",
-        "value": "<h2> Consejos  antes de comprar la Riverside Touring 520\n</h2>"
-      },
-      {
-        "type": "html",
-        "value": "<ul><li><p><strong>Prueba el tamaño:</strong> es fundamental que la geometría se adapte a ti.</p></li><li><p><strong>Ajusta el desarrollo:</strong> si vas a hacer montaña, considera modificar el cassette o cambiar a doble plato.</p></li><li><p><strong><a href=\"/bolsas-bikepacking/\">Alforjas y bolsa de manillar</a>:</strong> el <strong><a href=\"/portaequipaje-bicicleta/\">portaequipajes</a></strong> trasero es robusto, pero puedes añadir soportes delanteros si lo necesitas.</p></li><li><p><strong>Revisión de los frenos:</strong> si planeas hacer bajadas técnicas con peso, evalúa si vale la pena cambiar a frenos hidráulicos.</p></li></ul>"
-      },
-      {
-        "type": "html",
-        "value": "<div class=\"bs-caja bs-caja--experiencia\"><p class=\"bs-caja-t\"><i class=\"bs-i\" data-i=\"experiencia\"></i>Mi conclusión</p><p>Si estás buscando una bici de viaje fiable, que no supere los 1.000€ y sea capaz de llevarte lejos con tranquilidad, la <strong>Riverside Touring 520</strong> es una de las mejores opciones del mercado.</p><p><strong>No es perfecta, pero ofrece una base sólida para <a href=\"/\">empezar a viajar en bici</a></strong> y descubrir el mundo a pedales.</p></div>"
-      },
-      {
-        "type": "html",
-        "value": "<h2> Preguntas frecuentes\n sobre la Riverside Touring 520</h2>"
-      },
-      {
-        "type": "html",
-        "value": "<div class=\"bs-faq\"><details><summary>¿Es apta para viajes largos?</summary><div><p>Sí. Muchos viajeros la han usado durante miles de kilómetros sin problemas.</p></div></details><details><summary>¿Se puede usar para bikepacking ligero?</summary><div><p>Sí, aunque está más pensada para cicloturismo con <strong><a href=\"/mejores-alforjas-para-bicicleta/\">alforjas tradicionales.</a></strong></p></div></details><details><summary>¿Qué mantenimiento necesita?</summary><div><p>Mantenimiento básico de transmisión, frenos y revisiones periódicas del buje dinamo y radios.</p></div></details><details><summary>¿Qué alforjas son compatibles?</summary><div><p>Casi todas. El portaequipajes trasero es estándar y admite marcas como Ortlieb, Vaude o Decathlon.</p></div></details><details><summary>¿Puedo cambiarle la transmisión o los frenos?</summary><div><p>Sí, aunque ya viene lista para salir a rodar, puedes personalizarla fácilmente.</p></div></details></div>"
+        "value": "<div class=\"bs-caja bs-caja--consejo\"><p class=\"bs-caja-t\"><i class=\"bs-i\" data-i=\"consejo\"></i>Fuentes</p><p>Datos de la <a href=\"https://support.decathlon.es/riverside-touring-520-2021\" target=\"_blank\" rel=\"noopener\">página de soporte de la Riverside Touring 520</a> y de la <a href=\"https://www.decathlon.es/es/p/bicicleta-viaje-bikepacking-touring-920-neumaticos-vittoria-terreno/332473/c219c1m8773290\" target=\"_blank\" rel=\"noopener\">ficha de la Touring 920</a> en Decathlon, consultadas el 26/12/2026.</p></div>"
       }
     ]
   },
@@ -11369,307 +11333,139 @@
   },
   {
     "path": "/rutas/mejores-rutas-en-espana-para-cicloturismo",
-    "title": "Mejores rutas en españa para cicloturismo",
-    "excerpt": "Descubre las mejores rutas en España para cicloturismo: recorridos históricos, naturales y culturales para vivir un viaje en bicicleta único.",
+    "title": "Rutas de cicloturismo en España: 11 guías con mapa y etapas",
+    "excerpt": "Las mejores rutas de cicloturismo en España con guía propia: vías verdes para empezar y rutas de varios días como la Vía de la Plata, el Camino del Cid, la Transpirenaica o Montañas Vacías.",
     "image": "/images/content/1f9890c8041b315b.jpg",
-    "date": "2025-01-13",
+    "date": "2026-12-26",
     "kind": "article",
     "blocks": [
       {
         "type": "html",
-        "value": "<p>Mejores rutas en españa para cicloturismo</p>"
+        "value": "<div class=\"bs-caja bs-caja--resumen\"><p class=\"bs-caja-t\"><i class=\"bs-i\" data-i=\"resumen\"></i>La respuesta corta</p><p>Si empiezas, elige una vía verde: la <strong>Senda del Oso</strong> (unos 34 km) o la <strong>Vía Verde de la Sierra</strong> (36,5 km) se hacen en un día, y la de <strong>Ojos Negros</strong> (221 km) en varios. Si ya tienes experiencia, hay rutas largas como la <strong>Vía de la Plata</strong> (980 km), el <strong>Camino del Cid</strong> (1.485 km) o la <strong>Transpirenaica</strong>. Cada ruta tiene su guía con mapa, etapas y fuentes.</p></div>"
       },
       {
         "type": "html",
-        "value": "<p>Recorrer España en bicicleta es una experiencia inigualable que mezcla aventura, naturaleza y cultura. Desde senderos junto al mar hasta majestuosas montañas y caminos llenos de historia, el país cuenta con una gran variedad de rutas cicloturistas para todos los niveles. Pero, <strong>¿cuáles son las rutas más destacadas en España para el cicloturismo?</strong> En este artículo, te llevamos a un recorrido por las rutas más emblemáticas y te proporcionamos todos los detalles para que disfrutes al máximo cada kilómetro de tu viaje.</p>"
+        "value": "<p>España tiene vías verdes casi llanas, caminos históricos y travesías de montaña. Aquí tienes todas las guías de rutas de la web, ordenadas de más corta a más larga, para que elijas la que encaja con tu viaje.</p>"
       },
       {
         "type": "html",
-        "value": "<h2>Las 10 mejores rutas en España para cicloturismo</h2>"
+        "value": "<figure><img src=\"/images/content/1f9890c8041b315b.jpg\" loading=\"lazy\" alt=\"cicloturismo por una ruta de España\"></figure>"
       },
       {
         "type": "html",
-        "value": "<p>A continuación, te detallamos las rutas más impresionantes para cicloturismo en España, con tablas descriptivas y puntos de interés para cada recorrido.</p>"
+        "value": "<h2>Las 11 rutas de un vistazo</h2>"
       },
       {
         "type": "html",
-        "value": "<h3><strong>1. Ruta del Cid</strong></h3>"
+        "value": "<table><thead><tr><th>Ruta</th><th>Distancia</th><th>Tipo</th><th>Plan de la guía</th></tr></thead><tbody><tr><td><a href=\"/rutas/senda-del-oso-en-bicicleta/\">Senda del Oso</a></td><td>Unos 34 km</td><td>Vía verde casi llana</td><td>1 día</td></tr><tr><td><a href=\"/rutas/via-verde-de-la-sierra/\">Vía Verde de la Sierra</a></td><td>36,5 km</td><td>Vía verde con túneles</td><td>1 día</td></tr><tr><td><a href=\"/rutas/ruta-del-carrilet/\">Ruta del Carrilet</a></td><td>93,7 km</td><td>Vía verde</td><td>En dos tramos</td></tr><tr><td><a href=\"/rutas/via-verde-ojos-negros/\">Vía Verde de Ojos Negros</a></td><td>221 km</td><td>Vía verde</td><td>3 etapas</td></tr><tr><td><a href=\"/rutas/etapas-pirinexus/\">Pirinexus</a></td><td>360 km</td><td>Circular, terreno mixto</td><td>3 a 8 días</td></tr><tr><td><a href=\"/rutas/transnevada-en-bicicleta/\">Transnevada</a></td><td>429–453 km</td><td>Vuelta a Sierra Nevada</td><td>8 etapas</td></tr><tr><td><a href=\"/rutas/via-verde-santander-mediterraneo/\">Santander–Mediterráneo</a></td><td>535 km (unos 700 hasta el mar)</td><td>Camino Natural</td><td>10 días</td></tr><tr><td><a href=\"/rutas/ruta-montanas-vacias/\">Montañas Vacías</a></td><td>680 km</td><td>Bikepacking, circular</td><td>Varios días</td></tr><tr><td><a href=\"/rutas/transpirenaica-en-bicicleta/\">Transpirenaica</a></td><td>720–1.125 km</td><td>Carretera, BTT o gravel</td><td>6 a 16 días</td></tr><tr><td><a href=\"/rutas/via-de-la-plata-en-bicicleta/\">Vía de la Plata</a></td><td>980 km</td><td>Camino histórico</td><td>15 días</td></tr><tr><td><a href=\"/rutas/camino-del-cid-en-bicicleta/\">Camino del Cid</a></td><td>1.485 km</td><td>Ruta señalizada</td><td>7 rutas, 25 etapas</td></tr></tbody></table>"
       },
       {
         "type": "html",
-        "value": "<ul><li><strong>Distancia:</strong> 1.500 km (recorrido completo, dividido en tramos)</li><li><strong>Duración:</strong> 10 a 15 días</li><li><strong>Dificultad:</strong> Media</li><li><strong>Inicio:</strong> Burgos</li><li><strong>Fin:</strong> Valencia</li></ul>"
+        "value": "<h2>Vías verdes para empezar</h2>"
       },
       {
         "type": "html",
-        "value": "<p><strong>Descripción:</strong><br>Esta ruta sigue los pasos del legendario Rodrigo Díaz de Vivar, “El Cid Campeador”. Recorre castillos, pueblos medievales y paisajes impresionantes. Puedes adaptarla según tu nivel y hacer solo algunos tramos.</p>"
+        "value": "<p>Las vías verdes son antiguas líneas de tren convertidas en caminos para bici y a pie. Tienen poca pendiente y pocos coches, así que son perfectas para un primer viaje.</p>"
       },
       {
         "type": "html",
-        "value": "<p><strong>Características principales de la Ruta del Cid:</strong></p>"
+        "value": "<h3><a href=\"/rutas/senda-del-oso-en-bicicleta/\">Senda del Oso</a></h3><p>Vía verde casi llana de Asturias, de unos 34 km. La guía explica los tramos, dónde ver los osos, el alquiler de bicis y cómo volver. <a href=\"/rutas/senda-del-oso-en-bicicleta/\">Ver la guía</a>.</p>"
       },
       {
         "type": "html",
-        "value": "<table>\n    <thead>\n      <tr>\n        <th>Característica</th>\n        <th>Detalle</th>\n      </tr>\n    </thead>\n    <tbody>\n      <tr>\n        <td>Tipo de terreno</td>\n        <td>Carreteras secundarias y caminos rurales</td>\n      </tr>\n      <tr>\n        <td>Mejor época</td>\n        <td>Primavera y otoño</td>\n      </tr>\n      <tr>\n        <td>Servicios</td>\n        <td>Alojamientos y bares en pueblos clave</td>\n      </tr>\n      <tr>\n        <td>Atractivo</td>\n        <td>Historia, naturaleza y arquitectura</td>\n      </tr>\n    </tbody>\n  </table>"
+        "value": "<h3><a href=\"/rutas/via-verde-de-la-sierra/\">Vía Verde de la Sierra</a></h3><p>36,5 km entre Puerto Serrano y Olvera. Antes de ir, mira en la guía el estado de los túneles y de los tramos. <a href=\"/rutas/via-verde-de-la-sierra/\">Ver la guía</a>.</p>"
       },
       {
         "type": "html",
-        "value": "<p><strong>Puntos de interés:</strong></p>"
+        "value": "<h3><a href=\"/rutas/ruta-del-carrilet/\">Ruta del Carrilet</a></h3><p>93,7 km de Olot a Sant Feliu de Guíxols pasando por Girona, en dos tramos: el Carrilet I, de Olot a Girona, y el Carrilet II, de Girona al mar. <a href=\"/rutas/ruta-del-carrilet/\">Ver la guía</a>.</p>"
       },
       {
         "type": "html",
-        "value": "<ul><li>Catedral de Burgos (Patrimonio de la Humanidad)</li><li>Monasterio de Silos</li><li>Castillo de Atienza</li><li>Ciudad de Valencia y su casco antiguo</li></ul>"
+        "value": "<figure><img src=\"/images/content/2b51d36841cb4e04.jpg\" loading=\"lazy\" alt=\"cicloturista en la Ruta del Carrilet\"></figure>"
       },
       {
         "type": "html",
-        "value": "<h3><strong>2. Camino de Santiago (Ruta Francesa)</strong></h3>"
+        "value": "<h3><a href=\"/rutas/via-verde-ojos-negros/\">Vía Verde de Ojos Negros</a></h3><p>La vía verde más larga de España: unos 221 km de Ojos Negros a Sagunto, por Teruel y Castellón. En la guía cuento cómo la haría en tres etapas. <a href=\"/rutas/via-verde-ojos-negros/\">Ver la guía</a>.</p>"
       },
       {
         "type": "html",
-        "value": "<ul><li><strong>Distancia:</strong> 790 km</li><li><strong>Duración:</strong> 12 a 15 días</li><li><strong>Dificultad:</strong> Media</li><li><strong>Inicio:</strong> Saint-Jean-Pied-de-Port (Francia)</li><li><strong>Fin:</strong> Santiago de Compostela</li></ul>"
+        "value": "<figure><img src=\"/images/content/927d63fc80777967.jpg\" loading=\"lazy\" alt=\"Vía Verde de Ojos Negros en bicicleta\"></figure>"
       },
       {
         "type": "html",
-        "value": "<p><strong>Descripción:</strong><br>La ruta jacobea es la más conocida de España y una de las favoritas de los cicloturistas. Además de ser un desafío físico, es una experiencia espiritual y cultural inigualable.</p>"
+        "value": "<h2>Rutas de varios días</h2>"
       },
       {
         "type": "html",
-        "value": "<p><strong>Características principales del Camino de Santiago:</strong></p>"
+        "value": "<h3><a href=\"/rutas/etapas-pirinexus/\">Pirinexus</a></h3><p>Circuito de 360 km entre Cataluña y Francia, con unos 3.600 m de desnivel. Mezcla vías verdes, caminos rurales y carreteras secundarias. <a href=\"/rutas/etapas-pirinexus/\">Ver la guía</a>.</p>"
       },
       {
         "type": "html",
-        "value": "<table>\n    <thead>\n      <tr>\n        <th>Característica</th>\n        <th>Detalle</th>\n      </tr>\n    </thead>\n    <tbody>\n      <tr>\n        <td>Tipo de terreno</td>\n        <td>Caminos de tierra y carreteras secundarias</td>\n      </tr>\n      <tr>\n        <td>Mejor época</td>\n        <td>Primavera y verano</td>\n      </tr>\n      <tr>\n        <td>Servicios</td>\n        <td>Albergues y puntos de asistencia</td>\n      </tr>\n      <tr>\n        <td>Atractivo</td>\n        <td>Paisajes y patrimonio cultural</td>\n      </tr>\n    </tbody>\n  </table>"
+        "value": "<h3><a href=\"/rutas/transnevada-en-bicicleta/\">Transnevada</a></h3><p>La vuelta a Sierra Nevada en 8 etapas: 429 km en la versión de verano y 453 km en la de invierno. La guía recoge las etapas oficiales y las normas. <a href=\"/rutas/transnevada-en-bicicleta/\">Ver la guía</a>.</p>"
       },
       {
         "type": "html",
-        "value": "<ul><li>Catedral de León</li><li>Puente romano de Puente la Reina</li><li>Catedral de Santiago de Compostela</li></ul>"
+        "value": "<h3><a href=\"/rutas/via-verde-santander-mediterraneo/\">Vía Verde Santander–Mediterráneo</a></h3><p>535 km de Camino Natural y unos 700 km hasta el Mediterráneo, con un plan de 10 días y los tramos abiertos. <a href=\"/rutas/via-verde-santander-mediterraneo/\">Ver la guía</a>.</p>"
       },
       {
         "type": "html",
-        "value": "<h3><strong>3. Vía Verde de Ojos Negros</strong></h3>"
+        "value": "<figure><img src=\"/images/content/a8135d6b4acc937c.jpg\" loading=\"lazy\" alt=\"Vía Verde Santander-Mediterráneo en bicicleta\"></figure>"
       },
       {
         "type": "html",
-        "value": "<ul><li><strong>Distancia:</strong> 160 km</li><li><strong>Duración:</strong> 2 a 3 días</li><li><strong>Dificultad:</strong> Baja</li><li><strong>Inicio:</strong> Santa Eulalia (Teruel)</li><li><strong>Fin:</strong> Sagunto (Valencia)</li></ul>"
+        "value": "<h3><a href=\"/rutas/ruta-montanas-vacias/\">Montañas Vacías</a></h3><p>Ruta circular de bikepacking de 680 km por la Serranía Celtibérica, una de las zonas menos pobladas de Europa. Hay tramos muy solitarios: lleva comida y agua. <a href=\"/rutas/ruta-montanas-vacias/\">Ver la guía</a>.</p>"
       },
       {
         "type": "html",
-        "value": "<p><strong>Descripción:</strong><br>La Vía Verde más larga de España transcurre por antiguas vías ferroviarias, lo que <strong>la hace ideal para quienes buscan una ruta cómoda y sin grandes pendientes</strong>. Atraviesa preciosos paisajes entre montañas, valles y pueblos pintorescos.</p>"
+        "value": "<figure><img src=\"/images/content/b6c9fb22d690918a.jpg\" loading=\"lazy\" alt=\"bikepacking en la ruta Montañas Vacías\"></figure>"
       },
       {
         "type": "html",
-        "value": "<p><strong>Características principales de la Vía Verde de Ojos Negros:</strong></p>"
+        "value": "<h3><a href=\"/rutas/transpirenaica-en-bicicleta/\">Transpirenaica</a></h3><p>Cruza los Pirineos de mar a mar. Tiene versiones por carretera, BTT y gravel, de 720 a 1.125 km, con muchos puertos. <a href=\"/rutas/transpirenaica-en-bicicleta/\">Ver la guía</a>.</p>"
       },
       {
         "type": "html",
-        "value": "<table>\n    <thead>\n      <tr>\n        <th>Característica</th>\n        <th>Detalle</th>\n      </tr>\n    </thead>\n    <tbody>\n      <tr>\n        <td>Tipo de terreno</td>\n        <td>Caminos adaptados para bicicletas</td>\n      </tr>\n      <tr>\n        <td>Mejor época</td>\n        <td>Primavera y otoño</td>\n      </tr>\n      <tr>\n        <td>Servicios</td>\n        <td>Áreas de descanso y restaurantes</td>\n      </tr>\n      <tr>\n        <td>Atractivo</td>\n        <td>Paisajes naturales y pueblos históricos</td>\n      </tr>\n    </tbody>\n  </table>"
+        "value": "<h3><a href=\"/rutas/via-de-la-plata-en-bicicleta/\">Vía de la Plata</a></h3><p>980 km de Sevilla a Santiago. La guía propone un plan de 15 días y recoge las 38 etapas oficiales, los albergues y la credencial. <a href=\"/rutas/via-de-la-plata-en-bicicleta/\">Ver la guía</a>.</p>"
       },
       {
         "type": "html",
-        "value": "<ul><li>Barranco de la Hoz</li><li>Pueblo de Segorbe</li><li>Playa de Sagunto</li></ul>"
+        "value": "<figure><img src=\"/images/content/937c4fd9f3d7c424.jpg\" loading=\"lazy\" alt=\"Vía de la Plata en bicicleta\"></figure>"
       },
       {
         "type": "html",
-        "value": "<h3><strong>4. Transpirenaica</strong></h3>"
+        "value": "<h3><a href=\"/rutas/camino-del-cid-en-bicicleta/\">Camino del Cid</a></h3><p>1.485 km señalizados de Burgos a Orihuela, divididos en 7 rutas y 25 etapas. Se puede hacer entero o por tramos. <a href=\"/rutas/camino-del-cid-en-bicicleta/\">Ver la guía</a>.</p>"
       },
       {
         "type": "html",
-        "value": "<ul><li><strong>Distancia:</strong> 800 km</li><li><strong>Duración:</strong> 15 a 20 días</li><li><strong>Dificultad:</strong> Alta</li><li><strong>Inicio:</strong> Cabo Higuer (País Vasco)</li><li><strong>Fin:</strong> Cabo de Creus (Cataluña)</li></ul>"
+        "value": "<figure><img src=\"/images/content/5d93d19eb672c9eb.jpg\" loading=\"lazy\" alt=\"Camino del Cid en bicicleta\"></figure>"
       },
       {
         "type": "html",
-        "value": "<p><strong>Descripción:</strong><br>Este recorrido cruza los Pirineos de punta a punta, atravesando paisajes de alta montaña. Es una ruta exigente y perfecta para los ciclistas más aventureros.</p>"
+        "value": "<h3>Otras rutas que estamos preparando</h3>"
       },
       {
         "type": "html",
-        "value": "<ul><li>Parque Nacional de Ordesa y Monte Perdido</li><li>Estany de Sant Maurici</li><li>Pueblos medievales del Pirineo catalán</li></ul>"
+        "value": "<p>Todavía no tienen guía propia: el Camino de Santiago Francés, la Ruta de Don Quijote, la TransAndalus y la Ruta de los Pueblos Blancos. Las iremos añadiendo con sus datos oficiales.</p>"
       },
       {
         "type": "html",
-        "value": "<p><strong>Características principales de la Transpirenaica:</strong></p>"
+        "value": "<h2>Consejos para preparar tu ruta</h2>"
       },
       {
         "type": "html",
-        "value": "<h3><strong>5. Ruta de Don Quijote</strong></h3>"
+        "value": "<ul><li><strong>Mira el estado de la ruta</strong> antes de salir: tramos cerrados, obras o túneles sin luz. Cada guía enlaza a su fuente oficial.</li><li><strong>Evita el calor del verano</strong> en el interior y el sur; en montaña, ojo con la nieve fuera de temporada.</li><li><strong>Elige bien la bici</strong>: para vías verdes vale casi cualquiera; para pistas largas, mira la guía de <a href=\"/bicicleta-de-cicloturismo/\">bicicleta de cicloturismo</a>.</li><li><strong>Lleva el equipo justo</strong>: <a href=\"/mejores-alforjas-para-bicicleta/\">alforjas</a> o bolsas, herramientas y, si vas a acampar, una <a href=\"/tienda-de-campana-para-cicloturismo/\">tienda de campaña</a>.</li></ul>"
       },
       {
         "type": "html",
-        "value": "<ul><li><strong>Distancia:</strong> 2.500 km (dividida en tramos)</li><li><strong>Duración:</strong> Variable</li><li><strong>Dificultad:</strong> Media</li><li><strong>Inicio y fin:</strong> Castilla-La Mancha</li></ul>"
+        "value": "<div class=\"bs-caja bs-caja--aviso\"><p class=\"bs-caja-t\"><i class=\"bs-i\" data-i=\"aviso\"></i>Dónde dormir</p><p>Hay campings, albergues, casas rurales y la comunidad <a href=\"https://www.warmshowers.org/\" rel=\"nofollow\">Warmshowers</a>. La acampada libre está regulada por cada comunidad autónoma y muchas veces prohibida en espacios protegidos: infórmate antes en la guía de <a href=\"/acampada-libre/\">acampada libre</a>.</p></div>"
       },
       {
         "type": "html",
-        "value": "<p><strong>Descripción:</strong><br>Esta ruta homenajea al famoso caballero de Cervantes. Atravesarás campos de molinos, viñedos y pueblos históricos en pleno corazón de La Mancha.</p>"
+        "value": "<h2>Preguntas frecuentes sobre rutas de cicloturismo en España</h2>"
       },
       {
         "type": "html",
-        "value": "<ul><li>Campo de Criptana y sus molinos</li><li>Toboso (hogar de Dulcinea)</li><li>Tablas de Daimiel</li></ul>"
-      },
-      {
-        "type": "html",
-        "value": "<p><strong>Características principales de la Ruta de Don Quijote:</strong></p>"
-      },
-      {
-        "type": "html",
-        "value": "<table>\n    <thead>\n      <tr>\n        <th>Característica</th>\n        <th>Detalle</th>\n      </tr>\n    </thead>\n    <tbody>\n      <tr>\n        <td>Tipo de terreno</td>\n        <td>Caminos rurales y asfaltados</td>\n      </tr>\n      <tr>\n        <td>Mejor época</td>\n        <td>Primavera y otoño</td>\n      </tr>\n      <tr>\n        <td>Servicios</td>\n        <td>Posadas y alojamientos rurales</td>\n      </tr>\n      <tr>\n        <td>Atractivo</td>\n        <td>Cultura y gastronomía</td>\n      </tr>\n    </tbody>\n  </table>"
-      },
-      {
-        "type": "html",
-        "value": "<h3><strong>6. TransAndalus</strong></h3>"
-      },
-      {
-        "type": "html",
-        "value": "<ul><li><strong>Distancia:</strong> 2.000 km (circular)</li><li><strong>Duración:</strong> 20 a 30 días</li><li><strong>Dificultad:</strong> Alta</li><li><strong>Inicio y fin:</strong> Recorrido circular por Andalucía</li></ul>"
-      },
-      {
-        "type": "html",
-        "value": "<p><strong>Descripción:</strong><br>Esta ruta recorre toda Andalucía, desde las playas de Cádiz hasta la Sierra de Cazorla. Ideal para los amantes de los paisajes cambiantes y las rutas desafiantes.</p>"
-      },
-      {
-        "type": "html",
-        "value": "<h4>Puntos de interés en la TransAndalus:</h4>"
-      },
-      {
-        "type": "html",
-        "value": "<ol><li><strong>Alhambra de Granada</strong> – Impresionante conjunto monumental de origen nazarí.</li><li><strong>Cabo de Gata</strong> – Parque natural de playas vírgenes y formaciones volcánicas.</li><li><strong>Doñana</strong> – Reserva de biosfera y santuario de aves migratorias.</li><li><strong>Mezquita de Córdoba</strong> – Patrimonio de la Humanidad con arquitectura árabe y cristiana.</li><li><strong>Sierra de Cazorla</strong> – Bosques, ríos y senderos perfectos para disfrutar del ciclismo de montaña.</li></ol>"
-      },
-      {
-        "type": "html",
-        "value": "<h3><strong>7. Ruta de los Pueblos Blancos</strong></h3>"
-      },
-      {
-        "type": "html",
-        "value": "<ul><li><strong>Distancia:</strong> 190 km</li><li><strong>Duración:</strong> 3 a 5 días</li><li><strong>Dificultad:</strong> Media</li><li><strong>Inicio y fin:</strong> Arcos de la Frontera (Cádiz)</li></ul>"
-      },
-      {
-        "type": "html",
-        "value": "<p><strong>Descripción:</strong><br>La <strong>Ruta de los Pueblos Blancos</strong> te llevará a recorrer algunos de los pueblos más pintorescos de Andalucía, conocidos por sus casas encaladas, sus calles empedradas y sus impresionantes vistas.</p>"
-      },
-      {
-        "type": "html",
-        "value": "<h4>Puntos de interés en la Ruta de los Pueblos Blancos:</h4>"
-      },
-      {
-        "type": "html",
-        "value": "<ol><li><strong>Arcos de la Frontera:</strong> Punto de partida y uno de los pueblos blancos más conocidos por su casco antiguo encaramado en un acantilado.</li><li><strong>Zahara de la Sierra:</strong> Pueblo de postal con un castillo en la cima y vistas al embalse de Zahara-El Gastor.</li><li><strong>Grazalema:</strong> Localidad situada en pleno Parque Natural de la Sierra de Grazalema, famosa por sus paisajes verdes y su microclima húmedo.</li><li><strong>Ronda:</strong> Ciudad emblemática con su imponente Puente Nuevo sobre la garganta del Tajo y una rica historia.</li><li><strong>Setenil de las Bodegas:</strong> Un pueblo único donde las casas están construidas bajo las rocas.</li></ol>"
-      },
-      {
-        "type": "html",
-        "value": "<h4>Características principales de la Ruta de los Pueblos Blancos:</h4>"
-      },
-      {
-        "type": "html",
-        "value": "<table>\n    <thead>\n      <tr>\n        <th>Característica</th>\n        <th>Detalle</th>\n      </tr>\n    </thead>\n    <tbody>\n      <tr>\n        <td>Tipo de terreno</td>\n        <td>Carreteras secundarias, caminos rurales y senderos</td>\n      </tr>\n      <tr>\n        <td>Mejor época</td>\n        <td>Primavera y otoño (evitar el calor del verano)</td>\n      </tr>\n      <tr>\n        <td>Servicios</td>\n        <td>Posadas, alojamientos rurales y restaurantes locales</td>\n      </tr>\n      <tr>\n        <td>Nivel de exigencia</td>\n        <td>Media (tramos con pendientes considerables)</td>\n      </tr>\n      <tr>\n        <td>Atractivo principal</td>\n        <td>Pueblos blancos, vistas panorámicas y parques naturales</td>\n      </tr>\n      <tr>\n        <td>Recomendación</td>\n        <td>Bicicleta híbrida o de gravel con buena relación de marchas</td>\n      </tr>\n    </tbody>\n  </table>"
-      },
-      {
-        "type": "html",
-        "value": "<h3><strong>9. Ruta Pirinexus</strong></h3>"
-      },
-      {
-        "type": "html",
-        "value": "<ul><li><strong>Distancia:</strong> 353 km</li><li><strong>Duración:</strong> 4 a 6 días</li><li><strong>Dificultad:</strong> Media</li><li><strong>Inicio y fin:</strong> Recorrido circular (punto de partida recomendado: Girona)</li></ul>"
-      },
-      {
-        "type": "html",
-        "value": "<p><strong>Descripción:</strong><br>La <strong>Pirinexus</strong> es una ruta cicloturista circular que conecta el norte de Cataluña con el sur de Francia, recorriendo una gran diversidad de paisajes: desde las playas de la Costa Brava hasta los Pirineos. Este recorrido forma parte de la EuroVelo 8 y es ideal para quienes buscan combinar aventura, naturaleza y cultura. A lo largo del camino, pasarás por senderos rurales, vías verdes, viñedos y pequeños pueblos con encanto.</p>"
-      },
-      {
-        "type": "html",
-        "value": "<h4>Puntos de interés en la Ruta Pirinexus:</h4>"
-      },
-      {
-        "type": "html",
-        "value": "<ol><li><strong>Girona:</strong> Ciudad con un casco histórico amurallado y calles adoquinadas. Ideal para visitar su Catedral y el barrio judío.</li><li><strong>Costa Brava:</strong> Recorrido por calas y playas espectaculares como las de Sant Feliu de Guíxols.</li><li><strong>La Garrotxa:</strong> Zona volcánica con bosques de hayas y cráteres extintos, perfecta para disfrutar de la naturaleza.</li><li><strong>Banyuls-sur-Mer (Francia):</strong> Pequeño pueblo costero con playas y viñedos en la zona fronteriza con España.</li><li><strong>Pals y Peratallada:</strong> Pueblos medievales que destacan por sus calles de piedra y su encanto histórico.</li></ol>"
-      },
-      {
-        "type": "html",
-        "value": "<h4>Recomendaciones para la Ruta Pirinexus:</h4>"
-      },
-      {
-        "type": "html",
-        "value": "<ul><li><strong>Duración:</strong> Lo ideal es recorrer la ruta en 5 o 6 días para disfrutar cada tramo sin prisas.</li><li><strong>Gastronomía:</strong> Aprovecha para degustar la butifarra con judías, los embutidos de Olot y los vinos de l’Empordà.</li><li><strong>Logística:</strong> Lleva repuestos básicos para la bicicleta, ya que algunos tramos rurales no tienen servicios cercanos.</li></ul>"
-      },
-      {
-        "type": "html",
-        "value": "<table>\n    <thead>\n      <tr>\n        <th>Característica</th>\n        <th>Detalle</th>\n      </tr>\n    </thead>\n    <tbody>\n      <tr>\n        <td>Tipo de terreno</td>\n        <td>Vías verdes, carreteras secundarias y caminos rurales</td>\n      </tr>\n      <tr>\n        <td>Mejor época</td>\n        <td>Primavera y otoño (evitar el calor del verano)</td>\n      </tr>\n      <tr>\n        <td>Servicios</td>\n        <td>Alojamientos rurales, hoteles y campings</td>\n      </tr>\n      <tr>\n        <td>Nivel de exigencia</td>\n        <td>Media (algunos tramos de montaña moderados)</td>\n      </tr>\n      <tr>\n        <td>Atractivo principal</td>\n        <td>Diversidad paisajística: montaña, costa y pueblos medievales</td>\n      </tr>\n      <tr>\n        <td>Recomendación</td>\n        <td>Bicicleta híbrida o gravel con buena suspensión y alforjas ligeras</td>\n      </tr>\n    </tbody>\n  </table>"
-      },
-      {
-        "type": "html",
-        "value": "<h3><strong>10. Ruta de Montañas Vacías</strong></h3>"
-      },
-      {
-        "type": "html",
-        "value": "<ul><li><strong>Distancia:</strong> 680 km (recorrido circular)</li><li><strong>Duración:</strong> 7 a 10 días</li><li><strong>Dificultad:</strong> Alta</li><li><strong>Inicio y fin:</strong> Teruel (aunque puedes comenzar en otros puntos del recorrido)</li></ul>"
-      },
-      {
-        "type": "html",
-        "value": "<p><strong>Descripción:</strong><br>La <strong><a href=\"/rutas/ruta-montanas-vacias/\">Ruta de Montañas Vacías</a></strong> es una de las rutas de bikepacking más emblemáticas de España. Esta travesía circular atraviesa la <strong>Serranía Celtibérica</strong>, también conocida como la “Laponia del Sur” por su baja densidad de población. Pedalearás por extensos paisajes montañosos, valles solitarios y pueblos semiabandonados, en una experiencia donde la conexión con la naturaleza es total.</p>"
-      },
-      {
-        "type": "html",
-        "value": "<h4>Puntos de interés en la Ruta de Montañas Vacías:</h4>"
-      },
-      {
-        "type": "html",
-        "value": "<ol><li><strong>Albarracín:</strong> Considerado uno de los pueblos más bonitos de España, con su casco histórico amurallado y calles empedradas.</li><li><strong>Parque Natural del Alto Tajo:</strong> Un impresionante espacio natural con cañones y ríos de aguas cristalinas.</li><li><strong>Laguna de Gallocanta:</strong> Uno de los humedales más importantes de Europa, famoso por el avistamiento de grullas.</li><li><strong>Griegos:</strong> Uno de los pueblos más altos de España, situado a más de 1.600 metros sobre el nivel del mar.</li><li><strong>Sierra de Javalambre:</strong> Con cumbres que superan los 2.000 metros, es un desafío montañoso espectacular.</li></ol>"
-      },
-      {
-        "type": "html",
-        "value": "<h4>Recomendaciones para la Ruta de Montañas Vacías:</h4>"
-      },
-      {
-        "type": "html",
-        "value": "<ul><li><strong>Duración:</strong> Se recomienda planificar entre 7 y 10 días, dependiendo de la resistencia y el ritmo diario.</li><li><strong>Abastecimiento:</strong> Lleva comida y suficiente agua, ya que algunos tramos son muy solitarios y pueden no contar con servicios por kilómetros.</li><li><strong>Condiciones:</strong> Consulta el clima antes de partir, ya que las condiciones meteorológicas pueden ser extremas, con grandes diferencias de temperatura entre el día y la noche.</li></ul>"
-      },
-      {
-        "type": "html",
-        "value": "<table>\n    <thead>\n      <tr>\n        <th>Característica</th>\n        <th>Detalle</th>\n      </tr>\n    </thead>\n    <tbody>\n      <tr>\n        <td>Tipo de terreno</td>\n        <td>Caminos de tierra, pistas forestales y carreteras secundarias</td>\n      </tr>\n      <tr>\n        <td>Mejor época</td>\n        <td>Primavera y otoño (evitar el invierno por la nieve y el verano por el calor)</td>\n      </tr>\n      <tr>\n        <td>Servicios</td>\n        <td>Refugios, albergues y alojamientos rurales básicos</td>\n      </tr>\n      <tr>\n        <td>Nivel de exigencia</td>\n        <td>Alta (por la altitud y las distancias largas entre servicios)</td>\n      </tr>\n      <tr>\n        <td>Atractivo principal</td>\n        <td>Paisajes montañosos solitarios y pueblos históricos</td>\n      </tr>\n      <tr>\n        <td>Recomendación</td>\n        <td>Bicicleta MTB o gravel equipada con alforjas ligeras y buena capacidad de agua</td>\n      </tr>\n    </tbody>\n  </table>"
-      },
-      {
-        "type": "html",
-        "value": "<p>Recorrer España en bicicleta es una experiencia que te llevará a descubrir paisajes de ensueño, rutas cargadas de historia y una conexión única con la naturaleza. Desde la tranquilidad de la <strong>Vía Verde del Plazaola</strong> hasta el reto extremo de <strong>Montañas Vacías</strong>, las opciones son tan variadas como emocionantes. Estas son, sin duda, algunas de las <strong>mejores rutas en España para cicloturismo</strong>, pensadas tanto para principiantes como para ciclistas expertos que buscan aventuras inolvidables.</p>"
-      },
-      {
-        "type": "html",
-        "value": "<p>Cada pedalada en estos recorridos cuenta una historia: la de antiguos viajeros, la de pueblos con encanto y la tuya propia. Si ya has explorado alguna de estas rutas o estás pensando en hacerlo, ¡nos encantaría saberlo!</p>"
-      },
-      {
-        "type": "html",
-        "value": "<h2>¿Qué es el cicloturismo y por qué es tan popular en España?</h2>"
-      },
-      {
-        "type": "html",
-        "value": "<p>El cicloturismo va más allá de simplemente montar en bicicleta: se trata de viajar, explorar paisajes y conectar con diferentes lugares de manera sostenible. <strong>España se ha posicionado como uno de los destinos favoritos para los cicloturistas, gracias a su clima diverso, sus rutas bien señalizadas</strong> y una extensa red de caminos históricos que atraviesan el país.</p>"
-      },
-      {
-        "type": "html",
-        "value": "<h3>Beneficios del cicloturismo:</h3>"
-      },
-      {
-        "type": "html",
-        "value": "<p>Es una manera saludable de viajar y mantenerse activo. Disminuye el impacto ambiental al fomentar un turismo sostenible. <strong>Ofrece la oportunidad de descubrir lugares que están fuera de las rutas turísticas</strong> convencionales.</p>"
-      },
-      {
-        "type": "html",
-        "value": "<h2>Consejos para planificar tu ruta de cicloturismo en España</h2>"
-      },
-      {
-        "type": "html",
-        "value": "<p>Antes de embarcarte en una aventura en bicicleta, toma en cuenta estos consejos:</p>"
-      },
-      {
-        "type": "html",
-        "value": "<h3>Equipo recomendado</h3>"
-      },
-      {
-        "type": "html",
-        "value": "<ul><li><a href=\"/bicicleta-de-cicloturismo/\"><strong>Bicicleta de cicloturismo</strong>:</a> Capaz de soportar largos trayectos y terrenos mixtos.</li><li><strong><a href=\"/mejores-alforjas-para-bicicleta/\">Alforjas impermeables:</a></strong> Necesarias para proteger tus pertenencias.</li><li><strong>Herramientas básicas</strong>: Cámara de repuesto, bomba de aire y llaves Allen.</li><li><strong><a href=\"/tienda-de-campana-para-cicloturismo/\">Tienda de campaña</a></strong></li><li><strong><a href=\"/saco-de-dormir-para-bikepacking/\">Saco de dormir</a></strong></li><li><strong><a href=\"/esterilla-de-bikepacking-y-cicloturismo/\">Esterilla</a></strong></li></ul>"
-      },
-      {
-        "type": "html",
-        "value": "<h3>Alojamiento</h3>"
-      },
-      {
-        "type": "html",
-        "value": "<ul><li>Campings y áreas de descanso</li><li>Hostales y alojamientos rurales</li><li><strong><a href=\"https://www.warmshowers.org/\" rel=\"noopener noreferrer\">Warmshowers</a></strong>: comunidad de cicloturistas que ofrecen hospedaje gratuito.</li><li><strong><a href=\"/acampada-libre/\">Acampada libre</a></strong></li></ul>"
+        "value": "<div class=\"bs-faq\"><details><summary>¿Cuál es la mejor ruta para un primer viaje en bici?</summary><div><p>Una vía verde: la Senda del Oso o la Vía Verde de la Sierra para un día, y la de Ojos Negros o el Carrilet para dos o tres días.</p></div></details><details><summary>¿Cuál es la vía verde más larga de España?</summary><div><p>La de Ojos Negros, con unos 221 km de Ojos Negros a Sagunto.</p></div></details><details><summary>¿Qué ruta larga hacer en dos semanas?</summary><div><p>La Vía de la Plata, con el plan de 15 días de la guía, o la Santander–Mediterráneo en unos 10 días.</p></div></details><details><summary>¿Hay rutas de bikepacking en España?</summary><div><p>Sí. Montañas Vacías y la Transnevada son dos de las más conocidas, por pistas y con tramos muy solitarios.</p></div></details><details><summary>¿Cuándo es mejor hacer cicloturismo en España?</summary><div><p>En primavera y otoño en casi todo el país. En verano, mejor en el norte o en montaña; consulta la mejor época en cada guía.</p></div></details></div>"
       }
     ]
   },
@@ -17819,303 +17615,167 @@
   },
   {
     "path": "/viajar/como-ganar-dinero-viajando",
-    "title": "Cómo ganar dinero viajando",
-    "excerpt": "Descubre 15 formas efectivas de cómo ganar dinero viajando por el mundo. Guía completa para vivir viajando, generar ingresos y cumplir tu sueño.",
+    "title": "Cómo ganar dinero viajando: 12 formas y lo que me ha funcionado",
+    "excerpt": "Cómo ganar dinero mientras viajas: trabajo en remoto, contenido, clases online, voluntariados y trabajos temporales, con lo que me ha funcionado viajando en bici y lo que hay que saber de visados.",
     "image": "/images/content/c026c173d7635cdb.jpg",
-    "date": "2024-12-21",
+    "date": "2026-12-26",
     "kind": "article",
     "blocks": [
       {
         "type": "html",
-        "value": "<p>Cómo ganar dinero viajando</p>"
+        "value": "<div class=\"bs-caja bs-caja--resumen\"><p class=\"bs-caja-t\"><i class=\"bs-i\" data-i=\"resumen\"></i>La respuesta corta</p><p>Lo más estable es <strong>trabajar en remoto</strong> con una habilidad que ya tengas: diseño, programación, redacción, idiomas o edición de vídeo. Crear contenido y un blog puede dar ingresos, pero tarda en arrancar. Los voluntariados con alojamiento sirven para gastar menos, no para ganar dinero. Y antes de trabajar en otro país, mira qué permite tu visado.</p></div>"
       },
       {
         "type": "html",
-        "value": "<p>¿Te imaginas viajando por el mundo, descubriendo nuevas culturas, paisajes y aventuras mientras generas ingresos? <strong>Vivir viajando y ganando dinero no es un sueño inalcanzable, sino una realidad para muchas personas</strong>. Si alguna vez te has preguntado cómo hacerlo, <strong>aquí tienes una guía completa con 15 métodos comprobados, sus ventajas y desafíos</strong>, consejos prácticos y respuestas a las preguntas más frecuentes sobre el tema.</p>"
+        "value": "<p>No es un camino fácil. Necesitas disciplina, porque los ingresos suben y bajan y hay mucha incertidumbre. Te cuento las formas que he visto en mis viajes y lo que me ha funcionado a mí viajando en bici.</p>"
       },
       {
         "type": "html",
-        "value": "<p><strong>Antes de empezar con esta guía remarcar que no es un camino para nada fácil, requiere de disciplina y autocontrol</strong>, ya que es un vía que trae consigo mucha incertidumbre muchas veces, pero con esfuerzo, dedicación y sobre todo pasión, se puede realizar.</p>"
+        "value": "<figure><img src=\"/images/content/c026c173d7635cdb.jpg\" loading=\"lazy\" alt=\"trabajar con el portátil durante un viaje\"></figure>"
       },
       {
         "type": "html",
-        "value": "<h2>15 formas de ganar dinero viajando</h2>"
+        "value": "<div class=\"bs-caja bs-caja--aviso\"><p class=\"bs-caja-t\"><i class=\"bs-i\" data-i=\"aviso\"></i>Antes de nada: el visado</p><p>Con un visado de turista normalmente no puedes trabajar para empresas o clientes del país que visitas. Trabajar en remoto para clientes de tu país, un trabajo local o un voluntariado a cambio de alojamiento tienen reglas distintas en cada país. Consulta la web oficial de inmigración o el consulado antes de aceptar nada.</p></div>"
       },
       {
         "type": "html",
-        "value": "<p>En esta sección, <strong>exploraremos 15 maneras efectivas de ganar dinero mientras viajas, con pasos claros para empezar y ejemplos prácticos</strong>. Seguro que existen muchas más, pero he escrito las que he visto que funcionan más y que utiliza más gente. <strong>Es importante dejar volar la creatividad personal de cada uno</strong> y buscar su forma que se adapte más a su estilo de vida.</p>"
+        "value": "<h2>Trabajar en remoto</h2>"
       },
       {
         "type": "html",
-        "value": "<h3><strong>1. Trabajo como nómada digital</strong></h3>"
+        "value": "<h3>1. Trabajo freelance</h3>"
       },
       {
         "type": "html",
-        "value": "<p>Ser nómada digital consiste en trabajar remotamente desde cualquier lugar del mundo utilizando una conexión a internet.<br><strong>Cómo empezar:</strong></p>"
+        "value": "<p>Si sabes hacer algo que se entrega por internet (diseño, programación, redacción, marketing, edición de vídeo), puedes trabajar desde cualquier sitio con conexión. Puedes buscar clientes en plataformas como Upwork o en LinkedIn, aunque los mejores suelen venir de gente que ya te conoce. De toda la lista, es la que más recomiendo.</p>"
       },
       {
         "type": "html",
-        "value": "<ul><li>Identifica habilidades digitales que puedas ofrecer, como diseño gráfico, programación, redacción o marketing.</li><li>Crea perfiles en plataformas como Upwork, Freelancer o LinkedIn.</li><li>Busca clientes o proyectos a corto plazo que te permitan movilidad.</li><li>Ser diseñador web</li><li>Editor de videos</li></ul>"
+        "value": "<h3>2. Asistente virtual</h3>"
       },
       {
         "type": "html",
-        "value": "<p>Sin duda, uno de los más recomendados de toda la lista. Es cierto que hay muchos mitos, pero sin duda, si tienes alguna habilidad con algún programa que puedas utilizar desde otro país trabajando para una empresa, este puede ser tu caso de éxito. Hoy en día se lleva mucho más el trabajo desde casa.</p>"
+        "value": "<p>Gestionar correos, agendas o redes sociales para empresas o emprendedores. Tienes que organizarte bien con las zonas horarias.</p>"
       },
       {
         "type": "html",
-        "value": "<h3><strong>2. Crear contenido en redes sociales</strong></h3>"
+        "value": "<h3>3. Clases de idiomas online</h3>"
       },
       {
         "type": "html",
-        "value": "<p>Convertirte en creador de contenido es una de las formas más populares de monetizar un estilo de vida viajero.<br><strong>Cómo empezar:</strong></p>"
+        "value": "<p>Si dominas un idioma, puedes dar clases en plataformas como italki o Preply. Para algunos trabajos piden certificados como TEFL.</p>"
       },
       {
         "type": "html",
-        "value": "<ul><li>Elige una plataforma como Instagram, TikTok o YouTube.</li><li>Encuentra un nicho, como viajes low-cost o vida mochilera.</li><li>Aprende sobre edición y estrategias de crecimiento. Colabora con marcas relacionadas con turismo.</li></ul>"
+        "value": "<h3>4. Traducción</h3>"
       },
       {
         "type": "html",
-        "value": "<h3><strong>3. Enseñar idiomas online</strong></h3>"
+        "value": "<p>Si dominas varios idiomas, puedes traducir textos. Ayuda tener ejemplos de trabajos anteriores y buenas referencias.</p>"
       },
       {
         "type": "html",
-        "value": "<p>Si dominas más de un idioma, enseñar online puede ser tu pasaporte para viajar.<br><strong>Cómo empezar:</strong></p>"
+        "value": "<h2>Crear contenido</h2>"
       },
       {
         "type": "html",
-        "value": "<ul><li>Regístrate en plataformas como Italki, Preply o Cambly.</li><li>Obtén una certificación como TEFL o TESOL si es necesario.</li><li>Configura horarios flexibles y planifica lecciones adaptadas a tus estudiantes.</li><li>Crea un canal de instagram y crea cursos online conectando con la gente de forma más cercana.</li></ul>"
+        "value": "<h3>5. Blog de viajes</h3>"
       },
       {
         "type": "html",
-        "value": "<h3><strong>4. Voluntariado con intercambios de hospedaje</strong></h3>"
+        "value": "<p>Un blog puede ganar dinero con publicidad y enlaces de afiliado. Tarda meses o años en dar ingresos. Bikesunrise, la web que estás leyendo, me da unos ingresos pasivos cada mes.</p>"
       },
       {
         "type": "html",
-        "value": "<p>Plataformas como <a href=\"https://www.workaway.info/\" rel=\"noopener noreferrer\">Workaway</a> y <a href=\"https://www.worldpackers.com/es\" rel=\"noopener noreferrer\">Worldpackers</a> ofrecen programas donde trabajas a cambio de alojamiento y comida.<br><strong>Cómo empezar:</strong></p>"
+        "value": "<h3>6. Redes sociales y vídeo</h3>"
       },
       {
         "type": "html",
-        "value": "<ul><li>Crea un perfil en estas plataformas y describe tus habilidades.</li><li>Busca proyectos en hostales, granjas o escuelas.</li><li>Planifica tu estancia y asegúrate de cumplir con los requisitos del anfitrión.</li></ul>"
+        "value": "<p>YouTube, Instagram o TikTok pueden dar ingresos con publicidad y colaboraciones con marcas. Elige un tema concreto y sé constante: la edición se lleva muchas horas.</p>"
       },
       {
         "type": "html",
-        "value": "<h3><strong>5. Trabajar en hostales o cafeterías</strong></h3>"
+        "value": "<h3>7. Fotografía</h3>"
       },
       {
         "type": "html",
-        "value": "<p>Muchos viajeros encuentran trabajos temporales en negocios locales.<br><strong>Cómo empezar:</strong></p>"
+        "value": "<p>Puedes vender fotos en bancos de imágenes como Adobe Stock o Shutterstock. Es difícil vivir solo de esto, pero suma si ya haces buenas fotos en el viaje.</p>"
       },
       {
         "type": "html",
-        "value": "<ul><li>Visita hostales o cafés en tus destinos y pregunta si necesitan personal.</li><li>Aprende las normas básicas del país sobre trabajo temporal.</li><li>Establece horarios que te permitan explorar.</li></ul>"
+        "value": "<h2>Trabajar en ruta</h2>"
       },
       {
         "type": "html",
-        "value": "<p>Aunque no sea un estilo que me guste mucho, puede ser ideal para estar visitando durante unas semanas una ciudad grande.</p>"
+        "value": "<h3>8. Voluntariados a cambio de alojamiento</h3>"
       },
       {
         "type": "html",
-        "value": "<h3><strong>6. Fotografía y venta de imágenes</strong></h3>"
+        "value": "<p>En plataformas como <a href=\"https://www.workaway.info/\" rel=\"nofollow\">Workaway</a> o <a href=\"https://www.worldpackers.com/es\" rel=\"nofollow\">Worldpackers</a> ayudas unas horas al día a cambio de alojamiento y, a veces, comida. No ganas dinero, pero gastas mucho menos y conoces bien un lugar.</p>"
       },
       {
         "type": "html",
-        "value": "<p>La fotografía de paisajes o eventos es una excelente forma de generar ingresos.<br><strong>Cómo empezar:</strong></p>"
+        "value": "<figure><img src=\"/images/content/57378d5ecf29c586.jpg\" loading=\"lazy\" alt=\"trabajando unos días en una casa en Albania durante el viaje en bici\"><figcaption>Trabajando unos días en una casa en Albania.</figcaption></figure>"
       },
       {
         "type": "html",
-        "value": "<ul><li>Invierte en una cámara básica o usa tu smartphone.</li><li>Sube tus fotos a bancos de imágenes como Shutterstock o Adobe Stock.</li><li>Crea una cuenta en redes sociales para promocionar tu trabajo.</li></ul>"
+        "value": "<h3>9. Hostales, cafeterías y temporadas</h3>"
       },
       {
         "type": "html",
-        "value": "<p>Hoy en día con la IA, puedes hacer creaciones más elaboradas para después venderlas en sitios donde vendan imágenes creadas con inteligencia artificial. No es un método fácil, pero si eres un apasionado de la fotografía te puede interesar.</p>"
+        "value": "<p>Muchos viajeros trabajan unas semanas en hostales, bares, festivales o campañas agrícolas. No es mi estilo, pero puede ir bien para quedarte un tiempo en una ciudad. Aquí el visado es clave.</p>"
       },
       {
         "type": "html",
-        "value": "<h3><strong>7. Ofrecer servicios de guía turística</strong></h3>"
+        "value": "<h3>10. Guía de rutas</h3>"
       },
       {
         "type": "html",
-        "value": "<p>Si tienes conocimiento sobre un destino, puedes organizar tours.<br><strong>Cómo empezar:</strong></p>"
+        "value": "<p>Si conoces bien una zona, puedes guiar a otros. En muchos países hace falta una licencia o un seguro para hacerlo; infórmate antes.</p>"
       },
       {
         "type": "html",
-        "value": "<ul><li>Aprende la historia y cultura del lugar que visitas.</li><li>Regístrate en plataformas como Airbnb Experiences o GuruWalk.</li><li>Promociona tus servicios a través de redes sociales.</li></ul>"
+        "value": "<h3>11. Clases de yoga o deporte</h3>"
       },
       {
         "type": "html",
-        "value": "<h3><strong>8. Trabajos en cruceros</strong></h3>"
+        "value": "<p>En hostales, parques o en línea. Para algunas disciplinas piden un certificado.</p>"
       },
       {
         "type": "html",
-        "value": "<p>Los cruceros siempre están buscando personal para diversas áreas.<br><strong>Cómo empezar:</strong></p>"
+        "value": "<h3>12. Artesanía</h3>"
       },
       {
         "type": "html",
-        "value": "<ul><li>Aplica a empresas como Royal Caribbean o Carnival Cruise Line.</li><li>Prepárate para vivir y trabajar en altamar por temporadas largas.</li><li>Asegúrate de cumplir con los requisitos legales y sanitarios.</li></ul>"
+        "value": "<p>Pulseras, postales o pequeños objetos para vender en mercados o en tiendas en línea como Etsy. Lleva poco inventario: en bici, cada gramo cuenta.</p>"
       },
       {
         "type": "html",
-        "value": "<h3><strong>9. Vender productos hechos a mano</strong></h3>"
+        "value": "<h2>Ventajas e inconvenientes</h2>"
       },
       {
         "type": "html",
-        "value": "<p>Puedes crear y vender artesanías o productos únicos.<br><strong>Cómo empezar:</strong></p>"
+        "value": "<table><thead><tr><th>Ventajas</th><th>Inconvenientes</th></tr></thead><tbody><tr><td>Libertad para moverte</td><td>Ingresos que suben y bajan</td></tr><tr><td>Trabajas desde cualquier sitio</td><td>Depender de la conexión a internet</td></tr><tr><td>Aprendes mucho</td><td>Cuesta separar trabajo y viaje</td></tr></tbody></table>"
       },
       {
         "type": "html",
-        "value": "<ul><li>Identifica algo que puedas fabricar fácilmente, como pulseras o postales.</li><li>Busca mercados locales o usa plataformas como Etsy.</li><li>Lleva un inventario pequeño y portátil.</li></ul>"
+        "value": "<div class=\"bs-caja bs-caja--experiencia\"><p class=\"bs-caja-t\"><i class=\"bs-i\" data-i=\"experiencia\"></i>Lo que me ha funcionado</p><p>Viajando en bici, lo que más me ha ayudado es gastar poco. Evito al máximo dormir en hostales y comer en restaurantes, y practico mucho la <a href=\"/acampada-libre/\">acampada libre</a>. Muchos días he editado vídeos y hecho diseño web dentro de la tienda para ahorrar el máximo. Empecé con ahorros mínimos y hoy la web me da unos ingresos pasivos cada mes. Tienes que encontrar la forma que encaja con tu viaje.</p></div>"
       },
       {
         "type": "html",
-        "value": "<h3><strong>10. Escribir un blog de viajes</strong></h3>"
+        "value": "<h2>Consejos prácticos</h2>"
       },
       {
         "type": "html",
-        "value": "<p>Los blogs son ideales para compartir experiencias y ganar dinero con publicidad o afiliados.<br><strong>Cómo empezar:</strong></p>"
+        "value": "<ul><li><strong>Lleva las cuentas</strong>: apunta lo que gastas y lo que ingresas cada semana.</li><li><strong>Organízate</strong>: una lista de tareas sencilla, en papel o en una app como Trello o Notion.</li><li><strong>Ten un colchón</strong> de ahorro para los meses flojos.</li><li><strong>Viaja ligero</strong>: con menos equipaje te mueves más fácil y gastas menos.</li><li><strong>Cuida la conexión</strong>: una tarjeta SIM local o eSIM y una batería externa.</li></ul>"
       },
       {
         "type": "html",
-        "value": "<ul><li>Elige una plataforma como WordPress o Medium.</li><li>Publica contenido útil y consistente.</li><li>Monetiza a través de Google AdSense o colaboraciones con marcas.</li></ul>"
+        "value": "<h2>Preguntas frecuentes sobre ganar dinero viajando</h2>"
       },
       {
         "type": "html",
-        "value": "<p>Un ejemplo es el blog que estás leyendo. <strong><a href=\"/\">Bikesunrise</a></strong> además de ser una guía para viajeros en bicicleta y sin, me ayuda con unos ingresos pasivos mensualmente.</p>"
-      },
-      {
-        "type": "html",
-        "value": "<h3><strong>11. Ofrecer clases de yoga o fitness</strong></h3>"
-      },
-      {
-        "type": "html",
-        "value": "<p>Las clases presenciales o virtuales son muy demandadas entre viajeros.<br><strong>Cómo empezar:</strong></p>"
-      },
-      {
-        "type": "html",
-        "value": "<ul><li>Obtén certificaciones si es necesario (como RYT para yoga).</li><li>Encuentra espacios para ofrecer clases, como hostales o parques.</li><li>Usa redes sociales para promocionarte.</li></ul>"
-      },
-      {
-        "type": "html",
-        "value": "<h3><strong>12. Trabajo como asistente virtual</strong></h3>"
-      },
-      {
-        "type": "html",
-        "value": "<p>Ayuda a empresas o emprendedores gestionando tareas administrativas.<br><strong>Cómo empezar:</strong></p>"
-      },
-      {
-        "type": "html",
-        "value": "<ul><li>Crea un perfil en plataformas como Upwork o PeoplePerHour.</li><li>Ofrece servicios como gestión de correos, calendarios o redes sociales.</li><li>Mantén horarios flexibles para adaptarte al cambio de zonas horarias.</li></ul>"
-      },
-      {
-        "type": "html",
-        "value": "<h3><strong>13. Participar en eventos o festivales</strong></h3>"
-      },
-      {
-        "type": "html",
-        "value": "<p>Muchos festivales contratan personal temporal.<br><strong>Cómo empezar:</strong></p>"
-      },
-      {
-        "type": "html",
-        "value": "<ul><li>Busca eventos en tu destino y postúlate.</li><li>Asegúrate de cumplir con las normativas laborales locales.</li><li>Usa estos trabajos como oportunidades de networking.</li></ul>"
-      },
-      {
-        "type": "html",
-        "value": "<h3><strong>14. Invertir y vivir de tus ingresos pasivos</strong></h3>"
-      },
-      {
-        "type": "html",
-        "value": "<p>Puedes invertir en bienes raíces, acciones o negocios para generar ingresos mientras viajas.<br><strong>Cómo empezar:</strong></p>"
-      },
-      {
-        "type": "html",
-        "value": "<ul><li>Aprende sobre inversiones en plataformas como Coursera o Udemy.</li><li>Comienza con capital pequeño.</li><li>Automatiza tus inversiones para evitar preocupaciones.</li></ul>"
-      },
-      {
-        "type": "html",
-        "value": "<h3><strong>15. Trabajar como traductor</strong></h3>"
-      },
-      {
-        "type": "html",
-        "value": "<p>Si dominas varios idiomas, puedes ofrecer servicios de traducción.<br><strong>Cómo empezar:</strong></p>"
-      },
-      {
-        "type": "html",
-        "value": "<ul><li>Busca proyectos en ProZ, Gengo o Fiverr.</li><li>Asegúrate de tener buenas referencias y ejemplos de trabajos anteriores.</li><li>Crea tarifas competitivas dependiendo del mercado.</li></ul>"
-      },
-      {
-        "type": "html",
-        "value": "<figure>\n\t\t\t\t\t\t\t\t\t\t<img src=\"/images/content/57378d5ecf29c586.jpg\" loading=\"lazy\" alt=\"ganar dinero viajando\">\t\t\t\t\t\t\t\t\t\t\t<figcaption>Trabajando unos días en una casa en Albania</figcaption>\n\t\t\t\t\t\t\t\t\t\t</figure>"
-      },
-      {
-        "type": "html",
-        "value": "<h2>Ventajas y desafíos<br> de ganar dinero viajando</h2>"
-      },
-      {
-        "type": "html",
-        "value": "<p>A continuación, nos encontramos una tabla donde explico las ventajas y desafíos que puedes encontrar al generar ingresos viajando por el mundo.</p>"
-      },
-      {
-        "type": "html",
-        "value": "<table>\n    <thead>\n      <tr>\n        <th>Aspecto</th>\n        <th>Detalles</th>\n      </tr>\n    </thead>\n    <tbody>\n      <tr>\n        <td>Ventajas</td>\n        <td>\n          - Libertad de explorar diferentes países y culturas.<br>\n          - Flexibilidad para trabajar desde cualquier lugar.<br>\n          - Aprendizaje continuo y crecimiento personal.\n        </td>\n      </tr>\n      <tr>\n        <td>Desafíos</td>\n        <td>\n          - Ingresos variables y falta de estabilidad.<br>\n          - Requiere organización y disciplina para equilibrar trabajo y ocio.<br>\n          - Adaptación a entornos y culturas diferentes.\n        </td>\n      </tr>\n    </tbody>\n  </table>"
-      },
-      {
-        "type": "html",
-        "value": "<h2>Consejos prácticos <br>para ganar dinero mientras viajas</h2>"
-      },
-      {
-        "type": "html",
-        "value": "<ol><li><strong>Planifica tus finanzas</strong>: Lleva un control de tus gastos e ingresos.</li><li><strong>Elige herramientas adecuadas</strong>: Usa apps como Trello o Notion para organizar tareas.</li><li><strong>Viaja ligero</strong>: Mantén tu equipaje al mínimo para mayor movilidad.</li><li><strong>Conecta con otros viajeros</strong>: Únete a comunidades como Nomad List o Couchsurfing.</li></ol>"
-      },
-      {
-        "type": "html",
-        "value": "<p>Encuentra tu mejor forma de gestionar tu presupuesto. Mi experiencia viajando en bicicleta es evitando al máximo dormir en hostales y comer en restaurantes. Práctico mucho <strong><a href=\"/acampada-libre/\">la acampada libre</a></strong>, lo que reduce mucho el gasto y eso puede hacer que pueda viajar por el mundo durante más tiempo. Todo dependerá del país donde estés también. </p>"
-      },
-      {
-        "type": "html",
-        "value": "<p>Muchos días he estado editando videos y haciendo diseño web dentro de mi tienda para ahorrar el máximo de presupuesto. Como decía al principio, <strong>tienes que encontrar la forma que se adapte mejor a tu estilo de viaje.</strong></p>"
-      },
-      {
-        "type": "html",
-        "value": "<h2>Preguntas frecuentas acerca de cómo ganar dinero viajando</h2>"
-      },
-      {
-        "type": "html",
-        "value": "<h3>\t\t\t\t\t<a href=\"#collapse-9411\">\n\t\t\t\t\t\t\t\t\t\t\t\t\t<i></i><i></i>\t\t\t\t\t\t\t\t\t\t\t\t¿Cuánto dinero se necesita para empezar a viajar y ganar dinero?\n\t\t\t\t\t\t\t\t\t\t\t</a>\n\t\t\t\t</h3>"
-      },
-      {
-        "type": "html",
-        "value": "<p>No necesitas mucho. Algunos comienzan con ahorros mínimos (como hago yo) y buscan trabajos locales o remotos.</p>"
-      },
-      {
-        "type": "html",
-        "value": "<h3>\t\t\t\t\t<a href=\"#collapse-9412\">\n\t\t\t\t\t\t\t\t\t\t\t\t\t<i></i><i></i>\t\t\t\t\t\t\t\t\t\t\t\t¿Es posible ganar dinero viajando sin experiencia previa?\n\t\t\t\t\t\t\t\t\t\t\t</a>\n\t\t\t\t</h3>"
-      },
-      {
-        "type": "html",
-        "value": "<p>Sí, muchos trabajos no requieren experiencia, como voluntariados o trabajos temporales.</p>"
-      },
-      {
-        "type": "html",
-        "value": "<h3>\t\t\t\t\t<a href=\"#collapse-9413\">\n\t\t\t\t\t\t\t\t\t\t\t\t\t<i></i><i></i>\t\t\t\t\t\t\t\t\t\t\t\t¿Cuáles son los mejores países para vivir viajando?\n\t\t\t\t\t\t\t\t\t\t\t</a>\n\t\t\t\t</h3>"
-      },
-      {
-        "type": "html",
-        "value": "<p>Países como Tailandia, México y Portugal son populares por sus costos bajos y comunidades de viajeros.</p>"
-      },
-      {
-        "type": "html",
-        "value": "<h3>\t\t\t\t\t<a href=\"#collapse-9414\">\n\t\t\t\t\t\t\t\t\t\t\t\t\t<i></i><i></i>\t\t\t\t\t\t\t\t\t\t\t\t¿Qué habilidades son más valoradas para trabajar mientras viajas?\n\t\t\t\t\t\t\t\t\t\t\t</a>\n\t\t\t\t</h3>"
-      },
-      {
-        "type": "html",
-        "value": "<p>Idiomas, marketing digital, diseño gráfico, fotografía y habilidades sociales son muy útiles.</p>"
-      },
-      {
-        "type": "html",
-        "value": "<h3>\t\t\t\t\t<a href=\"#collapse-9415\">\n\t\t\t\t\t\t\t\t\t\t\t\t\t<i></i><i></i>\t\t\t\t\t\t\t\t\t\t\t\t¿Se puede vivir únicamente de los ingresos generados viajando?\n\t\t\t\t\t\t\t\t\t\t\t</a>\n\t\t\t\t</h3>"
-      },
-      {
-        "type": "html",
-        "value": "<p>Sí, pero requiere esfuerzo, disciplina y diversificar las fuentes de ingreso.</p>"
+        "value": "<div class=\"bs-faq\"><details><summary>¿Cuánto dinero necesito para empezar?</summary><div><p>Depende de cómo viajes. Yo empecé con ahorros mínimos, gastando poco y acampando mucho. Lleva siempre un colchón para imprevistos.</p></div></details><details><summary>¿Puedo ganar dinero viajando sin experiencia?</summary><div><p>Con voluntariados y trabajos temporales, sí. Para trabajar en remoto necesitas una habilidad que alguien quiera pagar.</p></div></details><details><summary>¿Puedo trabajar en otro país con visado de turista?</summary><div><p>Normalmente no para empresas o clientes de ese país. Las reglas cambian según el país: consulta la web oficial de inmigración o el consulado.</p></div></details><details><summary>¿Qué habilidades se valoran más?</summary><div><p>Idiomas, diseño, programación, marketing digital, redacción, fotografía y edición de vídeo.</p></div></details><details><summary>¿Se puede vivir solo de lo que ganas viajando?</summary><div><p>Sí, pero cuesta: hace falta constancia y tener varias fuentes de ingresos.</p></div></details></div>"
       }
     ]
   },
