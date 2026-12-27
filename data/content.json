@@ -7695,7 +7695,7 @@
   },
   {
     "path": "/rutas/mejores-rutas-en-espana-para-cicloturismo",
-    "title": "Rutas de cicloturismo en España: 12 guías con mapa y etapas",
+    "title": "Rutas de cicloturismo en España: 13 guías con mapa y etapas",
     "excerpt": "Las mejores rutas de cicloturismo en España con guía propia: vías verdes para empezar y rutas de varios días como la Vía de la Plata, el Camino del Cid, la Transpirenaica o Montañas Vacías.",
     "image": "/images/content/1f9890c8041b315b.jpg",
     "date": "2026-12-26",
@@ -7715,11 +7715,11 @@
       },
       {
         "type": "html",
-        "value": "<h2>Las 12 rutas de un vistazo</h2>"
+        "value": "<h2>Las 13 rutas de un vistazo</h2>"
       },
       {
         "type": "html",
-        "value": "<table><thead><tr><th>Ruta</th><th>Distancia</th><th>Tipo</th><th>Plan de la guía</th></tr></thead><tbody><tr><td><a href=\"/rutas/senda-del-oso-en-bicicleta/\">Senda del Oso</a></td><td>Unos 34 km</td><td>Vía verde casi llana</td><td>1 día</td></tr><tr><td><a href=\"/rutas/via-verde-de-la-sierra/\">Vía Verde de la Sierra</a></td><td>36,5 km</td><td>Vía verde con túneles</td><td>1 día</td></tr><tr><td><a href=\"/rutas/ruta-del-carrilet/\">Ruta del Carrilet</a></td><td>93,7 km</td><td>Vía verde</td><td>En dos tramos</td></tr><tr><td><a href=\"/rutas/via-verde-ojos-negros/\">Vía Verde de Ojos Negros</a></td><td>221 km</td><td>Vía verde</td><td>3 etapas</td></tr><tr><td><a href=\"/rutas/etapas-pirinexus/\">Pirinexus</a></td><td>360 km</td><td>Circular, terreno mixto</td><td>3 a 8 días</td></tr><tr><td><a href=\"/rutas/transnevada-en-bicicleta/\">Transnevada</a></td><td>429–453 km</td><td>Vuelta a Sierra Nevada</td><td>8 etapas</td></tr><tr><td><a href=\"/rutas/via-verde-santander-mediterraneo/\">Santander–Mediterráneo</a></td><td>535 km (unos 700 hasta el mar)</td><td>Camino Natural</td><td>10 días</td></tr><tr><td><a href=\"/rutas/ruta-montanas-vacias/\">Montañas Vacías</a></td><td>680 km</td><td>Bikepacking, circular</td><td>Varios días</td></tr><tr><td><a href=\"/rutas/transpirenaica-en-bicicleta/\">Transpirenaica</a></td><td>720–1.125 km</td><td>Carretera, BTT o gravel</td><td>6 a 16 días</td></tr><tr><td><a href=\"/rutas/via-de-la-plata-en-bicicleta/\">Vía de la Plata</a></td><td>980 km</td><td>Camino histórico</td><td>15 días</td></tr><tr><td><a href=\"/rutas/camino-del-cid-en-bicicleta/\">Camino del Cid</a></td><td>1.485 km</td><td>Ruta señalizada</td><td>7 rutas, 25 etapas</td></tr><tr><td><a href=\"/rutas/transandalus-en-bicicleta/\">TransAndalus</a></td><td>2.188 km</td><td>BTT circular, sin señalizar</td><td>76 tramos</td></tr></tbody></table>"
+        "value": "<table><thead><tr><th>Ruta</th><th>Distancia</th><th>Tipo</th><th>Plan de la guía</th></tr></thead><tbody><tr><td><a href=\"/rutas/senda-del-oso-en-bicicleta/\">Senda del Oso</a></td><td>Unos 34 km</td><td>Vía verde casi llana</td><td>1 día</td></tr><tr><td><a href=\"/rutas/via-verde-de-la-sierra/\">Vía Verde de la Sierra</a></td><td>36,5 km</td><td>Vía verde con túneles</td><td>1 día</td></tr><tr><td><a href=\"/rutas/via-verde-del-plazaola/\">Vía Verde del Plazaola</a></td><td>77 km</td><td>Vía verde con 53 túneles</td><td>1 o 2 días</td></tr><tr><td><a href=\"/rutas/ruta-del-carrilet/\">Ruta del Carrilet</a></td><td>93,7 km</td><td>Vía verde</td><td>En dos tramos</td></tr><tr><td><a href=\"/rutas/via-verde-ojos-negros/\">Vía Verde de Ojos Negros</a></td><td>221 km</td><td>Vía verde</td><td>3 etapas</td></tr><tr><td><a href=\"/rutas/etapas-pirinexus/\">Pirinexus</a></td><td>360 km</td><td>Circular, terreno mixto</td><td>3 a 8 días</td></tr><tr><td><a href=\"/rutas/transnevada-en-bicicleta/\">Transnevada</a></td><td>429–453 km</td><td>Vuelta a Sierra Nevada</td><td>8 etapas</td></tr><tr><td><a href=\"/rutas/via-verde-santander-mediterraneo/\">Santander–Mediterráneo</a></td><td>535 km (unos 700 hasta el mar)</td><td>Camino Natural</td><td>10 días</td></tr><tr><td><a href=\"/rutas/ruta-montanas-vacias/\">Montañas Vacías</a></td><td>680 km</td><td>Bikepacking, circular</td><td>Varios días</td></tr><tr><td><a href=\"/rutas/transpirenaica-en-bicicleta/\">Transpirenaica</a></td><td>720–1.125 km</td><td>Carretera, BTT o gravel</td><td>6 a 16 días</td></tr><tr><td><a href=\"/rutas/via-de-la-plata-en-bicicleta/\">Vía de la Plata</a></td><td>980 km</td><td>Camino histórico</td><td>15 días</td></tr><tr><td><a href=\"/rutas/camino-del-cid-en-bicicleta/\">Camino del Cid</a></td><td>1.485 km</td><td>Ruta señalizada</td><td>7 rutas, 25 etapas</td></tr><tr><td><a href=\"/rutas/transandalus-en-bicicleta/\">TransAndalus</a></td><td>2.188 km</td><td>BTT circular, sin señalizar</td><td>76 tramos</td></tr></tbody></table>"
       },
       {
         "type": "html",
@@ -7740,6 +7740,10 @@
       {
         "type": "html",
         "value": "<h3><a href=\"/rutas/via-verde-de-la-sierra/\">Vía Verde de la Sierra</a></h3><p>36,5 km entre Puerto Serrano y Olvera. Antes de ir, mira en la guía el estado de los túneles y de los tramos. <a href=\"/rutas/via-verde-de-la-sierra/\">Ver la guía</a>.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h3><a href=\"/rutas/via-verde-del-plazaola/\">Vía Verde del Plazaola</a></h3><p>77 km de Pamplona a Andoain por el antiguo tren del Plazaola, con 53 túneles. Desde el túnel de Uitzi son 33 km de bajada por el valle del Leitzaran. <a href=\"/rutas/via-verde-del-plazaola/\">Ver la guía</a>.</p>"
       },
       {
         "type": "html",
@@ -17163,14 +17167,14 @@
   {
     "path": "/rutas/vias-verdes-de-espana",
     "title": "Vías verdes de España en bici: las mejores, con mapa y datos",
-    "excerpt": "Vías verdes de España en bicicleta: qué son, cuántas hay (más de 3.600 km en 145 itinerarios) y las mejores con guía: Senda del Oso, Vía Verde de la Sierra, Carrilet, Ojos Negros y Santander–Mediterráneo.",
+    "excerpt": "Vías verdes de España en bicicleta: qué son, cuántas hay (más de 3.600 km en 145 itinerarios) y las mejores con guía: Senda del Oso, Vía Verde de la Sierra, Plazaola, Carrilet, Ojos Negros y Santander–Mediterráneo.",
     "image": "/images/routes.jpg",
     "date": "2026-12-27",
     "kind": "article",
     "blocks": [
       {
         "type": "html",
-        "value": "<div class=\"bs-caja bs-caja--resumen\"><p class=\"bs-caja-t\"><i class=\"bs-i\" data-i=\"resumen\"></i>La respuesta corta</p><p>En España hay <strong>más de 3.600 km de vías verdes repartidos en 145 itinerarios</strong>, según la Fundación de los Ferrocarriles Españoles. Para un día, la <strong>Senda del Oso</strong> (34,3 km) o la <strong>Vía Verde de la Sierra</strong> (36,5 km). Para un fin de semana, la <strong>Ruta del Carrilet</strong> (93,7 km) o la de <strong>Ojos Negros</strong> (unos 221 km), y para un viaje largo, la <strong>Santander–Mediterráneo</strong>.</p></div>"
+        "value": "<div class=\"bs-caja bs-caja--resumen\"><p class=\"bs-caja-t\"><i class=\"bs-i\" data-i=\"resumen\"></i>La respuesta corta</p><p>En España hay <strong>más de 3.600 km de vías verdes repartidos en 145 itinerarios</strong>, según la Fundación de los Ferrocarriles Españoles. Para un día, la <strong>Senda del Oso</strong> (34,3 km) o la <strong>Vía Verde de la Sierra</strong> (36,5 km). Con túneles y bosque, la <strong>Vía Verde del Plazaola</strong> (77 km). Para un fin de semana, la <strong>Ruta del Carrilet</strong> (93,7 km) o la de <strong>Ojos Negros</strong> (unos 221 km), y para un viaje largo, la <strong>Santander–Mediterráneo</strong>.</p></div>"
       },
       {
         "type": "html",
@@ -17186,7 +17190,7 @@
       },
       {
         "type": "html",
-        "value": "<table><thead><tr><th>Vía verde</th><th>Dónde</th><th>Distancia</th><th>Firme</th><th>Dificultad</th><th>Días</th></tr></thead><tbody><tr><td><a href=\"/rutas/senda-del-oso-en-bicicleta/\">Senda del Oso</a></td><td>Asturias</td><td>34,3 km (tronco y dos ramales)</td><td>Sin coches</td><td>4/10</td><td>1</td></tr><tr><td><a href=\"/rutas/via-verde-de-la-sierra/\">Vía Verde de la Sierra</a></td><td>Cádiz y Sevilla</td><td>36,5 km</td><td>Tierra, con 30 túneles</td><td>2/10</td><td>1</td></tr><tr><td><a href=\"/rutas/ruta-del-carrilet/\">Ruta del Carrilet</a></td><td>Girona</td><td>93,7 km</td><td>Tierra compactada y asfalto</td><td>3/10</td><td>1 o 2</td></tr><tr><td><a href=\"/rutas/via-verde-ojos-negros/\">Ojos Negros</a></td><td>Teruel, Castellón y Valencia</td><td>Unos 221 km</td><td>67 % tierra, 22 % asfalto</td><td>3/10</td><td>2 o 3</td></tr><tr><td><a href=\"/rutas/via-verde-santander-mediterraneo/\">Santander–Mediterráneo</a></td><td>De Burgos a Valencia</td><td>535 km de Camino Natural</td><td>Vía verde y enlaces</td><td>7/10</td><td>10</td></tr></tbody></table>"
+        "value": "<table><thead><tr><th>Vía verde</th><th>Dónde</th><th>Distancia</th><th>Firme</th><th>Dificultad</th><th>Días</th></tr></thead><tbody><tr><td><a href=\"/rutas/senda-del-oso-en-bicicleta/\">Senda del Oso</a></td><td>Asturias</td><td>34,3 km (tronco y dos ramales)</td><td>Sin coches</td><td>4/10</td><td>1</td></tr><tr><td><a href=\"/rutas/via-verde-de-la-sierra/\">Vía Verde de la Sierra</a></td><td>Cádiz y Sevilla</td><td>36,5 km</td><td>Tierra, con 30 túneles</td><td>2/10</td><td>1</td></tr><tr><td><a href=\"/rutas/via-verde-del-plazaola/\">Vía Verde del Plazaola</a></td><td>Navarra y Gipuzkoa</td><td>77 km</td><td>Tierra compactada, 53 túneles</td><td>3/10</td><td>1 o 2</td></tr><tr><td><a href=\"/rutas/ruta-del-carrilet/\">Ruta del Carrilet</a></td><td>Girona</td><td>93,7 km</td><td>Tierra compactada y asfalto</td><td>3/10</td><td>1 o 2</td></tr><tr><td><a href=\"/rutas/via-verde-ojos-negros/\">Ojos Negros</a></td><td>Teruel, Castellón y Valencia</td><td>Unos 221 km</td><td>67 % tierra, 22 % asfalto</td><td>3/10</td><td>2 o 3</td></tr><tr><td><a href=\"/rutas/via-verde-santander-mediterraneo/\">Santander–Mediterráneo</a></td><td>De Burgos a Valencia</td><td>535 km de Camino Natural</td><td>Vía verde y enlaces</td><td>7/10</td><td>10</td></tr></tbody></table>"
       },
       {
         "type": "html",
@@ -17203,6 +17207,10 @@
       {
         "type": "html",
         "value": "<h3><a href=\"/rutas/via-verde-de-la-sierra/\">Vía Verde de la Sierra</a></h3><p>36,5 km de Puerto Serrano a Olvera, con 30 túneles y 4 viaductos. Antes de ir, mira en la guía el estado de los tramos y los túneles: hay obras y cierres que cambian. <a href=\"/rutas/via-verde-de-la-sierra/\">Ver la guía</a>.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h3><a href=\"/rutas/via-verde-del-plazaola/\">Vía Verde del Plazaola</a></h3><p>De Pamplona a Andoain por el antiguo tren del Plazaola: 77 km y 53 túneles, entre ellos el de Uitzi, de unos 2,7 km. Desde Uitzi son 33 km de bajada por el valle del Leitzaran. <a href=\"/rutas/via-verde-del-plazaola/\">Ver la guía</a>.</p>"
       },
       {
         "type": "html",
@@ -17259,6 +17267,196 @@
       {
         "type": "html",
         "value": "<p><a href=\"https://www.viasverdes.com/\" target=\"_blank\" rel=\"noopener\">Vías Verdes, Fundación de los Ferrocarriles Españoles</a>: kilómetros, número de itinerarios, historia del programa y mapa oficial, consultado el 27 de diciembre de 2026. Las cifras de cada vía verde salen de su guía en Bikesunrise, con sus fuentes oficiales.</p>"
+      }
+    ]
+  },
+  {
+    "path": "/rutas/via-verde-del-plazaola",
+    "title": "Vía Verde del Plazaola en bici: tramos, túneles y mapa",
+    "excerpt": "Vía Verde del Plazaola en bicicleta: 77 km de Pamplona a Andoain con 53 túneles, el de Uitzi de 2,7 km. Tramos, cuestas, servicios, en qué sentido hacerla y cómo volver.",
+    "image": "/images/routes.jpg",
+    "date": "2026-12-27",
+    "kind": "article",
+    "blocks": [
+      {
+        "type": "html",
+        "value": "<p><strong>La Vía Verde del Plazaola va de Pamplona a Andoain (Gipuzkoa) por el trazado del antiguo tren del Plazaola: 77 km acondicionados para bici y a pie, con 53 túneles y casi todo el firme de tierra compactada.</strong> Sube de la cuenca de Pamplona al túnel de Uitzi, de unos 2,7 km, y desde allí baja 33 km por el valle del Leitzaran.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Guía hecha con la ficha oficial de la Fundación de los Ferrocarriles Españoles (<a href=\"#bsv-fuentes\">ver fuentes</a>). Aquí tienes el recorrido por tramos, los puntos con más pendiente, los túneles, los servicios, en qué sentido hacerla y cómo volver.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<div class=\"bs-ficha\"><div><i class=\"bs-i\" data-i=\"distancia\"></i><span>Distancia</span><strong>77 km</strong></div><div><i class=\"bs-i\" data-i=\"dias\"></i><span>Días</span><strong>1 o 2</strong></div></div>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Qué es la Vía Verde del Plazaola</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Es un Camino Natural sobre el trazado del ferrocarril del Plazaola, un tren de vía estrecha que unía Pamplona y San Sebastián. Empezó en 1905 como un tren minero de 20 km entre las minas de Plazaola y Andoain. En 1914 se amplió hasta completar 84 km. Las riadas de 1953 se llevaron puentes y vía, y la línea cerró.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<p>El primer tramo de vía verde abrió en el año 2000: 5 km entre la estación de Lekunberri y el túnel de Uitzi. En 2024 llegó a Pamplona. Hoy hay 77 km recuperados de los 84 originales, entre Navarra y Gipuzkoa.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Vía Verde del Plazaola: datos clave</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<table><tbody><tr><th>Recorrido</th><td>Pamplona/Iruña – Andoain (Navarra y Gipuzkoa)</td></tr><tr><th>Distancia</th><td><strong>77,21 km</strong> según la ficha oficial</td></tr><tr><th>Firme</th><td>Tierra compactada y algún tramo de asfalto. Asfaltado de Leitza al límite con Gipuzkoa</td></tr><tr><th>Túneles</th><td>53, además de varios puentes y viaductos. Los de Uitzi y Leitza están iluminados</td></tr><tr><th>Pendientes</th><td>Casi llana, salvo entre Erice de Iza y Aizkorbe: la vía deja el trazado original y tiene rampas de más del 10 %</td></tr><tr><th>Firme irregular</th><td>Entre Andoain y el límite con Navarra</td></tr><tr><th>Puntos kilométricos</th><td>Se cuentan desde Andoain (km 0). En Navarra aparece otro km 0 desde el límite provincial</td></tr><tr><th>Enlaces</th><td>Con la Vía Verde del Bidasoa desde Latasa (proyecto Ederbidea, parte de la EuroVelo 1) y con San Sebastián por carril bici desde Andoain</td></tr></tbody></table>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Mapa de la Vía Verde del Plazaola</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<div class=\"bs-mapa-ruta\" data-mapa=\"via-verde-del-plazaola\"></div>"
+      },
+      {
+        "type": "html",
+        "value": "<p>La línea y el perfil salen de OpenStreetMap, de Pamplona a Andoain. La fundación tiene también un <a href=\"https://viasverdes.com/itinerarios/plazaola-leitzaran/mapa.asp\" rel=\"noopener noreferrer\">mapa oficial de la vía verde</a>.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Tramos de la Vía Verde del Plazaola</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Estos son los puntos de referencia de la ficha oficial, en el sentido de Pamplona a Andoain. La columna «Km» es la distancia desde Pamplona; el punto kilométrico es el de los hitos de la vía, que cuentan desde Andoain.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<table><thead><tr><th>Lugar</th><th>Km</th><th>Punto kilométrico</th><th>Qué hay</th></tr></thead><tbody><tr><td>Pamplona/Iruña</td><td>0</td><td>77</td><td>Inicio. Tramo abierto en 2024, cerca de la carretera</td></tr><tr><td>Sarasa</td><td>9,6</td><td>67,4</td><td>Pueblo pequeño junto a la N-240-A</td></tr><tr><td>Irurtzun</td><td>19,2</td><td>57,8</td><td>Antigua estación (desaparecida) y área de autocaravanas</td></tr><tr><td>Área de Kaxarna</td><td>22</td><td>55</td><td>Área de descanso tras el desfiladero de Dos Hermanas</td></tr><tr><td>Latasa</td><td>24,5</td><td>52,5</td><td>Estación con centro de la bicicleta y enlace con la Vía Verde del Bidasoa</td></tr><tr><td>Sanmigeltxo</td><td>29</td><td>48</td><td>Área de descanso; después, más de 4 km de bosque</td></tr><tr><td>Lekunberri</td><td>34</td><td>43</td><td>Estación con oficina de turismo, bar-restaurante, baños y alquiler de bicis</td></tr><tr><td>Leitza</td><td>49</td><td>28</td><td>Estación con albergue y servicio de bicis</td></tr><tr><td>Límite Navarra–Gipuzkoa</td><td>56</td><td>21</td><td>Empieza el valle del Leitzaran</td></tr><tr><td>Minas del Plazaola</td><td>57</td><td>20</td><td>Hornos de calcinación y cargaderos, a 50 m de la vía</td></tr><tr><td>Ameraun</td><td>59</td><td>18</td><td>Acueducto sobre la vía y antiguo apeadero</td></tr><tr><td>Olloki</td><td>66</td><td>11</td><td>Restos de ferrería y estación; último cruce del río</td></tr><tr><td>Txapela de Bertxin</td><td>70</td><td>7</td><td>Entrada en el término de Andoain</td></tr><tr><td>Andoain</td><td>77</td><td>0</td><td>Final, con estaciones de tren de Cercanías</td></tr></tbody></table>"
+      },
+      {
+        "type": "html",
+        "value": "<h3>De Pamplona a Irurtzun: unos 19 km</h3>"
+      },
+      {
+        "type": "html",
+        "value": "<p>El tramo más nuevo sale de Pamplona cerca de la carretera, por campos de cereal y bosquetes de quejigos y encinas. Entre Erice de Iza y Aizkorbe la autopista A-15 obligó a dejar el trazado del tren, y hay cuestas de más del 10 %. Después llega el viaducto de Gulina: 190 m, 18 arcos y 13 m de altura, el más largo de la línea. Merece la pena bajar a verlo desde abajo.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h3>De Irurtzun a Lekunberri: unos 15 km</h3>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Nada más salir de Irurtzun se entra en el desfiladero de Dos Hermanas, y el paisaje se vuelve verde y de bosque. Al principio hay un tramo de 950 m por la carretera NA-1300 con dos túneles señalizados y con semáforo: ve con cuidado. Hasta Lekunberri hay que estar atento a las señales para no perderse. Por el camino quedan la estación de Latasa, donde empieza el enlace con el Bidasoa, y la cascada de Ixkier, junto a Mugiro.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h3>De Lekunberri a Leitza: unos 15 km de túneles</h3>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Es el tramo más especial. No pasa por ningún pueblo y tiene 17 túneles, entre ellos el de Uitzi, de unos 2,7 km, y el de Leitza, de 650 m. La fundación presenta el de Uitzi como el túnel más largo de las vías verdes de Europa. Marca la divisoria entre el Cantábrico y el Mediterráneo, y desde aquí la vía baja hasta Andoain.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h3>De Leitza a Andoain: unos 28 km de bajada</h3>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Hasta el límite con Gipuzkoa la vía va asfaltada y comparte acceso con caseríos. Luego entra en el valle del Leitzaran, Biotopo Protegido, con 32 túneles más y muchos puentes sobre el río. Por el camino están las minas del Plazaola, el acueducto de Ameraun y la roca de la Txapela de Bertxin. Antes de Andoain, el parque rural de Otieta tiene un centro de visitantes con alquiler de bicis.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Avisos antes de salir</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<ul><li><strong>Lleva luz:</strong> los túneles largos están iluminados, pero la fundación recomienda llevar luz en la bici o un frontal por si falla el alumbrado.</li><li><strong>Camiones de madera:</strong> en el valle del Leitzaran hay explotación forestal y en algunas épocas pasan camiones por la vía.</li><li><strong>Túnel cerrado en el Leitzaran:</strong> obliga a bajar por una pista ancha hasta el río y volver a subir.</li><li><strong>Túnel de Otieta:</strong> la ficha oficial dice que se cerró en 2023 por obras. Si sigue cerrado, hay que bajar a la carretera y volver a subir por un sendero hasta la vía, pasando bajo el viaducto de Auzokalte.</li><li><strong>Consulta el estado:</strong> hay avisos de incidencias para <a href=\"https://www.gipuzkoa.eus/es/web/bizikletaz/avisos\" rel=\"noopener noreferrer\">Gipuzkoa</a> y un <a href=\"https://www.google.com/maps/d/u/0/edit?mid=1JcI0txfyGoF-i9m-ssUtW4JO0R4UCMnS&usp=sharing\" rel=\"noopener noreferrer\">mapa de incidencias de Navarra</a>.</li></ul>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>En qué sentido hacer la Vía Verde del Plazaola</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p>De Pamplona a Andoain subes poco a poco hasta el túnel de Uitzi y luego tienes 33 km de bajada. Al revés, la subida larga es la del valle del Leitzaran. La fundación describe la ruta desde Pamplona, pero también recomienda empezar en Andoain, adonde se llega en tren de Cercanías desde San Sebastián.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Si solo tienes un día y quieres lo más bonito, el tramo de Lekunberri a Andoain junta los túneles largos y el valle del Leitzaran, y son unos 43 km con la mayor parte de bajada.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Servicios, alquiler de bicis y dónde dormir</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Las antiguas estaciones son los puntos con más servicios:</p>"
+      },
+      {
+        "type": "html",
+        "value": "<ul><li><strong>Latasa:</strong> centro logístico de la bicicleta en el antiguo almacén. A finales de 2026 la ficha oficial lo da en fase de contratación: pregunta en la oficina de turismo de Lekunberri.</li><li><strong>Lekunberri:</strong> oficina de turismo, sede del Consorcio Turístico del Plazaola, bar-restaurante en la antigua cantina, baños, alquiler de bicis y servicio de transfer. Hay camping junto a la vía.</li><li><strong>Leitza:</strong> albergue en la estación y espacio para el servicio de bicis.</li><li><strong>Otieta (Andoain):</strong> centro de visitantes del Leitzaran, con información turística y alquiler de bicis.</li><li><strong>Irurtzun:</strong> área de autocaravanas.</li></ul>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Los teléfonos y contactos de cada servicio están en los <a href=\"https://viasverdes.com/itinerarios/plazaola-leitzaran/datos-practicos.asp\" rel=\"noopener noreferrer\">datos prácticos de la ficha oficial</a>. Si quieres acampar, mira antes la guía de <a href=\"/acampada-libre/\">acampada libre</a>.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Cómo llegar y cómo volver</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Andoain tiene dos estaciones de Cercanías de la línea de San Sebastián. Desde Andoain también puedes llegar a San Sebastián pedaleando: son unos 14 km, casi todos por carril bici, pasando por Urnieta, Hernani y Astigarraga.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Como la ruta es lineal, piensa antes cómo vas a volver. En Lekunberri ofrecen transfer, y las empresas de alquiler de bicis de la zona hacen traslados. Así puedes dejar el coche en un extremo y volver al final del día.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Con niños: qué tramo elegir</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Para ir con niños, elige un tramo y no la ruta entera. El tramo de Leitza al límite con Gipuzkoa va asfaltado y la fundación lo recomienda para personas con movilidad reducida. Evita el tramo de Erice de Iza a Aizkorbe, que tiene las cuestas fuertes, y el paso de 950 m por carretera de Irurtzun.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Preguntas frecuentes sobre la Vía Verde del Plazaola</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<div class=\"bs-faq\"><details><summary>¿Cuántos kilómetros tiene la Vía Verde del Plazaola?</summary><div><p>77,21 km entre Pamplona y Andoain, según la ficha oficial de la Fundación de los Ferrocarriles Españoles. El tren original tenía 84 km.</p></div></details><details><summary>¿Dónde empieza la Vía Verde del Plazaola?</summary><div><p>En Pamplona/Iruña, y termina en Andoain (Gipuzkoa). Los puntos kilométricos se cuentan desde Andoain, así que en el camino irás descontando.</p></div></details><details><summary>¿Cuántos túneles tiene la Vía Verde del Plazaola?</summary><div><p>53. El más largo es el de Uitzi, de unos 2,7 km. Está iluminado, igual que el de Leitza, pero conviene llevar luz por si falla el alumbrado.</p></div></details><details><summary>¿Es dura la Vía Verde del Plazaola?</summary><div><p>Es casi llana, salvo el tramo entre Erice de Iza y Aizkorbe, con rampas de más del 10 %. De Uitzi a Andoain son 33 km de bajada.</p></div></details><details><summary>¿Se puede hacer en un día?</summary><div><p>Sí, son 77 km casi llanos. Si prefieres ir con calma, hazla en dos días durmiendo en Lekunberri o en el albergue de Leitza.</p></div></details><details><summary>¿Dónde se alquilan bicis?</summary><div><p>En Lekunberri, en el centro de visitantes del Leitzaran en Otieta (Andoain) y con empresas de la zona que también hacen transfer.</p></div></details></div>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Otras rutas cerca del Plazaola</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Desde Latasa puedes enlazar con la Vía Verde del Bidasoa, que forma parte de la <a href=\"/eurovelo/eurovelo-1/\">EuroVelo 1</a>. Si te gustan los túneles, mira la <a href=\"/rutas/via-verde-de-la-sierra/\">Vía Verde de la Sierra</a> o la de <a href=\"/rutas/via-verde-ojos-negros/\">Ojos Negros</a>. Tienes todas comparadas en <a href=\"/rutas/vias-verdes-de-espana/\">vías verdes de España</a>, y más ideas en las <a href=\"/rutas/mejores-rutas-en-espana-para-cicloturismo/\">rutas de cicloturismo en España</a>.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h2 id=\"bsv-fuentes\">Fuentes y última actualización</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p><strong>Última revisión:</strong> 27 de diciembre de 2026. La guía se actualiza cuando cambia el estado de la vía.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<ul><li>Fundación de los Ferrocarriles Españoles, Vías Verdes: <a href=\"https://viasverdes.com/itinerarios/plazaola-leitzaran/\" rel=\"noopener noreferrer\">ficha técnica</a>, <a href=\"https://viasverdes.com/itinerarios/plazaola-leitzaran/descripcion-de-la-ruta.asp\" rel=\"noopener noreferrer\">descripción de la ruta</a> (puntos kilométricos, túneles, pendientes, servicios y avisos), <a href=\"https://viasverdes.com/itinerarios/plazaola-leitzaran/datos-practicos.asp\" rel=\"noopener noreferrer\">datos prácticos</a> e <a href=\"https://viasverdes.com/itinerarios/plazaola-leitzaran/historia-del-ferrocarril.asp\" rel=\"noopener noreferrer\">historia del ferrocarril</a>. La ficha da el túnel de Uitzi como de 2,7 km y la historia del ferrocarril, de 2.630 m.</li><li>OpenStreetMap: traza de la vía verde, para el mapa y el perfil.</li></ul>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Si has hecho la vía hace poco y algo ha cambiado (túneles, obras, servicios), avísanos para actualizar la guía.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<p><strong>¿Preparando tu próxima ruta en bici?</strong></p>"
       }
     ]
   }
