@@ -7695,7 +7695,7 @@
   },
   {
     "path": "/rutas/mejores-rutas-en-espana-para-cicloturismo",
-    "title": "Rutas de cicloturismo en España: 15 guías con mapa y etapas",
+    "title": "Rutas de cicloturismo en España: 16 guías con mapa y etapas",
     "excerpt": "Las mejores rutas de cicloturismo en España con guía propia: vías verdes para empezar y rutas de varios días como la Vía de la Plata, el Camino del Cid, la Transpirenaica o Montañas Vacías.",
     "image": "/images/content/1f9890c8041b315b.jpg",
     "date": "2026-12-26",
@@ -7715,11 +7715,11 @@
       },
       {
         "type": "html",
-        "value": "<h2>Las 15 rutas de un vistazo</h2>"
+        "value": "<h2>Las 16 rutas de un vistazo</h2>"
       },
       {
         "type": "html",
-        "value": "<table><thead><tr><th>Ruta</th><th>Distancia</th><th>Tipo</th><th>Plan de la guía</th></tr></thead><tbody><tr><td><a href=\"/rutas/senda-del-oso-en-bicicleta/\">Senda del Oso</a></td><td>Unos 34 km</td><td>Vía verde casi llana</td><td>1 día</td></tr><tr><td><a href=\"/rutas/via-verde-de-la-sierra/\">Vía Verde de la Sierra</a></td><td>36,5 km</td><td>Vía verde con túneles</td><td>1 día</td></tr><tr><td><a href=\"/rutas/via-verde-del-bidasoa/\">Vía Verde del Bidasoa</a></td><td>42 km</td><td>Vía verde junto al río</td><td>1 día</td></tr><tr><td><a href=\"/rutas/via-verde-del-tajuna/\">Vía Verde del Tajuña</a></td><td>66,67 km</td><td>Vía verde junto al río</td><td>1 o 2 días</td></tr><tr><td><a href=\"/rutas/via-verde-del-plazaola/\">Vía Verde del Plazaola</a></td><td>77 km</td><td>Vía verde con 53 túneles</td><td>1 o 2 días</td></tr><tr><td><a href=\"/rutas/ruta-del-carrilet/\">Ruta del Carrilet</a></td><td>93,7 km</td><td>Vía verde</td><td>En dos tramos</td></tr><tr><td><a href=\"/rutas/via-verde-ojos-negros/\">Vía Verde de Ojos Negros</a></td><td>221 km</td><td>Vía verde</td><td>3 etapas</td></tr><tr><td><a href=\"/rutas/etapas-pirinexus/\">Pirinexus</a></td><td>360 km</td><td>Circular, terreno mixto</td><td>3 a 8 días</td></tr><tr><td><a href=\"/rutas/transnevada-en-bicicleta/\">Transnevada</a></td><td>429–453 km</td><td>Vuelta a Sierra Nevada</td><td>8 etapas</td></tr><tr><td><a href=\"/rutas/via-verde-santander-mediterraneo/\">Santander–Mediterráneo</a></td><td>535 km (unos 700 hasta el mar)</td><td>Camino Natural</td><td>10 días</td></tr><tr><td><a href=\"/rutas/ruta-montanas-vacias/\">Montañas Vacías</a></td><td>680 km</td><td>Bikepacking, circular</td><td>Varios días</td></tr><tr><td><a href=\"/rutas/transpirenaica-en-bicicleta/\">Transpirenaica</a></td><td>720–1.125 km</td><td>Carretera, BTT o gravel</td><td>6 a 16 días</td></tr><tr><td><a href=\"/rutas/via-de-la-plata-en-bicicleta/\">Vía de la Plata</a></td><td>980 km</td><td>Camino histórico</td><td>15 días</td></tr><tr><td><a href=\"/rutas/camino-del-cid-en-bicicleta/\">Camino del Cid</a></td><td>1.485 km</td><td>Ruta señalizada</td><td>7 rutas, 25 etapas</td></tr><tr><td><a href=\"/rutas/transandalus-en-bicicleta/\">TransAndalus</a></td><td>2.188 km</td><td>BTT circular, sin señalizar</td><td>76 tramos</td></tr></tbody></table>"
+        "value": "<table><thead><tr><th>Ruta</th><th>Distancia</th><th>Tipo</th><th>Plan de la guía</th></tr></thead><tbody><tr><td><a href=\"/rutas/donana-en-bicicleta/\">Doñana en bici</a></td><td>De 5,7 a 24,5 km</td><td>Carriles oficiales y playa</td><td>1 día por carril</td></tr><tr><td><a href=\"/rutas/senda-del-oso-en-bicicleta/\">Senda del Oso</a></td><td>Unos 34 km</td><td>Vía verde casi llana</td><td>1 día</td></tr><tr><td><a href=\"/rutas/via-verde-de-la-sierra/\">Vía Verde de la Sierra</a></td><td>36,5 km</td><td>Vía verde con túneles</td><td>1 día</td></tr><tr><td><a href=\"/rutas/via-verde-del-bidasoa/\">Vía Verde del Bidasoa</a></td><td>42 km</td><td>Vía verde junto al río</td><td>1 día</td></tr><tr><td><a href=\"/rutas/via-verde-del-tajuna/\">Vía Verde del Tajuña</a></td><td>66,67 km</td><td>Vía verde junto al río</td><td>1 o 2 días</td></tr><tr><td><a href=\"/rutas/via-verde-del-plazaola/\">Vía Verde del Plazaola</a></td><td>77 km</td><td>Vía verde con 53 túneles</td><td>1 o 2 días</td></tr><tr><td><a href=\"/rutas/ruta-del-carrilet/\">Ruta del Carrilet</a></td><td>93,7 km</td><td>Vía verde</td><td>En dos tramos</td></tr><tr><td><a href=\"/rutas/via-verde-ojos-negros/\">Vía Verde de Ojos Negros</a></td><td>221 km</td><td>Vía verde</td><td>3 etapas</td></tr><tr><td><a href=\"/rutas/etapas-pirinexus/\">Pirinexus</a></td><td>360 km</td><td>Circular, terreno mixto</td><td>3 a 8 días</td></tr><tr><td><a href=\"/rutas/transnevada-en-bicicleta/\">Transnevada</a></td><td>429–453 km</td><td>Vuelta a Sierra Nevada</td><td>8 etapas</td></tr><tr><td><a href=\"/rutas/via-verde-santander-mediterraneo/\">Santander–Mediterráneo</a></td><td>535 km (unos 700 hasta el mar)</td><td>Camino Natural</td><td>10 días</td></tr><tr><td><a href=\"/rutas/ruta-montanas-vacias/\">Montañas Vacías</a></td><td>680 km</td><td>Bikepacking, circular</td><td>Varios días</td></tr><tr><td><a href=\"/rutas/transpirenaica-en-bicicleta/\">Transpirenaica</a></td><td>720–1.125 km</td><td>Carretera, BTT o gravel</td><td>6 a 16 días</td></tr><tr><td><a href=\"/rutas/via-de-la-plata-en-bicicleta/\">Vía de la Plata</a></td><td>980 km</td><td>Camino histórico</td><td>15 días</td></tr><tr><td><a href=\"/rutas/camino-del-cid-en-bicicleta/\">Camino del Cid</a></td><td>1.485 km</td><td>Ruta señalizada</td><td>7 rutas, 25 etapas</td></tr><tr><td><a href=\"/rutas/transandalus-en-bicicleta/\">TransAndalus</a></td><td>2.188 km</td><td>BTT circular, sin señalizar</td><td>76 tramos</td></tr></tbody></table>"
       },
       {
         "type": "html",
@@ -7768,6 +7768,14 @@
       {
         "type": "html",
         "value": "<figure><img src=\"/images/content/927d63fc80777967.jpg\" loading=\"lazy\" alt=\"Vía Verde de Ojos Negros en bicicleta\"></figure>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Rutas cortas en espacios naturales</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<h3><a href=\"/rutas/donana-en-bicicleta/\">Doñana en bici</a></h3><p>Cuatro carriles cicloturistas oficiales de 5,7 a 24,5 km y la playa del Parque Nacional, de Matalascañas al Guadalquivir. La guía explica qué está permitido, porque en el Parque Nacional la bici solo va por la playa y los caminos habilitados. <a href=\"/rutas/donana-en-bicicleta/\">Ver la guía</a>.</p>"
       },
       {
         "type": "html",
@@ -17873,6 +17881,204 @@
       {
         "type": "html",
         "value": "<p>Si has hecho la vía hace poco y algo ha cambiado (obras, cruces, servicios), avísanos para actualizar la guía.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<p><strong>¿Preparando tu próxima ruta en bici?</strong></p>"
+      }
+    ]
+  },
+  {
+    "path": "/rutas/donana-en-bicicleta",
+    "title": "Doñana en bicicleta: carriles oficiales, playa y qué está permitido",
+    "excerpt": "Doñana en bici: los cuatro carriles cicloturistas oficiales de la Junta, la playa del Parque Nacional de Matalascañas al Guadalquivir y qué está permitido y prohibido.",
+    "image": "/images/routes.jpg",
+    "date": "2026-12-27",
+    "kind": "article",
+    "blocks": [
+      {
+        "type": "html",
+        "value": "<p><strong>En Doñana no hay una ruta en bici de punta a punta: el Parque Nacional solo se puede recorrer en bici por la playa y por los caminos habilitados.</strong> Alrededor, en el Parque Natural, la Junta de Andalucía tiene cuatro carriles cicloturistas señalizados, de 5,7 a 24,5 km, entre pinares y arenales.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Guía hecha con las fichas oficiales de la Junta y con la norma que regula Doñana (<a href=\"#bsv-fuentes\">ver fuentes</a>). Aquí tienes qué está permitido, los cuatro carriles, la playa de Matalascañas a la desembocadura del Guadalquivir, y cómo llegar a cada uno.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<div class=\"bs-ficha\"><div><i class=\"bs-i\" data-i=\"mapa\"></i><span>Carriles oficiales</span><strong>4</strong></div><div><i class=\"bs-i\" data-i=\"bici\"></i><span>Longitud</span><strong>De 5,7 a 24,5 km</strong></div></div>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Qué está permitido en bici en Doñana</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Doñana tiene dos figuras de protección: el Parque Nacional, en el centro, y el Parque Natural, alrededor. La norma que los ordena es el <a href=\"https://www.juntadeandalucia.es/boja/2016/185/1\" rel=\"noopener noreferrer\">Decreto 142/2016 de la Junta de Andalucía</a> (BOJA n.º 185, 26 de septiembre de 2016). Dice esto sobre la bici:</p>"
+      },
+      {
+        "type": "html",
+        "value": "<ul><li><strong>Se puede ir en bici libremente</strong> por equipamientos públicos, caminos y pistas forestales donde no haya una limitación de acceso.</li><li><strong>Está prohibido</strong> ir en bici campo a través y por senderos que son solo para ir a pie.</li><li><strong>En el Parque Nacional</strong>, la bici es compatible en la playa y en los caminos habilitados para ello. En la zona de la playa, la norma recoge expresamente «el senderismo y el cicloturismo por la playa».</li></ul>"
+      },
+      {
+        "type": "html",
+        "value": "<p>En la práctica: dentro del Parque Nacional, la bici va por la playa. Para pedalear entre pinares, usa los carriles cicloturistas del Parque Natural.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Datos clave</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<table><tbody><tr><th>Carriles oficiales</th><td>El Arrayán (5,7 km), El Asperillo (24,5 km), Pinar de la Algaida (7 km) y Pinares de Aznalcázar – Puebla del Río (21,9 km, circular)</td></tr><tr><th>Playa</th><td>Del final de Matalascañas a la desembocadura del Guadalquivir, unos 28 km según el mapa. Solo si la marea lo permite</td></tr><tr><th>Dificultad</th><td>Baja en tres carriles y media en El Asperillo, según las fichas oficiales</td></tr><tr><th>Firme</th><td>Hormigón en El Arrayán. Pistas forestales y arena en el resto</td></tr><tr><th>Provincias</th><td>Huelva, Sevilla y Cádiz</td></tr><tr><th>Prohibido</th><td>Campo a través y senderos solo peatonales</td></tr></tbody></table>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Mapa de Doñana en bici</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<div class=\"bs-mapa-ruta\" data-mapa=\"donana-en-bicicleta\"></div>"
+      },
+      {
+        "type": "html",
+        "value": "<p>En verde, los cuatro carriles oficiales, con el trazado que publica la Junta de Andalucía. En línea discontinua, la playa del Parque Nacional, dibujada con la línea de costa de OpenStreetMap. No hay GPX propio: los trazados oficiales están en el <a href=\"https://www.juntadeandalucia.es/medioambiente/portal/web/ventanadelvisitante/buscador-de-senderos-y-carriles-cicloturistas\" rel=\"noopener noreferrer\">buscador de senderos y carriles de la Ventana del Visitante</a>.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Los cuatro carriles cicloturistas oficiales</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<table><thead><tr><th>Carril</th><th>Dónde</th><th>Distancia</th><th>Trazado</th><th>Dificultad</th></tr></thead><tbody><tr><td><a href=\"https://www.juntadeandalucia.es/medioambiente/portal/web/ventanadelvisitante/detalle-buscador-mapa/-/asset_publisher/Jlbxh2qB3NwR/content/el-array%C3%A1n/255035\" rel=\"noopener noreferrer\">El Arrayán</a></td><td>Hinojos (Huelva)</td><td>5,7 km</td><td>Lineal</td><td>Baja</td></tr><tr><td><a href=\"https://www.juntadeandalucia.es/medioambiente/portal/web/ventanadelvisitante/detalle-buscador-mapa/-/asset_publisher/Jlbxh2qB3NwR/content/el-asperillo-1/255035\" rel=\"noopener noreferrer\">El Asperillo</a></td><td>Almonte y Moguer (Huelva)</td><td>24,5 km</td><td>Lineal</td><td>Media</td></tr><tr><td><a href=\"https://www.juntadeandalucia.es/medioambiente/portal/web/ventanadelvisitante/detalle-buscador-mapa/-/asset_publisher/Jlbxh2qB3NwR/content/pinar-de-la-algaida-1/255035\" rel=\"noopener noreferrer\">Pinar de la Algaida</a></td><td>Sanlúcar de Barrameda (Cádiz)</td><td>7 km</td><td>Lineal o circular</td><td>Baja</td></tr><tr><td><a href=\"https://www.juntadeandalucia.es/medioambiente/portal/web/ventanadelvisitante/detalle-buscador-mapa/-/asset_publisher/Jlbxh2qB3NwR/content/pinares-de-aznalc%C3%A1zar-puebla-del-r%C3%ADo/255035\" rel=\"noopener noreferrer\">Pinares de Aznalcázar – Puebla del Río</a></td><td>Aznalcázar y La Puebla del Río (Sevilla)</td><td>21,9 km</td><td>Circular</td><td>Baja</td></tr></tbody></table>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Las distancias son las de las fichas oficiales, solo ida en los lineales.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h3>El Arrayán: 5,7 km de hormigón y sombra</h3>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Es el más cómodo de los cuatro. Tiene firme de hormigón, mucha sombra, señales, pasarelas para cruzar los arroyos y poca pendiente, así que se puede hacer en cualquier época del año. Va junto a la pista forestal asfaltada del Arrayán, que une Hinojos con la aldea de El Rocío, por el monte público Los Propios, y termina en el cámping Doñarrayán.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Se llega por la A-484 en dirección a Almonte, pasado Hinojos: el inicio está señalizado en la carretera. La ficha pide cuidado al cruzar la pista asfaltada y silencio, porque por la zona vive el lince ibérico.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h3>El Asperillo: el carril de la costa desde Matalascañas</h3>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Es el más largo: 24,5 km de ida según la ficha oficial, con dificultad media. Sale de Matalascañas entre pinares y matorral mediterráneo, hacia Mazagón. Pasa junto al aparcamiento de Cuesta Maneli, donde un sendero a pie lleva a un mirador sobre el acantilado. El trazado que publica la Junta en su mapa mide unos 16 km, menos que la ficha.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<p>La Junta también menciona un carril bici que sale de Matalascañas y llega a la torre almenara en ruinas del Pico del Loro. Desde allí, si la marea lo permite, se puede volver por la playa.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h3>Pinar de la Algaida: 7 km en Sanlúcar</h3>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Recorre uno de los mayores pinares de pino piñonero de la costa noroeste de Cádiz, repoblado por los duques de Medina Sidonia en el siglo XV. Puedes hacer un recorrido lineal de unos 4,6 km o una vuelta circular de 3,1 km. La ficha oficial le da 7 km y unos 20 minutos.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Desde Sanlúcar de Barrameda, toma la carretera de Bonanza. Al final está la entrada al pinar y, a la derecha, el inicio del carril.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h3>Pinares de Aznalcázar – Puebla del Río: 22 km en circular</h3>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Es una vuelta de 21,9 km por pistas forestales y vías pecuarias. Sale de la casa forestal Dehesa Nueva, sigue por el Cordel de los Playeros entre pinos, jaras y lentiscos, y vuelve por la Cañada Real de los Isleños, entre dehesas de encinas y frutales. Es casi llana, con algún repecho. Lo que más cuesta es la arena acumulada en algunos tramos.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Desde Aznalcázar, ve hacia Pilas. Pasadas dos rotondas hay señales hacia los pinares. En esta zona hay un núcleo de lince ibérico, de los más importantes de la comarca.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>La playa del Parque Nacional en bici</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p>La playa es la única parte del Parque Nacional por donde puedes pedalear sin guía. Va desde el final de Matalascañas hasta la desembocadura del Guadalquivir, frente a Sanlúcar: unos 28 km de arena según el mapa, sin pueblos ni servicios por el camino.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<ul><li><strong>Marea:</strong> la Junta dice que se puede volver por la playa «si la marea lo permite». Mira la tabla de mareas antes de salir y evita la marea alta.</li><li><strong>No salgas de la playa:</strong> la zona permitida llega hasta el pie de la primera fila de dunas. Entrar en las dunas o en el pinar es ir campo a través, y está prohibido.</li><li><strong>El final:</strong> la playa acaba en el río, frente a Sanlúcar. No hay puente, así que tendrás que volver por el mismo camino si no has organizado antes cómo cruzar. En las fuentes oficiales consultadas no aparece un barco para cruzar con bici. Pregunta en el centro de visitantes antes de ir.</li><li><strong>Agua y sol:</strong> no hay sombra ni fuentes. Lleva agua de sobra.</li></ul>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Avisos antes de salir</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<ul><li><strong>Arena:</strong> en las pistas de arena suelta la bici se hunde. Una bici de montaña o gravel con ruedas anchas va mucho mejor.</li><li><strong>Fauna:</strong> no hagas ruido y no des comida a los animales. En la zona vive el lince ibérico.</li><li><strong>Caza:</strong> las fichas oficiales avisan de que puede haber actividad de caza alrededor. Los equipamientos de uso público son zonas de seguridad.</li><li><strong>Cobertura:</strong> no siempre hay. Lleva el móvil cargado (112), un kit de reparación, casco y luces si vas a volver tarde.</li><li><strong>Senderos peatonales:</strong> muchos senderos de Doñana, como los de los centros de visitantes, son solo a pie. Deja la bici antes.</li></ul>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Rutas guiadas en bici</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Para ver el Parque Nacional por dentro, más allá de la playa, están las visitas con empresas autorizadas. La Junta lista en la <a href=\"https://www.juntadeandalucia.es/medioambiente/portal/web/ventanadelvisitante/detalle-buscador-mapa/-/asset_publisher/Jlbxh2qB3NwR/content/do%C3%B1ana-5/255035\" rel=\"noopener noreferrer\">página del Parque Natural</a> las empresas autorizadas, entre ellas una de rutas guiadas en bici de montaña con base en la Dehesa de Abajo, en La Puebla del Río.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Cómo llegar</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Los carriles están lejos unos de otros: El Arrayán y El Asperillo en Huelva, el de Aznalcázar en Sevilla y el de la Algaida en Cádiz, al otro lado del Guadalquivir. Lo práctico es elegir uno o dos y llegar en coche o en autobús al pueblo más cercano: Hinojos o El Rocío para El Arrayán, Matalascañas para El Asperillo y la playa, Aznalcázar para los pinares y Sanlúcar para la Algaida. Si vas a acampar, mira antes la guía de <a href=\"/acampada-libre/\">acampada libre</a>: en un espacio protegido solo se puede en los sitios habilitados.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Con niños: qué carril elegir</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p>El Arrayán es el mejor para ir con niños: es corto, de hormigón, con sombra y casi llano. El Pinar de la Algaida también es fácil y tiene una vuelta circular de 3,1 km. La playa y El Asperillo son largos y sin servicios por el camino.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Preguntas frecuentes sobre Doñana en bici</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<div class=\"bs-faq\"><details><summary>¿Se puede entrar en bici en el Parque Nacional de Doñana?</summary><div><p>Solo por la playa y por los caminos habilitados para ello. Ir campo a través y por senderos solo peatonales está prohibido en todo el Espacio Natural, según el Decreto 142/2016.</p></div></details><details><summary>¿Se puede ir en bici por la playa de Matalascañas a Sanlúcar?</summary><div><p>Sí: la norma considera compatible el cicloturismo por la playa del Parque Nacional. Son unos 28 km de arena hasta la desembocadura del Guadalquivir. Hazlo con marea baja y sin salir de la playa.</p></div></details><details><summary>¿Qué carriles bici hay en Doñana?</summary><div><p>La Junta tiene cuatro carriles cicloturistas oficiales: El Arrayán, El Asperillo, Pinar de la Algaida y Pinares de Aznalcázar – Puebla del Río.</p></div></details><details><summary>¿Cuál es el más fácil?</summary><div><p>El Arrayán: 5,7 km de hormigón con sombra, entre Hinojos y El Rocío.</p></div></details><details><summary>¿Hay GPX de los carriles?</summary><div><p>Los trazados oficiales están en el buscador de senderos y carriles de la Ventana del Visitante de la Junta de Andalucía.</p></div></details></div>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Otras rutas en bici por Andalucía</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Si buscas varios días, mira la <a href=\"/rutas/transandalus-en-bicicleta/\">TransAndalus</a> o la <a href=\"/rutas/via-verde-de-la-sierra/\">Vía Verde de la Sierra</a>. Tienes todas las guías en las <a href=\"/rutas/mejores-rutas-en-espana-para-cicloturismo/\">rutas de cicloturismo en España</a>.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h2 id=\"bsv-fuentes\">Fuentes y última actualización</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p><strong>Última revisión:</strong> 27 de diciembre de 2026. La guía se actualiza cuando cambian las normas o los carriles.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<ul><li>Junta de Andalucía, <a href=\"https://www.juntadeandalucia.es/boja/2016/185/1\" rel=\"noopener noreferrer\">Decreto 142/2016, de 2 de agosto</a> (BOJA n.º 185, 26/09/2016): Plan de Ordenación de los Recursos Naturales del Espacio Natural Doñana, apartados 8.4.4 (cicloturismo) y 8.6.1.3 (zona de uso moderado del Parque Nacional, la playa).</li><li><a href=\"https://www.miteco.gob.es/content/dam/miteco/es/parques-nacionales-oapn/red-parques-nacionales/gestion/prug_donana_tcm30-65145.pdf\" rel=\"noopener noreferrer\">Plan Rector de Uso y Gestión del Parque Nacional de Doñana</a> (2004): la zona de uso moderado es la playa hasta el pie del primer tren de dunas.</li><li>Ventana del Visitante (Junta de Andalucía): fichas de los carriles <a href=\"https://www.juntadeandalucia.es/medioambiente/portal/web/ventanadelvisitante/detalle-buscador-mapa/-/asset_publisher/Jlbxh2qB3NwR/content/el-array%C3%A1n/255035\" rel=\"noopener noreferrer\">El Arrayán</a>, <a href=\"https://www.juntadeandalucia.es/medioambiente/portal/web/ventanadelvisitante/detalle-buscador-mapa/-/asset_publisher/Jlbxh2qB3NwR/content/el-asperillo-1/255035\" rel=\"noopener noreferrer\">El Asperillo</a>, <a href=\"https://www.juntadeandalucia.es/medioambiente/portal/web/ventanadelvisitante/detalle-buscador-mapa/-/asset_publisher/Jlbxh2qB3NwR/content/pinar-de-la-algaida-1/255035\" rel=\"noopener noreferrer\">Pinar de la Algaida</a> y <a href=\"https://www.juntadeandalucia.es/medioambiente/portal/web/ventanadelvisitante/detalle-buscador-mapa/-/asset_publisher/Jlbxh2qB3NwR/content/pinares-de-aznalc%C3%A1zar-puebla-del-r%C3%ADo/255035\" rel=\"noopener noreferrer\">Pinares de Aznalcázar – Puebla del Río</a>, y <a href=\"https://www.juntadeandalucia.es/medioambiente/portal/web/ventanadelvisitante/detalle-buscador-mapa/-/asset_publisher/Jlbxh2qB3NwR/content/do%C3%B1ana-5/255035\" rel=\"noopener noreferrer\">página del Parque Natural de Doñana</a>.</li><li>Trazado de los carriles: REDIAM, Red de Información Ambiental de Andalucía (Junta de Andalucía). Línea de costa: OpenStreetMap.</li></ul>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Si has ido hace poco y algo ha cambiado (carriles cerrados, arena, avisos), avísanos para actualizar la guía.</p>"
       },
       {
         "type": "html",

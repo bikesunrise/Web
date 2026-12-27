@@ -14,6 +14,7 @@ import transandalusEnBicicleta from '@/data/guias/transandalus-en-bicicleta.json
 import viaVerdeDelPlazaola from '@/data/guias/via-verde-del-plazaola.json';
 import viaVerdeDelBidasoa from '@/data/guias/via-verde-del-bidasoa.json';
 import viaVerdeDelTajuna from '@/data/guias/via-verde-del-tajuna.json';
+import donanaEnBicicleta from '@/data/guias/donana-en-bicicleta.json';
 import rutaMontanasVacias from '@/data/guias/ruta-montanas-vacias.json';
 import type { Guia } from '@/components/GuiaRuta';
 
@@ -32,5 +33,6 @@ export const GUIAS: Record<string, Guia> = {
   '/rutas/via-verde-del-plazaola': viaVerdeDelPlazaola as unknown as Guia,
   '/rutas/via-verde-del-bidasoa': viaVerdeDelBidasoa as unknown as Guia,
   '/rutas/via-verde-del-tajuna': viaVerdeDelTajuna as unknown as Guia,
+  '/rutas/donana-en-bicicleta': donanaEnBicicleta as unknown as Guia,
   '/rutas/ruta-montanas-vacias': rutaMontanasVacias as unknown as Guia,
 };
