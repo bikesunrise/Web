@@ -119,591 +119,243 @@
   },
   {
     "path": "/accesorios-de-cicloturismo",
-    "title": "Accesorios de cicloturismo",
-    "excerpt": "Accesorios de Cicloturismo Cuando planificas un viaje en bicicleta, elegir los accesorios de cicloturismo correctos puede marcar la diferencia entre una aventura cómoda y bien equipada o un trayecto con más dificultades. Los accesorios de cicloturismo te ayudan a mejorar la segur",
+    "title": "Accesorios de cicloturismo: qué llevar y guías de cada uno",
+    "excerpt": "Accesorios de cicloturismo: lo imprescindible para un viaje en bici (herramienta, repuestos, luces) y el índice de todas nuestras guías de material, de los pedales al panel solar.",
     "image": "/images/content/32c9f7cc3afbc188.jpg",
-    "date": "2024-10-24",
+    "date": "2026-12-26",
     "kind": "page",
     "blocks": [
       {
         "type": "html",
-        "value": "<p>Cuando planificas un viaje en bicicleta, elegir los accesorios de cicloturismo correctos puede marcar la diferencia entre una aventura cómoda y bien equipada o un trayecto con más dificultades. <strong>Los accesorios de cicloturismo te ayudan a mejorar la seguridad, la eficiencia y el confort, permitiéndote disfrutar al máximo de la experiencia.</strong> Aquí te presentamos los accesorios más importantes que todo cicloturista debería considerar, abarcando desde pedales y manillares hasta paneles solares y sistemas de carga, todos ellos diseñados para hacer tu viaje más fácil y agradable.</p>"
+        "value": "<div class=\"bs-caja bs-caja--resumen\"><p class=\"bs-caja-t\"><i class=\"bs-i\" data-i=\"resumen\"></i>La respuesta corta</p><p>Para cualquier viaje en bici necesitas como mínimo una <strong>multiherramienta</strong>, una <strong>cámara de repuesto y parches</strong>, una <strong>bomba</strong> y <strong>luces</strong>. Lo demás depende del viaje: dónde duermes, si cocinas y cuántos días pasas sin enchufe. Aquí tienes lo básico y el enlace a cada guía.</p></div>"
       },
       {
         "type": "html",
-        "value": "<p>En esta página hablamos de:</p>"
+        "value": "<p>Un accesorio bien elegido te ahorra problemas en ruta. Uno de más solo suma peso. Esta página es el punto de partida para elegir cada uno.</p>"
       },
       {
         "type": "html",
-        "value": "<h2>Accesorios básicos e imprescindibles para cicloturismo</h2>"
+        "value": "<h2>Lo imprescindible</h2>"
       },
       {
         "type": "html",
-        "value": "<p>Existen ciertos accesorios que ningún cicloturista debería olvidar al preparar su equipamiento, independientemente de la duración o la dificultad del viaje. <b>Estos accesorios esenciales garantizan que puedas afrontar cualquier situación</b>, desde pequeñas reparaciones en la bicicleta hasta la necesidad de iluminar el camino en condiciones de poca luz.</p>"
+        "value": "<table><thead><tr><th>Accesorio</th><th>Para qué</th></tr></thead><tbody><tr><td>Multiherramienta</td><td>Ajustar tornillos, frenos y cambios; la de cadena para emergencias</td></tr><tr><td>Cámara de repuesto y parches</td><td>Arreglar un pinchazo en minutos</td></tr><tr><td>Bomba pequeña</td><td>Inflar a la presión correcta</td></tr><tr><td>Luces delantera y trasera</td><td>Ver y que te vean con poca luz o en túneles</td></tr><tr><td>Retrovisor</td><td>Ver los coches que vienen por detrás</td></tr></tbody></table>"
       },
       {
         "type": "html",
-        "value": "<p><strong>Lista de accesorios esenciales:</strong></p>"
+        "value": "<h2>Guías de material</h2>"
       },
       {
         "type": "html",
-        "value": "<ul><li><strong><a href=\"https://amzn.to/3YyklRs\" rel=\"noopener noreferrer\">Multiherramienta</a></strong>: Un básico en cualquier kit de cicloturismo. Incluye herramientas para ajustar o reparar componentes de la bicicleta, como llaves Allen, destornilladores, y cortadores de cadena.</li><li><strong><a href=\"https://amzn.to/4fe6mWy\" rel=\"noopener noreferrer\">Cámara de repuesto y parches</a></strong><strong><a href=\"https://amzn.to/4fe6mWy\" rel=\"noopener noreferrer\">:</a></strong> No importa qué tan cuidadoso seas, los pinchazos pueden ocurrir. Llevar cámaras de repuesto y un kit de parches es esencial para resolver rápidamente cualquier problema con las llantas.</li><li><strong><a href=\"https://amzn.to/3NAw8Zp\" rel=\"noopener noreferrer\">Bomba de aire compacta</a></strong><strong><a href=\"https://amzn.to/3NAw8Zp\" rel=\"noopener noreferrer\">:</a></strong> Una bomba ligera y portátil para mantener la presión correcta de los neumáticos, algo vital para evitar daños en la llanta y garantizar una conducción eficiente.</li><li><strong><a href=\"https://amzn.to/4eWrUqP\" rel=\"noopener noreferrer\">Luces para bicicleta</a></strong>: Tanto las luces delanteras como las traseras son esenciales para la visibilidad, especialmente en rutas con baja iluminación o durante la noche.</li></ul>"
+        "value": "<table><thead><tr><th>Tema</th><th>Guía</th></tr></thead><tbody><tr><td>Bicicleta</td><td><a href=\"/bicicleta-de-cicloturismo/\">Bicicleta de cicloturismo</a></td></tr><tr><td>Llevar el equipaje</td><td><a href=\"/mejores-alforjas-para-bicicleta/\">Alforjas</a>, <a href=\"/bolsas-bikepacking/\">bolsas de bikepacking</a> y <a href=\"/portaequipaje-bicicleta/\">portaequipajes</a></td></tr><tr><td>Contacto con la bici</td><td><a href=\"/sillin-para-cicloturismo/\">Sillín</a>, <a href=\"/pedales-para-cicloturismo/\">pedales</a> y <a href=\"/manillares-cicloturismo/\">manillares</a></td></tr><tr><td>Dormir</td><td><a href=\"/tienda-de-campana-para-cicloturismo/\">Tienda</a>, <a href=\"/saco-de-dormir-para-bikepacking/\">saco</a> y <a href=\"/esterilla-de-bikepacking-y-cicloturismo/\">esterilla</a></td></tr><tr><td>Cocinar y beber</td><td><a href=\"/hornillos-de-cicloturismo/\">Hornillos</a>, <a href=\"/accesorios-de-cocina-para-cicloturismo/\">cocina</a> y <a href=\"/herramientas/filtro-de-agua-para-bikepacking/\">filtro de agua</a></td></tr><tr><td>Seguridad</td><td><a href=\"/accesorios-de-seguridad-para-bicicleta/\">Luces, retrovisor y candado</a></td></tr><tr><td>Energía</td><td><a href=\"/panel-solar-para-cicloturismo/\">Panel solar</a></td></tr><tr><td>Descanso</td><td><a href=\"/silla-plegable-para-cicloturismo/\">Silla plegable</a></td></tr><tr><td>Navegación</td><td><a href=\"/herramientas/mejores-apps-para-cicloturismo-y-bikepacking/\">Apps de cicloturismo</a></td></tr></tbody></table>"
       },
       {
         "type": "html",
-        "value": "<h2>Accesorios de cicloturismo principales</h2>"
+        "value": "<div class=\"bs-caja bs-caja--consejo\"><p class=\"bs-caja-t\"><i class=\"bs-i\" data-i=\"consejo\"></i>Menos es más</p><p>Antes de comprar, prueba tu equipo en una salida de dos o tres días. Lo que no uses, déjalo en casa. Tienes la lista completa en <a href=\"/material-para-bikepacking/\">material para bikepacking</a>.</p></div>"
       },
       {
         "type": "html",
-        "value": "<p>Contar con los accesorios adecuados de cicloturismo es esencial para garantizar un viaje cómodo, seguro y exitoso. Desde la navegación hasta la seguridad, cada accesorio cumple una función crucial para hacer tu experiencia más placentera y eficiente. Explora más en detalle cada categoría de accesorio en nuestras páginas dedicadas y prepárate para tu próxima aventura en bicicleta con el mejor equipo posible.</p>"
+        "value": "<h2>Preguntas frecuentes</h2>"
       },
       {
         "type": "html",
-        "value": "<figure>\n\t\t\t\t\t\t<img src=\"/images/content/32c9f7cc3afbc188.jpg\" loading=\"lazy\" alt=\"Pedales de cicloturismo\">\t\t\t\t\t</figure>"
+        "value": "<div class=\"bs-faq\"><details><summary>¿Qué herramientas llevar en un viaje en bici?</summary><div><p>Multiherramienta con tronchacadenas, desmontables, parches, cámara de repuesto, bomba y un eslabón rápido de cadena.</p></div></details><details><summary>¿Hace falta retrovisor?</summary><div><p>Para viajes por carretera, sí. Te deja ver los coches y camiones que vienen por detrás sin girar la cabeza.</p></div></details><details><summary>¿Necesito un panel solar?</summary><div><p>Solo si pasas varios días seguidos sin enchufe. En Europa suele bastar con una batería externa.</p></div></details><details><summary>¿Qué accesorios sobran?</summary><div><p>Los que no usaste en tu salida de prueba. Muchos acaban sobrando: ropa de más, utensilios de cocina repetidos o aparatos.</p></div></details><details><summary>¿Dónde llevo cada cosa?</summary><div><p>Lo pesado, bajo y cerca del centro de la bici. Lo que usas a menudo, a mano en el manillar o en el tubo superior.</p></div></details></div>"
       },
       {
         "type": "html",
-        "value": "<h3>Pedales de cicloturismo</h3>"
-      },
-      {
-        "type": "html",
-        "value": "<h3>Sillines para cicloturismo</h3>"
-      },
-      {
-        "type": "html",
-        "value": "<h3>Sacos de dormir</h3>"
-      },
-      {
-        "type": "html",
-        "value": "<h3>Sillas</h3>"
-      },
-      {
-        "type": "html",
-        "value": "<h3>Accesorios de cocina</h3>"
-      },
-      {
-        "type": "html",
-        "value": "<h3>Paneles Solares</h3>"
-      },
-      {
-        "type": "html",
-        "value": "<h3>Manillares</h3>"
-      },
-      {
-        "type": "html",
-        "value": "<h3>Accesorios de Seguridad</h3>"
-      },
-      {
-        "type": "html",
-        "value": "<h3>Aplicaciones para viajar en bicicleta</h3>"
-      },
-      {
-        "type": "html",
-        "value": "<h2>Accesorios de bikepacking y cicloturismo populares</h2>"
-      },
-      {
-        "type": "html",
-        "value": "<p>Para un viaje en bicicleta de meses, hay accesorios más importantes que otros y también dependiendo de como viajes. A continuación, se exponen tres de los accesorios para cicloturismo para mi más importantes en un viaje largo en bicicleta que pueden marcar la diferencia.</p>"
-      },
-      {
-        "type": "html",
-        "value": "<h3>Brooks <br> Sillín de Cicloturismo </h3>"
-      },
-      {
-        "type": "html",
-        "value": "<p>Sillín de cuero adaptable y transpirable, reduce puntos de presión y mejora la comodidad en cicloturismo, ajustándose con el uso prolongado.</p>"
-      },
-      {
-        "type": "html",
-        "value": "<h3>Panel Solar Plegable <br> Big Blue 14W </h3>"
-      },
-      {
-        "type": "html",
-        "value": "<p>Cargador solar plegable de 14W, compacto y resistente al agua. Ideal para cicloturismo, convierte luz solar en energía para USB.</p>"
-      },
-      {
-        "type": "html",
-        "value": "<h3>Retrovisor Bicicleta <br> Ajustable </h3>"
-      },
-      {
-        "type": "html",
-        "value": "<p>Uno de los accesorios que te puede salvar la vida en ruta, donde camiones y coches pueden ser tu mayor enemigo. Imprescindible.</p>"
-      },
-      {
-        "type": "html",
-        "value": "<p>Dependiendo del estilo de tu viaje puedes encontrar que sea importante otros tipos de accesorios. Aquí he citado tres importantes para el estilo de viaje que yo hago, ya que no dependo tanto de GPS de navegación ni el manillar puede marcar la diferencia. En cambio, pienso que <strong><a href=\"https://amzn.to/4hiXH74\" rel=\"noopener noreferrer\">un buen sillín de cicloturismo</a></strong> puede marcar la diferencia ya que pasamos muchas horas encima de la <strong><a href=\"/bicicleta-de-cicloturismo/\">bicicleta</a></strong>. Por otro lado tenemos el panel solar, el cuál para mi es imprescindible para cargar el teléfono, frontales, luces de la bicicleta y dependiendo del modelo de panel solar, el ordenador <strong>para trabajar en ruta sin la necesidad de encontrar un enchufe</strong>.</p>"
-      },
-      {
-        "type": "html",
-        "value": "<p>Por último y no menos importante, <strong><a href=\"https://amzn.to/4hnPHBC\" rel=\"noopener noreferrer\">un retrovisor</a></strong>, te puede parecer “feo” para la estética de la bicicleta pero cuando te digo que te puede salvar la vida no estoy de broma. <strong>En países como la India, Pakistán, Nepal, Italia y Croacia donde el tráfico no era muy “amigable”</strong>, tener una referencia de que tipo de vehículo te viene por detrás y a que velocidad, <strong>te puede salvar la vida más de una vez. Imprescindible para viajes en bicicleta.</strong></p>"
+        "value": "<div class=\"bs-caja bs-caja--consejo\"><p class=\"bs-caja-t\"><i class=\"bs-i\" data-i=\"consejo\"></i>Fuentes</p><p>Guías de material de Bikesunrise, revisadas el 26/12/2026.</p></div>"
       }
     ]
   },
   {
     "path": "/accesorios-de-cocina-para-cicloturismo",
-    "title": "Accesorios de cocina para cicloturismo",
-    "excerpt": "Accesorios de cocina para cicloturismo Cuando sales de viaje en bicicleta, cada elemento que llevas debe ser práctico, ligero y funcional, especialmente cuando se trata de cocinar. En esta página, veremos los accesorios de cocina para cicloturismo y bikepacking, para ayudarte a c",
+    "title": "Accesorios de cocina para cicloturismo: ollas, platos y cubiertos ligeros",
+    "excerpt": "Accesorios de cocina para cicloturismo y bikepacking: qué olla, plato, taza y cubiertos llevar, qué material elegir, cómo guardarlo todo y cómo limpiarlo en ruta.",
     "image": "/images/content/62003785e0a06a99.jpg",
-    "date": "2024-11-11",
+    "date": "2026-12-26",
     "kind": "page",
     "blocks": [
       {
         "type": "html",
-        "value": "<p>Cuando sales de viaje en bicicleta, cada elemento que llevas debe ser práctico, ligero y funcional, especialmente cuando se trata de cocinar. En esta página, <strong>veremos los accesorios de cocina para cicloturismo y bikepacking, para ayudarte a crear un kit eficiente y fácil de llevar</strong>. Ya sea que busques un set completo o solo los elementos imprescindibles, aquí encontrarás todo lo necesario para preparar tus comidas de forma rápida y sencilla en plena ruta.</p>"
+        "value": "<div class=\"bs-caja bs-caja--resumen\"><p class=\"bs-caja-t\"><i class=\"bs-i\" data-i=\"resumen\"></i>La respuesta corta</p><p>Para cocinar en ruta basta con <strong>una olla</strong>, <strong>un cuenco o plato</strong>, <strong>una taza</strong> y <strong>un cubierto</strong>. El titanio es lo más ligero, el aluminio el equilibrio y el acero lo más resistente. Guarda todo dentro de la olla y lleva una esponja pequeña y jabón biodegradable.</p></div>"
       },
       {
         "type": "html",
-        "value": "<p>En esta página hablamos de:</p>"
+        "value": "<p>El kit de cocina debe ser ligero, ocupar poco y aguantar. Aquí tienes qué llevar y algunos modelos comprobados. El hornillo lo tienes en <a href=\"/hornillos-de-cicloturismo/\">hornillos de cicloturismo</a>.</p>"
       },
       {
         "type": "html",
-        "value": "<h2>¿Qué accesorios de cocina<br> llevar para cicloturismo?</h2>"
+        "value": "<h2>El kit básico</h2>"
       },
       {
         "type": "html",
-        "value": "<p>Un buen kit de cocina para cicloturismo debe incluir solo lo necesario. Recuerda que el objetivo es mantener un equipaje ligero y fácil de transportar. <strong>Los accesorios recomendados varían según la duración del <a href=\"/\">viaje en bicicleta</a>, la facilidad de acceso a alimentos y el tipo de comidas que planees preparar</strong>.</p>"
+        "value": "<table><thead><tr><th>Pieza</th><th>Para una persona</th><th>Para dos</th></tr></thead><tbody><tr><td>Olla</td><td>0,5–1 litro</td><td>1,5–2 litros</td></tr><tr><td>Plato o cuenco</td><td>1</td><td>2</td></tr><tr><td>Taza</td><td>1</td><td>2</td></tr><tr><td>Cubierto</td><td>Cuchara-tenedor</td><td>Uno cada uno</td></tr><tr><td>Limpieza</td><td>Esponja pequeña y jabón biodegradable</td><td>Igual</td></tr></tbody></table>"
       },
       {
         "type": "html",
-        "value": "<h3>Factores clave al elegir tu kit de cocina para viajar en bicicleta</h3>"
+        "value": "<h2>Material de las ollas</h2>"
       },
       {
         "type": "html",
-        "value": "<p>Antes de seleccionar cada accesorio, ten en cuenta estos factores clave:</p>"
+        "value": "<table><thead><tr><th>Material</th><th>A favor</th><th>En contra</th></tr></thead><tbody><tr><td>Titanio</td><td>Lo más ligero y no se oxida</td><td>Reparte peor el calor: se pega la comida</td></tr><tr><td>Aluminio anodizado</td><td>Reparte bien el calor</td><td>Se raya con el uso</td></tr><tr><td>Acero inoxidable</td><td>Muy resistente</td><td>Pesa más</td></tr></tbody></table>"
       },
       {
         "type": "html",
-        "value": "<ul><li><b>Peso y tamaño:</b> Prioriza materiales ligeros, como aluminio anodizado o titanio.</li><li><b>Funcionalidad y durabilidad:</b> Busca herramientas multifuncionales que resistan las condiciones del viaje.</li><li><b>Facilidad de limpieza:</b> Algunos materiales y diseños son más sencillos de limpiar al aire libre.</li><li><b>Empaque compacto:</b> Los accesorios que se pueden apilar o plegar ayudan a ahorrar espacio en tus <strong><a href=\"/mejores-alforjas-para-bicicleta/\">alforjas</a></strong>.</li></ul>"
+        "value": "<h2>Ollas</h2>"
       },
       {
         "type": "html",
-        "value": "<h2>Los mejores accesorios de <br>cocina para cicloturismo y bikepacking</h2>"
+        "value": "<div class=\"bs-producto\"><a class=\"bs-producto-foto\" href=\"https://www.amazon.es/dp/B00CYA26BU?tag=bikesunrise02-21\" target=\"_blank\" rel=\"sponsored nofollow noopener noreferrer\"><img src=\"https://m.media-amazon.com/images/I/61GJkJ0r+VL._AC_SL500_.jpg\" alt=\"TOAKS olla de titanio\" loading=\"lazy\"></a><div class=\"bs-producto-txt\"><p class=\"bs-producto-k\"><i class=\"bs-i\" data-i=\"ficha\"></i>Para ir ligero</p><p class=\"bs-producto-n\">TOAKS olla de titanio</p><ul><li>Titanio de 0,3 mm</li><li>72–80 g según la ficha</li><li>Con tapa y bolsa de malla</li></ul><a class=\"bs-boton\" href=\"https://www.amazon.es/dp/B00CYA26BU?tag=bikesunrise02-21\" target=\"_blank\" rel=\"sponsored nofollow noopener noreferrer\">Ver precio en Amazon</a><p class=\"bs-producto-nota\">Enlace de afiliado: si compras a través de él, recibo una pequeña comisión sin coste extra para ti.</p></div></div>"
       },
       {
         "type": "html",
-        "value": "<p>Aquí tienes una lista de accesorios de cocina que te serán útiles en tus viajes de cicloturismo y bikepacking:</p>"
+        "value": "<div class=\"bs-producto\"><a class=\"bs-producto-foto\" href=\"https://www.amazon.es/dp/B0CVD9Q2TW?tag=bikesunrise02-21\" target=\"_blank\" rel=\"sponsored nofollow noopener noreferrer\"><img src=\"https://m.media-amazon.com/images/I/61ApYRed-+L._AC_SL500_.jpg\" alt=\"Sea to Summit Frontier 2,2 L\" loading=\"lazy\"></a><div class=\"bs-producto-txt\"><p class=\"bs-producto-k\"><i class=\"bs-i\" data-i=\"ficha\"></i>Para dos</p><p class=\"bs-producto-n\">Sea to Summit Frontier 2,2 L</p><ul><li>Plegable: paredes de silicona</li><li>Base de aluminio anodizado</li><li>318 g según la ficha</li></ul><a class=\"bs-boton\" href=\"https://www.amazon.es/dp/B0CVD9Q2TW?tag=bikesunrise02-21\" target=\"_blank\" rel=\"sponsored nofollow noopener noreferrer\">Ver precio en Amazon</a><p class=\"bs-producto-nota\">Enlace de afiliado: si compras a través de él, recibo una pequeña comisión sin coste extra para ti.</p></div></div>"
       },
       {
         "type": "html",
-        "value": "<h3>Ollas y sartenes ultraligeras para cicloturismo</h3>"
+        "value": "<div class=\"bs-producto\"><a class=\"bs-producto-foto\" href=\"https://www.amazon.es/dp/B07V6JKYBJ?tag=bikesunrise02-21\" target=\"_blank\" rel=\"sponsored nofollow noopener noreferrer\"><img src=\"https://m.media-amazon.com/images/I/615iyoBBd2L._AC_SL500_.jpg\" alt=\"Queta juego de cocina de camping\" loading=\"lazy\"></a><div class=\"bs-producto-txt\"><p class=\"bs-producto-k\"><i class=\"bs-i\" data-i=\"ficha\"></i>Para empezar</p><p class=\"bs-producto-n\">Queta juego de cocina de camping</p><ul><li>2 ollas de aluminio, cubiertos y taza</li><li>Incluye un hornillo de gas pequeño</li><li>630 g según la ficha</li></ul><a class=\"bs-boton\" href=\"https://www.amazon.es/dp/B07V6JKYBJ?tag=bikesunrise02-21\" target=\"_blank\" rel=\"sponsored nofollow noopener noreferrer\">Ver precio en Amazon</a><p class=\"bs-producto-nota\">Enlace de afiliado: si compras a través de él, recibo una pequeña comisión sin coste extra para ti.</p></div></div>"
       },
       {
         "type": "html",
-        "value": "<h4><a href=\"https://www.amazon.es/dp/B01MXUE4HC?tag=bikesunrise02-21\" target=\"_blank\" rel=\"sponsored nofollow noopener\">Olla ultraligera titanio<br> Toaks</a></h4>"
+        "value": "<h2>Platos, cuencos y tazas</h2>"
       },
       {
         "type": "html",
-        "value": "<p>Hecha de titanio, esta olla ultraligera es perfecta para los cicloturistas que desean minimizar el peso. Se puede usar directamente en fogatas y es compatible con hornillos <a class=\"ver-modelo\" href=\"https://www.amazon.es/dp/B01MXUE4HC?tag=bikesunrise02-21\" target=\"_blank\" rel=\"sponsored nofollow noopener\">Ver en Amazon</a></p>"
+        "value": "<div class=\"bs-producto\"><a class=\"bs-producto-foto\" href=\"https://www.amazon.es/dp/B093KHJQ2J?tag=bikesunrise02-21\" target=\"_blank\" rel=\"sponsored nofollow noopener noreferrer\"><img src=\"https://m.media-amazon.com/images/I/619m4vnCpVS._AC_SL500_.jpg\" alt=\"Sea to Summit X-Plate\" loading=\"lazy\"></a><div class=\"bs-producto-txt\"><p class=\"bs-producto-k\"><i class=\"bs-i\" data-i=\"ficha\"></i>El modelo</p><p class=\"bs-producto-n\">Sea to Summit X-Plate</p><ul><li>Plato plegable</li><li>Para comida caliente o fría</li><li>Se guarda plano</li></ul><a class=\"bs-boton\" href=\"https://www.amazon.es/dp/B093KHJQ2J?tag=bikesunrise02-21\" target=\"_blank\" rel=\"sponsored nofollow noopener noreferrer\">Ver precio en Amazon</a><p class=\"bs-producto-nota\">Enlace de afiliado: si compras a través de él, recibo una pequeña comisión sin coste extra para ti.</p></div></div>"
       },
       {
         "type": "html",
-        "value": "<h4><a href=\"https://www.amazon.es/dp/B0CVD9Q2TW?tag=bikesunrise02-21\" target=\"_blank\" rel=\"sponsored nofollow noopener\">Olla Plegable para cicloturismo<br> Sea to Summit</a></h4>"
+        "value": "<div class=\"bs-producto\"><a class=\"bs-producto-foto\" href=\"https://www.amazon.es/dp/B0CWW9H5RB?tag=bikesunrise02-21\" target=\"_blank\" rel=\"sponsored nofollow noopener noreferrer\"><img src=\"https://m.media-amazon.com/images/I/614Jq-cZPyL._AC_SL500_.jpg\" alt=\"Sea to Summit Detour cuenco plegable\" loading=\"lazy\"></a><div class=\"bs-producto-txt\"><p class=\"bs-producto-k\"><i class=\"bs-i\" data-i=\"ficha\"></i>El modelo</p><p class=\"bs-producto-n\">Sea to Summit Detour cuenco plegable</p><ul><li>Acero inoxidable y silicona</li><li>915 ml según la ficha</li><li>Se pliega hasta 21 mm</li></ul><a class=\"bs-boton\" href=\"https://www.amazon.es/dp/B0CWW9H5RB?tag=bikesunrise02-21\" target=\"_blank\" rel=\"sponsored nofollow noopener noreferrer\">Ver precio en Amazon</a><p class=\"bs-producto-nota\">Enlace de afiliado: si compras a través de él, recibo una pequeña comisión sin coste extra para ti.</p></div></div>"
       },
       {
         "type": "html",
-        "value": "<p>Olla plegable Sea to Summit Frontier, ideal para cicloturistas y aventureros que buscan minimizar espacio y peso. Su diseño compacto es compatible con hornillos y fácil de limpiar. <a class=\"ver-modelo\" href=\"https://www.amazon.es/dp/B0CVD9Q2TW?tag=bikesunrise02-21\" target=\"_blank\" rel=\"sponsored nofollow noopener\">Ver en Amazon</a></p>"
+        "value": "<div class=\"bs-producto\"><a class=\"bs-producto-foto\" href=\"https://www.amazon.es/dp/B076VQYSQW?tag=bikesunrise02-21\" target=\"_blank\" rel=\"sponsored nofollow noopener noreferrer\"><img src=\"https://m.media-amazon.com/images/I/41gGfuFtkfL._AC_SL500_.jpg\" alt=\"Kupilka 37 taza\" loading=\"lazy\"></a><div class=\"bs-producto-txt\"><p class=\"bs-producto-k\"><i class=\"bs-i\" data-i=\"ficha\"></i>El modelo</p><p class=\"bs-producto-n\">Kupilka 37 taza</p><ul><li>370 ml</li><li>Fibra de madera y polipropileno</li><li>134 g según la ficha</li></ul><a class=\"bs-boton\" href=\"https://www.amazon.es/dp/B076VQYSQW?tag=bikesunrise02-21\" target=\"_blank\" rel=\"sponsored nofollow noopener noreferrer\">Ver precio en Amazon</a><p class=\"bs-producto-nota\">Enlace de afiliado: si compras a través de él, recibo una pequeña comisión sin coste extra para ti.</p></div></div>"
       },
       {
         "type": "html",
-        "value": "<h4><a href=\"https://www.amazon.es/dp/B07V6JKYBJ?tag=bikesunrise02-21\" target=\"_blank\" rel=\"sponsored nofollow noopener\">Olla plegable para <br> cicloturismo Queta</a></h4>"
+        "value": "<h2>Cómo guardarlo todo</h2>"
       },
       {
         "type": "html",
-        "value": "<p>El juego de utensilios de cocina para camping incluye 2 ollas antiadherentes de aluminio + 1 bolsa de transporte perfecta. Muy buena relación calidad-precio <a class=\"ver-modelo\" href=\"https://www.amazon.es/dp/B07V6JKYBJ?tag=bikesunrise02-21\" target=\"_blank\" rel=\"sponsored nofollow noopener\">Ver en Amazon</a></p>"
+        "value": "<ul><li>Mete dentro de la olla el cubierto, la esponja, el mechero y un trapo.</li><li>Envuelve las piezas en un trapo para que no se rayen ni hagan ruido.</li><li>Lleva la comida seca en bolsas con cierre: protegen del agua.</li><li>Quita los envoltorios originales antes de salir: ocupan y pesan.</li></ul>"
       },
       {
         "type": "html",
-        "value": "<h3>Cubiertos para cicloturismo</h3>"
+        "value": "<h2>Limpiar en ruta</h2>"
       },
       {
         "type": "html",
-        "value": "<p>Un cubierto 3 en 1 que combina cuchara, tenedor y cuchillo en una sola pieza. Está fabricado en plástico resistente y ligero, ideal para reducir el equipo.</p>"
+        "value": "<ul><li>Usa jabón biodegradable, poco, y lejos de ríos y fuentes.</li><li>Sin agua corriente, frota los restos con un poco de arena antes de enjuagar.</li><li>Seca bien todo antes de guardarlo para evitar malos olores.</li></ul>"
       },
       {
         "type": "html",
-        "value": "<h4><a href=\"https://vargooutdoors.com/products/titanium-spork\" target=\"_blank\" rel=\"nofollow noopener\">Cubierto Cuchara Tenedor <br>Vargo Titanium</a></h4>"
+        "value": "<p>Tienes más ideas para cocinar en <a href=\"/herramientas/como-funciona-un-hornillo-de-alcohol/\">cómo funciona un hornillo de alcohol</a> y el agua en <a href=\"/herramientas/filtro-de-agua-para-bikepacking/\">filtros de agua</a>.</p>"
       },
       {
         "type": "html",
-        "value": "<p>Este set de cuchara y tenedor de titanio es ultraligero, resistente y duradero. Perfecto para aquellos que prefieren llevar cubiertos separados en lugar de una pieza 2 en 1. <a class=\"ver-modelo\" href=\"https://vargooutdoors.com/products/titanium-spork\" target=\"_blank\" rel=\"nofollow noopener\">Ver en la web de Vargo</a></p>"
+        "value": "<h2>Preguntas frecuentes sobre la cocina en cicloturismo</h2>"
       },
       {
         "type": "html",
-        "value": "<h4><a href=\"https://www.amazon.es/dp/B07H35PPGT?tag=bikesunrise02-21\" target=\"_blank\" rel=\"sponsored nofollow noopener\">Cuchara-Tenedor de <br>Madera Kupilka</a></h4>"
+        "value": "<div class=\"bs-faq\"><details><summary>¿Qué olla es mejor para cicloturismo?</summary><div><p>Para una persona, una de titanio o aluminio de menos de 1 litro. Para dos, una de 1,5 a 2 litros.</p></div></details><details><summary>¿Titanio o aluminio?</summary><div><p>El titanio pesa menos; el aluminio reparte mejor el calor y es mejor si cocinas a fuego lento.</p></div></details><details><summary>¿Qué cubierto llevo?</summary><div><p>Una cuchara-tenedor ligera basta. Si cocinas mucho, añade una cuchara de mango largo para no quemarte.</p></div></details><details><summary>¿Cómo llevo la comida?</summary><div><p>En bolsas con cierre y sin envoltorios. Lo pesado, bajo en las alforjas.</p></div></details><details><summary>¿Cómo limpio sin agua?</summary><div><p>Rasca los restos, frota con arena o un trapo y enjuaga con muy poca agua.</p></div></details></div>"
       },
       {
         "type": "html",
-        "value": "<p>Cuchara-tenedor Kupilka Spork 225, en color madera. Resistente y ligera, perfecta para cicloturismo y campamentos, hecha para durar y fácil de limpiar. <a class=\"ver-modelo\" href=\"https://www.amazon.es/dp/B07H35PPGT?tag=bikesunrise02-21\" target=\"_blank\" rel=\"sponsored nofollow noopener\">Ver en Amazon</a></p>"
-      },
-      {
-        "type": "html",
-        "value": "<h3>Platos para cicloturismo</h3>"
-      },
-      {
-        "type": "html",
-        "value": "<h4><a href=\"https://www.amazon.es/dp/B093KHJQ2J?tag=bikesunrise02-21\" target=\"_blank\" rel=\"sponsored nofollow noopener\">Plato X-PLATE Óxido<br>Sea to Summit</a></h4>"
-      },
-      {
-        "type": "html",
-        "value": "<p>Plato X-Plate Sea to Summit en color óxido. Plegable, ligero y resistente al calor, ideal para cicloturismo y camping. Apto para comidas calientes y frías. <a class=\"ver-modelo\" href=\"https://www.amazon.es/dp/B093KHJQ2J?tag=bikesunrise02-21\" target=\"_blank\" rel=\"sponsored nofollow noopener\">Ver en Amazon</a></p>"
-      },
-      {
-        "type": "html",
-        "value": "<p>Cuenco plegable Sea to Summit XL-Bowl. Ligero, compacto y resistente, ideal para cicloturismo y camping. Perfecto para comidas calientes o frías en ruta.</p>"
-      },
-      {
-        "type": "html",
-        "value": "<h4><a href=\"https://www.amazon.es/dp/B0CWW9H5RB?tag=bikesunrise02-21\" target=\"_blank\" rel=\"sponsored nofollow noopener\">Sea to Summit <br> Plato Detour</a></h4>"
-      },
-      {
-        "type": "html",
-        "value": "<p>Plato Sea to Summit Detour: duradero y ligero, perfecto para cicloturismo y camping. Resistente al calor, fácil de limpiar y diseñado para ahorrar espacio. <a class=\"ver-modelo\" href=\"https://www.amazon.es/dp/B0CWW9H5RB?tag=bikesunrise02-21\" target=\"_blank\" rel=\"sponsored nofollow noopener\">Ver en Amazon</a></p>"
-      },
-      {
-        "type": "html",
-        "value": "<h3>Tazas para cicloturismo y bikepacking</h3>"
-      },
-      {
-        "type": "html",
-        "value": "<h4><a href=\"https://www.amazon.es/dp/B076VQYSQW?tag=bikesunrise02-21\" target=\"_blank\" rel=\"sponsored nofollow noopener\">Taza de Madera <br>370ml Kupilka</a></h4>"
-      },
-      {
-        "type": "html",
-        "value": "<p>Taza Kupilka marrón de 370 ml, ligera y resistente, ideal para aventuras al aire libre. Aislante y fácil de limpiar, perfecta para bebidas calientes o frías. <a class=\"ver-modelo\" href=\"https://www.amazon.es/dp/B076VQYSQW?tag=bikesunrise02-21\" target=\"_blank\" rel=\"sponsored nofollow noopener\">Ver en Amazon</a></p>"
-      },
-      {
-        "type": "html",
-        "value": "<h4>Taza X-MUG<br> Sea to Summit </h4>"
-      },
-      {
-        "type": "html",
-        "value": "<p>Taza plegable X-Mug Sea to Summit en color óxido. Ligera y compacta, ideal para cicloturismo y camping. Resistente al calor y fácil de transportar.</p>"
-      },
-      {
-        "type": "html",
-        "value": "<p>Taza plegable HERCHR de acero inoxidable, compacta y duradera. Ideal para cicloturismo y camping, resistente al desgaste y fácil de transportar.</p>"
-      },
-      {
-        "type": "html",
-        "value": "<h2>Materiales recomendados para <br>utensilios de cocina en cicloturismo</h2>"
-      },
-      {
-        "type": "html",
-        "value": "<p>Elegir los materiales adecuados para tus utensilios de cocina puede marcar una gran diferencia en tu experiencia de cicloturismo. <strong>¿Por qué?</strong> Porque no solo influyen en el peso que llevas, sino también en la durabilidad y la facilidad de uso.</p>"
-      },
-      {
-        "type": "html",
-        "value": "<ul><li><strong>Titanio</strong>: Es el material estrella para quienes buscan ligereza extrema y resistencia. Perfecto para viajes largos, pero puede resultar más costoso.</li><li><strong>Aluminio anodizado</strong>: Equilibrio entre peso y precio. Es conductor del calor, lo que significa que cocinarás más rápido, pero también se enfría rápido.</li><li><strong>Acero inoxidable</strong>: Robusto y duradero, aunque más pesado. Ideal si priorizas la resistencia sobre la ligereza.</li></ul>"
-      },
-      {
-        "type": "html",
-        "value": "<p>💡 <em>Consejo</em>: Si planeas cocinar frecuentemente, <strong>considera invertir en utensilios de titanio.</strong> Pero si tu viaje será corto y cocinarás poco, el aluminio puede ser suficiente.</p>"
-      },
-      {
-        "type": "html",
-        "value": "<h2>Consejos para optimizar <br>el espacio en tu kit de cocina</h2>"
-      },
-      {
-        "type": "html",
-        "value": "<ul><li><b>Apilar y organizar:</b> Lleva los elementos más grandes, como la olla, en la parte inferior, y guarda los cubiertos o utensilios más pequeños en el interior.</li><li><b>Utilizar fundas de tela:</b> Las fundas permiten mantener los accesorios de cocina separados del resto del equipaje y mantener las ollas y las sartenes su inoxidable intacto.</li><li><b>Seleccionar utensilios multiuso:</b> Como cubiertos 3 en 1 o tapas de ollas que funcionen como sartén.</li></ul>"
-      },
-      {
-        "type": "html",
-        "value": "<h3>Organizador Equipaje<br> Sea to Summit </h3>"
-      },
-      {
-        "type": "html",
-        "value": "<p>Organizador ultraligero Sea to Summit Ultra-SIL con panel de malla, ideal para mantener ropa y accesorios ordenados en tus viajes en bicicleta.</p>"
-      },
-      {
-        "type": "html",
-        "value": "<h3>Organizador Accesorios<br> para cicloturismo </h3>"
-      },
-      {
-        "type": "html",
-        "value": "<h2>Consejos para la limpieza <br>y mantenimiento del equipo de cocina</h2>"
-      },
-      {
-        "type": "html",
-        "value": "<p>Mantener tu equipo limpio durante el viaje no solo prolonga su vida útil, sino que también asegura que tus comidas sean seguras y saludables. En la ruta, puede parecer complicado, pero con un poco de organización es más fácil de lo que imaginas.</p>"
-      },
-      {
-        "type": "html",
-        "value": "<ul><li>Usa <strong>detergentes biodegradables</strong> para evitar contaminar el entorno. Lleva una pequeña botella y utilízala con moderación.</li><li>Lleva una <strong>esponja compacta</strong> o un paño de microfibra. Pesan poco, ocupan nada de espacio y facilitan la limpieza.</li><li>Si no tienes acceso a agua corriente, utiliza un poco de arena o gravilla fina para limpiar restos de comida antes de enjuagar.</li></ul>"
-      },
-      {
-        "type": "html",
-        "value": "<p>👉 <em>Tip extra</em>: ¡No te olvides de secar bien tus utensilios! La humedad puede provocar moho o malos olores. Si tienes tiempo, déjalos al sol unos minutos antes de guardarlos.</p>"
-      },
-      {
-        "type": "html",
-        "value": "<p>Para que tus accesorios de cocina para cicloturismo tengan una durabilidad más alta y su material inoxidable dure más, <strong>procura almacenar tus utensilios de cocina con trapos</strong>, para que no se vayan tocando entre ellos y vayan perdiendo su material inoxidable.</p>"
-      },
-      {
-        "type": "html",
-        "value": "<h2>Almacenamiento eficiente <br>de alimentos y utensilios</h2>"
-      },
-      {
-        "type": "html",
-        "value": "<p>Cuando viajas en bicicleta, cada centímetro de espacio cuenta, y organizar tus utensilios y alimentos de forma inteligente puede ser clave. Aquí te dejamos una tabla con algunas ideas:</p>"
-      },
-      {
-        "type": "html",
-        "value": "<table>\n    <thead>\n      <tr>\n        <th>Consejo</th>\n        <th>Descripción</th>\n      </tr>\n    </thead>\n    <tbody>\n      <tr>\n        <td>Agrupa por funcionalidad</td>\n        <td>Mantén juntos los utensilios más usados, como una olla pequeña y una cuchara, para fácil acceso.</td>\n      </tr>\n      <tr>\n        <td>Usa bolsas herméticas</td>\n        <td>Perfectas para alimentos secos como avena o frutos secos; protegen del agua y mantienen frescura.</td>\n      </tr>\n      <tr>\n        <td>Aprovecha el espacio muerto en alforjas</td>\n        <td>Guarda utensilios dentro de ollas y usa huecos para objetos pequeños como condimentos o esponjas.</td>\n      </tr>\n      <tr>\n        <td>Minimiza el embalaje original</td>\n        <td>Retira envoltorios innecesarios de alimentos para reducir volumen y ahorrar espacio.</td>\n      </tr>\n    </tbody>\n  </table>"
-      },
-      {
-        "type": "html",
-        "value": "<p>🍳 <em>Pro tip</em>: Si te cuesta organizar todo, <strong>prueba a usar bolsas de compresión</strong>. Harán que tu equipo ocupe aún menos espacio.</p>"
-      },
-      {
-        "type": "html",
-        "value": "<h2>Preguntas frecuentes sobre accesorios de <br>cocina para cicloturismo y bikepacking</h2>"
-      },
-      {
-        "type": "html",
-        "value": "<h3>\t\t\t\t\t<a href=\"#collapse-1341\">\n\t\t\t\t\t\t\t\t\t\t\t\t\t<i></i><i></i>\t\t\t\t\t\t\t\t\t\t\t\t¿Qué tipo de ollas son mejores para cicloturismo?\n\t\t\t\t\t\t\t\t\t\t\t</a>\n\t\t\t\t</h3>"
-      },
-      {
-        "type": "html",
-        "value": "<p>Las ollas de aluminio anodizado y de titanio son ideales por su ligereza y resistencia. Ambas son opciones duraderas y de fácil limpieza.</p>"
-      },
-      {
-        "type": "html",
-        "value": "<h3>\t\t\t\t\t<a href=\"#collapse-1342\">\n\t\t\t\t\t\t\t\t\t\t\t\t\t<i></i><i></i>\t\t\t\t\t\t\t\t\t\t\t\t¿Qué cubiertos son los más recomendables para cicloturismo?\n\t\t\t\t\t\t\t\t\t\t\t</a>\n\t\t\t\t</h3>"
-      },
-      {
-        "type": "html",
-        "value": "<p>Los cubiertos de titanio son ligeros y resistentes, y los modelos plegables o multiuso ayudan a ahorrar espacio.</p>"
-      },
-      {
-        "type": "html",
-        "value": "<h3>\t\t\t\t\t<a href=\"#collapse-1343\">\n\t\t\t\t\t\t\t\t\t\t\t\t\t<i></i><i></i>\t\t\t\t\t\t\t\t\t\t\t\t¿Qué contenedores son mejores para llevar alimentos?\n\t\t\t\t\t\t\t\t\t\t\t</a>\n\t\t\t\t</h3>"
-      },
-      {
-        "type": "html",
-        "value": "<p>Las bolsas herméticas reutilizables y los contenedores plegables de silicona son prácticos, ligeros y no ocupan mucho espacio.</p>"
-      },
-      {
-        "type": "html",
-        "value": "<h3>\t\t\t\t\t<a href=\"#collapse-1344\">\n\t\t\t\t\t\t\t\t\t\t\t\t\t<i></i><i></i>\t\t\t\t\t\t\t\t\t\t\t\t¿Cómo mantener los utensilios de cocina limpios durante el viaje?\n\t\t\t\t\t\t\t\t\t\t\t</a>\n\t\t\t\t</h3>"
-      },
-      {
-        "type": "html",
-        "value": "<p>Utiliza esponjas biodegradables y un poco de detergente ecológico. Así, podrás limpiar los utensilios sin afectar el medio ambiente.</p>"
+        "value": "<div class=\"bs-caja bs-caja--consejo\"><p class=\"bs-caja-t\"><i class=\"bs-i\" data-i=\"consejo\"></i>Fuentes</p><p>Fichas de Amazon.es B00CYA26BU, B0CVD9Q2TW, B07V6JKYBJ, B093KHJQ2J, B0CWW9H5RB y B076VQYSQW, consultadas el 26/12/2026. No ponemos precios porque cambian a menudo.</p></div>"
       }
     ]
   },
   {
     "path": "/accesorios-de-seguridad-para-bicicleta",
-    "title": "Accesorios de seguridad para bicicleta",
-    "excerpt": "Accesorios de seguridad para bicicleta El cicloturismo es una experiencia increíble que ofrece libertad y contacto directo con la naturaleza y el entorno. Sin embargo, salir en bicicleta en viajes largos requiere una serie de precauciones y herramientas de seguridad. Desde la vis",
+    "title": "Accesorios de seguridad para viajar en bicicleta: luces, retrovisor y candado",
+    "excerpt": "Accesorios de seguridad para cicloturismo: qué luces llevar, por qué el retrovisor es lo más importante, qué candado compensa y otros extras como el radar trasero.",
     "image": "/images/content/82ff48971c907b31.jpg",
-    "date": "2024-11-14",
+    "date": "2026-12-26",
     "kind": "page",
     "blocks": [
       {
         "type": "html",
-        "value": "<p>El cicloturismo es una experiencia increíble que ofrece libertad y contacto directo con la naturaleza y el entorno. Sin embargo, salir en bicicleta en viajes largos requiere una serie de precauciones y herramientas de seguridad. <strong>Desde la visibilidad en la carretera hasta la protección contra robos</strong>, en esta guía encontrarás los accesorios de seguridad para <strong><a href=\"/bicicleta-de-cicloturismo/\">bicicleta</a></strong> que necesitas para hacer de cada trayecto una aventura más segura y tranquila.</p>"
+        "value": "<div class=\"bs-caja bs-caja--resumen\"><p class=\"bs-caja-t\"><i class=\"bs-i\" data-i=\"resumen\"></i>La respuesta corta</p><p>Para mí el accesorio de seguridad más importante es el <strong>retrovisor</strong>: te deja ver los coches y camiones que vienen por detrás. Súmale una <strong>luz trasera</strong> potente y una delantera. El <strong>candado</strong> es secundario: yo solo lo uso cuando entro a comprar y no me dejan meter la bici.</p></div>"
       },
       {
         "type": "html",
-        "value": "<p>En esta página hablamos de:</p>"
+        "value": "<p>En un viaje largo pasas muchas horas en carretera. Ver y que te vean es lo que más reduce el riesgo. Aquí tienes qué llevar y algunos modelos comprobados.</p>"
       },
       {
         "type": "html",
-        "value": "<h2>Accesorios de seguridad para cicloturismo populares</h2>"
+        "value": "<table><thead><tr><th>Accesorio</th><th>Para qué</th><th>Prioridad</th></tr></thead><tbody><tr><td>Retrovisor</td><td>Ver lo que viene por detrás</td><td>Imprescindible</td></tr><tr><td>Luz trasera</td><td>Que te vean de día y de noche</td><td>Imprescindible</td></tr><tr><td>Luz delantera</td><td>Ver el camino y túneles</td><td>Imprescindible</td></tr><tr><td>Chaleco o bandas reflectantes</td><td>Que te vean al atardecer</td><td>Recomendado</td></tr><tr><td>Candado</td><td>Dejar la bici unos minutos</td><td>Según el viaje</td></tr><tr><td>Radar trasero</td><td>Aviso de vehículos que se acercan</td><td>Extra</td></tr></tbody></table>"
       },
       {
         "type": "html",
-        "value": "<p>En esta tabla encontrarás un resumen de los principales accesorios de seguridad para bicicleta, con su función esencial. <strong>Estos elementos son clave para viajar en bicicleta por el mundo con mayor visibilidad y protección.</strong></p>"
+        "value": "<h2>Retrovisor</h2>"
       },
       {
         "type": "html",
-        "value": "<table>\n    <thead>\n      <tr>\n        <th>Accesorio de seguridad</th>\n        <th>Función principal</th>\n      </tr>\n    </thead>\n    <tbody>\n      <tr>\n        <td>Luces delanteras y traseras</td>\n        <td>Mejorar la visibilidad en condiciones de baja luz o de noche</td>\n      </tr>\n      <tr>\n        <td>Luces laterales y reflectores</td>\n        <td>Aumentar la visibilidad desde diferentes ángulos</td>\n      </tr>\n      <tr>\n        <td>Retrovisores</td>\n        <td>Permitir la visión de vehículos o ciclistas que se acercan por detrás</td>\n      </tr>\n      <tr>\n        <td>Candados U-lock, cadena y plegables</td>\n        <td>Prevenir el robo de la bicicleta al asegurarla en puntos fijos</td>\n      </tr>\n      <tr>\n        <td>Chalecos y ropa reflectante</td>\n        <td>Hacer al ciclista visible en la carretera a cualquier hora</td>\n      </tr>\n      <tr>\n        <td>Bandas y tiras reflectantes</td>\n        <td>Mejorar la visibilidad de los movimientos de piernas y brazos</td>\n      </tr>\n      <tr>\n        <td>Localizador GPS</td>\n        <td>Permitir el rastreo en tiempo real en caso de pérdida o robo</td>\n      </tr>\n      <tr>\n        <td>Bocina o timbre de alto sonido</td>\n        <td>Alertar a peatones y vehículos en zonas concurridas</td>\n      </tr>\n      <tr>\n        <td>Sensor de proximidad</td>\n        <td>Detectar vehículos cercanos y alertar al ciclista</td>\n      </tr>\n    </tbody>\n  </table>"
+        "value": "<p>Elige el modelo según tu manillar: los de extremo de manillar valen para manillares rectos, de trekking o mariposa; los pequeños de carretera, para manillares de curva.</p>"
       },
       {
         "type": "html",
-        "value": "<h2>Luces para bicicleta</h2>"
+        "value": "<div class=\"bs-producto\"><a class=\"bs-producto-foto\" href=\"https://www.amazon.es/dp/B0010VTQBM?tag=bikesunrise02-21\" target=\"_blank\" rel=\"sponsored nofollow noopener noreferrer\"><img src=\"https://m.media-amazon.com/images/I/71+pavdE8LL._AC_SL500_.jpg\" alt=\"Zéfal Cyclop\" loading=\"lazy\"></a><div class=\"bs-producto-txt\"><p class=\"bs-producto-k\"><i class=\"bs-i\" data-i=\"ficha\"></i>Manillar recto</p><p class=\"bs-producto-n\">Zéfal Cyclop</p><ul><li>Para manillar recto (16–22 mm)</li><li>Espejo convexo de 46 cm²</li><li>60 g, plegable</li></ul><a class=\"bs-boton\" href=\"https://www.amazon.es/dp/B0010VTQBM?tag=bikesunrise02-21\" target=\"_blank\" rel=\"sponsored nofollow noopener noreferrer\">Ver precio en Amazon</a><p class=\"bs-producto-nota\">Enlace de afiliado: si compras a través de él, recibo una pequeña comisión sin coste extra para ti.</p></div></div>"
       },
       {
         "type": "html",
-        "value": "<p>Una de las mayores preocupaciones al viajar en bicicleta <strong>es la visibilidad, tanto para que otros vehículos te detecten, como para ver claramente el camino</strong>, especialmente en horas de poca luz. A continuación, los tipos de luces esenciales para cicloturismo:</p>"
+        "value": "<div class=\"bs-producto\"><a class=\"bs-producto-foto\" href=\"https://www.amazon.es/dp/B09HCMF2MN?tag=bikesunrise02-21\" target=\"_blank\" rel=\"sponsored nofollow noopener noreferrer\"><img src=\"https://m.media-amazon.com/images/I/618DGVP51qL._AC_SL500_.jpg\" alt=\"Zéfal Spin 25\" loading=\"lazy\"></a><div class=\"bs-producto-txt\"><p class=\"bs-producto-k\"><i class=\"bs-i\" data-i=\"ficha\"></i>Manillar de curva</p><p class=\"bs-producto-n\">Zéfal Spin 25</p><ul><li>Para manillar de carretera</li><li>Espejo convexo de 25 cm²</li><li>57 g, plegable</li></ul><a class=\"bs-boton\" href=\"https://www.amazon.es/dp/B09HCMF2MN?tag=bikesunrise02-21\" target=\"_blank\" rel=\"sponsored nofollow noopener noreferrer\">Ver precio en Amazon</a><p class=\"bs-producto-nota\">Enlace de afiliado: si compras a través de él, recibo una pequeña comisión sin coste extra para ti.</p></div></div>"
       },
       {
         "type": "html",
-        "value": "<ul><li><b>Luces delanteras y traseras</b>: La iluminación frontal es fundamental para ver la carretera en condiciones de baja visibilidad. Las luces traseras en rojo ayudan a que otros vehículos te vean desde la distancia. Busca luces de larga duración y recargables por USB.</li><li><b>Luces laterales y reflectores</b>: Estas luces aumentan la visibilidad desde diferentes ángulos, especialmente útil en intersecciones. Los reflectores en las ruedas o en los pedales también son una gran adición para que otros puedan verte de lado.</li></ul>"
+        "value": "<div class=\"bs-caja bs-caja--experiencia\"><p class=\"bs-caja-t\"><i class=\"bs-i\" data-i=\"experiencia\"></i>Lo que más uso</p><p>Para mí el retrovisor es imprescindible en viajes largos: me deja anticiparme a los coches y camiones que vienen por detrás sin girar la cabeza. Lo complemento con una buena luz trasera roja para avisar al conductor.</p></div>"
       },
       {
         "type": "html",
-        "value": "<table>\n    <thead>\n      <tr>\n        <th>Tipo de luz</th>\n        <th>Uso recomendado</th>\n        <th>Ventajas</th>\n      </tr>\n    </thead>\n    <tbody>\n      <tr>\n        <td>Delantera</td>\n        <td>Visibilidad en rutas y caminos</td>\n        <td>Aumenta la percepción del terreno</td>\n      </tr>\n      <tr>\n        <td>Trasera</td>\n        <td>Visibilidad para vehículos de noche</td>\n        <td>Incrementa la seguridad en la carretera</td>\n      </tr>\n      <tr>\n        <td>Lateral / reflectores</td>\n        <td>Visibilidad en intersecciones</td>\n        <td>Amplía la visibilidad desde todos los ángulos</td>\n      </tr>\n    </tbody>\n  </table>"
+        "value": "<h2>Luces</h2>"
       },
       {
         "type": "html",
-        "value": "<h3>Luz de bicicleta trasera<br>Gacirón LOOP-100 </h3>"
+        "value": "<ul><li><strong>Trasera</strong>: roja, visible de día en modo intermitente.</li><li><strong>Delantera</strong>: para ver en túneles y al anochecer; recargable por USB.</li><li><strong>Laterales</strong>: reflectantes en ruedas o pedales para que te vean en cruces.</li></ul>"
       },
       {
         "type": "html",
-        "value": "<p>La Luz Bicicleta Gacirón LOOP-100 es una luz trasera LED para bicicleta que ofrece un brillo máximo de 100 lúmenes. Incorpora una función inteligente de detección de frenos que aumenta automáticamente el brillo a 100 lúmenes durante 3 segundos al detectar una desaceleración</p>"
+        "value": "<div class=\"bs-producto\"><a class=\"bs-producto-foto\" href=\"https://www.amazon.es/dp/B0CJJ9H47R?tag=bikesunrise02-21\" target=\"_blank\" rel=\"sponsored nofollow noopener noreferrer\"><img src=\"https://m.media-amazon.com/images/I/61pQWKQYkOL._AC_SL500_.jpg\" alt=\"Gaciron Loop-100\" loading=\"lazy\"></a><div class=\"bs-producto-txt\"><p class=\"bs-producto-k\"><i class=\"bs-i\" data-i=\"ficha\"></i>Luz trasera</p><p class=\"bs-producto-n\">Gaciron Loop-100</p><ul><li>Luz trasera de 100 lúmenes</li><li>Detecta la frenada y sube la luz</li><li>25 g, carga USB-C</li></ul><a class=\"bs-boton\" href=\"https://www.amazon.es/dp/B0CJJ9H47R?tag=bikesunrise02-21\" target=\"_blank\" rel=\"sponsored nofollow noopener noreferrer\">Ver precio en Amazon</a><p class=\"bs-producto-nota\">Enlace de afiliado: si compras a través de él, recibo una pequeña comisión sin coste extra para ti.</p></div></div>"
       },
       {
         "type": "html",
-        "value": "<h3>Luz delantera Bicicleta Recargable<br> Bikil 2400 Luménes </h3>"
+        "value": "<div class=\"bs-producto\"><a class=\"bs-producto-foto\" href=\"https://www.amazon.es/dp/B08923YLTD?tag=bikesunrise02-21\" target=\"_blank\" rel=\"sponsored nofollow noopener noreferrer\"><img src=\"https://m.media-amazon.com/images/I/512uH7+gi+L._AC_SL500_.jpg\" alt=\"Garmin Varia RTL515\" loading=\"lazy\"></a><div class=\"bs-producto-txt\"><p class=\"bs-producto-k\"><i class=\"bs-i\" data-i=\"ficha\"></i>Con radar</p><p class=\"bs-producto-n\">Garmin Varia RTL515</p><ul><li>Luz trasera con radar</li><li>Avisa de vehículos hasta 140 m</li><li>Hasta 16 h en modo intermitente</li></ul><a class=\"bs-boton\" href=\"https://www.amazon.es/dp/B08923YLTD?tag=bikesunrise02-21\" target=\"_blank\" rel=\"sponsored nofollow noopener noreferrer\">Ver precio en Amazon</a><p class=\"bs-producto-nota\">Enlace de afiliado: si compras a través de él, recibo una pequeña comisión sin coste extra para ti.</p></div></div>"
       },
       {
         "type": "html",
-        "value": "<p>La BIKIL Luz Bicicleta 6400mAh es una luz delantera recargable por USB-C que ofrece 2400 lúmenes de potencia. Su batería de alta capacidad garantiza largas horas de iluminación, ideal para cicloturismo y rutas nocturnas. Incluye luz trasera y es resistente al agua.</p>"
+        "value": "<h2>Candado</h2>"
       },
       {
         "type": "html",
-        "value": "<h3>Luz Trasera <br> Garmin Varia RTL515 </h3>"
+        "value": "<p>En un viaje largo el candado sirve para dejar la bici unos minutos. Uno plegable es un buen equilibrio entre seguridad, peso y facilidad para llevarlo en el cuadro.</p>"
       },
       {
         "type": "html",
-        "value": "<p>Garmin Varia RTL515 combina luz trasera y radar que detecta vehículos hasta 140 m, ofreciendo alertas visuales y sonoras. Con 4 modos de luz, es ideal para rutas seguras. Compatible con dispositivos Garmin y smartphones, con autonomía de hasta 16 horas.</p>"
+        "value": "<div class=\"bs-producto\"><a class=\"bs-producto-foto\" href=\"https://www.amazon.es/dp/B00X5ZLEWK?tag=bikesunrise02-21\" target=\"_blank\" rel=\"sponsored nofollow noopener noreferrer\"><img src=\"https://m.media-amazon.com/images/I/610fgN4TPzL._AC_SL500_.jpg\" alt=\"Fischer candado plegable\" loading=\"lazy\"></a><div class=\"bs-producto-txt\"><p class=\"bs-producto-k\"><i class=\"bs-i\" data-i=\"ficha\"></i>El modelo</p><p class=\"bs-producto-n\">Fischer candado plegable</p><ul><li>85 cm de largo</li><li>Soporte para el cuadro</li><li>Varillas forradas: no rayan la bici</li></ul><a class=\"bs-boton\" href=\"https://www.amazon.es/dp/B00X5ZLEWK?tag=bikesunrise02-21\" target=\"_blank\" rel=\"sponsored nofollow noopener noreferrer\">Ver precio en Amazon</a><p class=\"bs-producto-nota\">Enlace de afiliado: si compras a través de él, recibo una pequeña comisión sin coste extra para ti.</p></div></div>"
       },
       {
         "type": "html",
-        "value": "<h2>Retrovisores de bicicleta</h2>"
+        "value": "<div class=\"bs-caja bs-caja--experiencia\"><p class=\"bs-caja-t\"><i class=\"bs-i\" data-i=\"experiencia\"></i>Cuándo lo uso</p><p>No lo veo imprescindible. Lo uso cuando entro en supermercados donde no me dejan meter la bici. De noche, en acampada libre, no suelo ponerlo, aunque depende del sitio y de lo que te transmite ese lugar.</p></div>"
       },
       {
         "type": "html",
-        "value": "<p>Tener visibilidad hacia atrás es esencial en cicloturismo. <strong>Un buen retrovisor te permite anticipar el tráfico y otros ciclistas sin necesidad de girar la cabeza, manteniendo el control de la bicicleta.</strong> <strong>Posiblemente es de los accesorios más importantes cuando se trata de tu seguridad en mi opinión, imprescindible para viajes largos.</strong></p>"
+        "value": "<table><thead><tr><th>Tipo</th><th>Seguridad</th><th>Peso</th><th>Para</th></tr></thead><tbody><tr><td>En U</td><td>Alta</td><td>Alto</td><td>Ciudades</td></tr><tr><td>Cadena</td><td>Media-alta</td><td>Alto</td><td>Atar a sitios irregulares</td></tr><tr><td>Plegable</td><td>Media</td><td>Medio</td><td>Viajes en bici</td></tr><tr><td>Cable fino</td><td>Baja</td><td>Bajo</td><td>Paradas cortas a la vista</td></tr></tbody></table>"
       },
       {
         "type": "html",
-        "value": "<ul><li><b>Montaje en manillar</b>: Son los más comunes y se fijan en el extremo del manillar. Ofrecen buena visibilidad y estabilidad.</li><li><b>Retrovisores de casco o gafas</b>: Aunque menos convencionales, son útiles en rutas de montaña. Estos se fijan al casco o a las gafas, y con un ligero movimiento de cabeza puedes ver lo que sucede detrás.</li></ul>"
+        "value": "<p>Si te roban la bici en ruta, un <a href=\"/seguros/\">seguro de viaje</a> que la cubra ayuda. Tienes más material en <a href=\"/accesorios-de-cicloturismo/\">accesorios de cicloturismo</a>.</p>"
       },
       {
         "type": "html",
-        "value": "<table>\n    <thead>\n      <tr>\n        <th>Tipo de retrovisor</th>\n        <th>Montaje</th>\n        <th>Ventajas</th>\n        <th>Desventajas</th>\n      </tr>\n    </thead>\n    <tbody>\n      <tr>\n        <td>Manillar</td>\n        <td>Fijación en manillar</td>\n        <td>Buena visibilidad y estabilidad</td>\n        <td>Menos práctico en rutas angostas</td>\n      </tr>\n      <tr>\n        <td>Casco o gafas</td>\n        <td>Fijación en casco o gafas</td>\n        <td>Ideal para rutas técnicas</td>\n        <td>Puede ser incómodo en viajes largos</td>\n      </tr>\n    </tbody>\n  </table>"
+        "value": "<h2>Preguntas frecuentes sobre seguridad en bicicleta</h2>"
       },
       {
         "type": "html",
-        "value": "<h3>Retrovisor bicicleta <br> adaptable y ajustable ZoeTekway </h3>"
+        "value": "<div class=\"bs-faq\"><details><summary>¿Cuál es el accesorio de seguridad más importante?</summary><div><p>Para mí, el retrovisor, junto con una buena luz trasera roja.</p></div></details><details><summary>¿Qué luces llevar de día?</summary><div><p>Una trasera en modo intermitente. Hace que te vean mucho antes, también con sol.</p></div></details><details><summary>¿Qué candado llevar en un viaje largo?</summary><div><p>Uno plegable es un buen equilibrio. Si vas a dejar la bici mucho tiempo en ciudades, uno en U es más seguro.</p></div></details><details><summary>¿Merece la pena un radar trasero?</summary><div><p>Es un extra útil en carreteras con tráfico: te avisa antes de que el coche llegue. No sustituye al retrovisor.</p></div></details><details><summary>¿Qué retrovisor pongo en un manillar de curva?</summary><div><p>Uno pequeño de carretera que se fija en el extremo, como el Zéfal Spin 25.</p></div></details></div>"
       },
       {
         "type": "html",
-        "value": "<p>ZoeTekway Espejo Retrovisor: juego de 2 espejos giratorios 360° para manillar de bicicleta. Ofrecen visión gran angular, ideales para montarlo en diferentes posiciones. Fáciles de instalar y compatibles con la mayoría de manillares estándar, mejoran la seguridad en cada trayecto.</p>"
-      },
-      {
-        "type": "html",
-        "value": "<h3>Yizhet Espejos <br>Retrovisor de Bicicleta </h3>"
-      },
-      {
-        "type": "html",
-        "value": "<p>Los Yizhet Espejos Retrovisor de Bicicleta son un par de espejos ajustables 360° diseñados para manillares de 22,2 mm. Ofrecen una visión amplia y clara, mejorando la seguridad al permitir monitorear el entorno trasero sin necesidad de girar la cabeza. Su instalación es sencilla y se adaptan a la mayoría de bicicletas</p>"
-      },
-      {
-        "type": "html",
-        "value": "<h3>ZEFAL Spin 25 <br>Retrovisor Bicicleta </h3>"
-      },
-      {
-        "type": "html",
-        "value": "<p>El Zéfal Spin 25 es un retrovisor plegable para bicicleta de carretera, con espejo convexo de 25 cm² y ajuste 360°. Aumenta la seguridad con una amplia visión trasera. Compatible con manillares de 16-22 mm de diámetro, ideal para mantener control sin girar la cabeza. Solo para manillares de carretera</p>"
-      },
-      {
-        "type": "html",
-        "value": "<h2>Candados y sistemas de seguridad antirrobo\n</h2>"
-      },
-      {
-        "type": "html",
-        "value": "<p>Uno de los riesgos al viajar en bicicleta es el robo, especialmente en zonas urbanas o de descanso. Por eso, contar con un buen sistema antirrobo es esencial.</p>"
-      },
-      {
-        "type": "html",
-        "value": "<ul><li><b>Candados en U (U-lock)</b>: Son una de las opciones más seguras debido a su rigidez. Suelen ser pesados, pero ofrecen una gran protección.</li><li><b>Candados de cadena</b>: Son flexibles y permiten asegurar la bicicleta en estructuras irregulares. Asegúrate de elegir una cadena de eslabones gruesos.</li><li><b>Candados plegables</b>: Compactos y fáciles de transportar, ideales para quienes buscan seguridad sin agregar demasiado peso.</li></ul>"
-      },
-      {
-        "type": "html",
-        "value": "<p>Remarcar que no es algo que sea imprescindible, <strong>yo solo lo utilizo para cuando entro en supermercados donde no me dejan entrar la bicicleta dentro</strong>, en estas situaciones veo un candado un accesorio de seguridad importante para <strong><a href=\"/\">un viaje en bicicleta</a></strong>. Por la noche, <strong>durante la acampada libre, no suelo ponerlo, pero ciertamente dependerá también del sitio de acampada y de tu instinto, de lo que te transmite ese lugar</strong>. </p>"
-      },
-      {
-        "type": "html",
-        "value": "<table>\n    <thead>\n      <tr>\n        <th>Tipo de candado</th>\n        <th>Seguridad</th>\n        <th>Peso</th>\n        <th>Uso recomendado</th>\n      </tr>\n    </thead>\n    <tbody>\n      <tr>\n        <td>U-lock</td>\n        <td>Alta</td>\n        <td>Pesado</td>\n        <td>Áreas urbanas de alto riesgo</td>\n      </tr>\n      <tr>\n        <td>Cadena</td>\n        <td>Media-alta</td>\n        <td>Medio</td>\n        <td>Versátil, útil en rutas mixtas</td>\n      </tr>\n      <tr>\n        <td>Plegable</td>\n        <td>Media</td>\n        <td>Ligero</td>\n        <td>Ideal para cicloturismo</td>\n      </tr>\n    </tbody>\n  </table>"
-      },
-      {
-        "type": "html",
-        "value": "<h3>Candado U-Lock de bicicleta<br> DINOKA de Acero </h3>"
-      },
-      {
-        "type": "html",
-        "value": "<p>DINOKA Antirrobo en U: candado de alta seguridad ideal para cicloturismo. Su diseño en D ofrece protección sólida, con cable de 1,2 m para mayor alcance. Combina resistencia y portabilidad, adecuado para viajes por su peso razonable y fácil montaje en el cuadro.</p>"
-      },
-      {
-        "type": "html",
-        "value": "<h3>Candado cadena de bicicleta <br> GRIFEMA 120cm </h3>"
-      },
-      {
-        "type": "html",
-        "value": "<p>GRIFEMA GA1201-12: Candado de cadena de 120 cm ideal para cicloturismo. Ofrece seguridad robusta con eslabones de acero y funda protectora. Ligero y flexible, es fácil de montar y permite asegurar bicicleta y equipo en distintas estructuras durante viajes largos.\n\n</p>"
-      },
-      {
-        "type": "html",
-        "value": "<h3>Candado plegable <br>de bicicleta Fischer </h3>"
-      },
-      {
-        "type": "html",
-        "value": "<p>Fischer Candado Plegable: Candado compacto ideal para cicloturismo, con soporte para fácil montaje en el cuadro. Su diseño plegable ahorra espacio y su estructura de acero ofrece buena seguridad sin añadir peso excesivo, perfecto para viajes largos en bicicleta.</p>"
-      },
-      {
-        "type": "html",
-        "value": "<h2>Otros gadgets de seguridad para cicloturismo</h2>"
-      },
-      {
-        "type": "html",
-        "value": "<p>Además de los elementos básicos, algunos gadgets de tecnología avanzada pueden aumentar aún más la seguridad en viajes largos:</p>"
-      },
-      {
-        "type": "html",
-        "value": "<ul><li><b>Localizadores GPS</b>: Los localizadores permiten rastrear tu bicicleta en tiempo real, útil en caso de robo. Muchos modelos ofrecen conexión con aplicaciones móviles.</li><li><b>Bocinas y timbres de alto sonido</b>: Estos dispositivos de sonido, con niveles de decibelios altos, permiten alertar a peatones y vehículos en zonas concurridas, minimizando el riesgo de accidentes.</li></ul>"
-      },
-      {
-        "type": "html",
-        "value": "<table>\n    <thead>\n      <tr>\n        <th>Gadget de seguridad</th>\n        <th>Función</th>\n        <th>Ventajas</th>\n      </tr>\n    </thead>\n    <tbody>\n      <tr>\n        <td>Localizador GPS</td>\n        <td>Rastrear bicicleta en tiempo real</td>\n        <td>Seguridad ante robos, seguimiento de ruta</td>\n      </tr>\n      <tr>\n        <td>Bocina / timbre de alto sonido</td>\n        <td>Alerta sonora para peatones</td>\n        <td>Aumenta la seguridad en zonas concurridas</td>\n      </tr>\n      \n    </tbody>\n  </table>"
-      },
-      {
-        "type": "html",
-        "value": "<h3>Localizador GPS <br>de bicicleta Winnes </h3>"
-      },
-      {
-        "type": "html",
-        "value": "<p>Winnes Localizador GPS TK901: Mini localizador GPS ideal para cicloturismo. Con imán fuerte, se fija fácilmente en la bicicleta. Es impermeable, antirrobo y permite rastreo en tiempo real vía app gratuita, asegurando tranquilidad y control en rutas largas.</p>"
-      },
-      {
-        "type": "html",
-        "value": "<h3>Timbre de bicicleta<br> Giacomo 110db </h3>"
-      },
-      {
-        "type": "html",
-        "value": "<p>Timbre de Bicicleta 110dB Giacomo: Timbre compacto y potente, ideal para cicloturismo. Con sonido de 110dB, asegura que peatones y vehículos te escuchen a distancia. Compatible con manillares de 22.2-31.8 mm, es ligero y fácil de instalar, perfecto para rutas concurridas.</p>"
-      },
-      {
-        "type": "html",
-        "value": "<h2>FAQs sobre accesorios de seguridad para bicicleta</h2>"
-      },
-      {
-        "type": "html",
-        "value": "<h3>\t\t\t\t\t<a href=\"#collapse-1471\">\n\t\t\t\t\t\t\t\t\t\t\t\t\t<i></i><i></i>\t\t\t\t\t\t\t\t\t\t\t\t¿Cuál es el accesorio de seguridad más importante para cicloturismo?\n\t\t\t\t\t\t\t\t\t\t\t</a>\n\t\t\t\t</h3>"
-      },
-      {
-        "type": "html",
-        "value": "<p>Sin duda alguna, <strong>el retrovisor</strong>, es el que te permite anticiparte a los movimientos de los coches o camiones que te vienen por detrás. Complementarlo con una buena luz trasera roja para alertar al conductor es imprescindible.</p>"
-      },
-      {
-        "type": "html",
-        "value": "<h3>\t\t\t\t\t<a href=\"#collapse-1472\">\n\t\t\t\t\t\t\t\t\t\t\t\t\t<i></i><i></i>\t\t\t\t\t\t\t\t\t\t\t\t¿Qué luces son recomendables para usar de día y de noche?\n\t\t\t\t\t\t\t\t\t\t\t</a>\n\t\t\t\t</h3>"
-      },
-      {
-        "type": "html",
-        "value": "<p>Para el día, las luces intermitentes ayudan a ser visto; para la noche, una luz delantera potente y una trasera fija aumentan la seguridad.</p>"
-      },
-      {
-        "type": "html",
-        "value": "<h3>\t\t\t\t\t<a href=\"#collapse-1473\">\n\t\t\t\t\t\t\t\t\t\t\t\t\t<i></i><i></i>\t\t\t\t\t\t\t\t\t\t\t\t¿Es mejor usar un candado de cadena o un U-lock para viajes largos?\n\t\t\t\t\t\t\t\t\t\t\t</a>\n\t\t\t\t</h3>"
-      },
-      {
-        "type": "html",
-        "value": "<p>Ambos son recomendables; sin embargo, el U-lock ofrece mayor seguridad en zonas urbanas, mientras que la cadena es más versátil.</p>"
+        "value": "<div class=\"bs-caja bs-caja--consejo\"><p class=\"bs-caja-t\"><i class=\"bs-i\" data-i=\"consejo\"></i>Fuentes</p><p>Fichas de Amazon.es B0010VTQBM, B09HCMF2MN, B0CJJ9H47R, B08923YLTD y B00X5ZLEWK, consultadas el 26/12/2026. Experiencia del Àlex. No ponemos precios porque cambian a menudo.</p></div>"
       }
     ]
   },
@@ -4203,251 +3855,103 @@
   },
   {
     "path": "/manillares-cicloturismo",
-    "title": "Manillares Cicloturismo",
-    "excerpt": "Manillares Cicloturismo Elegir el manillar para cicloturismo es uno de los aspectos más importantes al planificar un viaje largo en bicicleta. Cada tipo de manillar ofrece ventajas y desventajas, desde la comodidad y el control en terrenos difíciles hasta la aerodinámica para rec",
+    "title": "Manillares para cicloturismo: tipos, cuál elegir y cómo ajustarlo",
+    "excerpt": "Manillares para cicloturismo: mariposa, curva, recto, Jones H-Bar, Surly Moloko o Cinelli Double Trouble. Qué posiciones da cada uno, para qué terreno sirve y cómo ajustarlo.",
     "image": "/images/content/01ad6755d1b73bd9.jpg",
-    "date": "2024-11-13",
+    "date": "2026-12-26",
     "kind": "page",
     "blocks": [
       {
         "type": "html",
-        "value": "<p>Elegir el <strong>manillar para cicloturismo</strong> es uno de los aspectos más importantes al planificar un viaje largo en bicicleta. Cada tipo de manillar ofrece ventajas y desventajas, desde la comodidad y el control en terrenos difíciles hasta la aerodinámica para recorridos más rápidos. <strong>Esta página explora los tipos de manillares de cicloturismo más populares para viajar en bicicleta, analizando cuál es el mejor para cada estilo de viaje, nivel de experiencia y tipo de terreno</strong>. Si buscas un manillar que reduzca la fatiga en rutas largas, que facilite llevar accesorios o que proporcione mayor estabilidad, aquí encontrarás una guía completa para ayudarte a escoger el manillar que hará de tus rutas una experiencia más cómoda y segura.</p>"
+        "value": "<div class=\"bs-caja bs-caja--resumen\"><p class=\"bs-caja-t\"><i class=\"bs-i\" data-i=\"resumen\"></i>La respuesta corta</p><p>En un viaje largo lo que más importa del manillar es que te deje <strong>cambiar las manos de sitio</strong>. Los de mariposa, los Jones H-Bar o los de doble barra dan muchas posiciones y sitio para bolsas y luces. El de curva va mejor en carretera. El recto, en pistas técnicas, mejor con acoples para variar.</p></div>"
       },
       {
         "type": "html",
-        "value": "<p>En esta página hablamos de:</p>"
+        "value": "<p>Pasas muchas horas con las manos en el mismo sitio. Un manillar que no te va bien acaba en manos dormidas, muñecas cargadas y dolor de espalda. Aquí tienes los tipos y para qué sirve cada uno.</p>"
       },
       {
         "type": "html",
-        "value": "<h2>¿Por qué es importante el manillar en cicloturismo?\n</h2>"
+        "value": "<h2>Tipos de manillar</h2>"
       },
       {
         "type": "html",
-        "value": "<p>El manillar en cicloturismo es mucho más que un simple soporte para las manos; es un elemento crucial que afecta directamente la <strong>postura, la comodidad y el rendimiento</strong> en cada viaje. Un manillar bien elegido permite adoptar una postura ergonómica que minimiza la fatiga en la espalda y las muñecas, reduciendo el riesgo de entumecimiento y molestias que pueden surgir tras varias horas de pedaleo. Además, el tipo de manillar que utilices influye en la <strong>aerodinámica y el manejo de la <a href=\"/bicicleta-de-cicloturismo/\">bicicleta</a></strong>, lo cual es determinante tanto para la velocidad en carretera como para la estabilidad en terrenos accidentados.</p>"
+        "value": "<table><thead><tr><th>Tipo</th><th>Posiciones de manos</th><th>Va mejor en</th></tr></thead><tbody><tr><td>Mariposa (trekking)</td><td>Muchas</td><td>Viajes largos por carretera y pista</td></tr><tr><td>Curva (drop)</td><td>Varias</td><td>Carretera y gravel rápido</td></tr><tr><td>Recto (flat)</td><td>Una</td><td>Pistas técnicas</td></tr><tr><td>Jones H-Bar</td><td>Muchas</td><td>Todo terreno con bici cargada</td></tr><tr><td>Doble barra (Cinelli Double Trouble, Surly Moloko)</td><td>Muchas</td><td>Viajes largos y bikepacking</td></tr><tr><td>Riser</td><td>Una</td><td>Montaña</td></tr></tbody></table>"
       },
       {
         "type": "html",
-        "value": "<p>Un buen manillar para cicloturismo<strong> debe ofrecer el equilibrio perfecto entre comodidad y control.</strong> Al elegir uno adecuado para cicloturismo, puedes <strong>reducir el cansancio</strong> en manos, brazos y hombros al permitir diferentes posiciones de agarre, una característica fundamental en viajes largos. Asimismo, <strong>un manillar diseñado para cicloturismo</strong> facilita la instalación de <strong><a href=\"/accesorios-de-cicloturismo/\">accesorios</a></strong>, como espejos, luces o <strong><a href=\"/mejores-alforjas-para-bicicleta/\">bolsas</a></strong>, <strong>maximizando la funcionalidad de tu <a href=\"/bicicleta-de-cicloturismo/\">bicicleta</a> y adaptándola a las necesidades de un viaje prolongado</strong>.</p>"
+        "value": "<p>Para comparar medidas y formas de cientos de manillares, <a href=\"https://whatbars.com/\" target=\"_blank\" rel=\"noopener\">What Bars</a> los dibuja superpuestos.</p>"
       },
       {
         "type": "html",
-        "value": "<h2>Tabla comparativa de <br>tipos de manillares para cicloturismo</h2>"
+        "value": "<h2>Mariposa</h2>"
       },
       {
         "type": "html",
-        "value": "<table>\n    <thead>\n      <tr>\n        <th>Tipo de manillar</th>\n        <th>Posiciones de agarre</th>\n        <th>Aerodinámica</th>\n        <th>Peso</th>\n        <th>Uso recomendado</th>\n      </tr>\n    </thead>\n    <tbody>\n      <tr>\n        <td>Mariposa</td>\n        <td>Alta</td>\n        <td>Baja</td>\n        <td>Medio</td>\n        <td>Viajes largos, rutas mixtas</td>\n      </tr>\n      <tr>\n        <td>Carretera (drop-bar)</td>\n        <td>Media</td>\n        <td>Alta</td>\n        <td>Ligero</td>\n        <td>Rutas rápidas, carretera</td>\n      </tr>\n      <tr>\n        <td>Plano (flat bar)</td>\n        <td>Baja</td>\n        <td>Baja</td>\n        <td>Ligero</td>\n        <td>Terrenos técnicos</td>\n      </tr>\n      <tr>\n        <td>Jones H-Bar</td>\n        <td>Alta</td>\n        <td>Media</td>\n        <td>Alto</td>\n        <td>Todo terreno, larga distancia</td>\n      </tr>\n      <tr>\n        <td>Trekking</td>\n        <td>Alta</td>\n        <td>Baja</td>\n        <td>Medio</td>\n        <td>Rutas mixtas, comodidad</td>\n      </tr>\n      <tr>\n        <td>Bullhorn</td>\n        <td>Baja</td>\n        <td>Alta</td>\n        <td>Ligero</td>\n        <td>Urbanas, cicloturismo ligero</td>\n      </tr>\n      <tr>\n        <td>Riser bar</td>\n        <td>Baja</td>\n        <td>Baja</td>\n        <td>Ligero</td>\n        <td>Terrenos irregulares</td>\n      </tr>\n    </tbody>\n  </table>"
+        "value": "<p>El clásico de las bicis de viaje. Rodea la potencia y da muchos agarres. Tiene sitio de sobra para la bolsa de manillar, el GPS y las luces. Pesa algo más que uno recto.</p>"
       },
       {
         "type": "html",
-        "value": "<p>Si deseas consultar más manillares para cicloturismo y sus características principales, existe esta página web donde dibuja con medidas exactas y comparaciones, los diferentes tipos de manillares de bicicleta para cicloturismo. <strong><a href=\"https://whatbars.com/\" rel=\"noopener noreferrer\">Puedes consultarla aquí, se llama “What Bars”</a></strong></p>"
+        "value": "<h2>Curva</h2>"
       },
       {
         "type": "html",
-        "value": "<h2>Factores clave al elegir un manillar para cicloturismo</h2>"
+        "value": "<p>El de las bicis de carretera y gravel. Te deja ir más agachado contra el viento y cambiar entre tres o cuatro posiciones. En pistas rotas da menos control, y hay menos sitio para una bolsa grande.</p>"
       },
       {
         "type": "html",
-        "value": "<p>Antes de decidir qué tipo de manillar instalar en tu bicicleta, ten en cuenta los siguientes factores:</p>"
+        "value": "<h2>Recto</h2>"
       },
       {
         "type": "html",
-        "value": "<h3>1. Posiciones de agarre</h3>"
+        "value": "<p>Da mucho control en terreno técnico y es sencillo. Su problema en viajes largos es que solo tiene una posición. Unos acoples o puños ergonómicos ayudan a variar.</p>"
       },
       {
         "type": "html",
-        "value": "<p>Un buen manillar para cicloturismo debe ofrecer varias posiciones de agarre. Esto es esencial para evitar la fatiga en las manos, brazos y espalda durante viajes largos. Los manillares multiposición, como los de mariposa o drop-bar, son populares por esta característica.</p>"
+        "value": "<h2>Jones H-Bar</h2>"
       },
       {
         "type": "html",
-        "value": "<h3>2. Comodidad</h3>"
+        "value": "<p>Tiene una curva hacia atrás de 45 grados que deja las muñecas en una posición natural, y varias zonas largas de agarre (<a href=\"https://www.jonesbikes.com/h-bars/\" target=\"_blank\" rel=\"noopener\">Jones</a>). Es muy popular en bikepacking con bici cargada. Es ancho y pesa más que un recto.</p>"
       },
       {
         "type": "html",
-        "value": "<p>La comodidad es clave en el cicloturismo. Un manillar que se adapte a tu estilo de conducción y postura reducirá el riesgo de molestias, como dolores en las muñecas, cuello o espalda.</p>"
+        "value": "<h2>Doble barra: Cinelli Double Trouble y Surly Moloko</h2>"
       },
       {
         "type": "html",
-        "value": "<h3>3. Control y maniobrabilidad</h3>"
+        "value": "<p>Llevan una segunda barra delante que da posiciones extra y sitio para montar accesorios. Surly indica que el Moloko mide 735 mm y se puede recortar a 685 mm. Yo he viajado con el Cinelli Double Trouble por el Pirineo: tienes mi opinión en la <a href=\"/resenas/opiniones-del-manillar-cinelli-double-trouble/\">reseña del Cinelli Double Trouble</a>.</p>"
       },
       {
         "type": "html",
-        "value": "<p>Dependiendo del terreno que frecuentes, necesitarás un manillar que te ofrezca un buen control. Para senderos técnicos o caminos de tierra, los manillares planos o tipo Jones H-Bar son ideales por su estabilidad.</p>"
+        "value": "<h2>Cómo elegir</h2>"
       },
       {
         "type": "html",
-        "value": "<h3>4. Peso y materiales</h3>"
+        "value": "<table><thead><tr><th>Si…</th><th>Mira</th></tr></thead><tbody><tr><td>Viajas meses por carretera y pistas buenas</td><td>Mariposa o doble barra</td></tr><tr><td>Vas rápido por asfalto y gravel</td><td>Curva</td></tr><tr><td>Haces mucho sendero técnico cargado</td><td>Jones H-Bar o recto con acoples</td></tr><tr><td>Se te duermen las manos</td><td>Uno con curva hacia atrás y varias posiciones</td></tr></tbody></table>"
       },
       {
         "type": "html",
-        "value": "<p>El material del manillar influye en el peso de la bicicleta y su durabilidad. Los de aluminio son ligeros y asequibles, mientras que los de carbono son aún más ligeros pero más costosos. Para cicloturismo, el equilibrio entre peso y resistencia es crucial.</p>"
+        "value": "<h2>Ajuste</h2>"
       },
       {
         "type": "html",
-        "value": "<h2>Manillares para cicloturismo populares</h2>"
+        "value": "<ul><li><strong>Altura</strong>: que no cargues el peso en las manos; una potencia regulable ayuda a probar.</li><li><strong>Ángulo</strong>: gira el manillar hasta que las muñecas queden rectas.</li><li><strong>Ancho</strong>: más ancho da control; más estrecho, menos viento.</li><li><strong>Compatibilidad</strong>: comprueba el diámetro de la potencia (normalmente 31,8 mm) y que tus manetas sirvan para ese manillar.</li></ul>"
       },
       {
         "type": "html",
-        "value": "<p>Existen distintos tipos de <strong>manillares para cicloturismo</strong>, cada uno diseñado para ofrecer un equilibrio único entre comodidad, control y versatilidad en rutas largas. A continuación, <strong>te mostramos los modelos más populares y sus características principales</strong> para que encuentres el ideal según tus necesidades de viaje.</p>"
+        "value": "<p>El manillar trabaja junto al <a href=\"/sillin-para-cicloturismo/\">sillín</a> y los <a href=\"/pedales-para-cicloturismo/\">pedales</a>. Tienes más material en <a href=\"/accesorios-de-cicloturismo/\">accesorios de cicloturismo</a>.</p>"
       },
       {
         "type": "html",
-        "value": "<h3>Manillar de mariposa o multiposición</h3>"
+        "value": "<h2>Preguntas frecuentes sobre manillares de cicloturismo</h2>"
       },
       {
         "type": "html",
-        "value": "<p>Este manillar es conocido por su forma envolvente, que permite diferentes posiciones de las manos.</p>"
+        "value": "<div class=\"bs-faq\"><details><summary>¿Cuál es el manillar más cómodo para cicloturismo?</summary><div><p>El que te deja cambiar más de posición: mariposa, Jones H-Bar o doble barra. Depende también de tu postura sobre la bici.</p></div></details><details><summary>¿Cuál es mejor para terreno técnico?</summary><div><p>Uno recto o un Jones H-Bar: dan más control y estabilidad.</p></div></details><details><summary>¿Sirve un manillar de curva para viajar?</summary><div><p>Sí, sobre todo por carretera. Da menos sitio para bolsas y menos control en pista rota.</p></div></details><details><summary>¿Merece la pena poner acoples?</summary><div><p>En un manillar recto, sí: añaden posiciones y descansan las manos.</p></div></details><details><summary>¿Puedo cambiar de manillar sin cambiar de manetas?</summary><div><p>Entre recto, mariposa, Jones y doble barra, normalmente sí (22,2 mm). Para pasar a curva necesitas manetas de carretera.</p></div></details></div>"
       },
       {
         "type": "html",
-        "value": "<ul><li><strong>Ventajas</strong>:<ul><li>Ofrece una gran variedad de posiciones, ideal para evitar la fatiga.</li><li>Muy popular en cicloturismo por su diseño ergonómico.</li><li>Permite añadir accesorios como espejos y luces fácilmente.</li></ul></li><li><strong>Inconvenientes</strong>:<ul><li>Puede resultar pesado.</li><li>Menos aerodinámico en comparación con otros tipos.</li></ul></li></ul>"
-      },
-      {
-        "type": "html",
-        "value": "<h3>Manillar de carretera o drop-bar</h3>"
-      },
-      {
-        "type": "html",
-        "value": "<p>Común en bicicletas de carretera, este manillar también se usa en cicloturismo y bikepacking, especialmente cuando se busca velocidad.</p>"
-      },
-      {
-        "type": "html",
-        "value": "<ul><li><strong>Ventajas</strong>:<ul><li>Ofrece una posición aerodinámica para reducir la resistencia al viento.</li><li>Permite variar el agarre, ideal para tramos largos.</li></ul></li><li><strong>Inconvenientes</strong>:<ul><li>Menor comodidad en terrenos accidentados.</li><li>Puede resultar incómodo para principiantes.</li></ul></li></ul>"
-      },
-      {
-        "type": "html",
-        "value": "<h3>Manillar de trekking o comfort bar</h3>"
-      },
-      {
-        "type": "html",
-        "value": "<p>El manillar plano es el más común en bicicletas de montaña y también tiene su lugar en el cicloturismo.</p>"
-      },
-      {
-        "type": "html",
-        "value": "<ul><li><strong>Ventajas</strong>:<ul><li>Proporciona un control preciso en terrenos difíciles.</li><li>Suele ser más ligero.</li><li>Fácil de instalar y ajustar.</li></ul></li><li><strong>Inconvenientes</strong>:<ul><li>Ofrece pocas posiciones de agarre, lo que puede cansar en trayectos largos.</li><li>Menos aerodinámico que el manillar de carretera.</li></ul></li></ul>"
-      },
-      {
-        "type": "html",
-        "value": "<h3>Manillar tipo Jones H-Bar</h3>"
-      },
-      {
-        "type": "html",
-        "value": "<p>Este diseño combina las ventajas del manillar de mariposa y el plano, ideal para quienes buscan un manillar versátil en cicloturismo y bikepacking.</p>"
-      },
-      {
-        "type": "html",
-        "value": "<ul><li><strong>Ventajas</strong>:<ul><li>Ofrece múltiples posiciones de agarre y gran estabilidad.</li><li>Su diseño ancho permite agregar accesorios.</li><li>Cómodo en terrenos irregulares y en largas distancias.</li></ul></li><li><strong>Inconvenientes</strong>:<ul><li>Mayor peso y costo.</li><li>Puede ser incómodo en tramos de alta velocidad debido a su tamaño.</li></ul></li></ul>"
-      },
-      {
-        "type": "html",
-        "value": "<h3>Manillar Surly Moloko</h3>"
-      },
-      {
-        "type": "html",
-        "value": "<p>El manillar para cicloturismo Surly Moloko es una opción versátil y robusta, ideal para cicloturismo y bikepacking gracias a su diseño envolvente y ergonómico que permite una gran variedad de posiciones de agarre.</p>"
-      },
-      {
-        "type": "html",
-        "value": "<ul><li><strong>Ventajas</strong>:<ul><li>Su diseño ancho y envolvente ofrece múltiples opciones de agarre, ayudando a reducir la fatiga en viajes largos.</li><li>Permite montar varios accesorios, como bolsas, luces y dispositivos GPS, ideal para cicloturismo y rutas de aventura.</li><li>Proporciona estabilidad y control en terrenos accidentados, haciéndolo adecuado para rutas mixtas y de off-road.</li></ul></li><li><strong>Inconvenientes</strong>:<ul><li>Puede ser más pesado que otros manillares, algo a considerar para quienes priorizan la ligereza.</li><li>Su tamaño y diseño pueden no ser ideales para quienes buscan una posición aerodinámica en tramos de alta velocidad.</li></ul></li></ul>"
-      },
-      {
-        "type": "html",
-        "value": "<h3>Manillar tipo bullhorn</h3>"
-      },
-      {
-        "type": "html",
-        "value": "<p>Popular en bicicletas urbanas y también usado en cicloturismo ligero.</p>"
-      },
-      {
-        "type": "html",
-        "value": "<ul><li><b>Ventajas</b>:<ul><li>Proporciona una postura aerodinámica.</li><li>Ligero y fácil de maniobrar en áreas urbanas.</li></ul></li><li><b>Inconvenientes</b>:<ul><li>Ofrece pocas posiciones de agarre.</li><li>Menos cómodo para largas distancias o terrenos irregulares.</li></ul></li></ul>"
-      },
-      {
-        "type": "html",
-        "value": "<h3>Manillar tipo riser bar</h3>"
-      },
-      {
-        "type": "html",
-        "value": "<p>Este tipo de manillar, generalmente usado en bicicletas de montaña, tiene una ligera elevación que favorece el control.</p>"
-      },
-      {
-        "type": "html",
-        "value": "<ul><li><b>Ventajas</b>:<ul><li>Aumenta la estabilidad y control en terrenos accidentados.</li><li>Su altura alivia la presión sobre la espalda.</li></ul></li><li><b>Inconvenientes</b>:<ul><li>Pocas posiciones de agarre.</li><li>No es tan aerodinámico para rutas de alta velocidad.</li></ul></li></ul>"
-      },
-      {
-        "type": "html",
-        "value": "<h2>Consejos para la instalación y <br>ajuste del manillar para viajar en bicicleta</h2>"
-      },
-      {
-        "type": "html",
-        "value": "<p>Un manillar mal instalado o ajustado puede arruinar incluso el mejor viaje en bicicleta. <strong>Para aprovechar al máximo las características de tu manillar y disfrutar de una conducción cómoda y segura, es esencial realizar una instalación correcta y ajustar cada detalle según tus necesidades</strong>. A continuación, te damos algunos consejos prácticos para garantizar que tu manillar esté en su posición óptima.</p>"
-      },
-      {
-        "type": "html",
-        "value": "<h3>Altura adecuada</h3>"
-      },
-      {
-        "type": "html",
-        "value": "<p>Ajusta el manillar para que te permita una postura relajada, evitando tensiones en el cuello y la espalda.</p>"
-      },
-      {
-        "type": "html",
-        "value": "<h3>Ángulo del manillar</h3>"
-      },
-      {
-        "type": "html",
-        "value": "<p>Un ángulo incorrecto puede provocar molestias. Asegúrate de que las muñecas queden en una posición natural.</p>"
-      },
-      {
-        "type": "html",
-        "value": "<h3>Compatibilidad</h3>"
-      },
-      {
-        "type": "html",
-        "value": "<p>Antes de instalar el manillar, verifica que sea compatible con los frenos, cambios y otros accesorios de tu bicicleta.</p>"
-      },
-      {
-        "type": "html",
-        "value": "<h2>Preguntas frecuentes sobre<br> manillares de cicloturismo</h2>"
-      },
-      {
-        "type": "html",
-        "value": "<h3>\t\t\t\t\t<a href=\"#collapse-1791\">\n\t\t\t\t\t\t\t\t\t\t\t\t\t<i></i><i></i>\t\t\t\t\t\t\t\t\t\t\t\t¿Cuál es el manillar más cómodo para cicloturismo?\n\t\t\t\t\t\t\t\t\t\t\t</a>\n\t\t\t\t</h3>"
-      },
-      {
-        "type": "html",
-        "value": "<p>El manillar de mariposa o trekking es el preferido para comodidad en viajes largos, ya que permite múltiples posiciones. Pero recuerda, todo depende que tipo de posición quieras adoptar sobre la bicicleta.</p>"
-      },
-      {
-        "type": "html",
-        "value": "<h3>\t\t\t\t\t<a href=\"#collapse-1792\">\n\t\t\t\t\t\t\t\t\t\t\t\t\t<i></i><i></i>\t\t\t\t\t\t\t\t\t\t\t\t¿Cuál es el mejor manillar para terrenos técnicos?\n\t\t\t\t\t\t\t\t\t\t\t</a>\n\t\t\t\t</h3>"
-      },
-      {
-        "type": "html",
-        "value": "<p>El manillar plano o tipo riser bar ofrecen gran control en terrenos técnicos. Permite más control y estabilidad de tu bicicleta.</p>"
-      },
-      {
-        "type": "html",
-        "value": "<h3>\t\t\t\t\t<a href=\"#collapse-1793\">\n\t\t\t\t\t\t\t\t\t\t\t\t\t<i></i><i></i>\t\t\t\t\t\t\t\t\t\t\t\t¿Es mejor un manillar de carretera para cicloturismo?\n\t\t\t\t\t\t\t\t\t\t\t</a>\n\t\t\t\t</h3>"
-      },
-      {
-        "type": "html",
-        "value": "<p>Es una opción aerodinámica y ligera, ideal para quienes priorizan la velocidad, aunque puede ser menos cómodo en viajes muy largos.</p>"
-      },
-      {
-        "type": "html",
-        "value": "<h3>\t\t\t\t\t<a href=\"#collapse-1794\">\n\t\t\t\t\t\t\t\t\t\t\t\t\t<i></i><i></i>\t\t\t\t\t\t\t\t\t\t\t\t¿Es recomendable usar acoples en el manillar para cicloturismo?\n\t\t\t\t\t\t\t\t\t\t\t</a>\n\t\t\t\t</h3>"
-      },
-      {
-        "type": "html",
-        "value": "<p>Sí, especialmente en manillares planos. Los acoples ofrecen posiciones adicionales para las manos, lo que mejora la comodidad en rutas largas.</p>"
-      },
-      {
-        "type": "html",
-        "value": "<h3>\t\t\t\t\t<a href=\"#collapse-1795\">\n\t\t\t\t\t\t\t\t\t\t\t\t\t<i></i><i></i>\t\t\t\t\t\t\t\t\t\t\t\t¿Cómo afecta el ancho del manillar de cicloturismo en la conducción?\n\t\t\t\t\t\t\t\t\t\t\t</a>\n\t\t\t\t</h3>"
-      },
-      {
-        "type": "html",
-        "value": "<p>Un manillar para cicloturismo más ancho proporciona mayor estabilidad, ideal para terrenos técnicos, mientras que uno más estrecho es más aerodinámico y eficiente en asfalto.</p>"
+        "value": "<div class=\"bs-caja bs-caja--consejo\"><p class=\"bs-caja-t\"><i class=\"bs-i\" data-i=\"consejo\"></i>Fuentes</p><p><a href=\"https://www.jonesbikes.com/h-bars/\" target=\"_blank\" rel=\"noopener\">Jones H-Bars</a>, <a href=\"https://whatbars.com/\" target=\"_blank\" rel=\"noopener\">What Bars</a> y medidas del Surly Moloko publicadas por Surly, consultadas el 26/12/2026. Experiencia del Àlex con el Cinelli Double Trouble.</p></div>"
       }
     ]
   },
@@ -6213,111 +5717,75 @@
   },
   {
     "path": "/panel-solar-para-cicloturismo",
-    "title": "Panel solar para cicloturismo",
-    "excerpt": "Panel solar para Cicloturismo Un panel solar para cicloturismo es un dispositivo portátil y generalmente plegable diseñado para captar energía solar y convertirla en electricidad. Estos paneles están optimizados para ser ligeros y compactos, adaptándose a las necesidades de los c",
+    "title": "Panel solar para cicloturismo: cómo elegirlo y cómo usarlo en ruta",
+    "excerpt": "Panel solar para cicloturismo y bikepacking: qué potencia elegir, cómo llevarlo en la bici, por qué cargar una batería externa y dos modelos comprobados.",
     "image": "/images/content/dd0ffc738b23a60b.jpg",
-    "date": "2024-11-13",
+    "date": "2026-12-26",
     "kind": "page",
     "blocks": [
       {
         "type": "html",
-        "value": "<p>Un panel solar para cicloturismo es un dispositivo portátil y generalmente plegable diseñado para captar energía solar y convertirla en electricidad. <strong>Estos paneles están optimizados para ser ligeros y compactos, adaptándose a las necesidades de los cicloturistas que buscan mantener sus dispositivos cargados durante rutas de varios días</strong> donde no se puede cargar los otros dispositivos mediante electricidad.</p>"
+        "value": "<div class=\"bs-caja bs-caja--resumen\"><p class=\"bs-caja-t\"><i class=\"bs-i\" data-i=\"resumen\"></i>La respuesta corta</p><p>Un panel solar plegable compensa si pasas varios días sin enchufe. Para el móvil, el GPS y la cámara basta con uno de 10 a 28 W. Lo mejor es cargar con él una <strong>batería externa</strong> mientras pedaleas y, después, cargar los aparatos con la batería. Yo lo cuelgo en la alforja delantera los días de mucho sol.</p></div>"
       },
       {
         "type": "html",
-        "value": "<p>En esta página hablamos de:</p>"
+        "value": "<p>En viajes largos por zonas remotas puedes pasar días sin un enchufe. Un panel ligero te da autonomía. Aquí tienes cómo elegirlo y cómo sacarle partido.</p>"
       },
       {
         "type": "html",
-        "value": "<h2>¿Por qué utilizar un panel solar en tus viajes en bicicleta?</h2>"
+        "value": "<h2>Cómo elegirlo</h2>"
       },
       {
         "type": "html",
-        "value": "<ul><li><strong>Energía limpia y renovable:</strong> Aprovecha la luz solar y reduce tu dependencia de tomas de corriente, lo que te permite moverte con mayor libertad.</li><li><strong>Ideal para viajes largos y remotas:</strong> Perfecto para quienes exploran rutas donde la electricidad no está fácilmente disponible.</li><li><strong>Versatilidad para varios dispositivos:</strong> Un panel solar puede cargar smartphones, GPS, cámaras, e incluso dispositivos más grandes como ordenadores portátiles con adaptadores adecuados.</li></ul>"
+        "value": "<table><thead><tr><th>Qué mirar</th><th>Por qué</th></tr></thead><tbody><tr><td>Potencia (W)</td><td>Más vatios cargan más rápido, pero pesan y abultan más</td></tr><tr><td>Peso y tamaño plegado</td><td>Tiene que caber en la bici sin estorbar</td></tr><tr><td>Puertos</td><td>USB-C y USB-A para cargar todo con el mismo cable</td></tr><tr><td>Resistencia al agua</td><td>Te va a pillar la lluvia</td></tr><tr><td>Anillas para colgar</td><td>Para llevarlo puesto mientras pedaleas</td></tr></tbody></table>"
       },
       {
         "type": "html",
-        "value": "<h2>Cómo elegir el mejor panel solar para cicloturismo\n</h2>"
+        "value": "<h2>Dos modelos comprobados</h2>"
       },
       {
         "type": "html",
-        "value": "<table>\n    <thead>\n      <tr>\n        <th>Característica</th>\n        <th>Descripción</th>\n      </tr>\n    </thead>\n    <tbody>\n      <tr>\n        <td>Potencia (W)</td>\n        <td>Escoge una potencia entre 10W y 20W para asegurar una buena carga de dispositivos pequeños. Para ordenadores, opta por 20W o más.</td>\n      </tr>\n      <tr>\n        <td>Peso</td>\n        <td>Busca opciones entre 200g y 500g si el peso es prioritario.</td>\n      </tr>\n      <tr>\n        <td>Compatibilidad</td>\n        <td>Asegúrate de que tenga puertos USB y adaptadores para tu equipo específico.</td>\n      </tr>\n      <tr>\n        <td>Durabilidad</td>\n        <td>Revisa el material de fabricación: algunos paneles tienen refuerzos para ser resistentes a golpes y condiciones climáticas adversas.</td>\n      </tr>\n      <tr>\n        <td>Tiempo de carga</td>\n        <td>Consulta el tiempo estimado de carga de tus dispositivos; en promedio, un panel de 10W tarda entre 2 y 4 horas en recargar un smartphone al 100%.</td>\n      </tr>\n      <tr>\n        <td>Facilidad de montaje</td>\n        <td>Elige paneles que puedas fijar o sujetar a la bicicleta o al equipaje de manera rápida y segura.</td>\n      </tr>\n    </tbody>\n  </table>"
+        "value": "<div class=\"bs-producto\"><a class=\"bs-producto-foto\" href=\"https://www.amazon.es/dp/B01KGXYG14?tag=bikesunrise02-21\" target=\"_blank\" rel=\"sponsored nofollow noopener noreferrer\"><img src=\"https://m.media-amazon.com/images/I/81Y+nxzTVGL._AC_SL500_.jpg\" alt=\"BigBlue 28W\" loading=\"lazy\"></a><div class=\"bs-producto-txt\"><p class=\"bs-producto-k\"><i class=\"bs-i\" data-i=\"ficha\"></i>Más potencia</p><p class=\"bs-producto-n\">BigBlue 28W</p><ul><li>28 W, 2 USB-C y 1 USB-A</li><li>IP44: aguanta lluvia ligera</li><li>440 g; 28 × 15,5 × 3 cm plegado</li></ul><a class=\"bs-boton\" href=\"https://www.amazon.es/dp/B01KGXYG14?tag=bikesunrise02-21\" target=\"_blank\" rel=\"sponsored nofollow noopener noreferrer\">Ver precio en Amazon</a><p class=\"bs-producto-nota\">Enlace de afiliado: si compras a través de él, recibo una pequeña comisión sin coste extra para ti.</p></div></div>"
       },
       {
         "type": "html",
-        "value": "<h2>Mejores paneles solares para cicloturismo y bikepacking</h2>"
+        "value": "<div class=\"bs-producto\"><a class=\"bs-producto-foto\" href=\"https://www.amazon.es/dp/B085KVK22P?tag=bikesunrise02-21\" target=\"_blank\" rel=\"sponsored nofollow noopener noreferrer\"><img src=\"https://m.media-amazon.com/images/I/61DfI2FUJSL._AC_SL500_.jpg\" alt=\"Goal Zero Nomad 10\" loading=\"lazy\"></a><div class=\"bs-producto-txt\"><p class=\"bs-producto-k\"><i class=\"bs-i\" data-i=\"ficha\"></i>Más sencillo</p><p class=\"bs-producto-n\">Goal Zero Nomad 10</p><ul><li>10 W</li><li>Patas para orientarlo al sol</li><li>662 g; 36,8 × 24,1 cm</li></ul><a class=\"bs-boton\" href=\"https://www.amazon.es/dp/B085KVK22P?tag=bikesunrise02-21\" target=\"_blank\" rel=\"sponsored nofollow noopener noreferrer\">Ver precio en Amazon</a><p class=\"bs-producto-nota\">Enlace de afiliado: si compras a través de él, recibo una pequeña comisión sin coste extra para ti.</p></div></div>"
       },
       {
         "type": "html",
-        "value": "<h3>Panel Solar <br> BigBlue 28W </h3>"
+        "value": "<table><thead><tr><th></th><th>BigBlue 28W</th><th>Goal Zero Nomad 10</th></tr></thead><tbody><tr><td>Potencia</td><td>28 W</td><td>10 W</td></tr><tr><td>Peso</td><td>440 g</td><td>662 g</td></tr><tr><td>Puertos</td><td>2 USB-C y 1 USB-A</td><td>USB</td></tr><tr><td>Para</td><td>Cargar rápido varios aparatos</td><td>Un móvil o una batería pequeña</td></tr></tbody></table>"
       },
       {
         "type": "html",
-        "value": "<p>El panel solar BigBlue 28W es un cargador portátil plegable con alta eficiencia de conversión (hasta 24%) y tres puertos USB para cargar múltiples dispositivos simultáneamente.</p>"
+        "value": "<h2>Cómo lo uso en ruta</h2>"
       },
       {
         "type": "html",
-        "value": "<h3>Panel Solar Plegable <br> Flex Solar 20W </h3>"
+        "value": "<div class=\"bs-caja bs-caja--experiencia\"><p class=\"bs-caja-t\"><i class=\"bs-i\" data-i=\"experiencia\"></i>Colgado de la alforja</p><p>Los días de mucho sol cuelgo el panel en la alforja delantera y lo dejo cargando la batería externa mientras pedaleo. Por la noche cargo el móvil, el GPS o la cámara con la batería. Así aprovecho las horas de sol sin parar.</p></div>"
       },
       {
         "type": "html",
-        "value": "<p>El FlexSolar Cargador de Panel Solar Portátil de 20W ofrece una salida máxima de 5V/3A, ideal para cargar dispositivos como smartphones y tablets durante tus viajes en bicicleta.</p>"
+        "value": "<h2>Consejos para cargar más</h2>"
       },
       {
         "type": "html",
-        "value": "<h3>Panel Solar  Plegable <br> Goal Zero Nomad 10W </h3>"
+        "value": "<ul><li>Oriéntalo de cara al sol y sin sombras: una sombra pequeña baja mucho la carga.</li><li>Aprovecha las horas centrales del día.</li><li>Carga una batería externa, no el móvil directamente: la corriente del panel cambia con las nubes.</li><li>Evita que se caliente demasiado: rinde menos.</li><li>Para un portátil necesitas un panel más grande y una batería con salida adecuada.</li></ul>"
       },
       {
         "type": "html",
-        "value": "<p>El panel solar plegable Goal Zero Nomad 10W es una solución portátil y eficiente para cargar dispositivos electrónicos durante tus viajes. Con una potencia nominal de 10 vatios.</p>"
+        "value": "<p>Tienes las apps de navegación en <a href=\"/herramientas/mejores-apps-para-cicloturismo-y-bikepacking/\">apps de cicloturismo</a> y el resto del equipo en <a href=\"/accesorios-de-cicloturismo/\">accesorios de cicloturismo</a>.</p>"
       },
       {
         "type": "html",
-        "value": "<p>Todo dependerá de que tipos de dispositivos necesites cargar. Por ejemplo, no es lo mismo querer cargar un ordenador portátil que un teléfono, ya que el portátil necesitará de un voltaje adicional para cargar su batería. <strong>Otra opción sería un panel solar que lleve una batería incorporada que pueda ser extraíble para cargar la batería y posteriormente algún dispositivo que requiera de ese voltaje adicional.</strong></p>"
+        "value": "<h2>Preguntas frecuentes sobre paneles solares para cicloturismo</h2>"
       },
       {
         "type": "html",
-        "value": "<p>Los modelos anteriores son perfectos para cargar dispositivos como baterías externas, cámaras, teléfonos y frontales, básicamente los accesorios más utilizados cuando viajamos en bicicleta.</p>"
+        "value": "<div class=\"bs-faq\"><details><summary>¿Cuánto tarda en cargar un móvil?</summary><div><p>Depende de la potencia, del sol y del móvil. Con nubes carga mucho menos. Por eso es mejor cargar primero una batería externa.</p></div></details><details><summary>¿Qué potencia necesito?</summary><div><p>Para móvil, GPS y cámara, entre 10 y 28 W. Para un portátil, bastante más y una batería que lo admita.</p></div></details><details><summary>¿Tiene que ser plegable?</summary><div><p>Es lo más práctico: se guarda en una alforja y se cuelga fácil mientras pedaleas.</p></div></details><details><summary>¿Funciona con nubes?</summary><div><p>Algo, pero mucho menos. En días nublados cuenta con la batería que cargaste antes.</p></div></details><details><summary>¿Lo necesito en Europa?</summary><div><p>Normalmente no: suele haber enchufes en bares, campings o casas. Es más útil en zonas remotas.</p></div></details></div>"
       },
       {
         "type": "html",
-        "value": "<h2>Consejos para maximizar la eficiencia del panel solar</h2>"
-      },
-      {
-        "type": "html",
-        "value": "<ul><li><strong>Ubicación y orientación:</strong> Coloca el panel en un ángulo directo hacia el sol, preferiblemente sin sombras.</li><li><strong>Optimiza el tiempo de carga:</strong> Intenta cargar tus dispositivos durante las horas de mayor luz solar, entre las 10:00 y las 16:00.</li><li><strong>Lleva una batería externa:</strong> Almacena energía extra para la noche o días nublados.</li><li><strong>Cuida la temperatura:</strong> Evita la sobrecalentamiento. El rendimiento puede disminuir si el panel está demasiado caliente.</li></ul>"
-      },
-      {
-        "type": "html",
-        "value": "<p>Una opción muy viable y recomendable, es que nuestro panel solar tenga algún tipo de enganche parecido a un mosquetón para adaptarlo a las <strong><a href=\"/mejores-alforjas-para-bicicleta/\">alforjas</a></strong> y así mientras estás pedaleando y el sol impacta en ti, puedes ir cargando alguno de los dispositivos. <strong>Es lo que suelo hacer yo en días de mucho sol, cuelgo mi panel solar en la alforja delantera, y así se va cargando mi batería externa, donde posteriormente cargare mis dispositivos</strong>.</p>"
-      },
-      {
-        "type": "html",
-        "value": "<h2>Preguntas frecuentes sobre paneles solares para cicloturismo y bikepacking</h2>"
-      },
-      {
-        "type": "html",
-        "value": "<h3>\t\t\t\t\t<a href=\"#collapse-1581\">\n\t\t\t\t\t\t\t\t\t\t\t\t\t<i></i><i></i>\t\t\t\t\t\t\t\t\t\t\t\t¿Cuánto tiempo tarda un panel solar para cicloturismo en cargar un smartphone?\n\t\t\t\t\t\t\t\t\t\t\t</a>\n\t\t\t\t</h3>"
-      },
-      {
-        "type": "html",
-        "value": "<p>Depende de la potencia del panel y las condiciones solares, pero en promedio entre 2 y 4 horas con un panel de 10W.</p>"
-      },
-      {
-        "type": "html",
-        "value": "<h3>\t\t\t\t\t<a href=\"#collapse-1582\">\n\t\t\t\t\t\t\t\t\t\t\t\t\t<i></i><i></i>\t\t\t\t\t\t\t\t\t\t\t\t¿Es necesario que sea plegable?\n\t\t\t\t\t\t\t\t\t\t\t</a>\n\t\t\t\t</h3>"
-      },
-      {
-        "type": "html",
-        "value": "<p>No necesariamente, pero los paneles plegables son más cómodos de transportar y suelen adaptarse mejor a tus alforjas para ser colgado mientras vas pedaleando y así aprovechar las horas de sol.</p>"
-      },
-      {
-        "type": "html",
-        "value": "<h3>\t\t\t\t\t<a href=\"#collapse-1583\">\n\t\t\t\t\t\t\t\t\t\t\t\t\t<i></i><i></i>\t\t\t\t\t\t\t\t\t\t\t\t¿Qué tipo de dispositivos puedo cargar con un panel solar?\n\t\t\t\t\t\t\t\t\t\t\t</a>\n\t\t\t\t</h3>"
-      },
-      {
-        "type": "html",
-        "value": "<p>Además de smartphones y GPS, algunos modelos permiten cargar tablets y hasta ordenadores portátiles con adaptadores específicos. Los paneles solares de más voltaje, a veces suelen llevar una batería externa, pero su precio y peso es más eleveado.</p>"
+        "value": "<div class=\"bs-caja bs-caja--consejo\"><p class=\"bs-caja-t\"><i class=\"bs-i\" data-i=\"consejo\"></i>Fuentes</p><p>Fichas de Amazon.es del BigBlue 28W (B01KGXYG14) y del Goal Zero Nomad 10 (B085KVK22P), consultadas el 26/12/2026. Experiencia del Àlex. No ponemos precios porque cambian a menudo.</p></div>"
       }
     ]
   },
@@ -13922,147 +13390,71 @@
   },
   {
     "path": "/silla-plegable-para-cicloturismo",
-    "title": "Silla plegable para cicloturismo",
-    "excerpt": "Silla plegable para cicloturismo El cicloturismo es una actividad que combina aventura, deporte y conexión con la naturaleza, pero también implica muchas horas en la bici. Después de un largo día de pedaleo, descansar cómodamente es esencial para recuperar energías. Aquí es donde",
+    "title": "Silla plegable para cicloturismo: cuándo compensa y cuál elegir",
+    "excerpt": "Silla plegable para cicloturismo y bikepacking: cuándo compensa llevarla, qué mirar (peso, tamaño, carga) y dos modelos ligeros con sus datos oficiales.",
     "image": "/images/content/246414ee8ff224b5.jpg",
-    "date": "2024-11-11",
+    "date": "2026-12-26",
     "kind": "page",
     "blocks": [
       {
         "type": "html",
-        "value": "<p>El cicloturismo es una actividad que combina aventura, deporte y conexión con la naturaleza, pero también implica muchas horas en la bici. Después de un largo día de pedaleo, descansar cómodamente es esencial para recuperar energías. Aquí es donde una <b>silla plegable para cicloturismo</b> puede marcar una gran diferencia, ofreciendo una solución compacta y ligera que facilita el descanso en cada parada.</p>"
+        "value": "<div class=\"bs-caja bs-caja--resumen\"><p class=\"bs-caja-t\"><i class=\"bs-i\" data-i=\"resumen\"></i>La respuesta corta</p><p>Una silla plegable añade entre medio kilo y un kilo, pero hace mucho más cómodas las tardes de acampada después de un día de pedales. Las más ligeras, como la <strong>Helinox Chair Zero</strong>, pesan unos 500 g. Si vas muy justo de peso, una esterilla de espuma doblada también sirve de asiento.</p></div>"
       },
       {
         "type": "html",
-        "value": "<p>En esta página hablamos de:</p>"
+        "value": "<p>Después de horas en el sillín, sentarte con respaldo se agradece. La duda es si compensa el peso. Aquí tienes qué mirar y dos modelos con datos comprobados.</p>"
       },
       {
         "type": "html",
-        "value": "<h2>¿Por qué llevar una silla plegable en tus viajes de cicloturismo?</h2>"
+        "value": "<h2>Cuándo compensa</h2>"
       },
       {
         "type": "html",
-        "value": "<p>Las sillas plegables son cada vez más populares entre cicloturistas y aficionados al bikepacking. Aquí tienes algunos de los principales beneficios de llevar una en tus aventuras:</p>"
+        "value": "<ul><li><strong>Sí</strong>: viajes largos con muchas noches de acampada, o si cocinas y comes en el campamento.</li><li><strong>Quizá no</strong>: bikepacking muy ligero o rutas con alojamiento.</li><li><strong>Alternativa</strong>: una esterilla de espuma como la <a href=\"/resenas/resena-de-la-esterilla-thermarest-z-lite/\">Z Lite</a> doblada sirve de asiento.</li></ul>"
       },
       {
         "type": "html",
-        "value": "<ul><li><b>Comodidad tras largas jornadas</b>: Sentarse cómodamente al final de cada día es clave para recuperar energía y disfrutar más de la experiencia de la acampada libre.</li><li><b>Beneficios para la salud</b>: Una postura adecuada durante el descanso evita dolores de espalda y piernas, comunes tras pasar horas sobre la bici.</li><li><b>Versatilidad</b>: Además de usarla en el camping, una silla plegable es ideal para descansos rápidos en puntos panorámicos, paradas para comer o simplemente para disfrutar del paisaje.</li></ul>"
+        "value": "<h2>Qué mirar</h2>"
       },
       {
         "type": "html",
-        "value": "<h2>Características clave de una silla plegable para cicloturismo</h2>"
+        "value": "<table><thead><tr><th>Qué</th><th>Por qué</th></tr></thead><tbody><tr><td>Peso</td><td>Las más ligeras rondan los 500 g; las sencillas, 1 kg</td></tr><tr><td>Tamaño plegada</td><td>Tiene que caber en una alforja o en el portabultos</td></tr><tr><td>Carga máxima</td><td>Que aguante tu peso con margen</td></tr><tr><td>Altura</td><td>Las más bajas son más ligeras pero cuesta más levantarse</td></tr><tr><td>Montaje</td><td>Varillas unidas por cordón, como las de una tienda</td></tr></tbody></table>"
       },
       {
         "type": "html",
-        "value": "<p>Al seleccionar una silla para tus viajes en bicicleta, estas son las principales características que debes considerar:</p>"
+        "value": "<h2>Dos modelos</h2>"
       },
       {
         "type": "html",
-        "value": "<p><b>1. Peso ultraligero</b></p>"
+        "value": "<div class=\"bs-producto\"><a class=\"bs-producto-foto\" href=\"https://helinox.com/products/chair-zero\" target=\"_blank\" rel=\"nofollow noopener\"><img src=\"https://m.media-amazon.com/images/I/81aMD3xtNJL._AC_SL500_.jpg\" alt=\"Helinox Chair Zero\" loading=\"lazy\"></a><div class=\"bs-producto-txt\"><p class=\"bs-producto-k\"><i class=\"bs-i\" data-i=\"ficha\"></i>La más ligera</p><p class=\"bs-producto-n\">Helinox Chair Zero</p><ul><li>509 g según Helinox</li><li>Aguanta hasta 120 kg</li><li>Plegada ocupa como una botella de agua</li></ul><a class=\"bs-boton\" href=\"https://helinox.com/products/chair-zero\" target=\"_blank\" rel=\"nofollow noopener\">Ver en la web de Helinox</a></div></div>"
       },
       {
         "type": "html",
-        "value": "<p>Para el cicloturismo y bikepacking, el peso es una de las consideraciones más importantes. Las <b>sillas plegables ultraligeras</b> suelen pesar menos de un kilogramo, algunas incluso rondan los 500 gramos, y están fabricadas con materiales como el aluminio o el titanio. <strong>Cuanto más ligera sea, menos esfuerzo implicará transportarla.</strong></p>"
+        "value": "<div class=\"bs-producto\"><a class=\"bs-producto-foto\" href=\"https://www.amazon.es/dp/B07RSBD32Z?tag=bikesunrise02-21\" target=\"_blank\" rel=\"sponsored nofollow noopener noreferrer\"><img src=\"https://m.media-amazon.com/images/I/81ZrCTre2oL._AC_SL500_.jpg\" alt=\"Naturehike silla plegable ultraligera\" loading=\"lazy\"></a><div class=\"bs-producto-txt\"><p class=\"bs-producto-k\"><i class=\"bs-i\" data-i=\"ficha\"></i>Más sencilla</p><p class=\"bs-producto-n\">Naturehike silla plegable ultraligera</p><ul><li>1,1 kg según la ficha</li><li>Aguanta hasta 150 kg</li><li>Tela Oxford 600D y aluminio</li></ul><a class=\"bs-boton\" href=\"https://www.amazon.es/dp/B07RSBD32Z?tag=bikesunrise02-21\" target=\"_blank\" rel=\"sponsored nofollow noopener noreferrer\">Ver precio en Amazon</a><p class=\"bs-producto-nota\">Enlace de afiliado: si compras a través de él, recibo una pequeña comisión sin coste extra para ti.</p></div></div>"
       },
       {
         "type": "html",
-        "value": "<p><b>2. Diseño compacto y plegable</b></p>"
+        "value": "<table><thead><tr><th></th><th>Helinox Chair Zero</th><th>Naturehike</th></tr></thead><tbody><tr><td>Peso</td><td>509 g</td><td>1,1 kg</td></tr><tr><td>Carga máxima</td><td>120 kg</td><td>150 kg</td></tr><tr><td>Para</td><td>Ir ligero</td><td>Más resistencia por menos dinero</td></tr></tbody></table>"
       },
       {
         "type": "html",
-        "value": "<p>El espacio limitado en una bicicleta hace que el tamaño compacto sea fundamental. Una silla plegable para cicloturismo debe ocupar el mínimo espacio posible al guardarse, permitiendo llevarla en la mochila, <strong><a href=\"/mejores-alforjas-para-bicicleta/\">alforja</a></strong> o sobre el <strong><a href=\"/portaequipaje-bicicleta/\">portaequipajes</a></strong>.</p>"
+        "value": "<div class=\"bs-caja bs-caja--consejo\"><p class=\"bs-caja-t\"><i class=\"bs-i\" data-i=\"consejo\"></i>Cuídala</p><p>Monta siempre las varillas hasta el fondo y no la apoyes sobre arena blanda o barro sin una base: las patas se hunden y fuerzan el marco.</p></div>"
       },
       {
         "type": "html",
-        "value": "<p><b>3. Materiales duraderos y resistentes</b></p>"
+        "value": "<p>Tienes el resto del campamento en <a href=\"/tienda-de-campana-para-cicloturismo/\">tiendas de campaña</a>, <a href=\"/esterilla-de-bikepacking-y-cicloturismo/\">esterillas</a> y <a href=\"/accesorios-de-cocina-para-cicloturismo/\">cocina</a>.</p>"
       },
       {
         "type": "html",
-        "value": "<p>Los materiales de construcción influyen en el peso, resistencia y vida útil de la silla. Los más recomendados son el <b>aluminio</b> y los tejidos de <b>nylon de alta resistencia</b>, que soportan el uso intensivo y son resistentes al clima.</p>"
+        "value": "<h2>Preguntas frecuentes sobre sillas plegables</h2>"
       },
       {
         "type": "html",
-        "value": "<p><b>4. Facilidad de montaje y desmontaje</b></p>"
+        "value": "<div class=\"bs-faq\"><details><summary>¿Cuánto debe pesar una silla para cicloturismo?</summary><div><p>Entre 500 g y 1 kg. Por debajo de 600 g solo hay modelos muy ligeros como la Helinox Chair Zero.</p></div></details><details><summary>¿Dónde la llevo en la bici?</summary><div><p>Dentro de una alforja o atada encima del portabultos con correas.</p></div></details><details><summary>¿De qué material es mejor?</summary><div><p>Marco de aluminio y asiento de tela resistente, tipo nailon u Oxford.</p></div></details><details><summary>¿Compensa en bikepacking?</summary><div><p>Solo si vas a pasar muchas tardes en el campamento. Si no, una esterilla de espuma doblada hace de asiento.</p></div></details><details><summary>¿Cuánto peso aguantan?</summary><div><p>La Helinox Chair Zero, 120 kg según Helinox. La Naturehike, 150 kg según su ficha.</p></div></details></div>"
       },
       {
         "type": "html",
-        "value": "<p>Para un cicloturista, el tiempo es un recurso valioso. Una buena silla plegable debe poder montarse y desmontarse en segundos, sin herramientas ni instrucciones complicadas. Este aspecto es esencial para quienes buscan rapidez y eficiencia en cada parada.</p>"
-      },
-      {
-        "type": "html",
-        "value": "<p><b>5. Relación calidad-precio</b></p>"
-      },
-      {
-        "type": "html",
-        "value": "<p>Existen opciones para todos los presupuestos, desde modelos de alta gama hasta alternativas más accesibles. Es importante encontrar el equilibrio entre calidad, durabilidad y precio, asegurando que la silla cubra tus necesidades <strong><a href=\"/cuanto-cuesta-viajar-en-bicicleta/\">sin exceder el presupuesto</a></strong>.</p>"
-      },
-      {
-        "type": "html",
-        "value": "<h2>Comparativa de las mejores sillas plegables para cicloturismo</h2>"
-      },
-      {
-        "type": "html",
-        "value": "<table>\n    <thead>\n      <tr>\n        <th>Modelo</th>\n        <th>Peso (g)</th>\n        <th>Material</th>\n        <th>Capacidad de carga (kg)</th>\n        <th>Precio aproximado</th>\n      </tr>\n    </thead>\n    <tbody>\n      <tr>\n        <td>Helinox Chair Zero</td>\n        <td>490</td>\n        <td>Aluminio/Dyneema</td>\n        <td>120</td>\n        <td>120€</td>\n      </tr>\n      <tr>\n        <td>Naturehike Ultralight</td>\n        <td>750</td>\n        <td>Aluminio/Nylon</td>\n        <td>100</td>\n        <td>45€</td>\n      </tr>\n      <tr>\n        <td>Trekology YIZI GO</td>\n        <td>900</td>\n        <td>Aluminio/Nylon</td>\n        <td>135</td>\n        <td>35€</td>\n      </tr>\n      <tr>\n        <td>Highlander Ayr</td>\n        <td>800</td>\n        <td>Aluminio</td>\n        <td>100</td>\n        <td>55€</td>\n      </tr>\n      <tr>\n        <td>Big Agnes Skyline UL</td>\n        <td>624</td>\n        <td>Aluminio</td>\n        <td>113</td>\n        <td>100€</td>\n      </tr>\n    </tbody>\n  </table>"
-      },
-      {
-        "type": "html",
-        "value": "<h2>Las mejores sillas plegables ultraligeras para cicloturismo</h2>"
-      },
-      {
-        "type": "html",
-        "value": "<p>Algunas de las opciones más recomendadas entre cicloturistas incluyen sillas de marcas reconocidas por su calidad y diseños específicos para actividades de outdoor. Aquí te presentamos algunas de las más valoradas:</p>"
-      },
-      {
-        "type": "html",
-        "value": "<h3>Silla Plegable <br>Helinox Chair Zero </h3>"
-      },
-      {
-        "type": "html",
-        "value": "<p>Considerada una de las sillas más ligeras y duraderas, es ideal para quienes buscan lo mejor en comodidad y ligereza. A pesar de su poco peso, soporta hasta 120 kg, aunque su precio es elevado</p>"
-      },
-      {
-        "type": "html",
-        "value": "<h3>Silla plegable <br>Naturehike Ultralight </h3>"
-      },
-      {
-        "type": "html",
-        "value": "<p>Una alternativa económica y ligera, ofrece una buena relación calidad-precio y es fácil de transportar. Su diseño compacto la hace ideal para quienes cuidan el peso y presupuesto.</p>"
-      },
-      {
-        "type": "html",
-        "value": "<h3>Retrovisor Bicicleta <br> Ajustable </h3>"
-      },
-      {
-        "type": "html",
-        "value": "<p>Un modelo un poco más pesado pero económico y resistente. Es adecuada para quienes necesitan una silla plegable con buena capacidad de carga sin preocuparse tanto por cada gramo adicional.</p>"
-      },
-      {
-        "type": "html",
-        "value": "<h2>Preguntas frecuentes sobre sillas plegables para cicloturismo</h2>"
-      },
-      {
-        "type": "html",
-        "value": "<h3>\t\t\t\t\t<a href=\"#collapse-5521\">\n\t\t\t\t\t\t\t\t\t\t\t\t\t<i></i><i></i>\t\t\t\t\t\t\t\t\t\t\t\t¿Cuál es el peso ideal para una silla plegable en cicloturismo?\n\t\t\t\t\t\t\t\t\t\t\t</a>\n\t\t\t\t</h3>"
-      },
-      {
-        "type": "html",
-        "value": "<p>El peso ideal depende del tipo de ruta y de tu capacidad de carga. Para cicloturismo de larga distancia, se recomienda una silla de menos de 800 gramos, mientras que para bikepacking ultraligero, existen modelos de 500 gramos o menos.</p>"
-      },
-      {
-        "type": "html",
-        "value": "<h3>\t\t\t\t\t<a href=\"#collapse-5522\">\n\t\t\t\t\t\t\t\t\t\t\t\t\t<i></i><i></i>\t\t\t\t\t\t\t\t\t\t\t\t¿Qué materiales son más recomendados para una silla plegable ultraligera?\n\t\t\t\t\t\t\t\t\t\t\t</a>\n\t\t\t\t</h3>"
-      },
-      {
-        "type": "html",
-        "value": "<p>El aluminio es uno de los materiales más recomendados por su ligereza y resistencia. Para el asiento, el nylon y materiales técnicos como el Dyneema ofrecen durabilidad sin agregar peso.</p>"
-      },
-      {
-        "type": "html",
-        "value": "<h3>\t\t\t\t\t<a href=\"#collapse-5523\">\n\t\t\t\t\t\t\t\t\t\t\t\t\t<i></i><i></i>\t\t\t\t\t\t\t\t\t\t\t\t¿Es realmente útil llevar una silla plegable en rutas de bikepacking?\n\t\t\t\t\t\t\t\t\t\t\t</a>\n\t\t\t\t</h3>"
-      },
-      {
-        "type": "html",
-        "value": "<p>Para muchos cicloturistas, una silla plegable mejora la calidad de descanso y comodidad en cada parada. Aunque implica un peso adicional, los beneficios para el descanso y la recuperación muscular suelen justificar la inversión y el esfuerzo de llevarla.</p>"
+        "value": "<div class=\"bs-caja bs-caja--consejo\"><p class=\"bs-caja-t\"><i class=\"bs-i\" data-i=\"consejo\"></i>Fuentes</p><p><a href=\"https://helinox.com/products/chair-zero\" target=\"_blank\" rel=\"noopener\">Helinox Chair Zero</a> y ficha de Amazon.es de la silla Naturehike (B07RSBD32Z), consultadas el 26/12/2026. No ponemos precios porque cambian a menudo.</p></div>"
       }
     ]
   },
@@ -14925,349 +14317,185 @@
   },
   {
     "path": "/viajar/viajar-solo-o-en-grupo",
-    "title": "Viajar solo o en grupo",
-    "excerpt": "Viajar solo o en grupo: descubre sus ventajas, desventajas y consejos prácticos para elegir la mejor opción según tus necesidades.",
+    "title": "Viajar solo o en grupo en bicicleta: ventajas, problemas y cómo decidir",
+    "excerpt": "Viajar solo o en grupo en bicicleta: lo bueno y lo malo de cada forma, una tabla para decidir y lo que aprendí viajando solo y en grupo de los Balcanes a Turquía.",
     "image": "/images/content/e2a0e170c70479a8.jpg",
-    "date": "2024-11-25",
+    "date": "2026-12-26",
     "kind": "article",
     "blocks": [
       {
         "type": "html",
-        "value": "<p>Viajar solo o en grupo</p>"
+        "value": "<div class=\"bs-caja bs-caja--resumen\"><p class=\"bs-caja-t\"><i class=\"bs-i\" data-i=\"resumen\"></i>La respuesta corta</p><p>Viajar <strong>solo</strong> te da libertad total y te obliga a hablar con la gente del lugar. Viajar <strong>en grupo</strong> te da apoyo, compañía y gastos compartidos, a cambio de negociar cada decisión. Yo salí solo de casa y viajé en grupo por los Balcanes. Mi consejo: prueba las dos. Puedes empezar solo y unirte a otros por el camino.</p></div>"
       },
       {
         "type": "html",
-        "value": "<p>La decisión de viajar solo o en grupo es una de las más importantes al planificar una aventura. Este dilema no solo influye en tu presupuesto, sino también en cómo vivirás la experiencia. ¿Prefieres la libertad total de viajar por tu cuenta o el apoyo y las risas de compartir el camino con otros? <strong>En este artículo, exploraremos a fondo las ventajas, desventajas y desafíos de cada opción para que puedas tomar la decisión que mejor se ajuste a tus objetivos y estilo de viaje</strong>.</p>"
+        "value": "<p>Es una de las primeras dudas al preparar un viaje largo en bici. No hay una respuesta buena para todos: depende de tu carácter, de tu ritmo y del viaje. Aquí tienes lo que cambia en cada caso y lo que he vivido yo.</p>"
       },
       {
         "type": "html",
-        "value": "<h2>Ventajas de viajar solo</h2>"
+        "value": "<h2>Viajar solo: lo bueno y lo malo</h2>"
       },
       {
         "type": "html",
-        "value": "<p>Viajar solo tiene un atractivo innegable para quienes buscan libertad y crecimiento personal. <strong>No depender de nadie más permite que tus decisiones sean completamente tuyas</strong>, lo que abre un mundo de posibilidades.</p>"
+        "value": "<div class=\"bs-caja bs-caja--pros\"><p class=\"bs-caja-t\"><i class=\"bs-i\" data-i=\"pros\"></i>Lo bueno</p><ul><li>Decides tú la ruta, el ritmo y dónde parar.</li><li>Si te gusta un sitio, te quedas. Si no, sigues.</li><li>La gente se acerca más a quien va solo: te invitan, te preguntan, te ayudan.</li><li>Aprendes a resolver problemas sin depender de nadie.</li></ul></div>"
       },
       {
         "type": "html",
-        "value": "<h3>Autonomía y libertad total</h3>"
+        "value": "<div class=\"bs-caja bs-caja--contras\"><p class=\"bs-caja-t\"><i class=\"bs-i\" data-i=\"contras\"></i>Lo malo</p><ul><li>Si te pones enfermo o tienes una avería seria, no hay nadie al lado.</li><li>Algunos gastos no se reparten, como una habitación o un taxi.</li><li>Hay días largos sin hablar con nadie.</li><li>Tienes que estar más atento a dónde acampas.</li></ul></div>"
       },
       {
         "type": "html",
-        "value": "<p>No hay nada como la sensación de tener el control absoluto de tu viaje. Viajar solo te permite decidir a dónde ir, cuánto tiempo quedarte y qué actividades realizar sin necesidad de consenso. Si te enamoras de una ciudad o descubres un rincón escondido que deseas explorar más, puedes hacerlo sin complicaciones.</p>"
+        "value": "<h2>Viajar en grupo: lo bueno y lo malo</h2>"
       },
       {
         "type": "html",
-        "value": "<h3>Crecimiento personal y superación de retos</h3>"
+        "value": "<div class=\"bs-caja bs-caja--pros\"><p class=\"bs-caja-t\"><i class=\"bs-i\" data-i=\"pros\"></i>Lo bueno</p><ul><li>Os ayudáis con las averías, el idioma y los días malos.</li><li>Compartís la comida, el hornillo, la tienda o una habitación.</li><li>Más tranquilidad al buscar sitio para acampar.</li><li>Los buenos momentos se disfrutan más compartidos.</li></ul></div>"
       },
       {
         "type": "html",
-        "value": "<p>Estar solo en un entorno desconocido es una experiencia que te desafía y transforma. <strong>Aprendes a resolver problemas por tu cuenta, a gestionar emociones como la incertidumbre y a confiar más en tus habilidades</strong>. Este tipo de viaje fomenta un crecimiento personal que rara vez se encuentra en otros contextos.</p>"
+        "value": "<div class=\"bs-caja bs-caja--contras\"><p class=\"bs-caja-t\"><i class=\"bs-i\" data-i=\"contras\"></i>Lo malo</p><ul><li>Cada decisión se negocia: ruta, horarios, paradas.</li><li>Cada uno tiene su ritmo en las subidas.</li><li>El cansancio y la lluvia acaban sacando roces.</li><li>Hablas más con tu grupo y menos con la gente del lugar.</li></ul></div>"
       },
       {
         "type": "html",
-        "value": "<h3>Mayor inmersión cultural</h3>"
+        "value": "<h2>Cómo decidir</h2>"
       },
       {
         "type": "html",
-        "value": "<p>Los viajeros y viajeras solitarios <strong>tienden a interactuar más con la cultura local y con otros viajeros</strong>. Esto sucede porque, al no tener un grupo cercano, <strong>es más natural buscar conversaciones y conexiones con quienes te rodean.</strong> Ya sea en un mercado local o en un tour, viajar solo te ofrece una perspectiva más profunda del lugar que visitas.</p>"
+        "value": "<table><thead><tr><th></th><th>Solo</th><th>En grupo</th></tr></thead><tbody><tr><td>Libertad</td><td>Total</td><td>Se negocia</td></tr><tr><td>Contacto con la gente</td><td>Mucho</td><td>Menos</td></tr><tr><td>Apoyo si algo sale mal</td><td>Tú mismo</td><td>El grupo</td></tr><tr><td>Gastos</td><td>No se reparten</td><td>Se reparten</td></tr><tr><td>Acampada libre</td><td>Más atención</td><td>Más tranquilidad</td></tr><tr><td>Ritmo</td><td>El tuyo</td><td>El del grupo</td></tr></tbody></table>"
       },
       {
         "type": "html",
-        "value": "<h2>Desventajas de viajar solo</h2>"
+        "value": "<figure><img src=\"/images/americas/B1OAUOYOIzc.w1400.webp\" loading=\"lazy\" alt=\"El Àlex con su bicicleta cargada en una carretera de América\"></figure>"
       },
       {
         "type": "html",
-        "value": "<p>Si bien viajar solo tiene grandes beneficios, también <strong>puede presentar desafíos importantes</strong> que es conveniente considerar antes de lanzarse a la aventura.</p>"
+        "value": "<h2>Mi experiencia: solo y en grupo</h2>"
       },
       {
         "type": "html",
-        "value": "<p><strong>La soledad y la falta de apoyo en situaciones imprevistas<br></strong>Aunque la soledad puede ser una oportunidad para el autoconocimiento, no siempre resulta fácil de manejar. En momentos complicados, como perder un vuelo o enfermar, no tener a alguien de confianza cerca puede resultar abrumador.</p>"
+        "value": "<div class=\"bs-caja bs-caja--experiencia\"><p class=\"bs-caja-t\"><i class=\"bs-i\" data-i=\"experiencia\"></i>Solo, pero nunca solo</p><p>Salí de viaje solo de casa, pero pocos días me sentí solo. Al principio tenía dudas: ¿cómo lidiaré con la soledad? ¿Qué haré si algo sale mal? Pronto descubrí lo liberador que era decidir a mi ritmo. Un día, agotado por una cuesta, paré en un pueblo pequeño y una familia me ofreció comida casera y un sitio para dormir. Ese día aprendí que viajo solo, pero nunca estoy solo.</p></div>"
       },
       {
         "type": "html",
-        "value": "<p><strong>Costos más altos<br></strong>Viajar solo puede resultar más costoso, ya que no tendrás a nadie con quien compartir gastos como alojamiento, transporte o comidas. Elegir opciones como hostales o servicios compartidos puede ayudar a aliviar este problema, pero es algo que debes considerar.</p>"
+        "value": "<div class=\"bs-caja bs-caja--experiencia\"><p class=\"bs-caja-t\"><i class=\"bs-i\" data-i=\"experiencia\"></i>En grupo por los Balcanes</p><p>En un Warmshowers de Bosnia y Herzegovina conocí a Charles y Anne-Claire, una pareja francesa. Decidimos ir juntos de Montenegro a Albania, y seguimos hasta Turquía, donde tomamos caminos separados. Cada uno aportó algo y vivimos días memorables.</p><p>También hubo retos: el cansancio, la lluvia y buscar sitios seguros para la acampada libre pueden acabar en roces. Después de viajar solo un tiempo, cuando compartes el camino te adaptas más y eres más flexible.</p></div>"
       },
       {
         "type": "html",
-        "value": "<p><strong>Seguridad personal<br></strong>Al estar solo, puedes ser más vulnerable en ciertos contextos, especialmente en lugares desconocidos o en áreas menos seguras. Es importante ser más cauteloso, planificar mejor tus movimientos y asegurarte de estar bien informado sobre los riesgos de cada destino.</p>"
+        "value": "<h2>Consejos si vais en grupo</h2>"
       },
       {
         "type": "html",
-        "value": "<h2>Ventajas de viajar en grupo</h2>"
+        "value": "<ul><li>Hablad antes del ritmo, el presupuesto y dónde vais a dormir.</li><li>Acordad un punto de encuentro cada día por si os separáis en una subida.</li><li>Repartid el equipo común: hornillo, herramientas, botiquín.</li><li>Dejad días libres en los que cada uno haga lo que quiera.</li><li>Si el viaje ya no encaja, separarse también es una buena opción.</li></ul>"
       },
       {
         "type": "html",
-        "value": "<p>Viajar en grupo ofrece una experiencia diferente, donde la compañía y el apoyo son fundamentales. Esto puede enriquecer tu aventura y hacerla más memorable.</p>"
+        "value": "<p>Si al final te decides por ir solo, tienes cómo prepararlo en <a href=\"/viajar/viajar-solo-por-el-mundo/\">viajar solo por el mundo</a>. Y para empezar desde cero, la guía de <a href=\"/viajar-en-bicicleta/\">viajar en bicicleta</a>.</p>"
       },
       {
         "type": "html",
-        "value": "<h3>Apoyo logístico y emocional</h3>"
+        "value": "<h2>Preguntas frecuentes</h2>"
       },
       {
         "type": "html",
-        "value": "<p>Viajar en grupo significa que no enfrentas solo los problemas o decisiones difíciles. Desde alguien que te ayude a traducir en un país extranjero <strong>hasta alguien con quien compartir los momentos complicados</strong>, la compañía puede ser un gran alivio.</p>"
+        "value": "<div class=\"bs-faq\"><details><summary>¿Qué es más barato, viajar solo o en grupo?</summary><div><p>En grupo se reparten algunos gastos, como una habitación o el equipo común. Si duermes en tienda y cocinas, la diferencia es pequeña.</p></div></details><details><summary>¿Es seguro viajar solo en bicicleta?</summary><div><p>Sí, con precaución: avisa a alguien de tu ruta, escucha tu instinto al elegir dónde acampar y lleva seguro de viaje.</p></div></details><details><summary>¿Se puede empezar solo y unirse a otros?</summary><div><p>Sí, y pasa mucho. Yo conocí a mis compañeros de los Balcanes en un Warmshowers y viajamos juntos hasta Turquía.</p></div></details><details><summary>¿Cuántas personas es un buen grupo?</summary><div><p>Dos o tres es lo más fácil para encontrar sitio para dormir y ponerse de acuerdo. Cuantos más sois, más se negocia.</p></div></details><details><summary>¿Qué hago si no me entiendo con mi grupo?</summary><div><p>Hablarlo pronto. Si no se arregla, separarse unos días o del todo es una opción sana.</p></div></details></div>"
       },
       {
         "type": "html",
-        "value": "<h3>Reducción de costos</h3>"
-      },
-      {
-        "type": "html",
-        "value": "<p>Dividir gastos es una de las principales ventajas de viajar en grupo. <strong>Desde alquilar un coche hasta compartir habitaciones en un hote</strong>l o comprar comida en grandes cantidades, los costos suelen disminuir cuando viajas acompañado.</p>"
-      },
-      {
-        "type": "html",
-        "value": "<h3>Socialización y experiencias compartidas</h3>"
-      },
-      {
-        "type": "html",
-        "value": "<p>Viajar en grupo te permite disfrutar de experiencias colectivas que pueden ser más enriquecedoras. Las risas, las anécdotas y el simple hecho de compartir paisajes y aventuras hacen que muchos viajeros prefieran esta modalidad.</p>"
-      },
-      {
-        "type": "html",
-        "value": "<h2>Desventajas de viajar en grupo</h2>"
-      },
-      {
-        "type": "html",
-        "value": "<p>Es evidente que viajar en grupo no todo es un viaje de rosas siempre, pueden aparecer conflictos o discusiones en momentos concretos que son importantes a considerar.</p>"
-      },
-      {
-        "type": "html",
-        "value": "<h3>Menor flexibilidad en itinerarios</h3>"
-      },
-      {
-        "type": "html",
-        "value": "<p>Al viajar con otras personas, las decisiones suelen depender de lo que todos prefieren, lo que puede limitar tu libertad para explorar a tu manera. <strong>Esto puede ser frustrante si tienes intereses específicos o un estilo de viaje particular</strong>.</p>"
-      },
-      {
-        "type": "html",
-        "value": "<h3>Posibles conflictos</h3>"
-      },
-      {
-        "type": "html",
-        "value": "<p>Estar mucho tiempo con otras personas, especialmente en situaciones estresantes, puede generar tensiones. <strong>Las diferencias en intereses, ritmos o incluso pequeñas manías pueden convertirse en un problema</strong> si no se manejan adecuadamente.</p>"
-      },
-      {
-        "type": "html",
-        "value": "<h3>Necesidad de consenso constante</h3>"
-      },
-      {
-        "type": "html",
-        "value": "<p>Cada actividad, comida o decisión sobre el itinerario debe discutirse y acordarse con el grupo, lo que puede llevar tiempo y energía. Esto también puede resultar en concesiones que no siempre satisfacen a todos.</p>"
-      },
-      {
-        "type": "html",
-        "value": "<h2>Cómo elegir entre <br>viajar solo o en grupo</h2>"
-      },
-      {
-        "type": "html",
-        "value": "<p>A continuación, te presentamos una <strong>tabla comparativa para ayudarte a analizar los factores clave</strong> y decidir qué opción es mejor según tu situación:</p>"
-      },
-      {
-        "type": "html",
-        "value": "<table>\n    <thead>\n      <tr>\n        <th>Factor</th>\n        <th>Viajar solo</th>\n        <th>Viajar en grupo</th>\n      </tr>\n    </thead>\n    <tbody>\n      <tr>\n        <td>Personalidad</td>\n        <td>Ideal para independientes y aventureros.</td>\n        <td>Mejor para sociables o quienes prefieren compañía.</td>\n      </tr>\n      <tr>\n        <td>Presupuesto</td>\n        <td>Puede ser más caro (sin compartir gastos).</td>\n        <td>Más económico al dividir gastos.</td>\n      </tr>\n      <tr>\n        <td>Flexibilidad</td>\n        <td>Máxima, adaptas todo a tus intereses.</td>\n        <td>Limitada, depende del consenso grupal.</td>\n      </tr>\n      <tr>\n        <td>Socialización</td>\n        <td>Requiere más esfuerzo para conocer gente.</td>\n        <td>Socializas constantemente con el grupo.</td>\n      </tr>\n      <tr>\n        <td>Seguridad</td>\n        <td>Necesitas precauciones extra.</td>\n        <td>Más seguro al tener apoyo en grupo.</td>\n      </tr>\n      <tr>\n        <td>Tipo de destino</td>\n        <td>Perfecto para explorar ciudades o naturaleza a tu ritmo.</td>\n        <td>Ideal para actividades grupales como tours o viajes largos.</td>\n      </tr>\n    </tbody>\n  </table>"
-      },
-      {
-        "type": "html",
-        "value": "<h2>Mi experiencia viajando solo y en grupo por el mundo en bicicleta</h2>"
-      },
-      {
-        "type": "html",
-        "value": "<p>A lo largo de estos años viajando en bicicleta, <strong>he experimentado la libertad de viajar solo y la de viajar en grupo</strong>. Ambas formas de viajar me han dejado aprendizajes únicos que me gustaría compartir contigo.</p>"
-      },
-      {
-        "type": "html",
-        "value": "<p>Viajar solo te enfrenta al mundo de una manera diferente.<strong> Al principio tenía dudas: ¿cómo lidiar con la soledad? ¿Qué haría si algo salía mal?</strong> Sin embargo, pronto descubrí lo liberador que era decidir a mi ritmo. Un día, agotado por una cuesta, improvisé una parada en un pequeño pueblo. Una familia local me ofreció comida casera y un lugar donde dormir. Esa experiencia me enseñó que nunca viajas solo, siempre hay personas en el camino dispuestas a regalarte una conversación, comida o cualquier otro tipo de encuentro. <strong>Es uno de los aprendizajes más grandes, el saber que viajo solo, pero nunca estoy solo, estoy conmigo.</strong></p>"
-      },
-      {
-        "type": "html",
-        "value": "<p>Por otro lado, uno de mis viajes en grupo más memorables fue en los Balcanes, junto a Charles y Anne-Claire, <strong><a href=\"/viajes/viajar-en-bicicleta-por-bosnia/\">una pareja francesa que conocí en un Warmashowers de Bosnia &amp; Herzegovina</a></strong>. Decidimos recorrer juntos de Montenegro a Albania, y cada uno aportó algo único.</p>"
-      },
-      {
-        "type": "html",
-        "value": "<p>Claro que viajar en grupo también tiene retos. La fatiga viajando en bicicleta, la lluvia algunos días, el hecho de practicar <strong><a href=\"/acampada-libre/\">acampada libre</a></strong> y encontrar sitios “seguros”, son situaciones que pueden desembocar en conflictos. <strong>Pero os puedo asegurar, que una vez viajas solo un tiempo, cuando compartes el viaje con otras personas te hace querer adaptarte un poco y ser más flexible</strong>. Os puedo asegurar que viví días memorambles hasta Turquía, donde allí decidimos tomar caminos separados. </p>"
-      },
-      {
-        "type": "html",
-        "value": "<p><strong>Cada opción tiene algo especial que aportar, y la clave está en probar ambas para encontrar lo que más encaje contigo en cada momento. Lo importante no es cómo viajes, sino disfrutar del camino y las historias que construyas.</strong></p>"
-      },
-      {
-        "type": "html",
-        "value": "<h2>Conclusión: <br>¿Viajar solo o en grupo?</h2>"
-      },
-      {
-        "type": "html",
-        "value": "<p>Mi consejo es que te permitas experimentar ambas opciones. Cada una tiene algo único que ofrecer, y al final, lo más importante es disfrutar del camino y las personas que encuentras en él, ya sea viajando solo o en grupo.</p>"
-      },
-      {
-        "type": "html",
-        "value": "<p>Yo salí de viaje solo de casa, pero pocos días me sentí solo y viaje solo<strong>. Muchos días me encontraba gente en los pueblos en los que compartíamos momentos.</strong> En el siguiente video te hago un resumen de lo vivido.</p>"
-      },
-      {
-        "type": "html",
-        "value": "<h2>Preguntas frecuentes <br>de viajar solo o en grupo</h2>"
-      },
-      {
-        "type": "html",
-        "value": "<div class=\"bs-faq\"><details><summary>¿Qué es más barato, viajar solo o en grupo?</summary><div><p>Viajar en grupo suele ser más económico al dividir gastos como alojamiento y transporte. Dependerá en gran parte del tipo de viaje y estilo.</p></div></details><details><summary>¿Es seguro viajar solo?</summary><div><p>Sí, pero implica mayor planificación y precaución para minimizar riesgos. Sinceramente, el rasgo que determina mucho si viajar solo es seguro o no, es la autoconfianza para ir saliendo poco a poco de tu zona de confort. Hay que ser conscientes evidentemente que cuando viajamos podemos vernos en situaciones diferentes a las que podríamos vivir en nuestra cultura.</p></div></details><details><summary>¿Cómo decidir qué opción es mejor para mí?</summary><div><p>Analiza tu personalidad, presupuesto, destino y preferencias sociales con la tabla comparativa de este artículo.</p></div></details></div>"
+        "value": "<div class=\"bs-caja bs-caja--consejo\"><p class=\"bs-caja-t\"><i class=\"bs-i\" data-i=\"consejo\"></i>Fuentes</p><p>Experiencia del Àlex viajando solo desde España y en grupo de Montenegro a Turquía. Revisado el 26/12/2026.</p></div>"
       }
     ]
   },
   {
     "path": "/viajar/viajar-solo-por-el-mundo",
-    "title": "Viajar solo por el mundo",
-    "excerpt": "¿Quieres empezar a viajar solo por el mundo y no sabes por donde empezar? En esta guía encontrarás consejos, inspiración e información.",
+    "title": "Viajar solo por el mundo en bicicleta: miedo, soledad y seguridad",
+    "excerpt": "Cómo viajar solo por el mundo en bicicleta: el miedo del principio, la diferencia entre soledad y estar contigo, seguridad, dónde dormir y lo que aprendí pedaleando solo de España a Nepal.",
     "image": "/images/content/924570f8688c1cc4.jpg",
-    "date": "2024-12-21",
+    "date": "2026-12-26",
     "kind": "article",
     "blocks": [
       {
         "type": "html",
-        "value": "<p>Viajar solo por el mundo</p>"
+        "value": "<div class=\"bs-caja bs-caja--resumen\"><p class=\"bs-caja-t\"><i class=\"bs-i\" data-i=\"resumen\"></i>La respuesta corta</p><p>Viajar solo por el mundo da miedo al principio, sobre todo por la soledad. Luego descubres que estás menos solo de lo que pensabas: la gente se acerca más a quien va solo. Prepara lo básico (ruta, seguro, avisar a alguien), deja sitio para lo imprevisto y escucha tu instinto. Yo lo aprendí pedaleando solo de España a Nepal.</p></div>"
       },
       {
         "type": "html",
-        "value": "<p>Viajar solo por el mundo puede parecer un salto al vacío, especialmente si el miedo a la soledad te ronda. <strong>Pero aquí está la clave: viajar solo no significa estar solo</strong>. Es una oportunidad para redescubrirte, para conectarte con otros y con el mundo desde una perspectiva completamente nueva. En esta guía, <strong>encontrarás todo lo que necesitas saber para comenzar tu aventura en solitario, desde consejos hasta destinos transformadores</strong>.</p>"
+        "value": "<p>Si ya has decidido ir solo, esta guía es para ti. Si todavía dudas entre ir solo o acompañado, empieza por <a href=\"/viajar/viajar-solo-o-en-grupo/\">viajar solo o en grupo</a>.</p>"
       },
       {
         "type": "html",
-        "value": "<h2>Por qué viajar solo por <br>el mundo puede cambiar tu vida</h2>"
+        "value": "<h2>El miedo del principio</h2>"
       },
       {
         "type": "html",
-        "value": "<p>Viajar en solitario es más que visitar lugares nuevos; es una experiencia transformadora que te permite enfrentarte a tus miedos, crecer como persona y aprender a valorar la compañía propia.</p>"
+        "value": "<p>Casi todo el mundo siente nervios antes de salir. Es normal. Lo que más ayuda es empezar: los primeros días son los más duros, y cada pequeño problema que resuelves te da confianza para el siguiente.</p>"
       },
       {
         "type": "html",
-        "value": "<h3>Beneficios personales</h3>"
+        "value": "<ul><li>Empieza por una ruta cerca de casa o por un país que conozcas.</li><li>Planifica bien los primeros días y deja el resto más abierto.</li><li>Lleva un diario: ayuda a ordenar lo que sientes.</li></ul>"
       },
       {
         "type": "html",
-        "value": "<ul><li><b>Autodescubrimiento:</b> A lo largo de un viaje en solitario, cada decisión y cada desafío se convierten en lecciones sobre quién eres y de lo que eres capaz.</li><li><b>Libertad absoluta:</b> Sin horarios impuestos ni compromisos con otros, tú decides cómo aprovechar cada día.</li><li><b>Crecimiento emocional:</b> Aprender a estar contigo mismo es una habilidad poderosa que trasciende el viaje.</li></ul>"
+        "value": "<h2>Soledad o estar contigo</h2>"
       },
       {
         "type": "html",
-        "value": "<h3>Beneficios emocionales</h3>"
+        "value": "<p>No es lo mismo sentirse solo que estar a gusto contigo. La primera sensación pesa; la segunda se aprende con los días. Viajando solo pasas por las dos, y las dos te enseñan algo.</p>"
       },
       {
         "type": "html",
-        "value": "<p>Viajar solo para sanar o reconectar contigo mismo es una experiencia que transforma. Este tipo de viaje te brinda tiempo para reflexionar, desconectar del ruido cotidiano y concentrarte en lo que realmente importa.</p>"
+        "value": "<div class=\"bs-caja bs-caja--experiencia\"><p class=\"bs-caja-t\"><i class=\"bs-i\" data-i=\"experiencia\"></i>De España a Nepal</p><p>Al principio la idea de enfrentarme a la soledad me asustaba. Pronto entendí que estar conmigo mismo era justo lo que necesitaba: aprendí a escuchar mis pensamientos, a disfrutar de mis silencios y a decidir sin ataduras, parando cuando algo me maravillaba y avanzando cuando era el momento.</p><p>También entendí que no todos los días son buenos. Hay días en los que pasa poco y días tristes, y en esos aprendí a valorar y agradecer lo que me pasaba.</p></div>"
       },
       {
         "type": "html",
-        "value": "<h2>Cómo empezar a viajar solo por el mundo: consejos básicos</h2>"
+        "value": "<figure><img src=\"/images/americas/Bw1RK3ZTicQ.w1400.webp\" loading=\"lazy\" alt=\"Bicicleta de viaje cargada en un paisaje abierto de América\"></figure>"
       },
       {
         "type": "html",
-        "value": "<p><strong>Los primeros pasos para viajar solo pueden ser intimidantes</strong>, pero con el tiempo y una mentalidad abierta, el camino se vuelve mucho más sencillo.</p>"
+        "value": "<h2>La gente del camino</h2>"
       },
       {
         "type": "html",
-        "value": "<h3>Planificación previa</h3>"
+        "value": "<p>Cuando vas solo, la gente se acerca más: te preguntan de dónde vienes, te invitan a comer, te ofrecen un sitio para dormir. Yo salí solo de casa, pero pocos días me sentí solo.</p>"
       },
       {
         "type": "html",
-        "value": "<ol><li><b>Elige un destino amigable:</b> Busca lugares seguros y acogedores para viajeros solitarios, como Portugal o Japón.</li><li><b>Investiga:</b> Aprende lo básico sobre el idioma, la cultura y las costumbres del destino.</li><li><b>Reserva con antelación:</b> Asegúrate de tener alojamiento y transporte para los primeros días.</li></ol>"
+        "value": "<ul><li><strong>Warmshowers</strong>: red de anfitriones que acogen a cicloturistas en su casa.</li><li><strong>Pueblos pequeños</strong>: pregunta en el bar o en la tienda; muchas veces alguien te ayuda.</li><li><strong>Otros viajeros</strong>: a veces compartes unos días de ruta con otros cicloturistas.</li></ul>"
       },
       {
         "type": "html",
-        "value": "<p>Es importante dejar espacio a la incertidumbre cuando viajas solo, ya que así podrás vivir experiencias mucho más fuera de tu zona de confort. </p>"
+        "value": "<h2>Seguridad viajando solo</h2>"
       },
       {
         "type": "html",
-        "value": "<h3>Seguridad viajando</h3>"
+        "value": "<div class=\"bs-caja bs-caja--consejo\"><p class=\"bs-caja-t\"><i class=\"bs-i\" data-i=\"consejo\"></i>Lo básico</p><ul><li>Comparte tu ruta con alguien de confianza y avisa cada pocos días.</li><li>Lleva un <a href=\"/seguros/\">seguro de viaje</a> que cubra la bici y el país donde vas.</li><li>Elige con calma dónde acampar: si un sitio no te da buena sensación, sigue.</li><li>Ten el móvil cargado: una batería externa o un <a href=\"/panel-solar-para-cicloturismo/\">panel solar</a> ayudan.</li></ul></div>"
       },
       {
         "type": "html",
-        "value": "<ul><li><b>Informa a alguien de confianza:</b> Comparte tu itinerario para que sepan dónde estás.</li><li><b><a href=\"https://www.iatiseguros.com/?r=66910236140598&amp;cmp=bikesunrise\" rel=\"noopener noreferrer\">Seguro de viaje</a>:</b> Es imprescindible para protegerte ante posibles contratiempos.</li><li><b>Mantente alerta:</b> Usa el sentido común y evita situaciones de riesgo.</li></ul>"
+        "value": "<p>Con el tiempo, el instinto se afina. Después de viajar solo una temporada, detectas mucho antes cuándo un sitio o una situación no te convence.</p>"
       },
       {
         "type": "html",
-        "value": "<p>Uno de los componentes más importantes cuando viajas solo por el mundo que nos preocupa es nuestra seguridad. <strong>Durante años he aprendido que el instinto es una parte fundamental a escuchar durante nuestro viaje en solitario</strong>. A raíz de viajar más tiempo solo, podrás detectar la sensación de inseguridad con más facilidad.</p>"
+        "value": "<h2>Antes de salir</h2>"
       },
       {
         "type": "html",
-        "value": "<h3>Cómo lidiar con la soledad y el miedo inicial</h3>"
+        "value": "<table><thead><tr><th>Qué</th><th>Por qué</th></tr></thead><tbody><tr><td>Ruta de los primeros días</td><td>Te quita nervios al principio</td></tr><tr><td>Seguro de viaje</td><td>Para enfermedad, accidente o robo</td></tr><tr><td>Mecánica básica</td><td>Arreglar un pinchazo y ajustar frenos tú solo</td></tr><tr><td>Contacto de confianza</td><td>Alguien que sepa por dónde vas</td></tr><tr><td>Dónde dormir</td><td>Saber las normas de <a href=\"/acampada-libre/\">acampada libre</a> de cada país</td></tr></tbody></table>"
       },
       {
         "type": "html",
-        "value": "<p>Es normal sentir nervios antes de partir, pero recuerda: <strong>cada paso que tomes, por pequeño que sea, te acercará a nuevas experiencias</strong>. Lleva un diario para registrar tus emociones, únete a actividades grupales o simplemente siéntate en un café local y observa la vida pasar.</p>"
+        "value": "<p>Tienes el resto de la preparación en <a href=\"/viajar-en-bicicleta/\">viajar en bicicleta</a> y el equipo en <a href=\"/material/\">material</a>.</p>"
       },
       {
         "type": "html",
-        "value": "<h2>Destinos para viajar solo</h2>"
+        "value": "<h2>Preguntas frecuentes sobre viajar solo por el mundo</h2>"
       },
       {
         "type": "html",
-        "value": "<p>Los destinos para viajar solo deben ofrecer algo más que paisajes; deben inspirarte, desafiarte y brindarte la posibilidad de conectar con el entorno y contigo mismo. <strong>A veces buscamos los lugares más turísticos para buscar seguridad</strong>, pero sin duda, lo que he aprendido que en lugares remotos puedes vivir experiencias igual de bonitas y más transformadoras.</p>"
+        "value": "<div class=\"bs-faq\"><details><summary>¿Es seguro viajar solo por el mundo?</summary><div><p>En general sí, con precauciones: informarte del destino, avisar de tu ruta, llevar seguro y fiarte de tu instinto.</p></div></details><details><summary>¿Cómo conocer gente viajando solo?</summary><div><p>En bici es fácil: la gente se acerca sola. También ayudan Warmshowers y compartir unos días de ruta con otros viajeros.</p></div></details><details><summary>¿Y si me siento muy solo?</summary><div><p>Es normal algunos días. Llamar a casa, quedarte un par de noches en un sitio con gente o unirte a otros viajeros ayuda.</p></div></details><details><summary>¿Hay que planificarlo todo?</summary><div><p>No. Planifica los primeros días y deja el resto abierto. Lo imprevisto es parte del viaje.</p></div></details><details><summary>¿Es más caro viajar solo?</summary><div><p>Algo más si duermes en habitaciones, porque no repartes. Con tienda y cocinando tú, la diferencia es pequeña.</p></div></details></div>"
       },
       {
         "type": "html",
-        "value": "<table>\n    <thead>\n      <tr>\n        <th>Región</th>\n        <th>Destino recomendado</th>\n        <th>Experiencia transformadora</th>\n        <th>Razones para elegirlo</th>\n      </tr>\n    </thead>\n    <tbody>\n      <tr>\n        <td>Europa</td>\n        <td>Islandia</td>\n        <td>Trekking por glaciares y aguas termales</td>\n        <td>Naturaleza salvaje, seguridad y soledad reconfortante</td>\n      </tr>\n      <tr>\n        <td>Europa</td>\n        <td>Portugal</td>\n        <td>Explorar Lisboa y la región del Algarve</td>\n        <td>Cultura cálida, accesibilidad y paisajes impresionantes</td>\n      </tr>\n      <tr>\n        <td>Asia</td>\n        <td>Japón</td>\n        <td>Recorrido por templos en Kioto</td>\n        <td>Espiritualidad, cultura única y tranquilidad</td>\n      </tr>\n      <tr>\n        <td>Asia</td>\n        <td>Nepal</td>\n        <td>Trekking al Campo Base del Everest</td>\n        <td>Naturaleza épica, desafío físico y conexión con viajeros afines</td>\n      </tr>\n      <tr>\n        <td>América</td>\n        <td>Perú</td>\n        <td>Senderismo en Machu Picchu y el Valle Sagrado</td>\n        <td>Historia, misticismo y superación personal</td>\n      </tr>\n      <tr>\n        <td>América</td>\n        <td>Canadá</td>\n        <td>Ruta en bicicleta por el Parque Nacional Banff</td>\n        <td>Montañas espectaculares y hospitalidad local</td>\n      </tr>\n    </tbody>\n  </table>"
-      },
-      {
-        "type": "html",
-        "value": "<h3>Viajar solo por Europa</h3>"
-      },
-      {
-        "type": "html",
-        "value": "<p>Europa es perfecta para los viajeros principiantes por su diversidad, accesibilidad y seguridad. Lugares como Islandia o Noruega ofrecen paisajes que quitan el aliento y la tranquilidad para desconectar.</p>"
-      },
-      {
-        "type": "html",
-        "value": "<h3>Viajar solo por Asia</h3>"
-      },
-      {
-        "type": "html",
-        "value": "<p>Asia combina espiritualidad y naturaleza épica. Desde los templos de Japón hasta las montañas de Nepal, cada destino tiene algo único que ofrecer a quienes buscan paz interior.</p>"
-      },
-      {
-        "type": "html",
-        "value": "<h3> Viajar solo por América</h3>"
-      },
-      {
-        "type": "html",
-        "value": "<p>Desde las montañas de Canadá hasta las selvas de Costa Rica, América te invita a experimentar la naturaleza en su estado más puro. Perfecto para quienes buscan desafíos físicos y belleza natural.</p>"
-      },
-      {
-        "type": "html",
-        "value": "<h2>El miedo a la soledad viajando solo</h2>"
-      },
-      {
-        "type": "html",
-        "value": "<p>Uno de los mayores temores al viajar solo es la soledad, <strong>pero hay una diferencia crucial entre la soledad y la solitud.</strong> Mientras que la soledad puede ser un sentimiento de aislamiento, la solitud es un estado de plenitud y paz con uno mismo.</p>"
-      },
-      {
-        "type": "html",
-        "value": "<p>Viajar solo por el mundo te permite experimentar ambas, pero <strong>la clave está en aprovechar esas sensaciones para crecer</strong>. Además, el viaje es una oportunidad increíble para conectar con otros:</p>"
-      },
-      {
-        "type": "html",
-        "value": "<ul><li><b>Nuevas amistades:</b> La gente suele ser más abierta a entablar conversaciones con viajeros solitarios.</li><li><b>Conexión cultural:</b> Al viajar solo, te sumerges de lleno en las culturas locales, viéndolas desde una perspectiva auténtica y personal.</li><li><b>Perspectivas diferentes:</b> Cada persona que conoces añade algo a tu viaje, y cada historia que escuchas te enseña una nueva forma de ver el mundo.</li></ul>"
-      },
-      {
-        "type": "html",
-        "value": "<h2>Mi experiencia viajando solo en bicicleta: de España a Nepal</h2>"
-      },
-      {
-        "type": "html",
-        "value": "<p>Viajar solo por el mundo fue, al principio, un gran desafío. <strong>La idea de enfrentarme a la soledad me asustaba, pero pronto comprendí que estar conmigo mismo era justo lo que necesitaba</strong>. Aprendí a escuchar mis pensamientos, a disfrutar de mis propios silencios y a valorar mi compañía como nunca antes. Cada día se convirtió en una lección, una oportunidad para decidir sin ataduras, para detenerme cuando algo me maravillaba o avanzar cuando sentía que era el momento adecuado.</p>"
-      },
-      {
-        "type": "html",
-        "value": "<p>Descubrí una libertad que nunca había experimentado y, al mismo tiempo, una conexión profunda con las personas que conocía en el camino. No llevaba mucho conmigo, pero cada encuentro, cada sonrisa, se convertía en un recuerdo que enriquecía mi viaje. Al final, viajar solo no se trató solo de llegar a un destino, sino de todo lo que descubrí en el camino… y dentro de mí.</p>"
-      },
-      {
-        "type": "html",
-        "value": "<p>También entendí algo muy importante sobre viajar solo. <strong>A menudo idealizamos con que viajar cada día será todo de rosas y sonrisas. Me fui dando cuenta que hay días que pasan pocas cosas, que es importante no estar siempre en la cúspide de la pirámide</strong>, que en los días tristes es donde puedo aprender a valorar y agradecer las cosas que me sucedían también viajando por el mundo.</p>"
-      },
-      {
-        "type": "html",
-        "value": "<h2>Preguntas frecuentes acerca de viajar solo por el mundo</h2>"
-      },
-      {
-        "type": "html",
-        "value": "<div class=\"bs-faq\"><details><summary>¿Es seguro viajar solo?</summary><div><p>Por lo general sí, siempre que tomes precauciones básicas, como investigar sobre tu destino y confiar en tu intuición.</p></div></details><details><summary>¿Cómo socializar mientras viajo solo?</summary><div><p>Participa en actividades locales o usa apps como Meetup para conectar con otros viajeros y locales.</p></div></details><details><summary>¿Cómo gestionar el presupuesto para un viaje en solitario?</summary><div><p>Planifica tus gastos con anticipación, busca alojamiento económico y prioriza destinos con un coste de vida asequible.</p></div></details></div>"
+        "value": "<div class=\"bs-caja bs-caja--consejo\"><p class=\"bs-caja-t\"><i class=\"bs-i\" data-i=\"consejo\"></i>Fuentes</p><p>Experiencia del Àlex viajando solo en bicicleta de España a Nepal. Revisado el 26/12/2026.</p></div>"
       }
     ]
   },
