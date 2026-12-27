@@ -7695,7 +7695,7 @@
   },
   {
     "path": "/rutas/mejores-rutas-en-espana-para-cicloturismo",
-    "title": "Rutas de cicloturismo en España: 13 guías con mapa y etapas",
+    "title": "Rutas de cicloturismo en España: 14 guías con mapa y etapas",
     "excerpt": "Las mejores rutas de cicloturismo en España con guía propia: vías verdes para empezar y rutas de varios días como la Vía de la Plata, el Camino del Cid, la Transpirenaica o Montañas Vacías.",
     "image": "/images/content/1f9890c8041b315b.jpg",
     "date": "2026-12-26",
@@ -7715,11 +7715,11 @@
       },
       {
         "type": "html",
-        "value": "<h2>Las 13 rutas de un vistazo</h2>"
+        "value": "<h2>Las 14 rutas de un vistazo</h2>"
       },
       {
         "type": "html",
-        "value": "<table><thead><tr><th>Ruta</th><th>Distancia</th><th>Tipo</th><th>Plan de la guía</th></tr></thead><tbody><tr><td><a href=\"/rutas/senda-del-oso-en-bicicleta/\">Senda del Oso</a></td><td>Unos 34 km</td><td>Vía verde casi llana</td><td>1 día</td></tr><tr><td><a href=\"/rutas/via-verde-de-la-sierra/\">Vía Verde de la Sierra</a></td><td>36,5 km</td><td>Vía verde con túneles</td><td>1 día</td></tr><tr><td><a href=\"/rutas/via-verde-del-plazaola/\">Vía Verde del Plazaola</a></td><td>77 km</td><td>Vía verde con 53 túneles</td><td>1 o 2 días</td></tr><tr><td><a href=\"/rutas/ruta-del-carrilet/\">Ruta del Carrilet</a></td><td>93,7 km</td><td>Vía verde</td><td>En dos tramos</td></tr><tr><td><a href=\"/rutas/via-verde-ojos-negros/\">Vía Verde de Ojos Negros</a></td><td>221 km</td><td>Vía verde</td><td>3 etapas</td></tr><tr><td><a href=\"/rutas/etapas-pirinexus/\">Pirinexus</a></td><td>360 km</td><td>Circular, terreno mixto</td><td>3 a 8 días</td></tr><tr><td><a href=\"/rutas/transnevada-en-bicicleta/\">Transnevada</a></td><td>429–453 km</td><td>Vuelta a Sierra Nevada</td><td>8 etapas</td></tr><tr><td><a href=\"/rutas/via-verde-santander-mediterraneo/\">Santander–Mediterráneo</a></td><td>535 km (unos 700 hasta el mar)</td><td>Camino Natural</td><td>10 días</td></tr><tr><td><a href=\"/rutas/ruta-montanas-vacias/\">Montañas Vacías</a></td><td>680 km</td><td>Bikepacking, circular</td><td>Varios días</td></tr><tr><td><a href=\"/rutas/transpirenaica-en-bicicleta/\">Transpirenaica</a></td><td>720–1.125 km</td><td>Carretera, BTT o gravel</td><td>6 a 16 días</td></tr><tr><td><a href=\"/rutas/via-de-la-plata-en-bicicleta/\">Vía de la Plata</a></td><td>980 km</td><td>Camino histórico</td><td>15 días</td></tr><tr><td><a href=\"/rutas/camino-del-cid-en-bicicleta/\">Camino del Cid</a></td><td>1.485 km</td><td>Ruta señalizada</td><td>7 rutas, 25 etapas</td></tr><tr><td><a href=\"/rutas/transandalus-en-bicicleta/\">TransAndalus</a></td><td>2.188 km</td><td>BTT circular, sin señalizar</td><td>76 tramos</td></tr></tbody></table>"
+        "value": "<table><thead><tr><th>Ruta</th><th>Distancia</th><th>Tipo</th><th>Plan de la guía</th></tr></thead><tbody><tr><td><a href=\"/rutas/senda-del-oso-en-bicicleta/\">Senda del Oso</a></td><td>Unos 34 km</td><td>Vía verde casi llana</td><td>1 día</td></tr><tr><td><a href=\"/rutas/via-verde-de-la-sierra/\">Vía Verde de la Sierra</a></td><td>36,5 km</td><td>Vía verde con túneles</td><td>1 día</td></tr><tr><td><a href=\"/rutas/via-verde-del-bidasoa/\">Vía Verde del Bidasoa</a></td><td>42 km</td><td>Vía verde junto al río</td><td>1 día</td></tr><tr><td><a href=\"/rutas/via-verde-del-plazaola/\">Vía Verde del Plazaola</a></td><td>77 km</td><td>Vía verde con 53 túneles</td><td>1 o 2 días</td></tr><tr><td><a href=\"/rutas/ruta-del-carrilet/\">Ruta del Carrilet</a></td><td>93,7 km</td><td>Vía verde</td><td>En dos tramos</td></tr><tr><td><a href=\"/rutas/via-verde-ojos-negros/\">Vía Verde de Ojos Negros</a></td><td>221 km</td><td>Vía verde</td><td>3 etapas</td></tr><tr><td><a href=\"/rutas/etapas-pirinexus/\">Pirinexus</a></td><td>360 km</td><td>Circular, terreno mixto</td><td>3 a 8 días</td></tr><tr><td><a href=\"/rutas/transnevada-en-bicicleta/\">Transnevada</a></td><td>429–453 km</td><td>Vuelta a Sierra Nevada</td><td>8 etapas</td></tr><tr><td><a href=\"/rutas/via-verde-santander-mediterraneo/\">Santander–Mediterráneo</a></td><td>535 km (unos 700 hasta el mar)</td><td>Camino Natural</td><td>10 días</td></tr><tr><td><a href=\"/rutas/ruta-montanas-vacias/\">Montañas Vacías</a></td><td>680 km</td><td>Bikepacking, circular</td><td>Varios días</td></tr><tr><td><a href=\"/rutas/transpirenaica-en-bicicleta/\">Transpirenaica</a></td><td>720–1.125 km</td><td>Carretera, BTT o gravel</td><td>6 a 16 días</td></tr><tr><td><a href=\"/rutas/via-de-la-plata-en-bicicleta/\">Vía de la Plata</a></td><td>980 km</td><td>Camino histórico</td><td>15 días</td></tr><tr><td><a href=\"/rutas/camino-del-cid-en-bicicleta/\">Camino del Cid</a></td><td>1.485 km</td><td>Ruta señalizada</td><td>7 rutas, 25 etapas</td></tr><tr><td><a href=\"/rutas/transandalus-en-bicicleta/\">TransAndalus</a></td><td>2.188 km</td><td>BTT circular, sin señalizar</td><td>76 tramos</td></tr></tbody></table>"
       },
       {
         "type": "html",
@@ -7740,6 +7740,10 @@
       {
         "type": "html",
         "value": "<h3><a href=\"/rutas/via-verde-de-la-sierra/\">Vía Verde de la Sierra</a></h3><p>36,5 km entre Puerto Serrano y Olvera. Antes de ir, mira en la guía el estado de los túneles y de los tramos. <a href=\"/rutas/via-verde-de-la-sierra/\">Ver la guía</a>.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h3><a href=\"/rutas/via-verde-del-bidasoa/\">Vía Verde del Bidasoa</a></h3><p>42 km de Oieregi a Irun junto al río, casi llanos, y 15 km más desde Elizondo. La guía explica el tramo cerrado y cómo enlazar con el Plazaola. <a href=\"/rutas/via-verde-del-bidasoa/\">Ver la guía</a>.</p>"
       },
       {
         "type": "html",
@@ -17167,7 +17171,7 @@
   {
     "path": "/rutas/vias-verdes-de-espana",
     "title": "Vías verdes de España en bici: las mejores, con mapa y datos",
-    "excerpt": "Vías verdes de España en bicicleta: qué son, cuántas hay (más de 3.600 km en 145 itinerarios) y las mejores con guía: Senda del Oso, Vía Verde de la Sierra, Plazaola, Carrilet, Ojos Negros y Santander–Mediterráneo.",
+    "excerpt": "Vías verdes de España en bicicleta: qué son, cuántas hay (más de 3.600 km en 145 itinerarios) y las mejores con guía: Senda del Oso, Vía Verde de la Sierra, Bidasoa, Plazaola, Carrilet, Ojos Negros y Santander–Mediterráneo.",
     "image": "/images/routes.jpg",
     "date": "2026-12-27",
     "kind": "article",
@@ -17190,7 +17194,7 @@
       },
       {
         "type": "html",
-        "value": "<table><thead><tr><th>Vía verde</th><th>Dónde</th><th>Distancia</th><th>Firme</th><th>Dificultad</th><th>Días</th></tr></thead><tbody><tr><td><a href=\"/rutas/senda-del-oso-en-bicicleta/\">Senda del Oso</a></td><td>Asturias</td><td>34,3 km (tronco y dos ramales)</td><td>Sin coches</td><td>4/10</td><td>1</td></tr><tr><td><a href=\"/rutas/via-verde-de-la-sierra/\">Vía Verde de la Sierra</a></td><td>Cádiz y Sevilla</td><td>36,5 km</td><td>Tierra, con 30 túneles</td><td>2/10</td><td>1</td></tr><tr><td><a href=\"/rutas/via-verde-del-plazaola/\">Vía Verde del Plazaola</a></td><td>Navarra y Gipuzkoa</td><td>77 km</td><td>Tierra compactada, 53 túneles</td><td>3/10</td><td>1 o 2</td></tr><tr><td><a href=\"/rutas/ruta-del-carrilet/\">Ruta del Carrilet</a></td><td>Girona</td><td>93,7 km</td><td>Tierra compactada y asfalto</td><td>3/10</td><td>1 o 2</td></tr><tr><td><a href=\"/rutas/via-verde-ojos-negros/\">Ojos Negros</a></td><td>Teruel, Castellón y Valencia</td><td>Unos 221 km</td><td>67 % tierra, 22 % asfalto</td><td>3/10</td><td>2 o 3</td></tr><tr><td><a href=\"/rutas/via-verde-santander-mediterraneo/\">Santander–Mediterráneo</a></td><td>De Burgos a Valencia</td><td>535 km de Camino Natural</td><td>Vía verde y enlaces</td><td>7/10</td><td>10</td></tr></tbody></table>"
+        "value": "<table><thead><tr><th>Vía verde</th><th>Dónde</th><th>Distancia</th><th>Firme</th><th>Dificultad</th><th>Días</th></tr></thead><tbody><tr><td><a href=\"/rutas/senda-del-oso-en-bicicleta/\">Senda del Oso</a></td><td>Asturias</td><td>34,3 km (tronco y dos ramales)</td><td>Sin coches</td><td>4/10</td><td>1</td></tr><tr><td><a href=\"/rutas/via-verde-de-la-sierra/\">Vía Verde de la Sierra</a></td><td>Cádiz y Sevilla</td><td>36,5 km</td><td>Tierra, con 30 túneles</td><td>2/10</td><td>1</td></tr><tr><td><a href=\"/rutas/via-verde-del-bidasoa/\">Vía Verde del Bidasoa</a></td><td>Navarra y Gipuzkoa</td><td>42 km (más 15 desde Elizondo)</td><td>Asfalto, hormigón y tierra, 7 túneles</td><td>2/10</td><td>1</td></tr><tr><td><a href=\"/rutas/via-verde-del-plazaola/\">Vía Verde del Plazaola</a></td><td>Navarra y Gipuzkoa</td><td>77 km</td><td>Tierra compactada, 53 túneles</td><td>3/10</td><td>1 o 2</td></tr><tr><td><a href=\"/rutas/ruta-del-carrilet/\">Ruta del Carrilet</a></td><td>Girona</td><td>93,7 km</td><td>Tierra compactada y asfalto</td><td>3/10</td><td>1 o 2</td></tr><tr><td><a href=\"/rutas/via-verde-ojos-negros/\">Ojos Negros</a></td><td>Teruel, Castellón y Valencia</td><td>Unos 221 km</td><td>67 % tierra, 22 % asfalto</td><td>3/10</td><td>2 o 3</td></tr><tr><td><a href=\"/rutas/via-verde-santander-mediterraneo/\">Santander–Mediterráneo</a></td><td>De Burgos a Valencia</td><td>535 km de Camino Natural</td><td>Vía verde y enlaces</td><td>7/10</td><td>10</td></tr></tbody></table>"
       },
       {
         "type": "html",
@@ -17207,6 +17211,10 @@
       {
         "type": "html",
         "value": "<h3><a href=\"/rutas/via-verde-de-la-sierra/\">Vía Verde de la Sierra</a></h3><p>36,5 km de Puerto Serrano a Olvera, con 30 túneles y 4 viaductos. Antes de ir, mira en la guía el estado de los tramos y los túneles: hay obras y cierres que cambian. <a href=\"/rutas/via-verde-de-la-sierra/\">Ver la guía</a>.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h3><a href=\"/rutas/via-verde-del-bidasoa/\">Vía Verde del Bidasoa</a></h3><p>De Oieregi a Irun junto al río Bidasoa por el antiguo Tren Txikito: 42 km casi llanos, y 15 km más desde Elizondo. Antes de ir, mira en la guía el tramo cerrado entre Zalain Zoko y Endarlatsa. <a href=\"/rutas/via-verde-del-bidasoa/\">Ver la guía</a>.</p>"
       },
       {
         "type": "html",
@@ -17308,7 +17316,7 @@
       },
       {
         "type": "html",
-        "value": "<table><tbody><tr><th>Recorrido</th><td>Pamplona/Iruña – Andoain (Navarra y Gipuzkoa)</td></tr><tr><th>Distancia</th><td><strong>77,21 km</strong> según la ficha oficial</td></tr><tr><th>Firme</th><td>Tierra compactada y algún tramo de asfalto. Asfaltado de Leitza al límite con Gipuzkoa</td></tr><tr><th>Túneles</th><td>53, además de varios puentes y viaductos. Los de Uitzi y Leitza están iluminados</td></tr><tr><th>Pendientes</th><td>Casi llana, salvo entre Erice de Iza y Aizkorbe: la vía deja el trazado original y tiene rampas de más del 10 %</td></tr><tr><th>Firme irregular</th><td>Entre Andoain y el límite con Navarra</td></tr><tr><th>Puntos kilométricos</th><td>Se cuentan desde Andoain (km 0). En Navarra aparece otro km 0 desde el límite provincial</td></tr><tr><th>Enlaces</th><td>Con la Vía Verde del Bidasoa desde Latasa (proyecto Ederbidea, parte de la EuroVelo 1) y con San Sebastián por carril bici desde Andoain</td></tr></tbody></table>"
+        "value": "<table><tbody><tr><th>Recorrido</th><td>Pamplona/Iruña – Andoain (Navarra y Gipuzkoa)</td></tr><tr><th>Distancia</th><td><strong>77,21 km</strong> según la ficha oficial</td></tr><tr><th>Firme</th><td>Tierra compactada y algún tramo de asfalto. Asfaltado de Leitza al límite con Gipuzkoa</td></tr><tr><th>Túneles</th><td>53, además de varios puentes y viaductos. Los de Uitzi y Leitza están iluminados</td></tr><tr><th>Pendientes</th><td>Casi llana, salvo entre Erice de Iza y Aizkorbe: la vía deja el trazado original y tiene rampas de más del 10 %</td></tr><tr><th>Firme irregular</th><td>Entre Andoain y el límite con Navarra</td></tr><tr><th>Puntos kilométricos</th><td>Se cuentan desde Andoain (km 0). En Navarra aparece otro km 0 desde el límite provincial</td></tr><tr><th>Enlaces</th><td>Con la <a href=\"/rutas/via-verde-del-bidasoa/\">Vía Verde del Bidasoa</a> desde Latasa (proyecto Ederbidea, parte de la EuroVelo 1) y con San Sebastián por carril bici desde Andoain</td></tr></tbody></table>"
       },
       {
         "type": "html",
@@ -17436,7 +17444,7 @@
       },
       {
         "type": "html",
-        "value": "<p>Desde Latasa puedes enlazar con la Vía Verde del Bidasoa, que forma parte de la <a href=\"/eurovelo/eurovelo-1/\">EuroVelo 1</a>. Si te gustan los túneles, mira la <a href=\"/rutas/via-verde-de-la-sierra/\">Vía Verde de la Sierra</a> o la de <a href=\"/rutas/via-verde-ojos-negros/\">Ojos Negros</a>. Tienes todas comparadas en <a href=\"/rutas/vias-verdes-de-espana/\">vías verdes de España</a>, y más ideas en las <a href=\"/rutas/mejores-rutas-en-espana-para-cicloturismo/\">rutas de cicloturismo en España</a>.</p>"
+        "value": "<p>Desde Latasa puedes enlazar con la <a href=\"/rutas/via-verde-del-bidasoa/\">Vía Verde del Bidasoa</a>, que forma parte de la <a href=\"/eurovelo/eurovelo-1/\">EuroVelo 1</a>. Si te gustan los túneles, mira la <a href=\"/rutas/via-verde-de-la-sierra/\">Vía Verde de la Sierra</a> o la de <a href=\"/rutas/via-verde-ojos-negros/\">Ojos Negros</a>. Tienes todas comparadas en <a href=\"/rutas/vias-verdes-de-espana/\">vías verdes de España</a>, y más ideas en las <a href=\"/rutas/mejores-rutas-en-espana-para-cicloturismo/\">rutas de cicloturismo en España</a>.</p>"
       },
       {
         "type": "html",
@@ -17453,6 +17461,208 @@
       {
         "type": "html",
         "value": "<p>Si has hecho la vía hace poco y algo ha cambiado (túneles, obras, servicios), avísanos para actualizar la guía.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<p><strong>¿Preparando tu próxima ruta en bici?</strong></p>"
+      }
+    ]
+  },
+  {
+    "path": "/rutas/via-verde-del-bidasoa",
+    "title": "Vía Verde del Bidasoa en bici: tramos, túneles y mapa",
+    "excerpt": "Vía Verde del Bidasoa en bicicleta: 42 km de Oieregi a Irun junto al río, y 15 km más desde Elizondo. Tramos, túneles, tramo cerrado, alquiler y cómo enlazar con el Plazaola.",
+    "image": "/images/routes.jpg",
+    "date": "2026-12-27",
+    "kind": "article",
+    "blocks": [
+      {
+        "type": "html",
+        "value": "<p><strong>La Vía Verde del Bidasoa sigue el río Bidasoa por el trazado del antiguo Tren Txikito, de Oieregi (Navarra) a Behobia, en Irun (Gipuzkoa): 41,58 km según la ficha oficial, casi llanos y de bajada suave hacia el mar.</strong> Desde 2026 se puede empezar más arriba, en Elizondo, por un ramal de 15,3 km que llega a Doneztebe/Santesteban.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<p><strong>Aviso:</strong> el tramo entre Zalain Zoko (Bera) y Endarlatsa está cerrado por un desprendimiento desde diciembre de 2025, y está prohibido pasar por el túnel de Montoia. Antes de salir, mira el <a href=\"https://urarenbailarak.eus/es/via-verde-del-bidasoa/\" rel=\"noopener noreferrer\">mapa de estado de la vía</a>.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Guía hecha con la ficha oficial de la Fundación de los Ferrocarriles Españoles y con las webs de turismo de Navarra (<a href=\"#bsv-fuentes\">ver fuentes</a>). Aquí tienes el recorrido por tramos, los túneles, el firme, los servicios, en qué sentido hacerla y cómo enlazar con el Plazaola y la EuroVelo 1.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<div class=\"bs-ficha\"><div><i class=\"bs-i\" data-i=\"distancia\"></i><span>Distancia</span><strong>42 km</strong></div><div><i class=\"bs-i\" data-i=\"dias\"></i><span>Días</span><strong>1</strong></div></div>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Qué es la Vía Verde del Bidasoa</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Es una vía verde sobre el trazado del ferrocarril del Bidasoa, el Tren Txikito. Nació en 1898 como un tren minero de 10 km entre Irun y las minas de Endarlatsa, con una vía muy estrecha. En 1916 se alargó hasta Elizondo, se cambió a vía métrica y empezó a llevar viajeros y mercancías: 51,5 km en total. Las riadas de 1953 se llevaron parte de la vía, y la línea cerró en la Nochevieja de 1956.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Hoy forma parte de la <a href=\"/eurovelo/eurovelo-1/\">EuroVelo 1</a>, la ruta de la costa atlántica, y del proyecto Ederbidea, que une Bayona, San Sebastián y Pamplona por vías verdes.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Vía Verde del Bidasoa: datos clave</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<table><tbody><tr><th>Recorrido</th><td>Oieregi (Navarra) – Behobia, Irun (Gipuzkoa), por Legasa, Doneztebe/Santesteban, Sunbilla, Igantzi, Lesaka y Endarlatsa</td></tr><tr><th>Distancia</th><td><strong>41,58 km</strong> según la ficha oficial. Desde Elizondo, el ramal suma 15,3 km hasta Doneztebe/Santesteban</td></tr><tr><th>Firme</th><td>Asfalto, hormigón y tierra compactada</td></tr><tr><th>Túneles</th><td>7 según la ficha oficial, además de 2 apeaderos y 1 cargadero de mineral. Los más largos tienen luz</td></tr><tr><th>Pendiente</th><td>Casi llana, con bajada suave hacia Irun si vas desde Navarra</td></tr><tr><th>Para quién</th><td>Senderistas y ciclistas. La ficha oficial la da apta para personas con movilidad reducida</td></tr><tr><th>Estado</th><td>Cerrada entre Zalain Zoko y Endarlatsa por un desprendimiento (aviso oficial del 04/12/2025)</td></tr><tr><th>Enlaces</th><td>Con la <a href=\"/rutas/via-verde-del-plazaola/\">Vía Verde del Plazaola</a> desde Doneztebe/Santesteban, y con la Vélodyssée en Francia desde el puente de Pausu</td></tr></tbody></table>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Mapa de la Vía Verde del Bidasoa</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<div class=\"bs-mapa-ruta\" data-mapa=\"via-verde-del-bidasoa\"></div>"
+      },
+      {
+        "type": "html",
+        "value": "<p>La línea y el perfil salen de OpenStreetMap, de Elizondo a Irun. La fundación tiene también un <a href=\"https://viasverdes.com/itinerarios/bidasoa/mapa.asp\" rel=\"noopener noreferrer\">mapa oficial de la vía verde</a>, y Uraren Bailarak publica un <a href=\"https://urarenbailarak.eus/es/via-verde-del-bidasoa/\" rel=\"noopener noreferrer\">mapa con los tramos cortados y las incidencias</a>. La traza mide unos 53 km porque empieza en Elizondo y llega al centro de Irun.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Tramos de la Vía Verde del Bidasoa</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Estos son los puntos de referencia de la ficha oficial, en el sentido de Oieregi a Irun. Los kilómetros se cuentan desde Oieregi.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<table><thead><tr><th>Lugar</th><th>Km</th><th>Qué hay</th></tr></thead><tbody><tr><td>Oieregi</td><td>0</td><td>Inicio oficial, junto al Parque Natural del Señorío de Bertiz</td></tr><tr><td>Doneztebe/Santesteban</td><td>6,1</td><td>Pueblo con servicios. En el parque Intzakardi sale el enlace con el Plazaola</td></tr><tr><td>Sunbilla</td><td>9,6</td><td>Pueblo con puente medieval. Antes, dos túneles en el bosque</td></tr><tr><td>Pasarela de Zubigain</td><td>12,5</td><td>Tramo encajado junto al río, con escalas para los salmones</td></tr><tr><td>Antigua estación de Igantzi</td><td>21,1</td><td>Solo quedan ruinas, junto a una maderera</td></tr><tr><td>Cruce de Lesaka</td><td>25</td><td>Túnel iluminado de Onbordi (160 m). El pueblo queda a 2 km</td></tr><tr><td>Bera</td><td>28,3</td><td>Pueblo en la otra orilla, por el puente medieval de San Miguel</td></tr><tr><td>Endarlatsa</td><td>33,8</td><td>Puente y antiguo apeadero. Desde aquí el río es frontera con Francia</td></tr><tr><td>Apeadero de San Miguel</td><td>36</td><td>Edificio abandonado y antiguo cargadero de mineral</td></tr><tr><td>Puente de Pausu (Behobia)</td><td>41,6</td><td>Paso a Francia y enlace con la Vélodyssée</td></tr><tr><td>Isla de los Faisanes (Irun)</td><td>42</td><td>Final de la vía verde</td></tr></tbody></table>"
+      },
+      {
+        "type": "html",
+        "value": "<h3>De Elizondo a Doneztebe/Santesteban: el ramal nuevo</h3>"
+      },
+      {
+        "type": "html",
+        "value": "<p>El ramal de Elizondo tiene 15,3 km y pasa junto al Señorío de Bertiz. Visit Navarra lo describe como un tramo cómodo, seguro y muy cuidado, ideal para ir en familia, aunque avisa de que hay desniveles entre Legasa y el Señorío de Bertiz. El parque natural merece una visita, pero las bicis se dejan a la entrada y se recorre a pie.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h3>De Doneztebe/Santesteban a Sunbilla: unos 3,5 km</h3>"
+      },
+      {
+        "type": "html",
+        "value": "<p>La vía sale del pueblo por el parque Intzakardi, donde empieza el enlace con el Plazaola. Sigue por un bosque denso y cruza dos túneles poco oscuros hasta Sunbilla, que se une con la otra orilla por un puente medieval. En este tramo circulan algunos vehículos que van a las fincas: ve atento. Estuvo cerrado por obras de una galería de protección contra desprendimientos y reabrió el 20 de febrero de 2026.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h3>De Sunbilla a Lesaka: unos 15 km junto al río</h3>"
+      },
+      {
+        "type": "html",
+        "value": "<p>El río se encaja entre montañas. A unos 2 km de Sunbilla el hormigón pasa a tierra, en buen estado, aunque Visit Navarra avisa de baches después de llover. Hay un túnel iluminado de 208 m, la pasarela de Zubigain y, más adelante, las ruinas de la estación de Igantzi. Por aquí no se pasa por ningún pueblo. Antes del cruce de Lesaka está el túnel de Onbordi, de 160 m, también iluminado.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h3>De Lesaka a Endarlatsa: el tramo más espectacular, ahora cortado</h3>"
+      },
+      {
+        "type": "html",
+        "value": "<p>La vía cruza por debajo la N-121-A y pasa frente a Bera, que queda en la otra orilla. En Alkaiaga y Zalain Zoko el firme es de asfalto y puede haber coches de los vecinos. Después llegan cinco túneles excavados en la roca, uno de 195 m en curva y otro con una abertura que hace de mirador sobre el río. <strong>Este tramo, entre Zalain Zoko y Endarlatsa, está cerrado por un desprendimiento.</strong></p>"
+      },
+      {
+        "type": "html",
+        "value": "<h3>De Endarlatsa a Irun: unos 8 km en la frontera</h3>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Desde el puente de Endarlatsa el Bidasoa es la frontera con Francia, y la vía entra en el Parque Natural de Aiako Harria. Pasa por el antiguo apeadero de San Miguel, una vega de maizales y caseríos, y entra en Irun por un paseo asfaltado e iluminado junto al río. Termina pasado el puente de Pausu, a la altura de la isla de los Faisanes.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Avisos antes de salir</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<ul><li><strong>Tramo cerrado:</strong> entre Zalain Zoko y Endarlatsa, por un desprendimiento. La FFE lo avisa desde el 04/12/2025 y prohíbe pasar por el túnel de Montoia. En marzo de 2026 seguía cerrado, y el resto de la vía, de Zalain Zoko a Elizondo, abierto. Las fuentes que hemos leído no dan un desvío oficial.</li><li><strong>Consulta el estado:</strong> en el <a href=\"https://urarenbailarak.eus/es/via-verde-del-bidasoa/\" rel=\"noopener noreferrer\">mapa de Uraren Bailarak</a> y en los <a href=\"https://www.gipuzkoa.eus/es/web/bizikletaz/avisos\" rel=\"noopener noreferrer\">avisos de Gipuzkoa</a>.</li><li><strong>Lleva luz:</strong> los túneles largos tienen alumbrado, pero se recomienda llevar frontal o linterna.</li><li><strong>Vehículos:</strong> entre Doneztebe y Sunbilla y en Alkaiaga y Zalain Zoko pueden pasar coches que van a fincas y caseríos.</li></ul>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>En qué sentido hacer la Vía Verde del Bidasoa</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p>La ficha oficial recomienda ir de Navarra a Irun, para aprovechar la bajada suave junto al río hacia la bahía de Txingudi. Visit Navarra dice lo mismo, aunque se puede hacer en los dos sentidos y entrar en la vía desde cualquier pueblo.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Si vas en un día desde Elizondo, Visit Navarra propone parar en el Señorío de Bertiz, Doneztebe, Sunbilla, Bera y Endarlatsa. En dos etapas, propone de Elizondo a Sunbilla (unos 18,5 km) y de Sunbilla a Irun (unos 32 km).</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Alquiler de bicis, servicios y dónde dormir</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p>La ficha oficial da estos puntos de alquiler de bicis, guías y transfer:</p>"
+      },
+      {
+        "type": "html",
+        "value": "<ul><li><strong>Doneztebe/Santesteban:</strong> Amenztia BTT.</li><li><strong>Narbarte (Bertizarana):</strong> Bidasoa Kultur Zerbitzua (Navarra Aventura).</li><li><strong>Lesaka:</strong> el polideportivo municipal.</li><li><strong>Bera:</strong> Katea Bike.</li><li><strong>Irun:</strong> Cyclope Bicis.</li><li><strong>Sunbilla e Igantzi:</strong> algunas casas rurales y el camping de Sunbilla también ofrecen estos servicios.</li></ul>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Los teléfonos están en los <a href=\"https://viasverdes.com/itinerarios/bidasoa/datos-practicos.asp\" rel=\"noopener noreferrer\">datos prácticos de la ficha oficial</a>. Se puede aparcar en Oieregi, Doneztebe/Santesteban, Sunbilla, Bera e Irun. Si quieres acampar, mira antes la guía de <a href=\"/acampada-libre/\">acampada libre</a>.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Cómo llegar, cómo volver y cómo seguir</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Como la ruta es lineal, piensa antes cómo vas a volver. Las empresas de alquiler de la ficha oficial también hacen transfer, así que puedes dejar el coche en un extremo y volver con ellas.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<p>En el puente de Pausu empieza la parte francesa de la EuroVelo 1, la Vélodyssée: unos 1.200 km de Hendaya a Roscoff. Si te quedan fuerzas, la ficha oficial propone seguir hasta Hondarribia, o subir el Jaizkibel, con una rampa muy dura.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Con niños: qué tramo elegir</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Para ir con niños, elige un tramo y no la ruta entera. Uraren Bailarak da el tramo de Legasa a Sunbilla, de 9,3 km, como apto para silla de ruedas, y Visit Navarra recomienda el ramal de Elizondo a Doneztebe para ir en familia. Ten cuidado con los coches en el tramo de Doneztebe a Sunbilla.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Preguntas frecuentes sobre la Vía Verde del Bidasoa</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<div class=\"bs-faq\"><details><summary>¿Cuántos kilómetros tiene la Vía Verde del Bidasoa?</summary><div><p>41,58 km entre Oieregi y Behobia (Irun), según la ficha oficial de la Fundación de los Ferrocarriles Españoles. Desde Elizondo hay un ramal de 15,3 km hasta Doneztebe/Santesteban.</p></div></details><details><summary>¿Está abierta la Vía Verde del Bidasoa?</summary><div><p>Casi entera. El tramo entre Zalain Zoko y Endarlatsa está cerrado por un desprendimiento desde diciembre de 2025. Consulta el mapa de estado de Uraren Bailarak antes de salir.</p></div></details><details><summary>¿Dónde empieza la Vía Verde del Bidasoa?</summary><div><p>El inicio oficial está en Oieregi, junto al Señorío de Bertiz, y el final en Behobia, en Irun. Desde 2026 se puede empezar en Elizondo.</p></div></details><details><summary>¿Es fácil la Vía Verde del Bidasoa?</summary><div><p>Sí. Es casi llana y baja suavemente hacia Irun. Hay tramos de tierra que pueden tener baches después de llover.</p></div></details><details><summary>¿Cuántos túneles tiene?</summary><div><p>7 según la ficha oficial. Los más largos tienen alumbrado, pero conviene llevar luz.</p></div></details><details><summary>¿Se puede enlazar con el Plazaola?</summary><div><p>Sí. Desde Doneztebe/Santesteban sale el enlace de la EuroVelo 1 y Ederbidea, que cruza las montañas hasta la Vía Verde del Plazaola en Latasa.</p></div></details></div>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Otras rutas cerca del Bidasoa</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Desde Doneztebe puedes seguir hasta la <a href=\"/rutas/via-verde-del-plazaola/\">Vía Verde del Plazaola</a>, con 53 túneles, y bajar hasta Pamplona o San Sebastián. La vía forma parte de la <a href=\"/eurovelo/eurovelo-1/\">EuroVelo 1</a>. Tienes todas comparadas en <a href=\"/rutas/vias-verdes-de-espana/\">vías verdes de España</a>, y más ideas en las <a href=\"/rutas/mejores-rutas-en-espana-para-cicloturismo/\">rutas de cicloturismo en España</a>.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h2 id=\"bsv-fuentes\">Fuentes y última actualización</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p><strong>Última revisión:</strong> 27 de diciembre de 2026. La guía se actualiza cuando cambia el estado de la vía.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<ul><li>Fundación de los Ferrocarriles Españoles, Vías Verdes: <a href=\"https://viasverdes.com/itinerarios/bidasoa/\" rel=\"noopener noreferrer\">ficha técnica y aviso de cierre</a>, <a href=\"https://viasverdes.com/itinerarios/bidasoa/descripcion-de-la-ruta.asp\" rel=\"noopener noreferrer\">descripción de la ruta</a> (puntos kilométricos, túneles y firme), <a href=\"https://viasverdes.com/itinerarios/bidasoa/datos-practicos.asp\" rel=\"noopener noreferrer\">datos prácticos</a> e <a href=\"https://viasverdes.com/itinerarios/bidasoa/historia-del-ferrocarril.asp\" rel=\"noopener noreferrer\">historia del ferrocarril</a>.</li><li>Uraren Bailarak, turismo de Baztan-Bidasoa: <a href=\"https://urarenbailarak.eus/es/via-verde-del-bidasoa/\" rel=\"noopener noreferrer\">Vía Verde del Bidasoa</a> (longitud, tramo apto para silla de ruedas y mapa de estado).</li><li>Visit Navarra: <a href=\"https://www.visitnavarra.es/es/-/via-verde-bidasoa-en-bici\" rel=\"noopener noreferrer\">Vía Verde del Bidasoa en bici</a> (04/08/2026), tramos desde Elizondo, etapas y alquiler. Da un total de 57 km con el ramal de Elizondo.</li><li>Red Explora Navarra: <a href=\"https://redexploranavarra.es/la-via-verde-del-bidasoa-llegara-a-elizondo-el-proximo-ano-con-un-ramal-de-153-kilometros-y-un-coste-de-157-millones-de-euros/\" rel=\"noopener noreferrer\">ramal de 15,3 km hasta Elizondo</a> (11/11/2024).</li><li>Diario Vasco: <a href=\"https://www.diariovasco.com/bidasoa/baztan-bortziriak/via-verde-bidasoa-doneztebe-20260220104908-nt.html\" rel=\"noopener noreferrer\">reapertura entre Doneztebe y Sunbilla</a> (20/02/2026) y <a href=\"https://www.diariovasco.com/bidasoa/baztan-bortziriak/arizkunenea-acoge-exposicion-fotografias-antiguas-tren-txikito-20260310140138-nt.html\" rel=\"noopener noreferrer\">apertura oficial y tramo cerrado</a> (10/03/2026).</li><li>OpenStreetMap: traza de la vía verde, para el mapa y el perfil.</li></ul>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Si has hecho la vía hace poco y algo ha cambiado (tramos cortados, obras, servicios), avísanos para actualizar la guía.</p>"
       },
       {
         "type": "html",

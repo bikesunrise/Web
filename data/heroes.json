@@ -388,5 +388,11 @@
   "credito": "Cherubino · CC BY-SA 3.0 · Wikimedia Commons",
   "enlace": "https://commons.wikimedia.org/wiki/File:A_la_V%C3%ADa_Verde_del_Plazaola_05.JPG",
   "alt": "Un ciclista pasa bajo un puente de piedra en la Vía Verde del Plazaola"
+ },
+ "/rutas/via-verde-del-bidasoa": {
+  "src": "/images/heroes/rutas-via-verde-del-bidasoa.webp",
+  "credito": "Ksarasola · CC BY-SA 4.0 · Wikimedia Commons",
+  "enlace": "https://commons.wikimedia.org/wiki/File:Bidasoa_Sunbila_Donestebe_Presa_20171012_152421.jpg",
+  "alt": "La Vía Verde del Bidasoa pasa junto a una presa del río y entra en un túnel, entre Doneztebe y Sunbilla"
  }
 }
