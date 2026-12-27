@@ -7695,7 +7695,7 @@
   },
   {
     "path": "/rutas/mejores-rutas-en-espana-para-cicloturismo",
-    "title": "Rutas de cicloturismo en España: 14 guías con mapa y etapas",
+    "title": "Rutas de cicloturismo en España: 15 guías con mapa y etapas",
     "excerpt": "Las mejores rutas de cicloturismo en España con guía propia: vías verdes para empezar y rutas de varios días como la Vía de la Plata, el Camino del Cid, la Transpirenaica o Montañas Vacías.",
     "image": "/images/content/1f9890c8041b315b.jpg",
     "date": "2026-12-26",
@@ -7715,11 +7715,11 @@
       },
       {
         "type": "html",
-        "value": "<h2>Las 14 rutas de un vistazo</h2>"
+        "value": "<h2>Las 15 rutas de un vistazo</h2>"
       },
       {
         "type": "html",
-        "value": "<table><thead><tr><th>Ruta</th><th>Distancia</th><th>Tipo</th><th>Plan de la guía</th></tr></thead><tbody><tr><td><a href=\"/rutas/senda-del-oso-en-bicicleta/\">Senda del Oso</a></td><td>Unos 34 km</td><td>Vía verde casi llana</td><td>1 día</td></tr><tr><td><a href=\"/rutas/via-verde-de-la-sierra/\">Vía Verde de la Sierra</a></td><td>36,5 km</td><td>Vía verde con túneles</td><td>1 día</td></tr><tr><td><a href=\"/rutas/via-verde-del-bidasoa/\">Vía Verde del Bidasoa</a></td><td>42 km</td><td>Vía verde junto al río</td><td>1 día</td></tr><tr><td><a href=\"/rutas/via-verde-del-plazaola/\">Vía Verde del Plazaola</a></td><td>77 km</td><td>Vía verde con 53 túneles</td><td>1 o 2 días</td></tr><tr><td><a href=\"/rutas/ruta-del-carrilet/\">Ruta del Carrilet</a></td><td>93,7 km</td><td>Vía verde</td><td>En dos tramos</td></tr><tr><td><a href=\"/rutas/via-verde-ojos-negros/\">Vía Verde de Ojos Negros</a></td><td>221 km</td><td>Vía verde</td><td>3 etapas</td></tr><tr><td><a href=\"/rutas/etapas-pirinexus/\">Pirinexus</a></td><td>360 km</td><td>Circular, terreno mixto</td><td>3 a 8 días</td></tr><tr><td><a href=\"/rutas/transnevada-en-bicicleta/\">Transnevada</a></td><td>429–453 km</td><td>Vuelta a Sierra Nevada</td><td>8 etapas</td></tr><tr><td><a href=\"/rutas/via-verde-santander-mediterraneo/\">Santander–Mediterráneo</a></td><td>535 km (unos 700 hasta el mar)</td><td>Camino Natural</td><td>10 días</td></tr><tr><td><a href=\"/rutas/ruta-montanas-vacias/\">Montañas Vacías</a></td><td>680 km</td><td>Bikepacking, circular</td><td>Varios días</td></tr><tr><td><a href=\"/rutas/transpirenaica-en-bicicleta/\">Transpirenaica</a></td><td>720–1.125 km</td><td>Carretera, BTT o gravel</td><td>6 a 16 días</td></tr><tr><td><a href=\"/rutas/via-de-la-plata-en-bicicleta/\">Vía de la Plata</a></td><td>980 km</td><td>Camino histórico</td><td>15 días</td></tr><tr><td><a href=\"/rutas/camino-del-cid-en-bicicleta/\">Camino del Cid</a></td><td>1.485 km</td><td>Ruta señalizada</td><td>7 rutas, 25 etapas</td></tr><tr><td><a href=\"/rutas/transandalus-en-bicicleta/\">TransAndalus</a></td><td>2.188 km</td><td>BTT circular, sin señalizar</td><td>76 tramos</td></tr></tbody></table>"
+        "value": "<table><thead><tr><th>Ruta</th><th>Distancia</th><th>Tipo</th><th>Plan de la guía</th></tr></thead><tbody><tr><td><a href=\"/rutas/senda-del-oso-en-bicicleta/\">Senda del Oso</a></td><td>Unos 34 km</td><td>Vía verde casi llana</td><td>1 día</td></tr><tr><td><a href=\"/rutas/via-verde-de-la-sierra/\">Vía Verde de la Sierra</a></td><td>36,5 km</td><td>Vía verde con túneles</td><td>1 día</td></tr><tr><td><a href=\"/rutas/via-verde-del-bidasoa/\">Vía Verde del Bidasoa</a></td><td>42 km</td><td>Vía verde junto al río</td><td>1 día</td></tr><tr><td><a href=\"/rutas/via-verde-del-tajuna/\">Vía Verde del Tajuña</a></td><td>66,67 km</td><td>Vía verde junto al río</td><td>1 o 2 días</td></tr><tr><td><a href=\"/rutas/via-verde-del-plazaola/\">Vía Verde del Plazaola</a></td><td>77 km</td><td>Vía verde con 53 túneles</td><td>1 o 2 días</td></tr><tr><td><a href=\"/rutas/ruta-del-carrilet/\">Ruta del Carrilet</a></td><td>93,7 km</td><td>Vía verde</td><td>En dos tramos</td></tr><tr><td><a href=\"/rutas/via-verde-ojos-negros/\">Vía Verde de Ojos Negros</a></td><td>221 km</td><td>Vía verde</td><td>3 etapas</td></tr><tr><td><a href=\"/rutas/etapas-pirinexus/\">Pirinexus</a></td><td>360 km</td><td>Circular, terreno mixto</td><td>3 a 8 días</td></tr><tr><td><a href=\"/rutas/transnevada-en-bicicleta/\">Transnevada</a></td><td>429–453 km</td><td>Vuelta a Sierra Nevada</td><td>8 etapas</td></tr><tr><td><a href=\"/rutas/via-verde-santander-mediterraneo/\">Santander–Mediterráneo</a></td><td>535 km (unos 700 hasta el mar)</td><td>Camino Natural</td><td>10 días</td></tr><tr><td><a href=\"/rutas/ruta-montanas-vacias/\">Montañas Vacías</a></td><td>680 km</td><td>Bikepacking, circular</td><td>Varios días</td></tr><tr><td><a href=\"/rutas/transpirenaica-en-bicicleta/\">Transpirenaica</a></td><td>720–1.125 km</td><td>Carretera, BTT o gravel</td><td>6 a 16 días</td></tr><tr><td><a href=\"/rutas/via-de-la-plata-en-bicicleta/\">Vía de la Plata</a></td><td>980 km</td><td>Camino histórico</td><td>15 días</td></tr><tr><td><a href=\"/rutas/camino-del-cid-en-bicicleta/\">Camino del Cid</a></td><td>1.485 km</td><td>Ruta señalizada</td><td>7 rutas, 25 etapas</td></tr><tr><td><a href=\"/rutas/transandalus-en-bicicleta/\">TransAndalus</a></td><td>2.188 km</td><td>BTT circular, sin señalizar</td><td>76 tramos</td></tr></tbody></table>"
       },
       {
         "type": "html",
@@ -7744,6 +7744,10 @@
       {
         "type": "html",
         "value": "<h3><a href=\"/rutas/via-verde-del-bidasoa/\">Vía Verde del Bidasoa</a></h3><p>42 km de Oieregi a Irun junto al río, casi llanos, y 15 km más desde Elizondo. La guía explica el tramo cerrado y cómo enlazar con el Plazaola. <a href=\"/rutas/via-verde-del-bidasoa/\">Ver la guía</a>.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h3><a href=\"/rutas/via-verde-del-tajuna/\">Vía Verde del Tajuña</a></h3><p>66,67 km de Arganda del Rey a Pozo de Almoguera, con inicio junto al metro. La guía explica los cruces, los badenes y dónde alquilar bicis. <a href=\"/rutas/via-verde-del-tajuna/\">Ver la guía</a>.</p>"
       },
       {
         "type": "html",
@@ -17171,7 +17175,7 @@
   {
     "path": "/rutas/vias-verdes-de-espana",
     "title": "Vías verdes de España en bici: las mejores, con mapa y datos",
-    "excerpt": "Vías verdes de España en bicicleta: qué son, cuántas hay (más de 3.600 km en 145 itinerarios) y las mejores con guía: Senda del Oso, Vía Verde de la Sierra, Bidasoa, Plazaola, Carrilet, Ojos Negros y Santander–Mediterráneo.",
+    "excerpt": "Vías verdes de España en bicicleta: qué son, cuántas hay (más de 3.600 km en 145 itinerarios) y las mejores con guía: Senda del Oso, Vía Verde de la Sierra, Bidasoa, Tajuña, Plazaola, Carrilet, Ojos Negros y Santander–Mediterráneo.",
     "image": "/images/routes.jpg",
     "date": "2026-12-27",
     "kind": "article",
@@ -17194,7 +17198,7 @@
       },
       {
         "type": "html",
-        "value": "<table><thead><tr><th>Vía verde</th><th>Dónde</th><th>Distancia</th><th>Firme</th><th>Dificultad</th><th>Días</th></tr></thead><tbody><tr><td><a href=\"/rutas/senda-del-oso-en-bicicleta/\">Senda del Oso</a></td><td>Asturias</td><td>34,3 km (tronco y dos ramales)</td><td>Sin coches</td><td>4/10</td><td>1</td></tr><tr><td><a href=\"/rutas/via-verde-de-la-sierra/\">Vía Verde de la Sierra</a></td><td>Cádiz y Sevilla</td><td>36,5 km</td><td>Tierra, con 30 túneles</td><td>2/10</td><td>1</td></tr><tr><td><a href=\"/rutas/via-verde-del-bidasoa/\">Vía Verde del Bidasoa</a></td><td>Navarra y Gipuzkoa</td><td>42 km (más 15 desde Elizondo)</td><td>Asfalto, hormigón y tierra, 7 túneles</td><td>2/10</td><td>1</td></tr><tr><td><a href=\"/rutas/via-verde-del-plazaola/\">Vía Verde del Plazaola</a></td><td>Navarra y Gipuzkoa</td><td>77 km</td><td>Tierra compactada, 53 túneles</td><td>3/10</td><td>1 o 2</td></tr><tr><td><a href=\"/rutas/ruta-del-carrilet/\">Ruta del Carrilet</a></td><td>Girona</td><td>93,7 km</td><td>Tierra compactada y asfalto</td><td>3/10</td><td>1 o 2</td></tr><tr><td><a href=\"/rutas/via-verde-ojos-negros/\">Ojos Negros</a></td><td>Teruel, Castellón y Valencia</td><td>Unos 221 km</td><td>67 % tierra, 22 % asfalto</td><td>3/10</td><td>2 o 3</td></tr><tr><td><a href=\"/rutas/via-verde-santander-mediterraneo/\">Santander–Mediterráneo</a></td><td>De Burgos a Valencia</td><td>535 km de Camino Natural</td><td>Vía verde y enlaces</td><td>7/10</td><td>10</td></tr></tbody></table>"
+        "value": "<table><thead><tr><th>Vía verde</th><th>Dónde</th><th>Distancia</th><th>Firme</th><th>Dificultad</th><th>Días</th></tr></thead><tbody><tr><td><a href=\"/rutas/senda-del-oso-en-bicicleta/\">Senda del Oso</a></td><td>Asturias</td><td>34,3 km (tronco y dos ramales)</td><td>Sin coches</td><td>4/10</td><td>1</td></tr><tr><td><a href=\"/rutas/via-verde-de-la-sierra/\">Vía Verde de la Sierra</a></td><td>Cádiz y Sevilla</td><td>36,5 km</td><td>Tierra, con 30 túneles</td><td>2/10</td><td>1</td></tr><tr><td><a href=\"/rutas/via-verde-del-bidasoa/\">Vía Verde del Bidasoa</a></td><td>Navarra y Gipuzkoa</td><td>42 km (más 15 desde Elizondo)</td><td>Asfalto, hormigón y tierra, 7 túneles</td><td>2/10</td><td>1</td></tr><tr><td><a href=\"/rutas/via-verde-del-tajuna/\">Vía Verde del Tajuña</a></td><td>Madrid y Guadalajara</td><td>66,67 km</td><td>Asfalto rojizo y tierra compactada</td><td>2/10</td><td>1 o 2</td></tr><tr><td><a href=\"/rutas/via-verde-del-plazaola/\">Vía Verde del Plazaola</a></td><td>Navarra y Gipuzkoa</td><td>77 km</td><td>Tierra compactada, 53 túneles</td><td>3/10</td><td>1 o 2</td></tr><tr><td><a href=\"/rutas/ruta-del-carrilet/\">Ruta del Carrilet</a></td><td>Girona</td><td>93,7 km</td><td>Tierra compactada y asfalto</td><td>3/10</td><td>1 o 2</td></tr><tr><td><a href=\"/rutas/via-verde-ojos-negros/\">Ojos Negros</a></td><td>Teruel, Castellón y Valencia</td><td>Unos 221 km</td><td>67 % tierra, 22 % asfalto</td><td>3/10</td><td>2 o 3</td></tr><tr><td><a href=\"/rutas/via-verde-santander-mediterraneo/\">Santander–Mediterráneo</a></td><td>De Burgos a Valencia</td><td>535 km de Camino Natural</td><td>Vía verde y enlaces</td><td>7/10</td><td>10</td></tr></tbody></table>"
       },
       {
         "type": "html",
@@ -17215,6 +17219,10 @@
       {
         "type": "html",
         "value": "<h3><a href=\"/rutas/via-verde-del-bidasoa/\">Vía Verde del Bidasoa</a></h3><p>De Oieregi a Irun junto al río Bidasoa por el antiguo Tren Txikito: 42 km casi llanos, y 15 km más desde Elizondo. Antes de ir, mira en la guía el tramo cerrado entre Zalain Zoko y Endarlatsa. <a href=\"/rutas/via-verde-del-bidasoa/\">Ver la guía</a>.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h3><a href=\"/rutas/via-verde-del-tajuna/\">Vía Verde del Tajuña</a></h3><p>De Arganda del Rey a Pozo de Almoguera por el antiguo tren de Arganda: 66,67 km junto al río Tajuña y por la Alcarria. Empieza a 200 m del metro de Arganda, así que se llega desde Madrid sin coche. <a href=\"/rutas/via-verde-del-tajuna/\">Ver la guía</a>.</p>"
       },
       {
         "type": "html",
@@ -17663,6 +17671,208 @@
       {
         "type": "html",
         "value": "<p>Si has hecho la vía hace poco y algo ha cambiado (tramos cortados, obras, servicios), avísanos para actualizar la guía.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<p><strong>¿Preparando tu próxima ruta en bici?</strong></p>"
+      }
+    ]
+  },
+  {
+    "path": "/rutas/via-verde-del-tajuna",
+    "title": "Vía Verde del Tajuña en bici: tramos, mapa y cómo llegar en metro",
+    "excerpt": "Vía Verde del Tajuña en bicicleta: 67 km de Arganda del Rey a Pozo de Almoguera, con inicio junto al metro. Tramos, cruces, badenes, alquiler de bicis y servicios.",
+    "image": "/images/routes.jpg",
+    "date": "2026-12-27",
+    "kind": "article",
+    "blocks": [
+      {
+        "type": "html",
+        "value": "<p><strong>La Vía Verde del Tajuña va de Arganda del Rey (Madrid) a Pozo de Almoguera (Guadalajara) por el trazado del antiguo tren de Arganda: 66,67 km según la ficha oficial, junto al río Tajuña y luego por la Alcarria.</strong> En la parte de Madrid el firme es de asfalto rojizo y es casi imposible perderse. Se llega en metro desde Madrid.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Guía hecha con la ficha oficial de la Fundación de los Ferrocarriles Españoles (<a href=\"#bsv-fuentes\">ver fuentes</a>). Aquí tienes el recorrido por tramos, los cruces y los badenes, los servicios, el alquiler de bicis y cómo llegar.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<div class=\"bs-ficha\"><div><i class=\"bs-i\" data-i=\"distancia\"></i><span>Distancia</span><strong>67 km</strong></div><div><i class=\"bs-i\" data-i=\"dias\"></i><span>Días</span><strong>1 o 2</strong></div></div>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Qué es la Vía Verde del Tajuña</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Es una vía verde sobre el trazado del Ferrocarril del Tajuña, también llamado Tren de Arganda o Ferrocarril de Madrid a Aragón. Se inauguró en 1901 y salía de la estación del Niño Jesús, junto al Retiro: 143 km de vía métrica que nunca llegaron a Aragón y se quedaron en Alocén, junto al Tajo. Llevaba sobre todo fruta y remolacha.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Los trenes de viajeros dejaron de circular en 1953. Un tramo de 28 km, entre la cementera de Vicálvaro y las canteras de El Alto, siguió funcionando hasta 1998. Hoy la línea 9 del metro llega a Arganda por parte de aquel recorrido.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<p>La conexión entre Ambite y Mondéjar se inauguró en noviembre de 2022 y unió la parte de Madrid con la de Guadalajara. La FFE cuenta que está previsto que la vía forme parte de la EuroVelo 16, entre Lisboa y Pamplona, en 2028.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Vía Verde del Tajuña: datos clave</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<table><tbody><tr><th>Recorrido</th><td>Arganda del Rey (Madrid) – Pozo de Almoguera (Guadalajara), por Morata de Tajuña, Perales de Tajuña, Carabaña, Orusco, Ambite y Mondéjar</td></tr><tr><th>Distancia</th><td><strong>66,67 km</strong> según la ficha oficial</td></tr><tr><th>Firme</th><td>Asfalto rojizo en la Comunidad de Madrid y tierra compactada en Guadalajara</td></tr><tr><th>Para quién</th><td>Senderistas, ciclistas y, en el tramo de Madrid, patinadores. Apta para personas con movilidad reducida, salvo entre Morata y Perales, con tramos compartidos con coches y alguna pendiente fuerte</td></tr><tr><th>Obras</th><td>2 puentes y 1 paso superior. Sin túneles</td></tr><tr><th>Enlaces</th><td>Con la Vía Verde del Tren de los 40 Días y con el Gran Tour de CiclaMadrid en Carabaña</td></tr><tr><th>Acceso</th><td>Metro de Madrid, línea 9, estación de Arganda del Rey</td></tr></tbody></table>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Mapa de la Vía Verde del Tajuña</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<div class=\"bs-mapa-ruta\" data-mapa=\"via-verde-del-tajuna\"></div>"
+      },
+      {
+        "type": "html",
+        "value": "<p>La línea y el perfil salen de OpenStreetMap, de Arganda a la estación de Pozo de Almoguera. La línea mide unos 64 km, algo menos que los 66,67 km de la ficha oficial. La fundación tiene también un <a href=\"https://viasverdes.com/itinerarios/taju%C3%B1a/mapa.asp\" rel=\"noopener noreferrer\">mapa oficial de la vía verde</a>.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Tramos de la Vía Verde del Tajuña</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Estos son los puntos de referencia de la ficha oficial. Los kilómetros se cuentan desde Arganda del Rey.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<table><thead><tr><th>Lugar</th><th>Km</th><th>Qué hay</th></tr></thead><tbody><tr><td>Arganda del Rey</td><td>0</td><td>Inicio en la avenida del Ejército, a 200 m del metro (línea 9)</td></tr><tr><td>Cruce de la M-300</td><td>0,5</td><td>Primer cruce de carretera: con precaución</td></tr><tr><td>Cruce de la avenida de Madrid</td><td>3,7</td><td>Otro cruce con tráfico</td></tr><tr><td>Morata de Tajuña</td><td>14</td><td>Pueblo con servicios. Antes, el mirador sobre el valle tras la cementera de El Alto</td></tr><tr><td>Antigua estación de Tajuña</td><td>20</td><td>No queda nada de la estación de enlace con Chinchón y Colmenar de Oreja</td></tr><tr><td>Perales de Tajuña</td><td>23</td><td>Cruce a nivel con la M-308 y dos variantes para rodear el pueblo</td></tr><tr><td>Cruce de Tielmes</td><td>28</td><td>Carretera de Tielmes a Villarejo. Tielmes queda a unos 300 m</td></tr><tr><td>Cruce de Chávarri</td><td>33</td><td>Carretera de Chávarri a Villarejo, único punto peligroso del valle</td></tr><tr><td>Carabaña</td><td>35</td><td>Enlace con la Vía Verde del Tren de los 40 Días, 14 km hasta Estremera</td></tr><tr><td>Orusco de Tajuña</td><td>39</td><td>La estación está en el pueblo, convertida en mesón</td></tr><tr><td>Ambite</td><td>48</td><td>Antigua estación con piscina y bar, y Centro de Naturaleza con alquiler de bicis</td></tr><tr><td>Viaducto de Mondéjar</td><td>58,03</td><td>Entrada en Mondéjar junto a las ruinas del convento de San Antón</td></tr><tr><td>Estación de Mondéjar</td><td>59,2</td><td>Muelle de carga, edificio de viajeros y área de descanso con mesas</td></tr><tr><td>Estación de Pozo de Almoguera</td><td>66,4</td><td>Final de la vía verde</td></tr></tbody></table>"
+      },
+      {
+        "type": "html",
+        "value": "<h3>De Arganda a Morata de Tajuña: 14 km</h3>"
+      },
+      {
+        "type": "html",
+        "value": "<p>El km 0 está en la avenida del Ejército, a 200 m del metro. Antes de salir puedes visitar el Museo del Ferrocarril de Arganda, a 4,3 km del metro, donde trenes históricos de vapor recorren 3,2 km de la antigua vía. La ruta pasa la zona industrial, cruza bajo la A-3 y sube poco a poco hasta El Alto, junto a una cementera. Luego baja con una de las mejores vistas del valle del Tajuña.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h3>De Morata a Perales de Tajuña: unos 9 km con badenes</h3>"
+      },
+      {
+        "type": "html",
+        "value": "<p>El firme rojo hace muy fácil seguir la ruta. Al salir de Morata, en el segundo cruce, hay que seguir a la derecha y cuesta abajo. El tramo va cerca de la M-308 y tiene unos 7 km con badenes, porque la obra no recuperó del todo la rasante del tren. En el km 20 estaba la estación de Tajuña. En Perales hay que cruzar con cuidado la M-308, que tiene mucho tráfico.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h3>De Perales a Carabaña: unos 12 km por la vega</h3>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Para rodear Perales hay dos opciones: atravesar parte del pueblo por la M-506 y subir al cementerio, o seguir un camino rural que pasa junto a las piscinas. Las dos cruzan bajo la A-3. Después la vía va unos 3 km entre huertas por caminos compartidos con coches que van a las fincas. Hay dos cruces de carretera, en el km 28 y en el km 33; el segundo es el único punto peligroso del valle. Por el camino queda la estación de Chávarri, donde se cargaba el agua de Carabaña.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h3>De Carabaña a Ambite: unos 13 km, el tramo más bonito</h3>"
+      },
+      {
+        "type": "html",
+        "value": "<p>En Carabaña sale la Vía Verde del Tren de los 40 Días, un ramal de 14 km hasta Estremera. La vía del Tajuña sigue hasta Orusco y, pasada la carretera de Orusco a Brea, recupera el trazado original del tren hasta Ambite: pasos superiores, arboledas, restos de yeseras y algún tramo sobre el río.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h3>De Ambite a Pozo de Almoguera: unos 18 km por la Alcarria</h3>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Después de Ambite el firme pasa a tierra compactada. Hay un primer repecho para subir a la plataforma del tren, un paso superior y el viaducto del barranco de la Perdiz, con vistas a la vega. Ya en Guadalajara, la vía sube poco a poco entre encinas hacia los páramos de la Alcarria y llega a Mondéjar. Desde la estación de Mondéjar quedan unos 8 km de bajada suave hasta la estación de Pozo de Almoguera, donde termina la vía verde.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Avisos antes de salir</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<ul><li><strong>Cruces:</strong> los de la M-300, la avenida de Madrid, la M-308 en Perales y las carreteras de los km 28 y 33. Cruza con cuidado.</li><li><strong>Badenes:</strong> entre Morata y Perales hay unos 7 km con subidas y bajadas cortas.</li><li><strong>Coches:</strong> después de Perales, unos 3 km de camino compartido con coches que van a las fincas.</li><li><strong>Obras:</strong> la FFE avisó de un corte en el km 6 del 23 al 27 de noviembre de 2026 por obras en el firme. Mira la <a href=\"https://viasverdes.com/itinerarios/taju%C3%B1a/\" rel=\"noopener noreferrer\">ficha oficial</a> por si hay avisos nuevos.</li><li><strong>Calor:</strong> en verano hace calor en el valle. Lleva agua de sobra y empieza temprano.</li></ul>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>En qué sentido hacer la Vía Verde del Tajuña</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p>La ficha oficial la describe de Arganda a Pozo de Almoguera. Es lo más práctico, porque se empieza junto al metro. Hay subidas suaves hasta El Alto y desde Ambite hacia los páramos de la Alcarria, y una bajada suave de unos 8 km al final.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Si quieres algo más corto, la propia ficha destaca el tramo de Orusco a Ambite como uno de los más agradables. Puedes hacer ida y vuelta desde Ambite o desde Carabaña.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Alquiler de bicis y servicios</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p>La ficha oficial da estos puntos de alquiler de bicis:</p>"
+      },
+      {
+        "type": "html",
+        "value": "<ul><li><strong>Carabaña:</strong> Balneario Aguas de Carabaña.</li><li><strong>Tielmes:</strong> polideportivo municipal.</li><li><strong>Ambite:</strong> Centro de Naturaleza Vega del Tajuña, con bicis y triciclos.</li></ul>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Para comer y dormir, la ficha cita el Mesón El Cid en Morata de Tajuña, el hotel rural El Lagar de Nemesio en Perales de Tajuña y el Bar La Estación en Ambite, en el antiguo edificio de viajeros. En Ambite la estación tiene también una piscina municipal con acceso para personas con movilidad reducida.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Los teléfonos están en los <a href=\"https://viasverdes.com/itinerarios/taju%C3%B1a/datos-practicos.asp\" rel=\"noopener noreferrer\">datos prácticos de la ficha oficial</a>, junto con los sitios donde sellar el Pasaporte de Caminos Naturales y Vías Verdes. Si quieres acampar, mira antes la guía de <a href=\"/acampada-libre/\">acampada libre</a>.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Cómo llegar y cómo volver</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p>El inicio está a 200 m de la estación de Arganda del Rey de la línea 9 del metro de Madrid. Es la única conexión de tren de la ruta: Pozo de Almoguera ya no tiene tren. Como la ruta es lineal, piensa antes cómo vas a volver, o haz solo un tramo de ida y vuelta.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Con niños: qué tramo elegir</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Para ir con niños, elige un tramo corto. La parte de Madrid es de asfalto y muy fácil de seguir. Evita el tramo de Morata a Perales, por los badenes y los cruces, y los cruces de carretera de los km 28 y 33. En Ambite hay alquiler de bicis y triciclos, piscina y bar en la antigua estación.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Preguntas frecuentes sobre la Vía Verde del Tajuña</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<div class=\"bs-faq\"><details><summary>¿Cuántos kilómetros tiene la Vía Verde del Tajuña?</summary><div><p>66,67 km entre Arganda del Rey y Pozo de Almoguera, según la ficha oficial de la Fundación de los Ferrocarriles Españoles.</p></div></details><details><summary>¿Dónde empieza la Vía Verde del Tajuña?</summary><div><p>En Arganda del Rey, en la avenida del Ejército, a 200 m de la estación de metro de la línea 9. Termina en la antigua estación de Pozo de Almoguera (Guadalajara).</p></div></details><details><summary>¿Es dura la Vía Verde del Tajuña?</summary><div><p>Es fácil, pero no del todo llana: sube hasta El Alto, tiene unos 7 km de badenes entre Morata y Perales y sube de Ambite a los páramos de la Alcarria.</p></div></details><details><summary>¿Tiene túneles?</summary><div><p>No. Según la ficha oficial tiene 2 puentes y 1 paso superior.</p></div></details><details><summary>¿Se puede ir en metro?</summary><div><p>Sí. La línea 9 del metro de Madrid llega a Arganda del Rey, a 200 m del inicio.</p></div></details><details><summary>¿Dónde se alquilan bicis?</summary><div><p>En el Balneario de Carabaña, en el polideportivo de Tielmes y en el Centro de Naturaleza Vega del Tajuña, en Ambite.</p></div></details></div>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Otras rutas cerca del Tajuña</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Si te gusta, mira la <a href=\"/rutas/via-verde-santander-mediterraneo/\">Santander–Mediterráneo</a> o la de <a href=\"/rutas/via-verde-ojos-negros/\">Ojos Negros</a>, más largas. Tienes todas comparadas en <a href=\"/rutas/vias-verdes-de-espana/\">vías verdes de España</a>, y más ideas en las <a href=\"/rutas/mejores-rutas-en-espana-para-cicloturismo/\">rutas de cicloturismo en España</a>.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h2 id=\"bsv-fuentes\">Fuentes y última actualización</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p><strong>Última revisión:</strong> 27 de diciembre de 2026. La guía se actualiza cuando cambia el estado de la vía.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<ul><li>Fundación de los Ferrocarriles Españoles, Vías Verdes: <a href=\"https://viasverdes.com/itinerarios/taju%C3%B1a/\" rel=\"noopener noreferrer\">ficha técnica y avisos</a>, <a href=\"https://viasverdes.com/itinerarios/taju%C3%B1a/descripcion-de-la-ruta.asp\" rel=\"noopener noreferrer\">descripción de la ruta</a> (puntos kilométricos, cruces, firme y enlaces), <a href=\"https://viasverdes.com/itinerarios/taju%C3%B1a/datos-practicos.asp\" rel=\"noopener noreferrer\">datos prácticos</a> e <a href=\"https://viasverdes.com/itinerarios/taju%C3%B1a/historia-del-ferrocarril.asp\" rel=\"noopener noreferrer\">historia del ferrocarril</a>.</li><li>OpenStreetMap: traza de la vía verde, para el mapa y el perfil.</li></ul>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Si has hecho la vía hace poco y algo ha cambiado (obras, cruces, servicios), avísanos para actualizar la guía.</p>"
       },
       {
         "type": "html",
