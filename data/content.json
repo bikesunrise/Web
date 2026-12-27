@@ -7723,6 +7723,10 @@
       },
       {
         "type": "html",
+        "value": "<p>¿Buscas algo concreto? Tienes las <a href=\"/rutas/vias-verdes-de-espana/\">vías verdes de España</a> comparadas, y las <a href=\"/rutas/rutas-de-bikepacking-en-espana/\">rutas de bikepacking en España</a> según los días que tengas.</p>"
+      },
+      {
+        "type": "html",
         "value": "<h2>Vías verdes para empezar</h2>"
       },
       {
@@ -11799,7 +11803,7 @@
       },
       {
         "type": "html",
-        "value": "<p>Si buscas ideas, tienes guías de rutas de bikepacking en España como la <a href=\"/rutas/transpirenaica-en-bicicleta/\">Transpirenaica</a>, la <a href=\"/rutas/transnevada-en-bicicleta/\">Transnevada</a> o <a href=\"/rutas/ruta-montanas-vacias/\">Montañas Vacías</a>.</p>"
+        "value": "<p>Si buscas ideas, tienes guías de rutas de bikepacking en España como la <a href=\"/rutas/transpirenaica-en-bicicleta/\">Transpirenaica</a>, la <a href=\"/rutas/transnevada-en-bicicleta/\">Transnevada</a> o <a href=\"/rutas/ruta-montanas-vacias/\">Montañas Vacías</a>. Las tienes todas comparadas en <a href=\"/rutas/rutas-de-bikepacking-en-espana/\">rutas de bikepacking en España</a>.</p>"
       },
       {
         "type": "html",
@@ -16991,6 +16995,270 @@
       {
         "type": "html",
         "value": "<p><strong>¿Preparando tu próxima ruta en bici?</strong></p>"
+      }
+    ]
+  },
+  {
+    "path": "/rutas/rutas-de-bikepacking-en-espana",
+    "title": "Rutas de bikepacking en España: 8 rutas con mapa, desnivel y firme",
+    "excerpt": "Las mejores rutas de bikepacking en España comparadas con datos: kilómetros, desnivel, firme, dificultad y días. De la Pirinexus en 3 días a la TransAndalus, por zonas y según el tiempo que tengas.",
+    "image": "/images/routes.jpg",
+    "date": "2026-12-27",
+    "kind": "article",
+    "blocks": [
+      {
+        "type": "html",
+        "value": "<div class=\"bs-caja bs-caja--resumen\"><p class=\"bs-caja-t\"><i class=\"bs-i\" data-i=\"resumen\"></i>La respuesta corta</p><p>Para un primer bikepacking de pocos días, la <strong>Pirinexus</strong> (360 km, de 3 a 8 días) es la más amable. Si tienes una semana y buenas piernas, la <strong>Transnevada</strong> (8 etapas) o <strong>Montañas Vacías</strong> (unos 680 km, de 4 a 10 días). Para viajes largos están la <strong>Transpirenaica</strong>, el <strong>Camino del Cid</strong> y la <strong>TransAndalus</strong>, que con 2.188 km es la más larga de la lista. Cada ruta tiene su guía con mapa, etapas y fuentes oficiales.</p></div>"
+      },
+      {
+        "type": "html",
+        "value": "<p>En bikepacking llevas todo en bolsas sobre la bici y ruedas sobre todo por pistas, caminos y carreteras pequeñas, durmiendo donde te pille. Si es tu primera vez, empieza por la guía de <a href=\"/viajar/bikepacking/\">qué es el bikepacking y cómo empezar</a>. Aquí tienes las rutas de España que tienen guía en la web, comparadas con los mismos datos para que elijas la tuya.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Las 8 rutas comparadas</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Las cifras salen de la ficha de cada guía. La dificultad es nuestra escala del 1 al 10, que suma lo físico, lo técnico y la logística (agua, pueblos y alojamientos).</p>"
+      },
+      {
+        "type": "html",
+        "value": "<table><thead><tr><th>Ruta</th><th>Distancia</th><th>Subida</th><th>Punto más alto</th><th>Firme</th><th>Dificultad</th><th>Días</th></tr></thead><tbody><tr><td><a href=\"/rutas/etapas-pirinexus/\">Pirinexus</a></td><td>360 km, circular</td><td>2.436 m</td><td>1.491 m</td><td>43 % asfalto, 26 % tierra</td><td>4/10</td><td>3 a 8</td></tr><tr><td><a href=\"/rutas/via-verde-santander-mediterraneo/\">Santander–Mediterráneo</a></td><td>Unos 700 km</td><td>4.650 m</td><td>—</td><td>Vía verde y enlaces</td><td>7/10</td><td>10</td></tr><tr><td><a href=\"/rutas/transnevada-en-bicicleta/\">Transnevada</a></td><td>429–454 km, circular</td><td>11.270 m</td><td>2.346 m</td><td>11 % asfalto, 23 % tierra</td><td>8/10</td><td>8 etapas</td></tr><tr><td><a href=\"/rutas/ruta-montanas-vacias/\">Montañas Vacías</a></td><td>Unos 680 km, circular</td><td>Unos 13.000 m</td><td>—</td><td>Pistas y carreteras secundarias</td><td>9/10</td><td>4 a 10</td></tr><tr><td><a href=\"/rutas/transpirenaica-en-bicicleta/\">Transpirenaica BTT</a></td><td>771 km</td><td>17.304 m</td><td>2.260 m</td><td>27 % asfalto, 31 % tierra</td><td>8/10</td><td>6 a 16</td></tr><tr><td><a href=\"/rutas/via-de-la-plata-en-bicicleta/\">Vía de la Plata</a></td><td>980 km</td><td>6.890 m</td><td>1.334 m</td><td>Pistas, caminos y carretera</td><td>6/10</td><td>15</td></tr><tr><td><a href=\"/rutas/camino-del-cid-en-bicicleta/\">Camino del Cid</a></td><td>1.485 km</td><td>16.570 m</td><td>1.551 m</td><td>Caminos rurales y senderos</td><td>8/10</td><td>25 etapas</td></tr><tr><td><a href=\"/rutas/transandalus-en-bicicleta/\">TransAndalus</a></td><td>2.188 km, circular</td><td>42.569 m</td><td>1.804 m</td><td>31 % asfalto</td><td>10/10</td><td>38 a 76</td></tr></tbody></table>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Cuando el firme no suma 100 %, el resto son tramos sin dato en OpenStreetMap. Cada guía explica de dónde sale cada cifra.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<figure><img src=\"/images/guias/transandalus-en-bicicleta/campos-de-hernan-perea-24j-05.webp\" loading=\"lazy\" alt=\"Camino por los Campos de Hernán Perea, cerca de los 1.800 m, en la TransAndalus\"><figcaption>Camino por los Campos de Hernán Perea, cerca de los 1.800 m, en la TransAndalus · foto: Veinticuatro de Jahén (CC BY-SA 4.0), <a href=\"https://commons.wikimedia.org/wiki/File:Campos_de_Hern%C3%A1n_Perea_24J_05.jpg\" rel=\"noopener\">Wikimedia Commons</a></figcaption></figure>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Según los días que tienes</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<h3>Un fin de semana largo: 3 o 4 días</h3>"
+      },
+      {
+        "type": "html",
+        "value": "<p>La <a href=\"/rutas/etapas-pirinexus/\">Pirinexus</a> es la única de la lista que se hace en 3 días a buen ritmo: 360 km por vías verdes, caminos rurales y carreteras tranquilas entre Girona y Francia, con poco desnivel para su longitud. Si prefieres algo más corto y llano para probar las bolsas, la <a href=\"/rutas/via-verde-ojos-negros/\">Vía Verde de Ojos Negros</a> se hace en 2 o 3 días.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h3>Una semana</h3>"
+      },
+      {
+        "type": "html",
+        "value": "<p>La <a href=\"/rutas/transnevada-en-bicicleta/\">Transnevada</a> da la vuelta a Sierra Nevada en 8 etapas y sube por encima de los 2.300 m. <a href=\"/rutas/ruta-montanas-vacias/\">Montañas Vacías</a> recorre la Serranía Celtibérica en 4 a 10 días; tiene largos tramos sin fuentes, así que hay que llevar bastante agua.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h3>Dos semanas</h3>"
+      },
+      {
+        "type": "html",
+        "value": "<p>La <a href=\"/rutas/via-de-la-plata-en-bicicleta/\">Vía de la Plata</a> (15 días en la guía), la <a href=\"/rutas/via-verde-santander-mediterraneo/\">Santander–Mediterráneo</a> (10 días) o la <a href=\"/rutas/transpirenaica-en-bicicleta/\">Transpirenaica</a>, que según la versión va de 6 a 16 días.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h3>Un mes o más</h3>"
+      },
+      {
+        "type": "html",
+        "value": "<p>El <a href=\"/rutas/camino-del-cid-en-bicicleta/\">Camino del Cid</a> tiene 25 etapas señalizadas de Burgos a Orihuela y se puede hacer por tramos. La <a href=\"/rutas/transandalus-en-bicicleta/\">TransAndalus</a> son 76 tramos: entre 38 y 76 días según hagas uno o dos al día.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Rutas de bikepacking por zonas</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<table><thead><tr><th>Zona</th><th>Rutas con guía</th></tr></thead><tbody><tr><td>Andalucía</td><td><a href=\"/rutas/transandalus-en-bicicleta/\">TransAndalus</a>, <a href=\"/rutas/transnevada-en-bicicleta/\">Transnevada</a>, inicio de la <a href=\"/rutas/via-de-la-plata-en-bicicleta/\">Vía de la Plata</a> en Sevilla</td></tr><tr><td>Aragón y Teruel</td><td><a href=\"/rutas/ruta-montanas-vacias/\">Montañas Vacías</a>, <a href=\"/rutas/camino-del-cid-en-bicicleta/\">Camino del Cid</a>, <a href=\"/rutas/via-verde-santander-mediterraneo/\">Santander–Mediterráneo</a></td></tr><tr><td>Pirineos y Cataluña</td><td><a href=\"/rutas/transpirenaica-en-bicicleta/\">Transpirenaica</a>, <a href=\"/rutas/etapas-pirinexus/\">Pirinexus</a></td></tr><tr><td>Castilla y León y Extremadura</td><td><a href=\"/rutas/via-de-la-plata-en-bicicleta/\">Vía de la Plata</a>, <a href=\"/rutas/camino-del-cid-en-bicicleta/\">Camino del Cid</a> (empieza en Burgos), <a href=\"/rutas/via-verde-santander-mediterraneo/\">Santander–Mediterráneo</a></td></tr><tr><td>Comunidad Valenciana</td><td><a href=\"/rutas/camino-del-cid-en-bicicleta/\">Camino del Cid</a> (termina en Orihuela), <a href=\"/rutas/via-verde-santander-mediterraneo/\">Santander–Mediterráneo</a>, <a href=\"/rutas/via-verde-ojos-negros/\">Ojos Negros</a></td></tr></tbody></table>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Las rutas, una a una</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<h3><a href=\"/rutas/etapas-pirinexus/\">Pirinexus</a></h3><p>Circuito de 360 km entre Girona y los Pirineos Orientales franceses. Mezcla vías verdes, caminos rurales y carreteras secundarias; su punto más alto ronda los 1.491 m. <a href=\"/rutas/etapas-pirinexus/\">Ver la guía</a>.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h3><a href=\"/rutas/transnevada-en-bicicleta/\">Transnevada</a></h3><p>Vuelta a Sierra Nevada señalizada en los dos sentidos: 429 km en la versión de verano y 453 en la de invierno, con 11.270 m de subida según las fichas oficiales. <a href=\"/rutas/transnevada-en-bicicleta/\">Ver la guía</a>.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<figure><img src=\"/images/guias/ruta-montanas-vacias/arroyocerezo-paisajerural-2015-1493.webp\" loading=\"lazy\" alt=\"Panorámica desde la Muela del Royo, en Arroyo Cerezo, en la zona de Montañas Vacías\"><figcaption>Panorámica desde la Muela del Royo, en Arroyo Cerezo, en la zona de Montañas Vacías · foto: Alfredo Sánchez Garzón (CC BY-SA 4.0), <a href=\"https://commons.wikimedia.org/wiki/File:ArroyoCerezo-paisajeRural(2015)1493.jpg\" rel=\"noopener\">Wikimedia Commons</a></figcaption></figure>"
+      },
+      {
+        "type": "html",
+        "value": "<h3><a href=\"/rutas/ruta-montanas-vacias/\">Montañas Vacías</a></h3><p>Ruta circular de unos 680 km desde Teruel por una de las zonas menos pobladas de Europa, con unos 13.000 m de desnivel. Es la más solitaria de la lista: planifica bien agua y comida. <a href=\"/rutas/ruta-montanas-vacias/\">Ver la guía</a>.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h3><a href=\"/rutas/transpirenaica-en-bicicleta/\">Transpirenaica</a></h3><p>De Camprodon a Hondarribia por el Pirineo. La versión BTT mide 771 km con 17.304 m de subida y toca los 2.260 m; julio y agosto son los meses con menos riesgo de nieve en los puertos altos. <a href=\"/rutas/transpirenaica-en-bicicleta/\">Ver la guía</a>.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h3><a href=\"/rutas/via-de-la-plata-en-bicicleta/\">Vía de la Plata</a></h3><p>980 km de Sevilla a Santiago por pistas, caminos rurales y carretera. Es la menos técnica de las largas: dificultad 2 de 10 en lo técnico. <a href=\"/rutas/via-de-la-plata-en-bicicleta/\">Ver la guía</a>.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h3><a href=\"/rutas/camino-del-cid-en-bicicleta/\">Camino del Cid</a></h3><p>1.485 km señalizados en 7 rutas unidas, con 16.570 m de subida según las topoguías BTT oficiales. Se puede hacer entero o por tramos. <a href=\"/rutas/camino-del-cid-en-bicicleta/\">Ver la guía</a>.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h3><a href=\"/rutas/transandalus-en-bicicleta/\">TransAndalus</a></h3><p>La vuelta a Andalucía en BTT por las ocho provincias: 2.188 km y 42.569 m de subida en 76 tramos, sin señalizar. <a href=\"/rutas/transandalus-en-bicicleta/\">Ver la guía</a>.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h3><a href=\"/rutas/via-verde-santander-mediterraneo/\">Vía Verde Santander–Mediterráneo</a></h3><p>535 km de Camino Natural y unos 700 km hasta el mar, con un plan de 10 días. Ideal para una bici de gravel con bolsas. <a href=\"/rutas/via-verde-santander-mediterraneo/\">Ver la guía</a>.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Bici, bolsas y equipo</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Para casi todas estas rutas vale una bici de gravel o una de montaña rígida con neumáticos anchos. En las más técnicas (TransAndalus, Montañas Vacías) se agradece la suspensión. Lo que cambia el viaje es el equipaje:</p>"
+      },
+      {
+        "type": "html",
+        "value": "<ul><li><a href=\"/bolsas-bikepacking/\">Bolsas de bikepacking</a>: cuál poner en cada sitio de la bici, con guías de <a href=\"/bolsas-de-sillin-para-bikepacking/\">sillín</a> y de <a href=\"/bolsas-de-cuadro-para-bikepacking/\">cuadro</a>.</li><li>Para dormir: <a href=\"/saco-de-dormir-para-bikepacking/\">saco de dormir</a> y <a href=\"/esterilla-de-bikepacking-y-cicloturismo/\">esterilla</a>.</li><li>Agua: en rutas solitarias, un <a href=\"/herramientas/filtro-de-agua-para-bikepacking/\">filtro de agua</a> te da mucha libertad.</li><li>Navegación: las <a href=\"/herramientas/mejores-apps-para-cicloturismo-y-bikepacking/\">apps que uso para viajar en bici</a>.</li></ul>"
+      },
+      {
+        "type": "html",
+        "value": "<div class=\"bs-caja bs-caja--aviso\"><p class=\"bs-caja-t\"><i class=\"bs-i\" data-i=\"aviso\"></i>Dónde dormir</p><p>La acampada libre la regula cada comunidad autónoma y suele estar prohibida en espacios protegidos, por donde pasan muchas de estas rutas. Antes de salir, lee la guía de <a href=\"/acampada-libre/\">acampada libre</a> y apunta campings, albergues y casas rurales de cada etapa.</p></div>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Mejor época</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Primavera y otoño en casi todas. En verano el sur y el interior son muy calurosos; en las rutas de montaña (Transnevada, Transpirenaica, Montañas Vacías) puede haber nieve fuera del verano. Cada guía tiene su apartado de mejor época.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Preguntas frecuentes sobre bikepacking en España</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<div class=\"bs-faq\"><details><summary>¿Cuál es la mejor ruta de bikepacking en España para empezar?</summary><div><p>La Pirinexus: 360 km circulares, con poco desnivel para su longitud, que se hacen de 3 a 8 días y tienen pueblos cerca casi siempre.</p></div></details><details><summary>¿Qué ruta de bikepacking hacer en 3 días?</summary><div><p>La Pirinexus a buen ritmo, o la Vía Verde de Ojos Negros si quieres algo más llano (2 o 3 días).</p></div></details><details><summary>¿Cuál es la ruta de bikepacking más dura de España?</summary><div><p>De las que tienen guía en la web, la TransAndalus (10 de 10 en nuestra escala) por su longitud y su logística, seguida de Montañas Vacías (9 de 10).</p></div></details><details><summary>¿Qué bici necesito para hacer bikepacking?</summary><div><p>Una gravel o una de montaña rígida con neumáticos anchos vale para casi todas. Para las más técnicas, mejor una de montaña.</p></div></details><details><summary>¿Se puede acampar en estas rutas?</summary><div><p>Depende de la comunidad autónoma y de si es espacio protegido. Consulta la normativa antes y lleva apuntados campings y albergues.</p></div></details></div>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Fuentes</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Las cifras de cada ruta salen de su guía en Bikesunrise, que cita sus fuentes oficiales (asociaciones, consorcios, juntas y tracks oficiales). Datos revisados el 27 de diciembre de 2026.</p>"
+      }
+    ]
+  },
+  {
+    "path": "/rutas/vias-verdes-de-espana",
+    "title": "Vías verdes de España en bici: las mejores, con mapa y datos",
+    "excerpt": "Vías verdes de España en bicicleta: qué son, cuántas hay (más de 3.600 km en 145 itinerarios) y las mejores con guía: Senda del Oso, Vía Verde de la Sierra, Carrilet, Ojos Negros y Santander–Mediterráneo.",
+    "image": "/images/routes.jpg",
+    "date": "2026-12-27",
+    "kind": "article",
+    "blocks": [
+      {
+        "type": "html",
+        "value": "<div class=\"bs-caja bs-caja--resumen\"><p class=\"bs-caja-t\"><i class=\"bs-i\" data-i=\"resumen\"></i>La respuesta corta</p><p>En España hay <strong>más de 3.600 km de vías verdes repartidos en 145 itinerarios</strong>, según la Fundación de los Ferrocarriles Españoles. Para un día, la <strong>Senda del Oso</strong> (34,3 km) o la <strong>Vía Verde de la Sierra</strong> (36,5 km). Para un fin de semana, la <strong>Ruta del Carrilet</strong> (93,7 km) o la de <strong>Ojos Negros</strong> (unos 221 km), y para un viaje largo, la <strong>Santander–Mediterráneo</strong>.</p></div>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Qué es una vía verde</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Una vía verde es una antigua línea de tren que ya no se usa y se ha convertido en camino para ir en bici y a pie. Como el tren no podía subir rampas fuertes, son casi llanas, y casi siempre van separadas de los coches. El nombre «Vía Verde» es una marca registrada desde 1994 por la <a href=\"https://www.viasverdes.com/\" target=\"_blank\" rel=\"noopener\">Fundación de los Ferrocarriles Españoles</a> y solo se puede usar en itinerarios que van sobre antiguas vías de tren. La fundación promueve el programa desde 1993.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Las mejores vías verdes con guía</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<table><thead><tr><th>Vía verde</th><th>Dónde</th><th>Distancia</th><th>Firme</th><th>Dificultad</th><th>Días</th></tr></thead><tbody><tr><td><a href=\"/rutas/senda-del-oso-en-bicicleta/\">Senda del Oso</a></td><td>Asturias</td><td>34,3 km (tronco y dos ramales)</td><td>Sin coches</td><td>4/10</td><td>1</td></tr><tr><td><a href=\"/rutas/via-verde-de-la-sierra/\">Vía Verde de la Sierra</a></td><td>Cádiz y Sevilla</td><td>36,5 km</td><td>Tierra, con 30 túneles</td><td>2/10</td><td>1</td></tr><tr><td><a href=\"/rutas/ruta-del-carrilet/\">Ruta del Carrilet</a></td><td>Girona</td><td>93,7 km</td><td>Tierra compactada y asfalto</td><td>3/10</td><td>1 o 2</td></tr><tr><td><a href=\"/rutas/via-verde-ojos-negros/\">Ojos Negros</a></td><td>Teruel, Castellón y Valencia</td><td>Unos 221 km</td><td>67 % tierra, 22 % asfalto</td><td>3/10</td><td>2 o 3</td></tr><tr><td><a href=\"/rutas/via-verde-santander-mediterraneo/\">Santander–Mediterráneo</a></td><td>De Burgos a Valencia</td><td>535 km de Camino Natural</td><td>Vía verde y enlaces</td><td>7/10</td><td>10</td></tr></tbody></table>"
+      },
+      {
+        "type": "html",
+        "value": "<p>La dificultad es nuestra escala del 1 al 10 (física, técnica y logística) y sale de los datos de cada guía.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<figure><img src=\"/images/guias/via-verde-ojos-negros/2020-08-09-tunel-a-la-via-verda-d-ojos-negros-a-x-rica.webp\" loading=\"lazy\" alt=\"Túnel de la Vía Verde de Ojos Negros cerca de Jérica\"><figcaption>Túnel de la Vía Verde de Ojos Negros cerca de Jérica · foto: Pacopac (CC BY-SA 4.0), <a href=\"https://commons.wikimedia.org/wiki/File:2020-08-09_T%C3%BAnel_a_la_Via_Verda_d%27Ojos_Negros_a_X%C3%A8rica.jpg\" rel=\"noopener\">Wikimedia Commons</a></figcaption></figure>"
+      },
+      {
+        "type": "html",
+        "value": "<h3><a href=\"/rutas/senda-del-oso-en-bicicleta/\">Senda del Oso</a></h3><p>Casi llana y sin tráfico, entre Tuñón y Entrago o Santa Marina. Hay alquiler de bicis infantiles y remolques, y es de las mejores rutas para ir en familia de Asturias. <a href=\"/rutas/senda-del-oso-en-bicicleta/\">Ver la guía</a>.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h3><a href=\"/rutas/via-verde-de-la-sierra/\">Vía Verde de la Sierra</a></h3><p>36,5 km de Puerto Serrano a Olvera, con 30 túneles y 4 viaductos. Antes de ir, mira en la guía el estado de los tramos y los túneles: hay obras y cierres que cambian. <a href=\"/rutas/via-verde-de-la-sierra/\">Ver la guía</a>.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h3><a href=\"/rutas/ruta-del-carrilet/\">Ruta del Carrilet</a></h3><p>De Olot a Sant Feliu de Guíxols pasando por Girona, en dos tramos. La hice en mi viaje por Girona: el tramo de Olot a Girona es casi todo de bajada. <a href=\"/rutas/ruta-del-carrilet/\">Ver la guía</a>.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h3><a href=\"/rutas/via-verde-ojos-negros/\">Vía Verde de Ojos Negros</a></h3><p>Unos 221 km de Ojos Negros a Sagunto sobre el antiguo tren minero, por Teruel y Castellón. Es una de las más largas y variadas que he pedaleado. <a href=\"/rutas/via-verde-ojos-negros/\">Ver la guía</a>.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h3><a href=\"/rutas/via-verde-santander-mediterraneo/\">Vía Verde Santander–Mediterráneo</a></h3><p>El antiguo tren que nunca llegó a unir Santander con el Mediterráneo: 535 km de Camino Natural y unos 700 km hasta el mar. <a href=\"/rutas/via-verde-santander-mediterraneo/\">Ver la guía</a>.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Vías verdes con niños</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Las mejores para ir en familia son las cortas y sin coches: la <a href=\"/rutas/senda-del-oso-en-bicicleta/\">Senda del Oso</a>, que tiene alquiler de bicis infantiles y semitándems, y el tramo de Olot a Girona del <a href=\"/rutas/ruta-del-carrilet/\">Carrilet</a>, que es de bajada. Ten en cuenta que en algunas hay cruces con carreteras y túneles con el firme irregular.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Mapa de las vías verdes de España</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p>La fundación tiene un <a href=\"https://rutas.viasverdes.com/es/vias-verdes-de-espana\" target=\"_blank\" rel=\"noopener\">mapa oficial con todas las vías verdes</a> y sus fichas. En cada guía de Bikesunrise tienes además el mapa de la ruta, el perfil y los datos prácticos.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Consejos para hacer una vía verde en bici</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<ul><li><strong>Lleva luz</strong>: muchas tienen túneles largos y no todos están iluminados.</li><li><strong>Agua y comida</strong>: entre pueblos puede haber muchos kilómetros sin bares.</li><li><strong>Mira el sentido</strong>: aunque son casi llanas, muchas bajan suave en un sentido. El Carrilet, por ejemplo, baja de Olot a Girona.</li><li><strong>Comprueba el estado</strong> antes de ir: obras, tramos cerrados o túneles cortados. Cada guía enlaza a su fuente oficial.</li></ul>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Si quieres algo con más pista y aventura, mira las <a href=\"/rutas/rutas-de-bikepacking-en-espana/\">rutas de bikepacking en España</a> o el <a href=\"/rutas/mejores-rutas-en-espana-para-cicloturismo/\">índice de todas las rutas de cicloturismo</a>.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Preguntas frecuentes sobre las vías verdes</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<div class=\"bs-faq\"><details><summary>¿Cuántas vías verdes hay en España?</summary><div><p>Más de 3.600 km repartidos en 145 itinerarios, según la Fundación de los Ferrocarriles Españoles (diciembre de 2026).</p></div></details><details><summary>¿Las vías verdes son llanas?</summary><div><p>Casi siempre: van sobre antiguas vías de tren, con poca pendiente. Algunas bajan suave en un sentido, como el Carrilet de Olot a Girona.</p></div></details><details><summary>¿Cuál es la mejor vía verde para ir con niños?</summary><div><p>La Senda del Oso, en Asturias: casi llana, sin tráfico y con alquiler de bicis infantiles y remolques.</p></div></details><details><summary>¿Cuál es la vía verde más larga de España?</summary><div><p>La de Ojos Negros, con unos 221 km de Ojos Negros a Sagunto. La Santander–Mediterráneo es más larga, pero es un Camino Natural con enlaces.</p></div></details><details><summary>¿Hace falta una bici especial?</summary><div><p>No. Casi todas tienen tierra compactada o asfalto: vale una bici de paseo, una híbrida o una de montaña.</p></div></details></div>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Fuentes</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p><a href=\"https://www.viasverdes.com/\" target=\"_blank\" rel=\"noopener\">Vías Verdes, Fundación de los Ferrocarriles Españoles</a>: kilómetros, número de itinerarios, historia del programa y mapa oficial, consultado el 27 de diciembre de 2026. Las cifras de cada vía verde salen de su guía en Bikesunrise, con sus fuentes oficiales.</p>"
       }
     ]
   }

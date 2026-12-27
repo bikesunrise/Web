@@ -370,5 +370,17 @@
   "credito": "Bouke ten Cate · CC BY 4.0 · Wikimedia Commons",
   "enlace": "https://commons.wikimedia.org/wiki/File:Playa_Monsul_-_Cabo_de_Gata.jpg",
   "alt": "Playa de Mónsul, en el Parque Natural de Cabo de Gata, por donde pasa la TransAndalus en Almería"
+ },
+ "/rutas/rutas-de-bikepacking-en-espana": {
+  "src": "/images/heroes/rutas-rutas-de-bikepacking-en-espana.webp",
+  "credito": "Bouke ten Cate · CC BY 4.0 · Wikimedia Commons",
+  "enlace": "https://commons.wikimedia.org/wiki/File:Campos_de_Hern%C3%A1n_Perea_-_Sierra_de_Cazorla_-_Spain.jpg",
+  "alt": "Campos de Hernán Perea, en la Sierra de Cazorla, una de las zonas de pista de la TransAndalus"
+ },
+ "/rutas/vias-verdes-de-espana": {
+  "src": "/images/heroes/rutas-vias-verdes-de-espana.webp",
+  "credito": "Luiyo · CC BY-SA 2.0 · Wikimedia Commons",
+  "enlace": "https://commons.wikimedia.org/wiki/File:V%C3%ADa_verde_de_Ojos_Negros_-_Barracas.jpg",
+  "alt": "Un ciclista en la Vía Verde de Ojos Negros, a su paso por Barracas (Castellón)"
  }
 }
