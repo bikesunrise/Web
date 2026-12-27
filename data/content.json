@@ -7695,7 +7695,7 @@
   },
   {
     "path": "/rutas/mejores-rutas-en-espana-para-cicloturismo",
-    "title": "Rutas de cicloturismo en España: 11 guías con mapa y etapas",
+    "title": "Rutas de cicloturismo en España: 12 guías con mapa y etapas",
     "excerpt": "Las mejores rutas de cicloturismo en España con guía propia: vías verdes para empezar y rutas de varios días como la Vía de la Plata, el Camino del Cid, la Transpirenaica o Montañas Vacías.",
     "image": "/images/content/1f9890c8041b315b.jpg",
     "date": "2026-12-26",
@@ -7715,11 +7715,11 @@
       },
       {
         "type": "html",
-        "value": "<h2>Las 11 rutas de un vistazo</h2>"
+        "value": "<h2>Las 12 rutas de un vistazo</h2>"
       },
       {
         "type": "html",
-        "value": "<table><thead><tr><th>Ruta</th><th>Distancia</th><th>Tipo</th><th>Plan de la guía</th></tr></thead><tbody><tr><td><a href=\"/rutas/senda-del-oso-en-bicicleta/\">Senda del Oso</a></td><td>Unos 34 km</td><td>Vía verde casi llana</td><td>1 día</td></tr><tr><td><a href=\"/rutas/via-verde-de-la-sierra/\">Vía Verde de la Sierra</a></td><td>36,5 km</td><td>Vía verde con túneles</td><td>1 día</td></tr><tr><td><a href=\"/rutas/ruta-del-carrilet/\">Ruta del Carrilet</a></td><td>93,7 km</td><td>Vía verde</td><td>En dos tramos</td></tr><tr><td><a href=\"/rutas/via-verde-ojos-negros/\">Vía Verde de Ojos Negros</a></td><td>221 km</td><td>Vía verde</td><td>3 etapas</td></tr><tr><td><a href=\"/rutas/etapas-pirinexus/\">Pirinexus</a></td><td>360 km</td><td>Circular, terreno mixto</td><td>3 a 8 días</td></tr><tr><td><a href=\"/rutas/transnevada-en-bicicleta/\">Transnevada</a></td><td>429–453 km</td><td>Vuelta a Sierra Nevada</td><td>8 etapas</td></tr><tr><td><a href=\"/rutas/via-verde-santander-mediterraneo/\">Santander–Mediterráneo</a></td><td>535 km (unos 700 hasta el mar)</td><td>Camino Natural</td><td>10 días</td></tr><tr><td><a href=\"/rutas/ruta-montanas-vacias/\">Montañas Vacías</a></td><td>680 km</td><td>Bikepacking, circular</td><td>Varios días</td></tr><tr><td><a href=\"/rutas/transpirenaica-en-bicicleta/\">Transpirenaica</a></td><td>720–1.125 km</td><td>Carretera, BTT o gravel</td><td>6 a 16 días</td></tr><tr><td><a href=\"/rutas/via-de-la-plata-en-bicicleta/\">Vía de la Plata</a></td><td>980 km</td><td>Camino histórico</td><td>15 días</td></tr><tr><td><a href=\"/rutas/camino-del-cid-en-bicicleta/\">Camino del Cid</a></td><td>1.485 km</td><td>Ruta señalizada</td><td>7 rutas, 25 etapas</td></tr></tbody></table>"
+        "value": "<table><thead><tr><th>Ruta</th><th>Distancia</th><th>Tipo</th><th>Plan de la guía</th></tr></thead><tbody><tr><td><a href=\"/rutas/senda-del-oso-en-bicicleta/\">Senda del Oso</a></td><td>Unos 34 km</td><td>Vía verde casi llana</td><td>1 día</td></tr><tr><td><a href=\"/rutas/via-verde-de-la-sierra/\">Vía Verde de la Sierra</a></td><td>36,5 km</td><td>Vía verde con túneles</td><td>1 día</td></tr><tr><td><a href=\"/rutas/ruta-del-carrilet/\">Ruta del Carrilet</a></td><td>93,7 km</td><td>Vía verde</td><td>En dos tramos</td></tr><tr><td><a href=\"/rutas/via-verde-ojos-negros/\">Vía Verde de Ojos Negros</a></td><td>221 km</td><td>Vía verde</td><td>3 etapas</td></tr><tr><td><a href=\"/rutas/etapas-pirinexus/\">Pirinexus</a></td><td>360 km</td><td>Circular, terreno mixto</td><td>3 a 8 días</td></tr><tr><td><a href=\"/rutas/transnevada-en-bicicleta/\">Transnevada</a></td><td>429–453 km</td><td>Vuelta a Sierra Nevada</td><td>8 etapas</td></tr><tr><td><a href=\"/rutas/via-verde-santander-mediterraneo/\">Santander–Mediterráneo</a></td><td>535 km (unos 700 hasta el mar)</td><td>Camino Natural</td><td>10 días</td></tr><tr><td><a href=\"/rutas/ruta-montanas-vacias/\">Montañas Vacías</a></td><td>680 km</td><td>Bikepacking, circular</td><td>Varios días</td></tr><tr><td><a href=\"/rutas/transpirenaica-en-bicicleta/\">Transpirenaica</a></td><td>720–1.125 km</td><td>Carretera, BTT o gravel</td><td>6 a 16 días</td></tr><tr><td><a href=\"/rutas/via-de-la-plata-en-bicicleta/\">Vía de la Plata</a></td><td>980 km</td><td>Camino histórico</td><td>15 días</td></tr><tr><td><a href=\"/rutas/camino-del-cid-en-bicicleta/\">Camino del Cid</a></td><td>1.485 km</td><td>Ruta señalizada</td><td>7 rutas, 25 etapas</td></tr><tr><td><a href=\"/rutas/transandalus-en-bicicleta/\">TransAndalus</a></td><td>2.188 km</td><td>BTT circular, sin señalizar</td><td>76 tramos</td></tr></tbody></table>"
       },
       {
         "type": "html",
@@ -7803,11 +7803,15 @@
       },
       {
         "type": "html",
+        "value": "<h3><a href=\"/rutas/transandalus-en-bicicleta/\">TransAndalus</a></h3><p>La vuelta a Andalucía en BTT por las ocho provincias: 2.188 km en 76 tramos, sin señalizar. La guía recoge todos los tramos oficiales y los más delicados. <a href=\"/rutas/transandalus-en-bicicleta/\">Ver la guía</a>.</p>"
+      },
+      {
+        "type": "html",
         "value": "<h3>Otras rutas que estamos preparando</h3>"
       },
       {
         "type": "html",
-        "value": "<p>Todavía no tienen guía propia: el Camino de Santiago Francés, la Ruta de Don Quijote, la TransAndalus y la Ruta de los Pueblos Blancos. Las iremos añadiendo con sus datos oficiales.</p>"
+        "value": "<p>Todavía no tienen guía propia: el Camino de Santiago Francés, la Ruta de Don Quijote y la Ruta de los Pueblos Blancos. Las iremos añadiendo con sus datos oficiales.</p>"
       },
       {
         "type": "html",
@@ -16713,6 +16717,276 @@
       {
         "type": "html",
         "value": "<p>Las fichas de la Junta son antiguas y no llevan fecha. Antes de salir, confirma con el parque el estado de las pistas y de los refugios. Si has hecho la ruta hace poco y ves algún cambio, avísanos para actualizar la guía.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<p><strong>¿Preparando tu próxima ruta en bici?</strong></p>"
+      }
+    ]
+  },
+  {
+    "path": "/rutas/transandalus-en-bicicleta",
+    "title": "TransAndalus en bicicleta: tramos, mapa y guía práctica",
+    "excerpt": "TransAndalus en bici: la vuelta a Andalucía en BTT, 2.188 km en 76 tramos por las 8 provincias. Tramos oficiales, mapa, cuántos días, dónde dormir y mejor época.",
+    "image": "/images/routes.jpg",
+    "date": "2026-12-27",
+    "kind": "article",
+    "blocks": [
+      {
+        "type": "html",
+        "value": "<p>Bikesunrise · Guía de ruta · Actualizada el 27 de diciembre de 2026</p>"
+      },
+      {
+        "type": "html",
+        "value": "<p><strong>La TransAndalus es una vuelta completa a Andalucía en bicicleta de montaña: un circuito de unos 2.200 km por caminos, vías pecuarias y pistas que pasa por las ocho provincias.</strong> La creó y la mantiene una asociación de voluntarios, que la divide en 76 tramos de 10 a 62 km. No está señalizada: se sigue con los tracks gratuitos de <a href=\"https://www.transandalus.org/\" rel=\"noopener noreferrer\">transandalus.org</a>.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Guía hecha con los datos oficiales de cada tramo de la Asociación TransAndalus (<a href=\"#bsv-fuentes\">ver fuentes</a>). Aquí tienes los 76 tramos por provincias con sus kilómetros y desnivel, los tramos delicados, cuántos días calcular, dónde dormir, la mejor época y cómo llegar.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<div class=\"bs-ficha\"><div><i class=\"bs-i\" data-i=\"distancia\"></i><span>Distancia</span><strong>2.188 km</strong></div><div><i class=\"bs-i\" data-i=\"dias\"></i><span>Días</span><strong>38 a 76</strong></div><div><i class=\"bs-i\" data-i=\"temporada\"></i><span>Época</span><strong>Primavera y otoño</strong></div></div>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Qué es la TransAndalus</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Es una ruta circular de BTT que da la vuelta a Andalucía por sus sierras, su costa y sus campiñas. Nació en el año 2000, cuando dos ciclistas de Huelva, Antonio C. Álvarez y Juan Manuel Muñoz, propusieron unir toda Andalucía con una ruta para bici de montaña. Se sumaron voluntarios de las otras provincias y en 2002 el circuito quedó cerrado. Hoy la mantiene la Asociación TransAndalus, sin ánimo de lucro.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<ul><li><strong>Circular y sin punto de inicio:</strong> cada uno empieza donde le venga mejor.</li><li><strong>Sin señalizar:</strong> solo hay marcas donde coincide con senderos GR o PR. Hace falta el track en el GPS o el móvil.</li><li><strong>Por espacios protegidos:</strong> según la asociación, el 35 % del trazado va por zonas con protección ambiental, como Cabo de Gata, Sierra Nevada, Cazorla, Despeñaperros, Sierra Norte de Sevilla, Aracena, Doñana o Los Alcornocales.</li><li><strong>Tramos con pueblo al final:</strong> el final de cada tramo se eligió para que haya dónde dormir y comer.</li></ul>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>TransAndalus: datos clave</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<table><tbody><tr><th>Tipo</th><td>Ruta de bicicleta de montaña (BTT), circular, sin señalizar</td></tr><tr><th>Distancia</th><td><strong>2.187,8 km</strong> sumando los 76 tramos oficiales (la asociación la presenta como «2.000 km»)</td></tr><tr><th>Desnivel</th><td>Unos <strong>+42.569 m</strong> en total (suma de los datos oficiales de cada tramo)</td></tr><tr><th>Asfalto</th><td>Unos 673 km, el 31 % del recorrido</td></tr><tr><th>Tramos</th><td>76, de 9,8 a 61,9 km (media de 28,8 km)</td></tr><tr><th>Provincias</th><td>Las ocho: Córdoba, Sevilla, Huelva, Cádiz, Málaga, Granada, Almería y Jaén</td></tr><tr><th>Variantes</th><td>6 tramos alternativos (por Almonte y Coria del Río, y por Lanjarón) y 5 enlaces con Sevilla, Huelva, Málaga, Granada y Jaén</td></tr><tr><th>Dificultad</th><td>La asociación la sitúa entre el Camino de Santiago Francés y la Transpirenaica, más cerca de la Transpirenaica. No la recomienda para quien empieza en BTT</td></tr><tr><th>Track</th><td>Gratis por tramos en <a href=\"https://www.transandalus.org/\" rel=\"noopener noreferrer\">transandalus.org</a> (mapa interactivo)</td></tr></tbody></table>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Mapa de la TransAndalus</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<div class=\"bs-mapa-ruta\" data-mapa=\"transandalus-en-bicicleta\"></div>"
+      },
+      {
+        "type": "html",
+        "value": "<p>La línea del mapa son los tracks oficiales de los 76 tramos, uno detrás de otro, y el perfil usa sus altitudes. Para pedalear, descarga los tracks de cada tramo en el <a href=\"https://www.transandalus.org/#!/visor\" rel=\"noopener noreferrer\">mapa interactivo de la TransAndalus</a>: son gratuitos y es donde se publican los cambios.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Etapas de la TransAndalus por provincias</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p>La ruta no tiene etapas fijas, sino tramos: cada uno acaba en un pueblo con alojamiento y tú decides cuántos haces al día. Este es el resumen por provincia, en el orden del circuito empezando por Cardeña (Córdoba). Los datos son los de la web oficial.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<table><thead><tr><th>Provincia</th><th>Tramos</th><th>Km</th><th>Desnivel +</th><th>Asfalto</th></tr></thead><tbody><tr><td>Córdoba</td><td>6</td><td>184,9</td><td>2.280 m</td><td>38 km</td></tr><tr><td>Sevilla</td><td>5</td><td>153,2</td><td>2.586 m</td><td>85 km</td></tr><tr><td>Huelva</td><td>10</td><td>296,8</td><td>3.519 m</td><td>61 km</td></tr><tr><td>Cádiz</td><td>12</td><td>334,4</td><td>4.630 m</td><td>108 km</td></tr><tr><td>Málaga</td><td>9</td><td>218,8</td><td>6.611 m</td><td>52 km</td></tr><tr><td>Granada</td><td>12</td><td>263,6</td><td>7.806 m</td><td>67 km</td></tr><tr><td>Almería</td><td>13</td><td>394,5</td><td>8.558 m</td><td>112 km</td></tr><tr><td>Jaén</td><td>9</td><td>341,7</td><td>6.579 m</td><td>150 km</td></tr><tr><td><strong>Total</strong></td><td><strong>76</strong></td><td><strong>2.187,8</strong></td><td><strong>42.569 m</strong></td><td><strong>673 km</strong></td></tr></tbody></table>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Abajo tienes los 76 tramos. La dificultad física y técnica es la que da la asociación en cada ficha.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h3>Córdoba: de Cardeña a Fuente Obejuna</h3>"
+      },
+      {
+        "type": "html",
+        "value": "<table><thead><tr><th>#</th><th>Tramo</th><th>Km</th><th>Desnivel</th><th>Física / técnica</th></tr></thead><tbody><tr><td>1</td><td>Cardeña – Villanueva de Córdoba</td><td>29,6</td><td>+205 m</td><td>Baja / Baja</td></tr><tr><td>2</td><td>Villanueva de Córdoba – Pedroche</td><td>19,6</td><td>+144 m</td><td>Muy baja / Baja</td></tr><tr><td>3</td><td>Pedroche – El Guijo</td><td>9,9</td><td>+143 m</td><td>Muy baja / Baja</td></tr><tr><td>4</td><td>El Guijo – Hinojosa del Duque</td><td>39,7</td><td>+456 m</td><td>Baja / Baja</td></tr><tr><td>5</td><td>Hinojosa del Duque – Fuente Obejuna</td><td>42,5</td><td>+457 m</td><td>Baja / Baja</td></tr></tbody></table>"
+      },
+      {
+        "type": "html",
+        "value": "<h3>Sevilla: de Fuente Obejuna a Santa Olalla del Cala</h3>"
+      },
+      {
+        "type": "html",
+        "value": "<table><thead><tr><th>#</th><th>Tramo</th><th>Km</th><th>Desnivel</th><th>Física / técnica</th></tr></thead><tbody><tr><td>6</td><td>Fuente Obejuna – Alanis</td><td>60,1</td><td>+1.279 m</td><td>Alta / Baja</td></tr><tr><td>7</td><td>Alanís – San Nicolas del Puerto</td><td>12,1</td><td>+45 m</td><td>Muy baja / Baja</td></tr><tr><td>8</td><td>San Nicolás del Puerto – Cazalla de la Sierra</td><td>19</td><td>+281 m</td><td>Baja / Baja</td></tr><tr><td>9</td><td>Cazalla de la Sierra – Almadén de la Plata</td><td>45,3</td><td>+654 m</td><td>Baja / Baja</td></tr><tr><td>10</td><td>Almadén de la Plata – Santa Olalla del Cala</td><td>16,6</td><td>+327 m</td><td>Baja / Baja</td></tr></tbody></table>"
+      },
+      {
+        "type": "html",
+        "value": "<h3>Huelva: de Santa Olalla del Cala a Punta del Malandar, Sanlúcar de Barrameda</h3>"
+      },
+      {
+        "type": "html",
+        "value": "<table><thead><tr><th>#</th><th>Tramo</th><th>Km</th><th>Desnivel</th><th>Física / técnica</th></tr></thead><tbody><tr><td>11</td><td>Santa Olalla del Cala – Aracena</td><td>40,6</td><td>+762 m</td><td>Baja / Baja</td></tr><tr><td>12</td><td>Aracena – Jabugo</td><td>21,7</td><td>+442 m</td><td>Baja / Media</td></tr><tr><td>13</td><td>Jabugo – Aroche</td><td>28,2</td><td>+546 m</td><td>Baja / Media</td></tr><tr><td>14</td><td>Aroche – San Telmo</td><td>33,2</td><td>+692 m</td><td>Baja / Muy baja</td></tr><tr><td>15</td><td>San Telmo – Calañas</td><td>26,6</td><td>+389 m</td><td>Baja / Media</td></tr><tr><td>16</td><td>Calañas – Valverde del Camino</td><td>24,8</td><td>+381 m</td><td>Baja / Baja</td></tr><tr><td>17</td><td>Valverde del Camino – Trigueros</td><td>27,6</td><td>+78 m</td><td>Baja / Muy baja</td></tr><tr><td>18</td><td>Trigueros – Moguer</td><td>15,8</td><td>+87 m</td><td>Muy baja / Muy baja</td></tr><tr><td>19</td><td>Moguer – Matalascañas</td><td>49,7</td><td>+137 m</td><td>Baja / Baja</td></tr><tr><td>20</td><td>Matalascañas – Punta del Malandar, Sanlúcar de Barrameda</td><td>28,5</td><td>+5 m</td><td>Media / Baja</td></tr></tbody></table>"
+      },
+      {
+        "type": "html",
+        "value": "<h3>Cádiz: de Sanlúcar de Barrameda a El Colmenar</h3>"
+      },
+      {
+        "type": "html",
+        "value": "<table><thead><tr><th>#</th><th>Tramo</th><th>Km</th><th>Desnivel</th><th>Física / técnica</th></tr></thead><tbody><tr><td>21</td><td>Sanlúcar de Barrameda – El Puerto de Santa María</td><td>40,3</td><td>+131 m</td><td>Baja / Baja</td></tr><tr><td>22</td><td>El Puerto de Santa María – Puerto Real</td><td>11,4</td><td>+19 m</td><td>Baja / Baja</td></tr><tr><td>23</td><td>Puerto Real – Chiclana</td><td>23,5</td><td>+147 m</td><td>Baja / Baja</td></tr><tr><td>24</td><td>Chiclana – Conil</td><td>26,5</td><td>+185 m</td><td>Baja / Media</td></tr><tr><td>25</td><td>Conil – Barbate</td><td>26,1</td><td>+180 m</td><td>Media / Media</td></tr><tr><td>26</td><td>Barbate – Zahara de los Atunes</td><td>9,8</td><td>+29 m</td><td>Baja / Media</td></tr><tr><td>27</td><td>Zahara de los Atunes – Tarifa</td><td>34,6</td><td>+489 m</td><td>Baja / Media</td></tr><tr><td>28</td><td>Tarifa – Puerto de El Bujeo</td><td>29,6</td><td>+864 m</td><td>Media / Baja</td></tr><tr><td>29</td><td>Puerto de El Bujeo – Algeciras</td><td>26,1</td><td>+479 m</td><td>Baja / Baja</td></tr><tr><td>30</td><td>Algeciras – Castellar Viejo</td><td>43,8</td><td>+696 m</td><td>Baja / Muy baja</td></tr><tr><td>31</td><td>Castellar Viejo – Jimena de la Frontera</td><td>23,4</td><td>+205 m</td><td>Baja / Media</td></tr><tr><td>32</td><td>Jimena de la Frontera – El Colmenar</td><td>39,4</td><td>+1.206 m</td><td>Alta / Baja</td></tr></tbody></table>"
+      },
+      {
+        "type": "html",
+        "value": "<h3>Málaga: de El Colmenar a Ventas de Zafarraya</h3>"
+      },
+      {
+        "type": "html",
+        "value": "<table><thead><tr><th>#</th><th>Tramo</th><th>Km</th><th>Desnivel</th><th>Física / técnica</th></tr></thead><tbody><tr><td>33</td><td>El Colmenar – Jimera de Líbar (Estación)</td><td>35,6</td><td>+1.160 m</td><td>Media / Baja</td></tr><tr><td>34</td><td>Jimera de Líbar (Estación) – Ronda</td><td>20,4</td><td>+735 m</td><td>Media / Alta</td></tr><tr><td>35</td><td>Ronda – El Burgo</td><td>26,5</td><td>+768 m</td><td>Media / Alta</td></tr><tr><td>36</td><td>El Burgo – Ardales</td><td>21</td><td>+392 m</td><td>Baja / Media</td></tr><tr><td>37</td><td>Ardales – El Chorro</td><td>16,6</td><td>+672 m</td><td>Media / Alta</td></tr><tr><td>38</td><td>El Chorro – Valle de Abdalajís</td><td>10,3</td><td>+584 m</td><td>Media / Media</td></tr><tr><td>39</td><td>Valle de Abdalajís – Antequera</td><td>22,7</td><td>+724 m</td><td>Media / Media</td></tr><tr><td>40</td><td>Antequera – Villanueva del Trabuco</td><td>32,1</td><td>+581 m</td><td>Media / Baja</td></tr><tr><td>41</td><td>Villanueva del Trabuco – Ventas de Zafarraya</td><td>33,5</td><td>+995 m</td><td>Media / Media</td></tr></tbody></table>"
+      },
+      {
+        "type": "html",
+        "value": "<h3>Granada: de Ventas de Zafarraya a Laroles</h3>"
+      },
+      {
+        "type": "html",
+        "value": "<table><thead><tr><th>#</th><th>Tramo</th><th>Km</th><th>Desnivel</th><th>Física / técnica</th></tr></thead><tbody><tr><td>42</td><td>Ventas de Zafarraya – Alhama de Granada</td><td>19,6</td><td>+317 m</td><td>Baja / Baja</td></tr><tr><td>43</td><td>Alhama de Granada – Játar</td><td>14,3</td><td>+333 m</td><td>Baja / Baja</td></tr><tr><td>44</td><td>Játar – Jayena</td><td>18,9</td><td>+554 m</td><td>Baja / Media</td></tr><tr><td>45</td><td>Jayena – Albuñuelas</td><td>31,8</td><td>+747 m</td><td>Media / Baja</td></tr><tr><td>46</td><td>Albuñuelas – Nigüelas</td><td>15</td><td>+557 m</td><td>Baja / Media</td></tr><tr><td>47</td><td>Nigüelas – Pampaneira</td><td>43,7</td><td>+1.829 m</td><td>Muy alta / Baja</td></tr><tr><td>48</td><td>Pampaneira – Trevelez</td><td>27,8</td><td>+1.189 m</td><td>Alta / Baja</td></tr><tr><td>49</td><td>Trevelez – Cádiar</td><td>19,6</td><td>+403 m</td><td>Baja / Media</td></tr><tr><td>50</td><td>Cádiar – Válor</td><td>18,8</td><td>+675 m</td><td>Media / Baja</td></tr><tr><td>51</td><td>Válor – Laroles</td><td>11,2</td><td>+489 m</td><td>Media / Media</td></tr></tbody></table>"
+      },
+      {
+        "type": "html",
+        "value": "<h3>Almería: de Laroles a Baza</h3>"
+      },
+      {
+        "type": "html",
+        "value": "<table><thead><tr><th>#</th><th>Tramo</th><th>Km</th><th>Desnivel</th><th>Física / técnica</th></tr></thead><tbody><tr><td>52</td><td>Laroles – Laujar de Andarax</td><td>44,8</td><td>+1.162 m</td><td>Media / Baja</td></tr><tr><td>53</td><td>Laujar de Andarax – Instinción</td><td>28,9</td><td>+605 m</td><td>Media / Baja</td></tr><tr><td>54</td><td>Instinción – Énix</td><td>41,1</td><td>+1.389 m</td><td>Alta / Baja</td></tr><tr><td>55</td><td>Énix – Almería</td><td>26,9</td><td>+431 m</td><td>Baja / Media</td></tr><tr><td>56</td><td>Almería – Cabo de Gata</td><td>24,2</td><td>+20 m</td><td>Baja / Baja</td></tr><tr><td>57</td><td>Cabo de Gata – San José</td><td>20,2</td><td>+378 m</td><td>Baja / Baja</td></tr><tr><td>58</td><td>San José – Agua Amarga</td><td>44,7</td><td>+678 m</td><td>Media / Media</td></tr><tr><td>59</td><td>Agua Amarga – Sorbas</td><td>47,5</td><td>+1.124 m</td><td>Alta / Media</td></tr><tr><td>60</td><td>Sorbas – Uleila del Campo</td><td>17,7</td><td>+353 m</td><td>Baja / Media</td></tr><tr><td>61</td><td>Uleila del Campo – Senés</td><td>18,5</td><td>+679 m</td><td>Baja / Media</td></tr><tr><td>62</td><td>Senés – Bacares</td><td>25,1</td><td>+996 m</td><td>Media / Media</td></tr><tr><td>63</td><td>Bacares – Serón</td><td>20,3</td><td>+451 m</td><td>Baja / Baja</td></tr><tr><td>64</td><td>Serón – Baza</td><td>34,7</td><td>+292 m</td><td>Baja / Baja</td></tr></tbody></table>"
+      },
+      {
+        "type": "html",
+        "value": "<h3>Granada: de Baza a Embalse de la Bolera, Pozo Alcón</h3>"
+      },
+      {
+        "type": "html",
+        "value": "<table><thead><tr><th>#</th><th>Tramo</th><th>Km</th><th>Desnivel</th><th>Física / técnica</th></tr></thead><tbody><tr><td>65</td><td>Baza – Cortes de Baza</td><td>21</td><td>+182 m</td><td>Baja / Baja</td></tr><tr><td>66</td><td>Cortes de Baza – Embalse de la Bolera, Pozo Alcón</td><td>21,8</td><td>+531 m</td><td>Baja / Baja</td></tr></tbody></table>"
+      },
+      {
+        "type": "html",
+        "value": "<h3>Jaén: de Embalse de la Bolera, Pozo Alcón a Marmolejo</h3>"
+      },
+      {
+        "type": "html",
+        "value": "<table><thead><tr><th>#</th><th>Tramo</th><th>Km</th><th>Desnivel</th><th>Física / técnica</th></tr></thead><tbody><tr><td>67</td><td>Embalse de la Bolera, Pozo Alcón – Pontones</td><td>61,9</td><td>+1.453 m</td><td>Alta / Media</td></tr><tr><td>68</td><td>Pontones – Hornos</td><td>32,6</td><td>+712 m</td><td>Media / Media</td></tr><tr><td>69</td><td>Hornos – Beas de Segura</td><td>38,4</td><td>+1.109 m</td><td>Alta / Media</td></tr><tr><td>70</td><td>Beas de Segura – Aldeahermosa</td><td>32,8</td><td>+409 m</td><td>Baja / Baja</td></tr><tr><td>71</td><td>Aldeahermosa – Aldeaquemada</td><td>44,5</td><td>+1.088 m</td><td>Media / Baja</td></tr><tr><td>72</td><td>Aldeaquemada – La Carolina</td><td>54,3</td><td>+1.014 m</td><td>Media / Baja</td></tr><tr><td>73</td><td>La Carolina – Baños de la Encina</td><td>24,1</td><td>+231 m</td><td>Baja / Baja</td></tr><tr><td>74</td><td>Baños de la Encina – Andújar</td><td>42,5</td><td>+506 m</td><td>Media / Baja</td></tr><tr><td>75</td><td>Andújar – Marmolejo</td><td>10,7</td><td>+57 m</td><td>Muy baja / Muy baja</td></tr></tbody></table>"
+      },
+      {
+        "type": "html",
+        "value": "<h3>Córdoba: de Marmolejo a Cardeña</h3>"
+      },
+      {
+        "type": "html",
+        "value": "<table><thead><tr><th>#</th><th>Tramo</th><th>Km</th><th>Desnivel</th><th>Física / técnica</th></tr></thead><tbody><tr><td>76</td><td>Marmolejo – Cardeña</td><td>43,6</td><td>+875 m</td><td>Media / Baja</td></tr></tbody></table>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Tramos delicados de la TransAndalus</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Estos son los que más avisos tienen en las fichas oficiales:</p>"
+      },
+      {
+        "type": "html",
+        "value": "<ul><li><strong>Matalascañas – Punta del Malandar (Huelva, 28,5 km):</strong> todo por la arena de la playa de Doñana, sin ningún servicio. La asociación pide mirar en Matalascañas el horario de las mareas y pasar con la marea baja, porque si no toca empujar la bici por la arena. El tramo acaba frente a Sanlúcar de Barrameda, al otro lado del Guadalquivir, y el siguiente empieza en el embarcadero de Bajo Guía: los viajeros cruzan el río en barcaza. Pregunta los horarios antes de salir.</li><li><strong>Fuente Obejuna – Alanís (Sevilla, 60,1 km):</strong> uno de los más largos y con 51 km de asfalto, buena parte por la A-447, con algo más de tráfico al principio.</li><li><strong>Nigüelas – Pampaneira (Granada, 43,7 km, +1.829 m):</strong> el único de dificultad física «muy alta». Empieza con rampas del 20 % y llega al valle del Poqueira, en la Alpujarra.</li><li><strong>San José – Agua Amarga (Almería, 44,7 km):</strong> por el Parque Natural de Cabo de Gata. El sendero de Loma Pelada está en mal estado y obliga a bajarse y empujar en algunos trozos.</li><li><strong>Embalse de la Bolera – Pontones (Jaén, 61,9 km, +1.453 m):</strong> el tramo más largo. Cruza la Sierra de Cazorla y los Campos de Hernán Perea, por pistas de pastoreo cerca de los 1.800 m de altitud.</li></ul>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Cuántos días se tarda en hacer la TransAndalus</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p>La asociación no da un número de días. Las cuentas con sus datos: si haces un tramo al día, son 76 días; si juntas dos, unos 38. El tiempo estimado de todos los tramos suma unas 230 horas de pedaleo.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Muchos no la hacen entera de una vez. Al ser circular y por tramos, se puede hacer por provincias, en viajes de una o dos semanas, y empezar cada vez donde se acabó la anterior. Los enlaces con las capitales ayudan a entrar y salir en tren o autobús.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Dónde dormir en la TransAndalus</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Cada tramo termina en un pueblo con hotel, hostal, camping o casa rural. La asociación recoge los nombres, direcciones y teléfonos de esos alojamientos en los rutómetros de cada provincia, que se descargan desde la ficha de la provincia en <a href=\"https://www.transandalus.org/\" rel=\"noopener noreferrer\">transandalus.org</a>.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Por eso no hace falta llevar tienda ni saco, y la propia asociación recomienda viajar ligero y dormir bajo techo. Si prefieres acampar, respeta las zonas permitidas: en los parques naturales y en Doñana la acampada libre está muy limitada. Tienes más información en nuestra guía de <a href=\"/acampada-libre/\">acampada libre</a>.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Mejor época para hacer la TransAndalus</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Andalucía llueve poco y tiene un clima suave, así que la ruta se puede hacer casi todo el año. La asociación avisa de dos cosas:</p>"
+      },
+      {
+        "type": "html",
+        "value": "<ul><li><strong>Julio y agosto:</strong> puede hacer mucho calor, sobre todo de mediados de julio a mediados de agosto.</li><li><strong>Invierno:</strong> puede haber nieve en la Sierra de los Filabres (Almería) y en los Campos de Hernán Perea (Jaén).</li></ul>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Primavera y otoño son la opción más cómoda para hacerla entera o por tramos largos.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Bici y equipaje para la TransAndalus</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p>La asociación dice que la mejor bici es la que estés acostumbrado a llevar, pero que con tantos tramos de sendero se disfruta más con una bici de doble suspensión. Recomienda equipaje mínimo: bolsa de manillar para lo de uso frecuente, el agua en bidones (de litro en verano) y una bolsa trasera o alforjas pequeñas, porque las grandes invitan a llevar de más.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Si vas con doble suspensión, una bolsa de sillín grande y una de cuadro suelen bastar. Mira nuestras guías de <a href=\"/viajar/bikepacking/\">bikepacking</a> y de <a href=\"/bolsas-bikepacking/\">bolsas de bikepacking</a>, y la <a href=\"/equipo-cicloturismo/\">lista de equipo</a>. Lleva también un seguro que cubra el cicloturismo: lo explicamos en la guía de <a href=\"/mejores-seguros-de-viajes-para-viajar-en-bicicleta/\">seguros para viajar en bici</a>.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Cómo llegar a la TransAndalus</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p>La ruta pasa por Almería capital y por Puerto Real, junto a Cádiz. Para las demás capitales hay enlaces oficiales:</p>"
+      },
+      {
+        "type": "html",
+        "value": "<table><thead><tr><th>Desde</th><th>Enlace</th><th>Km</th></tr></thead><tbody><tr><td>Granada</td><td>Granada – Nigüelas</td><td>35,3</td></tr><tr><td>Huelva</td><td>Huelva – Moguer</td><td>14</td></tr><tr><td>Jaén</td><td>Jaén – Andújar</td><td>46</td></tr><tr><td>Málaga</td><td>Málaga – Antequera</td><td>58,7</td></tr><tr><td>Sevilla</td><td>Sevilla – Coria del Río</td><td>23,2</td></tr></tbody></table>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Córdoba capital no tiene enlace propio: la ruta pasa por el norte de la provincia, por Los Pedroches y Cardeña.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Preguntas frecuentes sobre la TransAndalus</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<div class=\"bs-faq\"><details><summary>¿Cuántos kilómetros tiene la TransAndalus?</summary><div><p>Sumando los 76 tramos de la web oficial, 2.187,8 km y unos 42.569 m de desnivel positivo. La asociación la presenta como una ruta de «2.000 km».</p></div></details><details><summary>¿Está señalizada la TransAndalus?</summary><div><p>No. Solo hay marcas donde coincide con senderos GR o PR. Hay que seguirla con los tracks gratuitos de transandalus.org en un GPS o en el móvil, con mapas sin conexión.</p></div></details><details><summary>¿Dónde empieza la TransAndalus?</summary><div><p>No tiene inicio fijo: es circular y puedes empezar en cualquier punto. En esta guía los tramos van en el orden de la web oficial, desde Cardeña (Córdoba).</p></div></details><details><summary>¿Es dura la TransAndalus?</summary><div><p>Sí. La asociación la sitúa entre el Camino de Santiago Francés y la Transpirenaica, más cerca de esta última, y no la recomienda para quien empieza en BTT.</p></div></details><details><summary>¿Se puede hacer la TransAndalus por partes?</summary><div><p>Sí. Al ser circular y por tramos, mucha gente la hace por provincias. Los enlaces con Sevilla, Huelva, Málaga, Granada y Jaén ayudan a llegar en transporte público.</p></div></details><details><summary>¿Hace falta llevar tienda de campaña?</summary><div><p>No. Cada tramo acaba en un pueblo con alojamiento y los rutómetros provinciales tienen sus datos. Con tienda tienes más libertad, pero respeta las zonas de acampada.</p></div></details></div>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Otras rutas en bici por Andalucía y España</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p>En Sierra Nevada tienes la <a href=\"/rutas/transnevada-en-bicicleta/\">Transnevada</a>, la vuelta al macizo en 8 etapas. Para algo más tranquilo, la <a href=\"/rutas/via-verde-de-la-sierra/\">Vía Verde de la Sierra</a>, entre Cádiz y Sevilla. Si quieres otra travesía larga, mira la <a href=\"/rutas/via-de-la-plata-en-bicicleta/\">Vía de la Plata</a>, que sale de Sevilla, y la <a href=\"/rutas/transpirenaica-en-bicicleta/\">Transpirenaica</a>. Tienes más ideas en las <a href=\"/rutas/mejores-rutas-en-espana-para-cicloturismo/\">mejores rutas en España para cicloturismo</a>.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h2 id=\"bsv-fuentes\">Fuentes y última actualización</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p><strong>Última revisión:</strong> 27 de diciembre de 2026. La guía se actualiza cuando cambian los tramos o su estado.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<ul><li>Asociación TransAndalus: <a href=\"https://www.transandalus.org/\" rel=\"noopener noreferrer\">web oficial</a>, fichas de los 76 tramos, variantes y enlaces (distancia, desnivel, asfalto, tiempo estimado, dificultad y tracks, que usamos para el mapa y el perfil), <a href=\"https://www.transandalus.org/#!/article/1\" rel=\"noopener noreferrer\">historia del proyecto</a> y <a href=\"https://www.transandalus.org/#!/article/3\" rel=\"noopener noreferrer\">preguntas frecuentes</a> (señalización, alojamiento, dificultad, época, bici y equipaje). Las sumas de kilómetros, desnivel y asfalto son nuestras.</li><li>Relatos de viajeros: cruce del Guadalquivir en barcaza entre Doñana y Sanlúcar de Barrameda.</li></ul>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Algunas fichas oficiales son antiguas. Antes de salir, consulta el mapa interactivo de la asociación por si hay cambios. Si has hecho la ruta hace poco y ves algo distinto, avísanos para actualizar la guía.</p>"
       },
       {
         "type": "html",
