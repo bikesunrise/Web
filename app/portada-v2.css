@@ -2,7 +2,7 @@
 .pv2{--papel:#f8f5ef; --arena:#efe4d1; --arena-2:#e4d3b8;
   --bosque:#24473c; --bosque-2:#1b372f; --musgo:#6f8a63;
   --tierra:#8c5b38; --tinta:#2b2925; --suave:#6a645a; --punto:#b6452f;
-  --serif:"Outfit",system-ui,sans-serif; --sans:"Montserrat",system-ui,sans-serif; --mano:"Outfit",system-ui,sans-serif;
+  --serif:"Outfit",system-ui,sans-serif; --sans:"Inter",system-ui,sans-serif; --mano:"Outfit",system-ui,sans-serif;
   --ancho:1240px; --gut:clamp(24px,5vw,56px);
   --sombra:0 22px 50px -26px rgba(60,38,18,.45);}
 .pv2 *,.pv2 *:before,.pv2 *:after{box-sizing:border-box}

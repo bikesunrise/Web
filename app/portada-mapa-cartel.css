@@ -32,14 +32,14 @@
 .pv2 .mapa-caja .am-pais .am-zona{r:11px;fill:none;stroke:#2f3b33;stroke-opacity:.5;stroke-width:1px;vector-effect:non-scaling-stroke}
 .pv2 .mapa-caja .am-pais:hover .am-punto,.pv2 .mapa-caja .am-pais:focus-visible .am-punto,.pv2 .mapa-caja .am-pais.activo .am-punto{fill:#b55332}
 .pv2 .mapa-caja .am-guia{stroke:#2f3b33;stroke-opacity:.35;stroke-width:1px}
-.pv2 .mapa-caja .am-nombre{font:600 15px/1 Montserrat,sans-serif;letter-spacing:.14em;fill:#2f3b33;stroke:#f4f3ee;stroke-width:4px}
+.pv2 .mapa-caja .am-nombre{font:600 15px/1 Inter,sans-serif;letter-spacing:.14em;fill:#2f3b33;stroke:#f4f3ee;stroke-width:4px}
 .pv2 .mapa-caja .am-pais:hover .am-nombre,.pv2 .mapa-caja .am-pais.activo .am-nombre{fill:#2f3b33}
 
 /* rótulos de continentes y océanos, discretos */
-.pv2 .mapa-caja .am-cont{font:600 13px/1 Montserrat,sans-serif;letter-spacing:.32em;text-transform:uppercase;fill:#5d665f;font-style:normal}
-.pv2 .mapa-caja .am-oceano{font:500 9.5px/1 Montserrat,sans-serif;letter-spacing:.4em;fill:#5d665f;opacity:.45}
+.pv2 .mapa-caja .am-cont{font:600 13px/1 Inter,sans-serif;letter-spacing:.32em;text-transform:uppercase;fill:#5d665f;font-style:normal}
+.pv2 .mapa-caja .am-oceano{font:500 9.5px/1 Inter,sans-serif;letter-spacing:.4em;fill:#5d665f;opacity:.45}
 .pv2 .mapa-caja .am-rot{fill:#5d665f}
-.pv2 .mapa-caja .am-agua{font-family:Montserrat,sans-serif;font-style:normal;letter-spacing:.2em;fill:#5d665f}
+.pv2 .mapa-caja .am-agua{font-family:Inter,sans-serif;font-style:normal;letter-spacing:.2em;fill:#5d665f}
 
 /* la bici que recorre el viaje, en la misma tinta */
 .pv2 .mapa-caja .am-halo{fill:#f4f3ee;stroke:#2f3b33;stroke-width:1.6px}
@@ -62,6 +62,6 @@
 .pv2 .mapa-caja .am-lugares{opacity:0;transition:opacity .4s;pointer-events:none}
 .pv2 .mapa-caja .atlas-mundo[data-vista="pais"] .am-lugares.foco{opacity:1}
 .pv2 .mapa-caja .am-lugares circle{r:calc(var(--u,1)*2.6px);fill:#2f3b33;stroke:#f4f3ee;stroke-width:1.2px;vector-effect:non-scaling-stroke}
-.pv2 .mapa-caja .am-lugar{font-family:Montserrat,sans-serif;font-weight:500;font-size:calc(var(--u,1)*11px);fill:#2f3b33;paint-order:stroke;stroke:#f4f3ee;stroke-width:calc(var(--u,1)*3px);stroke-linejoin:round}
+.pv2 .mapa-caja .am-lugar{font-family:Inter,sans-serif;font-weight:500;font-size:calc(var(--u,1)*11px);fill:#2f3b33;paint-order:stroke;stroke:#f4f3ee;stroke-width:calc(var(--u,1)*3px);stroke-linejoin:round}
 .pv2 .mapa-caja .am-lugar--agua{font-style:italic;font-size:calc(var(--u,1)*10.5px);fill:#56727d;letter-spacing:.02em}
 .pv2 .mapa-caja .atlas-mundo[data-vista="pais"] .am-detalle.foco .am-rio{display:inline;stroke:#7f9aa5;stroke-opacity:.6;stroke-width:1px;stroke-dasharray:none}
