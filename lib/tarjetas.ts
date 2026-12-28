@@ -13,7 +13,7 @@ type Cartel = { sub?: string };
 type Trazo = { inicio: { lugar: string }; fin: { lugar: string } };
 
 // En las reseñas, la portada de la tarjeta es la foto del producto (la de su ficha en la reseña, 28/12/2026).
-function fotoProducto(e: Entry): string | undefined {
+export function fotoProducto(e: Entry): string | undefined {
   if (!e.path.startsWith('/resenas/')) return undefined;
   for (const b of e.blocks) {
     const m = b.type === 'html' && typeof b.value === 'string' && b.value.match(/class="bs-producto-foto"[^>]*>\s*(?:<a[^>]*>\s*)?<img[^>]+src="([^"]+)"/);
