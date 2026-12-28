@@ -406,5 +406,29 @@
   "credito": "Antartidae · CC BY-SA 4.0 · Wikimedia Commons",
   "enlace": "https://commons.wikimedia.org/wiki/File:Costa_Parque_Natural_Do%C3%B1ana.JPG",
   "alt": "Dunas con matorral y la playa de la costa de Doñana, junto al Atlántico"
+ },
+ "/rutas/camino-frances-en-bicicleta": {
+  "src": "/images/heroes/rutas-camino-frances-en-bicicleta.webp",
+  "credito": "Manuel Velazquez · CC BY 3.0 · Wikimedia Commons",
+  "enlace": "https://commons.wikimedia.org/wiki/File:CAMINO_DE_SANTIAGO_2012._Hacia_Cirauqui_-_panoramio.jpg",
+  "alt": "Peregrino por un camino de tierra entre viñas hacia Cirauqui, en Navarra"
+ },
+ "/rutas/camino-portugues-en-bicicleta": {
+  "src": "/images/heroes/rutas-camino-portugues-en-bicicleta.webp",
+  "credito": "John Hayes from San Antonio, Texas, USA · CC BY-SA 2.0 · Wikimedia Commons",
+  "enlace": "https://commons.wikimedia.org/wiki/File:P%C3%B3voa_de_Varzim%E2%80%93Esposende,_June_5,_2024_(53877225843).jpg",
+  "alt": "«Bom Caminho» pintado en una carretera del Camino Portugués por la costa, con un peregrino al fondo"
+ },
+ "/rutas/camino-del-norte-en-bicicleta": {
+  "src": "/images/heroes/rutas-camino-del-norte-en-bicicleta.webp",
+  "credito": "Hotelpalacion · CC BY-SA 4.0 · Wikimedia Commons",
+  "enlace": "https://commons.wikimedia.org/wiki/File:Acantilados_de_Alfoz_de_Lloredo_(To%C3%B1anes),_Camino_del_norte_costero.jpg",
+  "alt": "Acantilados de Alfoz de Lloredo, en Cantabria, con los Picos de Europa nevados al fondo"
+ },
+ "/rutas/camino-primitivo-en-bicicleta": {
+  "src": "/images/heroes/rutas-camino-primitivo-en-bicicleta.webp",
+  "credito": "Simon Burchell · CC BY-SA 4.0 · Wikimedia Commons",
+  "enlace": "https://commons.wikimedia.org/wiki/File:Camino_Primitivo,_Bedures,_Asturias.jpg",
+  "alt": "Senda del Camino Primitivo entre prados y montañas en Bedures, Tineo (Asturias)"
  }
 }
