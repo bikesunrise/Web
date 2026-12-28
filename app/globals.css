@@ -852,18 +852,26 @@ h1{font-family:var(--display)!important;font-weight:700!important;font-variation
 h2,h3{font-variation-settings:normal!important;letter-spacing:-.01em!important}
 h1,h2,h3{-webkit-hyphens:manual!important;hyphens:manual!important}
 /* Filtro de /rutas/ (components/RutasBrowser.tsx, 28/12/2026) */
-.rf-filtros{display:grid;gap:22px;margin:0 0 46px;padding:0 0 30px;border-bottom:1px solid #c9cbbd}
+/* Filtro de /rutas/ con el lenguaje orgánico de la web (29/12/2026): botones en forma de hoja, con las mismas
+   esquinas alternas que las fotos de las tarjetas (.cq-item), el número en un disco, el activo en verde con
+   sombra de papel y, debajo, una línea de ruta discontinua que serpentea como la del atlas. */
+.rf-filtros{display:grid;gap:22px;margin:0 0 46px;padding:0 0 34px;position:relative}
+.rf-filtros:after{content:'';position:absolute;left:0;right:0;bottom:0;height:14px;pointer-events:none;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='240' height='14' viewBox='0 0 240 14'%3E%3Cpath d='M0 8 C30 2 50 13 80 7 S130 1 160 8 S215 12 240 6' fill='none' stroke='%23a9ae99' stroke-width='1.6' stroke-linecap='round' stroke-dasharray='7 6'/%3E%3C/svg%3E") repeat-x left center/240px 14px}
 .rf-grupo{display:grid;grid-template-columns:190px 1fr;gap:14px;align-items:start}
-.rf-et{font:600 12px/1.4 Inter,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:#4f5a4f;padding-top:13px}
-.rf-grupo>div{display:flex;flex-wrap:wrap;gap:8px}
-.rf-grupo button{font:500 14px/1 Inter,sans-serif;color:#22352b;background:#fffdf6;border:1px solid #bfc5b3;border-radius:999px;padding:11px 16px;min-height:44px;cursor:pointer;transition:background .2s,border-color .2s}
-.rf-grupo button small{font-size:12px;color:#7a8070;margin-left:4px}
-.rf-grupo button:hover:not(:disabled){border-color:#2f503e}
-.rf-grupo button[aria-pressed=true]{background:#2f503e;border-color:#2f503e;color:#fff}
-.rf-grupo button[aria-pressed=true] small{color:#d7e2d8}
-.rf-grupo button:disabled{opacity:.4;cursor:default}
+.rf-et{font:600 12px/1.4 Inter,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:#4f5a4f;padding-top:14px}
+.rf-grupo>div{display:flex;flex-wrap:wrap;gap:10px 9px}
+.rf-grupo button{--rf-forma:4px 20px 4px 20px;display:inline-flex;align-items:center;gap:9px;font:500 14px/1 Inter,sans-serif;color:#22352b;background:#fbf8ef;border:1.5px solid #b3b9a6;border-radius:var(--rf-forma);padding:10px 12px 10px 17px;min-height:44px;cursor:pointer;transition:background .2s,border-color .2s,transform .25s cubic-bezier(.2,.8,.2,1),box-shadow .2s}
+.rf-grupo>div>button:nth-child(even){--rf-forma:20px 4px 20px 4px}
+.rf-grupo>div>button:first-child{padding-right:17px}
+.rf-grupo button small{display:inline-grid;place-items:center;min-width:24px;height:24px;padding:0 6px;border-radius:999px;background:#e8e3d1;font:600 12px/1 Inter,sans-serif;color:#5d6457}
+.rf-grupo button:hover:not(:disabled){border-color:#2f503e;background:#fffdf7;transform:translateY(-1px) rotate(-.6deg)}
+.rf-grupo>div>button:nth-child(even):hover:not(:disabled){transform:translateY(-1px) rotate(.6deg)}
+.rf-grupo button[aria-pressed=true]{background:#2f503e;border-color:#22352b;color:#fff;box-shadow:3px 3px 0 #d6cfb7}
+.rf-grupo button[aria-pressed=true] small{background:#f0a77f;color:#2b2016}
+.rf-grupo button:disabled{opacity:.5;cursor:default;border-style:dashed;background:transparent}
+.rf-grupo button:focus-visible{outline:2px solid #b55332;outline-offset:3px}
 .rf-total{margin:0;font:600 14px/1.4 Inter,sans-serif;color:#22352b;display:flex;gap:16px;align-items:center}
-.rf-quitar{font:500 14px/1 Inter,sans-serif;background:none;border:0;padding:8px 0;color:#2f503e;text-decoration:underline;text-underline-offset:3px;cursor:pointer}
+.rf-quitar{font:500 14px/1 Inter,sans-serif;background:none;border:0;padding:8px 0;color:#2f503e;text-decoration:underline wavy #b55332 1px;text-underline-offset:5px;cursor:pointer}
 .rf-item[hidden]{display:none}
 .rf-lugar{margin:0 0 10px;font:400 14px/1.5 Inter,sans-serif;color:#5d6457}
 .rf-datos{list-style:none;margin:0 0 14px;padding:0;display:flex;flex-wrap:wrap;gap:6px}
@@ -873,7 +881,7 @@ h1,h2,h3{-webkit-hyphens:manual!important;hyphens:manual!important}
 .rf-comparativas ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:10px 30px}
 .rf-comparativas a{display:block;padding:12px 0;border-bottom:1px solid #d9d8ca;color:#22352b;text-decoration:none;font:500 16px/1.4 Inter,sans-serif}
 .rf-comparativas a:hover{color:#2f503e;text-decoration:underline}
-@media(max-width:760px){.rf-grupo{grid-template-columns:1fr;gap:8px}.rf-et{padding-top:0}.rf-grupo>div{flex-wrap:nowrap;overflow-x:auto;margin:0 -20px;padding:0 20px 4px;scrollbar-width:none}.rf-grupo button{flex:0 0 auto}}
+@media(max-width:760px){.rf-grupo{grid-template-columns:1fr;gap:8px}.rf-et{padding-top:0}.rf-grupo>div{flex-wrap:nowrap;overflow-x:auto;margin:0 -20px;padding:0 20px 4px;scrollbar-width:none}.rf-grupo button{flex:0 0 auto}.rf-grupo>div{padding-top:3px;padding-bottom:8px}}
 .editorial-hero.archive-hero--corto{min-height:380px}
 .archive-hero--corto>div:first-child{padding:70px 32px 64px}
 .archive-hero--corto h1{margin:22px 0 16px}
