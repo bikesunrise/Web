@@ -850,3 +850,31 @@ main:not(.illustrated-story) .magazine-body .editorial-chapter>header .chapter-n
 h1{font-family:var(--display)!important;font-weight:700!important;font-variation-settings:normal!important;letter-spacing:-.02em!important}
 h2,h3{font-variation-settings:normal!important;letter-spacing:-.01em!important}
 h1,h2,h3{-webkit-hyphens:manual!important;hyphens:manual!important}
+/* Filtro de /rutas/ (components/RutasBrowser.tsx, 28/12/2026) */
+.rf-filtros{display:grid;gap:22px;margin:0 0 46px;padding:0 0 30px;border-bottom:1px solid #c9cbbd}
+.rf-grupo{display:grid;grid-template-columns:190px 1fr;gap:14px;align-items:start}
+.rf-et{font:600 12px/1.4 Inter,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:#4f5a4f;padding-top:13px}
+.rf-grupo>div{display:flex;flex-wrap:wrap;gap:8px}
+.rf-grupo button{font:500 14px/1 Inter,sans-serif;color:#22352b;background:#fffdf6;border:1px solid #bfc5b3;border-radius:999px;padding:11px 16px;min-height:44px;cursor:pointer;transition:background .2s,border-color .2s}
+.rf-grupo button small{font-size:12px;color:#7a8070;margin-left:4px}
+.rf-grupo button:hover:not(:disabled){border-color:#2f503e}
+.rf-grupo button[aria-pressed=true]{background:#2f503e;border-color:#2f503e;color:#fff}
+.rf-grupo button[aria-pressed=true] small{color:#d7e2d8}
+.rf-grupo button:disabled{opacity:.4;cursor:default}
+.rf-total{margin:0;font:600 14px/1.4 Inter,sans-serif;color:#22352b;display:flex;gap:16px;align-items:center}
+.rf-quitar{font:500 14px/1 Inter,sans-serif;background:none;border:0;padding:8px 0;color:#2f503e;text-decoration:underline;text-underline-offset:3px;cursor:pointer}
+.rf-item[hidden]{display:none}
+.rf-lugar{margin:0 0 10px;font:400 14px/1.5 Inter,sans-serif;color:#5d6457}
+.rf-datos{list-style:none;margin:0 0 14px;padding:0;display:flex;flex-wrap:wrap;gap:6px}
+.rf-datos li{font:500 13px/1 Inter,sans-serif;color:#22352b;background:#e6e3d4;border-radius:4px;padding:7px 9px}
+.rf-comparativas{margin-top:80px;padding-top:34px;border-top:1px solid #c9cbbd}
+.rf-comparativas h2{font:600 clamp(24px,2.4vw,32px)/1.2 Outfit,sans-serif;margin:0 0 16px;color:#22352b}
+.rf-comparativas ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:10px 30px}
+.rf-comparativas a{display:block;padding:12px 0;border-bottom:1px solid #d9d8ca;color:#22352b;text-decoration:none;font:500 16px/1.4 Inter,sans-serif}
+.rf-comparativas a:hover{color:#2f503e;text-decoration:underline}
+@media(max-width:760px){.rf-grupo{grid-template-columns:1fr;gap:8px}.rf-et{padding-top:0}.rf-grupo>div{flex-wrap:nowrap;overflow-x:auto;margin:0 -20px;padding:0 20px 4px;scrollbar-width:none}.rf-grupo button{flex:0 0 auto}}
+.editorial-hero.archive-hero--corto{min-height:380px}
+.archive-hero--corto>div:first-child{padding:70px 32px 64px}
+.archive-hero--corto h1{margin:22px 0 16px}
+.archive-hero--corto+.archive-content{padding-top:56px}
+@media(max-width:640px){.editorial-hero.archive-hero--corto{min-height:300px}.archive-hero--corto>div:first-child{padding:64px 22px 48px}.archive-hero--corto+.archive-content{padding-top:36px}}
