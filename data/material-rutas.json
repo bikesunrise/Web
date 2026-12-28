@@ -1,42 +1,56 @@
 {
-  "_nota": "Reseñas que se enlazan al final de cada guía o página de material (bloque «Material para esta ruta», components/MaterialRuta.tsx). Cada motivo sale de un dato ya publicado en esa guía. 28/12/2026.",
+  "_nota": "Reseñas que se enlazan al final de cada guía o página de material (bloque «Material para esta ruta», components/MaterialRuta.tsx). Cada motivo sale de un dato ya publicado en esa guía. 28/12/2026; ampliado con la tanda 3 de reseñas el mismo día.",
   "/rutas/via-verde-santander-mediterraneo": [
     ["/resenas/lifestraw-filtro-personal-opiniones", "Entre Soria y Calatayud y en las parameras de Teruel hay tramos largos sin fuentes seguras."],
     ["/resenas/camelbak-mule-12-opiniones", "Para llevar 3 litros más en los tramos sin fuentes."],
     ["/resenas/glangeh-luces-bicicleta-opiniones", "8 de los 11 túneles entre Caudiel y Algimia no tienen luz."],
-    ["/resenas/vaude-aqua-back-opiniones", "La guía recomienda bici de gravel, trekking o montaña con alforjas."]
+    ["/resenas/vaude-aqua-back-opiniones", "La guía recomienda bici de gravel, trekking o montaña con alforjas."],
+    ["/resenas/blackburn-outpost-cargo-cage-opiniones", "Un soporte en la horquilla para agua extra entre Soria y Calatayud y en las parameras de Teruel."]
   ],
   "/rutas/transandalus-en-bicicleta": [
     ["/resenas/garmin-varia-rtl515-opiniones", "El tramo Fuente Obejuna–Alanís tiene 51 km de asfalto, buena parte por la A-447."],
     ["/resenas/camelbak-mule-12-opiniones", "En julio y agosto puede hacer mucho calor: agua de sobra."],
     ["/resenas/rhinowalk-bolsa-manillar-12l-opiniones", "La asociación recomienda una bolsa de manillar para lo de uso frecuente."],
-    ["/resenas/zefal-z-adventure-r17-opiniones", "La asociación también recomienda una bolsa trasera o alforjas pequeñas."]
+    ["/resenas/zefal-z-adventure-r17-opiniones", "La asociación también recomienda una bolsa trasera o alforjas pequeñas."],
+    ["/resenas/garmin-edge-540-opiniones", "76 tramos sin señalizar: se sigue con los tracks gratuitos de la asociación."],
+    ["/resenas/buff-original-ecostretch-opiniones", "De mediados de julio a mediados de agosto puede hacer mucho calor."]
   ],
   "/rutas/transnevada-en-bicicleta": [
     ["/resenas/amzoon-mini-bomba-opiniones", "La etapa 3 tiene 76,8 km sin pueblos en el trazado."],
     ["/resenas/muc-off-kit-tubeless-opiniones", "Para reparar un pinchazo tubeless en los arenales y las pistas."],
-    ["/resenas/bigblue-cargador-solar-28w-opiniones", "Varios días con pocos enchufes si duermes en tienda."]
+    ["/resenas/bigblue-cargador-solar-28w-opiniones", "Varios días con pocos enchufes si duermes en tienda."],
+    ["/resenas/jetboil-flash-opiniones", "La etapa 3 tiene 76,8 km sin pueblos en el trazado: cocina tú."],
+    ["/resenas/zefal-cyclop-espejo-opiniones", "La etapa 3 cruza la A-337 del Puerto de la Ragua con mucha precaución."]
   ],
   "/rutas/transpirenaica-en-bicicleta": [
     ["/resenas/anker-power-bank-20000-87w-opiniones", "La guía recomienda llevar una batería externa o un panel solar."],
     ["/resenas/bigblue-cargador-solar-28w-opiniones", "El panel, para los días seguidos sin enchufe."],
-    ["/resenas/sea-to-summit-aeros-almohada-opiniones", "Para dormir mejor en campings y albergues de montaña."]
+    ["/resenas/sea-to-summit-aeros-almohada-opiniones", "Para dormir mejor en campings y albergues de montaña."],
+    ["/resenas/sea-to-summit-reactor-extreme-opiniones", "En julio, a 2.000 m, la máxima media es de unos 18 °C: las noches son frescas."],
+    ["/resenas/sea-to-summit-evac-13-litros-opiniones", "La guía pide impermeable aunque sea verano: lo demás, en bolsa estanca."],
+    ["/resenas/cateye-ampp-400-opiniones", "Luces delantera y trasera para la niebla, la lluvia y las bajadas con poca luz."]
   ],
   "/rutas/via-de-la-plata-en-bicicleta": [
     ["/resenas/abus-bordo-6000k-opiniones", "Un candado para dejar la bici en los albergues."],
     ["/resenas/apple-airtag-bicicleta-opiniones", "Para saber dónde está la bici en los 182 albergues y lugares de acogida."],
     ["/resenas/continental-contact-plus-opiniones", "Para los tramos de asfalto y pistas buenas con carga."],
-    ["/resenas/vaude-aqua-back-opiniones", "Alforjas que se sacan en un segundo para entrar al albergue."]
+    ["/resenas/vaude-aqua-back-opiniones", "Alforjas que se sacan en un segundo para entrar al albergue."],
+    ["/resenas/slime-liquido-antipinchazos-camaras-opiniones", "Hay tramos de piedra suelta, arena o barro."],
+    ["/resenas/sks-speedrocker-guardabarros-opiniones", "Guardabarros para los tramos de barro."]
   ],
   "/rutas/camino-frances-en-bicicleta": [
     ["/resenas/abus-bordo-6000k-opiniones", "Un candado para dejar la bici en los albergues."],
     ["/resenas/apple-airtag-bicicleta-opiniones", "Para saber dónde está la bici cuando duerme fuera de tu vista."],
-    ["/resenas/vaude-aqua-back-opiniones", "La guía propone ir con alforjas o bolsas de bikepacking."]
+    ["/resenas/vaude-aqua-back-opiniones", "La guía propone ir con alforjas o bolsas de bikepacking."],
+    ["/resenas/chamois-buttr-crema-badana-opiniones", "De 7 a 10 días seguidos sobre el sillín si vas cargado."],
+    ["/resenas/shimano-pd-eh500-pedales-opiniones", "Repechos cortos muy empinados y bajadas con piedra suelta: pedal mixto."]
   ],
   "/rutas/camino-del-cid-en-bicicleta": [
     ["/resenas/topeak-tetrarack-m2-opiniones", "Ruta de caminos y senderos: un portabultos para bicis de montaña sin anclajes."],
     ["/resenas/rhinowalk-bolsa-manillar-12l-opiniones", "Una bolsa de manillar deja la bici estrecha en los senderos."],
-    ["/resenas/amzoon-mini-bomba-opiniones", "Para los pinchazos en los caminos con piedra suelta."]
+    ["/resenas/amzoon-mini-bomba-opiniones", "Para los pinchazos en los caminos con piedra suelta."],
+    ["/resenas/wahoo-elemnt-bolt-3-opiniones", "Unos 1.386 km en 25 etapas: un GPS con track para cada una."],
+    ["/resenas/shimano-pd-m520-pedales-opiniones", "Pistas, caminos con piedra suelta y senderos: el pie no se sale enganchado."]
   ],
   "/rutas/via-verde-de-la-sierra": [
     ["/resenas/glangeh-luces-bicicleta-opiniones", "Los túneles 11 a 15 no tienen luz: lleva la tuya."],
@@ -53,63 +67,91 @@
   ],
   "/rutas/camino-de-invierno-en-bicicleta": [
     ["/resenas/unigear-bolsa-estanca-opiniones", "La Xunta avisa de inundaciones al salir de Monforte en época de lluvias."],
-    ["/resenas/apple-airtag-bicicleta-opiniones", "Para saber dónde está la bici en los albergues."]
+    ["/resenas/apple-airtag-bicicleta-opiniones", "Para saber dónde está la bici en los albergues."],
+    ["/resenas/sea-to-summit-evac-13-litros-opiniones", "En época de lluvias se inundan los tramos llanos al salir de Monforte."]
   ],
   "/equipo-cicloturismo": [
     ["/resenas/vaude-aqua-back-opiniones", "Alforjas traseras impermeables de 48 litros."],
     ["/resenas/msr-hubba-hubba-bikepack-2-opiniones", "Tienda de dos plazas pensada para la bici."],
     ["/resenas/garmin-varia-rtl515-opiniones", "Radar trasero para las carreteras."],
-    ["/resenas/amzoon-mini-bomba-opiniones", "Mini bomba con manómetro."]
+    ["/resenas/amzoon-mini-bomba-opiniones", "Mini bomba con manómetro."],
+    ["/resenas/kryptonite-evolution-mini-7-opiniones", "Candado en U con cable de 1,2 m."],
+    ["/resenas/shimano-pd-eh500-pedales-opiniones", "Pedales SPD por un lado y plataforma por el otro."],
+    ["/resenas/abus-macator-casco-opiniones", "Casco ventilado: 5 entradas y 8 salidas de aire."],
+    ["/resenas/sks-speedrocker-guardabarros-opiniones", "Guardabarros para gravel sin anclajes."]
   ],
   "/bolsas-bikepacking": [
     ["/resenas/zefal-z-adventure-r17-opiniones", "Bolsa de sillín de 8 a 17 litros."],
     ["/resenas/rhinowalk-bolsa-manillar-12l-opiniones", "Bolsa de manillar de 12 litros con saco separable."],
-    ["/resenas/unigear-bolsa-estanca-opiniones", "Bolsa estanca para lo que no se puede mojar."]
+    ["/resenas/unigear-bolsa-estanca-opiniones", "Bolsa estanca para lo que no se puede mojar."],
+    ["/resenas/deuter-cabezon-sb-16-opiniones", "Bolsa de sillín de 16 litros en dos piezas."],
+    ["/resenas/nasjac-bolsa-cuadro-opiniones", "Bolsa de cuadro de 1 litro y 175 g."],
+    ["/resenas/blackburn-outpost-cargo-cage-opiniones", "Soporte de horquilla para 4 kg."]
   ],
   "/bolsas-de-sillin-para-bikepacking": [
-    ["/resenas/zefal-z-adventure-r17-opiniones", "De 8 a 17 litros, 5 kg de carga y cierre enrollable."]
+    ["/resenas/zefal-z-adventure-r17-opiniones", "De 8 a 17 litros, 5 kg de carga y cierre enrollable."],
+    ["/resenas/deuter-cabezon-sb-16-opiniones", "16 litros, bolsa estanca que se saca y 580 g."]
   ],
   "/bolsas-de-cuadro-para-bikepacking": [
     ["/resenas/rhinowalk-bolsa-manillar-12l-opiniones", "Para lo ligero y voluminoso, en el manillar."],
-    ["/resenas/zefal-z-adventure-r17-opiniones", "Para la ropa y el saco, detrás del sillín."]
+    ["/resenas/zefal-z-adventure-r17-opiniones", "Para la ropa y el saco, detrás del sillín."],
+    ["/resenas/nasjac-bolsa-cuadro-opiniones", "1 litro bajo el tubo superior, 175 g."]
   ],
   "/tienda-de-campana-para-cicloturismo": [
     ["/resenas/msr-hubba-hubba-bikepack-2-opiniones", "Varillas cortas y bolsa para llevarla en el manillar."],
-    ["/resenas/helinox-chair-zero-opiniones", "Silla de 509 g para las tardes de campamento."]
+    ["/resenas/helinox-chair-zero-opiniones", "Silla de 509 g para las tardes de campamento."],
+    ["/resenas/naturehike-mongar-2-opiniones", "Tienda de dos plazas con dos puertas."]
   ],
   "/esterilla-de-bikepacking-y-cicloturismo": [
     ["/resenas/trinordic-esterilla-hinchable-opiniones", "Hinchable barata para acampar en verano."],
-    ["/resenas/sea-to-summit-aeros-almohada-opiniones", "Almohada de 57 g para completar el sistema de dormir."]
+    ["/resenas/sea-to-summit-aeros-almohada-opiniones", "Almohada de 57 g para completar el sistema de dormir."],
+    ["/resenas/sea-to-summit-ultralight-autohinchable-opiniones", "Autohinchable para no soplar al llegar."],
+    ["/resenas/therm-a-rest-z-seat-opiniones", "Asiento plegable de espuma para las paradas."]
   ],
   "/saco-de-dormir-para-bikepacking": [
     ["/resenas/unigear-bolsa-estanca-opiniones", "Para que el saco llegue seco aunque llueva."],
-    ["/resenas/sea-to-summit-aeros-almohada-opiniones", "Almohada de 57 g."]
+    ["/resenas/sea-to-summit-aeros-almohada-opiniones", "Almohada de 57 g."],
+    ["/resenas/naturehike-saco-plumon-opiniones", "Saco de plumón ligero."],
+    ["/resenas/sea-to-summit-reactor-extreme-opiniones", "Forro térmico de 304 g para sumar abrigo al saco."]
   ],
   "/herramientas/filtro-de-agua-para-bikepacking": [
     ["/resenas/sawyer-squeeze-opiniones", "Filtro para el uso diario que llena botellas."],
     ["/resenas/lifestraw-filtro-personal-opiniones", "Pajita filtrante de 46 g para emergencias."],
-    ["/resenas/camelbak-mule-12-opiniones", "Mochila con 3 litros para los tramos sin fuentes."]
+    ["/resenas/camelbak-mule-12-opiniones", "Mochila con 3 litros para los tramos sin fuentes."],
+    ["/resenas/katadyn-befree-opiniones", "Filtro en botella blanda para beber al momento."],
+    ["/resenas/hydrapak-seeker-3-litros-opiniones", "Bolsa de 3 litros para cargar agua extra."]
   ],
   "/portaequipaje-bicicleta": [
     ["/resenas/topeak-tetrarack-m2-opiniones", "Portabultos para bicis de montaña sin anclajes."],
-    ["/resenas/vaude-aqua-back-opiniones", "Alforjas para colgar en el portabultos."]
+    ["/resenas/vaude-aqua-back-opiniones", "Alforjas para colgar en el portabultos."],
+    ["/resenas/topeak-mtx-trunkbag-dxp-opiniones", "Bolsa con alforjas para portabultos MTX 2.0."],
+    ["/resenas/blackburn-outpost-cargo-cage-opiniones", "Carga en la horquilla sin portabultos delantero."]
   ],
   "/mejores-alforjas-para-bicicleta": [
-    ["/resenas/vaude-aqua-back-opiniones", "48 litros el par, 25 kg y enganche QMR 2.0."]
+    ["/resenas/vaude-aqua-back-opiniones", "48 litros el par, 25 kg y enganche QMR 2.0."],
+    ["/resenas/topeak-mtx-trunkbag-dxp-opiniones", "Bolsa de portabultos con alforjas que se despliegan: 19,4 litros."]
   ],
   "/rutas/via-verde-del-aceite": [
     ["/resenas/camelbak-mule-12-opiniones", "Los olivares dan poca sombra y Vado-Jaén queda a más de 7 km del pueblo más cercano."],
     ["/resenas/glangeh-luces-bicicleta-opiniones", "Hay 4 túneles: lleva luces en la bici."],
-    ["/resenas/vaude-aqua-back-opiniones", "Para hacerla en dos o tres días con alforjas."]
+    ["/resenas/vaude-aqua-back-opiniones", "Para hacerla en dos o tres días con alforjas."],
+    ["/resenas/elite-fly-tex-bidon-opiniones", "Poca sombra entre olivares: agua de sobra, sobre todo entre Martos y Alcaudete."]
   ],
   "/rutas/via-verde-val-de-zafan": [
     ["/resenas/glangeh-luces-bicicleta-opiniones", "44 túneles: la ficha oficial recomienda llevar luz."],
     ["/resenas/blukar-linterna-frontal-opiniones", "Una frontal de apoyo para los túneles largos."],
-    ["/resenas/camelbak-mule-12-opiniones", "Entre Bot y la Fontcalda no hay fuentes."]
+    ["/resenas/camelbak-mule-12-opiniones", "Entre Bot y la Fontcalda no hay fuentes."],
+    ["/resenas/cateye-ampp-400-opiniones", "La ficha recomienda linterna, frontal o luces en la bici para los 44 túneles."]
   ],
   "/rutas/canal-de-castilla-en-bicicleta": [
     ["/resenas/continental-contact-plus-opiniones", "El camino de sirga es de tierra: mejor con ruedas anchas."],
     ["/resenas/vaude-aqua-back-opiniones", "Para hacer los tres ramales en tres o cuatro días con alforjas."],
-    ["/resenas/amzoon-mini-bomba-opiniones", "El Ramal de Campos es el más solitario: lleva con qué arreglar un pinchazo."]
+    ["/resenas/amzoon-mini-bomba-opiniones", "El Ramal de Campos es el más solitario: lleva con qué arreglar un pinchazo."],
+    ["/resenas/camelbak-podium-chill-opiniones", "Tierra de Campos no tiene apenas sombra y en verano hace calor."],
+    ["/resenas/topeak-mtx-trunkbag-dxp-opiniones", "Se hace por ramales o entera en tres o cuatro días: carga para un viaje corto."]
+  ],
+  "/rutas/via-verde-ojos-negros": [
+    ["/resenas/naturehike-mongar-2-opiniones", "La guía dice que es muy fácil practicar la acampada libre."],
+    ["/resenas/naturehike-saco-plumon-opiniones", "Para dormir fuera y abaratar el viaje."]
   ]
 }
