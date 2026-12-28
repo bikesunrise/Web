@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="Bikesunrise" xmlns="http://www.topografix.com/GPX/1/1">
+  <metadata>
+    <name>Vía Verde de Alcoi (Alcoy) en bicicleta: túneles, Pont de les Set Llunes y mapa</name>
+    <desc>Traza de OpenStreetMap (© colaboradores de OpenStreetMap, ODbL). Altitudes: EU-DEM vía OpenTopoData. Bikesunrise.</desc>
+    <copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+  </metadata>
+  <trk><name>Vía Verde de Alcoi (Alcoy) en bicicleta: túneles, Pont de les Set Llunes y mapa</name><trkseg>
+      <trkpt lat="38.68681" lon="-0.49435"><ele>604</ele></trkpt>
+      <trkpt lat="38.68617" lon="-0.49655"><ele>606</ele></trkpt>
+      <trkpt lat="38.68572" lon="-0.49878"><ele>612</ele></trkpt>
+      <trkpt lat="38.68575" lon="-0.50107"><ele>617</ele></trkpt>
+      <trkpt lat="38.68585" lon="-0.50339"><ele>627</ele></trkpt>
+      <trkpt lat="38.68468" lon="-0.50654"><ele>633</ele></trkpt>
+      <trkpt lat="38.68355" lon="-0.50827"><ele>634</ele></trkpt>
+      <trkpt lat="38.68176" lon="-0.50794"><ele>633</ele></trkpt>
+      <trkpt lat="38.67836" lon="-0.50598"><ele>637</ele></trkpt>
+      <trkpt lat="38.67714" lon="-0.5043"><ele>636</ele></trkpt>
+      <trkpt lat="38.67692" lon="-0.50207"><ele>639</ele></trkpt>
+      <trkpt lat="38.67692" lon="-0.49933"><ele>647</ele></trkpt>
+      <trkpt lat="38.67694" lon="-0.49693"><ele>653</ele></trkpt>
+      <trkpt lat="38.67737" lon="-0.49452"><ele>657</ele></trkpt>
+      <trkpt lat="38.67806" lon="-0.49151"><ele>662</ele></trkpt>
+      <trkpt lat="38.67846" lon="-0.48909"><ele>666</ele></trkpt>
+      <trkpt lat="38.67821" lon="-0.48674"><ele>671</ele></trkpt>
+      <trkpt lat="38.67791" lon="-0.48422"><ele>676</ele></trkpt>
+      <trkpt lat="38.67852" lon="-0.4818"><ele>681</ele></trkpt>
+      <trkpt lat="38.6792" lon="-0.47962"><ele>685</ele></trkpt>
+      <trkpt lat="38.67861" lon="-0.47722"><ele>690</ele></trkpt>
+      <trkpt lat="38.67722" lon="-0.47567"><ele>701</ele></trkpt>
+      <trkpt lat="38.6759" lon="-0.47392"><ele>708</ele></trkpt>
+      <trkpt lat="38.67535" lon="-0.47145"><ele>726</ele></trkpt>
+      <trkpt lat="38.67463" lon="-0.46915"><ele>750</ele></trkpt>
+      <trkpt lat="38.67211" lon="-0.46572"><ele>766</ele></trkpt>
+      <trkpt lat="38.67055" lon="-0.46436"><ele>767</ele></trkpt>
+      <trkpt lat="38.66844" lon="-0.46431"><ele>781</ele></trkpt>
+      <trkpt lat="38.6665" lon="-0.46427"><ele>785</ele></trkpt>
+      <trkpt lat="38.66426" lon="-0.46373"><ele>779</ele></trkpt>
+      <trkpt lat="38.66224" lon="-0.46251"><ele>775</ele></trkpt>
+      <trkpt lat="38.66" lon="-0.46158"><ele>779</ele></trkpt>
+      <trkpt lat="38.65784" lon="-0.46166"><ele>774</ele></trkpt>
+      <trkpt lat="38.65644" lon="-0.46321"><ele>766</ele></trkpt>
+      <trkpt lat="38.65493" lon="-0.46495"><ele>763</ele></trkpt>
+      <trkpt lat="38.65308" lon="-0.46549"><ele>766</ele></trkpt>
+      <trkpt lat="38.64922" lon="-0.46635"><ele>772</ele></trkpt>
+      <trkpt lat="38.64632" lon="-0.46657"><ele>777</ele></trkpt>
+      <trkpt lat="38.64461" lon="-0.46739"><ele>784</ele></trkpt>
+      <trkpt lat="38.64366" lon="-0.46975"><ele>790</ele></trkpt>
+      <trkpt lat="38.64307" lon="-0.47443"><ele>795</ele></trkpt>
+      <trkpt lat="38.64275" lon="-0.47701"><ele>800</ele></trkpt>
+      <trkpt lat="38.64245" lon="-0.47954"><ele>807</ele></trkpt>
+      <trkpt lat="38.6421" lon="-0.48194"><ele>813</ele></trkpt>
+      <trkpt lat="38.64115" lon="-0.48583"><ele>820</ele></trkpt>
+      <trkpt lat="38.64054" lon="-0.48844"><ele>828</ele></trkpt>
+      <trkpt lat="38.64038" lon="-0.49102"><ele>835</ele></trkpt>
+      <trkpt lat="38.64078" lon="-0.49331"><ele>842</ele></trkpt>
+      <trkpt lat="38.64051" lon="-0.49531"><ele>847</ele></trkpt>
+      <trkpt lat="38.63979" lon="-0.49796"><ele>852</ele></trkpt>
+      <trkpt lat="38.63921" lon="-0.5001"><ele>856</ele></trkpt>
+      <trkpt lat="38.63862" lon="-0.50228"><ele>859</ele></trkpt>
+      <trkpt lat="38.63709" lon="-0.50793"><ele>858</ele></trkpt>
+      <trkpt lat="38.63638" lon="-0.51035"><ele>856</ele></trkpt>
+      <trkpt lat="38.63531" lon="-0.51302"><ele>852</ele></trkpt>
+      <trkpt lat="38.63443" lon="-0.51516"><ele>847</ele></trkpt>
+      <trkpt lat="38.63354" lon="-0.51738"><ele>842</ele></trkpt>
+      <trkpt lat="38.63252" lon="-0.51979"><ele>836</ele></trkpt>
+      <trkpt lat="38.63153" lon="-0.52188"><ele>827</ele></trkpt>
+      <trkpt lat="38.63101" lon="-0.52464"><ele>821</ele></trkpt>
+      <trkpt lat="38.62973" lon="-0.53068"><ele>813</ele></trkpt>
+      <trkpt lat="38.62881" lon="-0.53432"><ele>805</ele></trkpt>
+      <trkpt lat="38.62756" lon="-0.53653"><ele>796</ele></trkpt>
+      <trkpt lat="38.62735" lon="-0.54057"><ele>790</ele></trkpt>
+      <trkpt lat="38.62602" lon="-0.54193"><ele>783</ele></trkpt>
+      <trkpt lat="38.62582" lon="-0.54304"><ele>780</ele></trkpt>
+      <trkpt lat="38.62596" lon="-0.54416"><ele>777</ele></trkpt>
+      <trkpt lat="38.62728" lon="-0.54571"><ele>777</ele></trkpt>
+      <trkpt lat="38.62673" lon="-0.54631"><ele>776</ele></trkpt>
+      <trkpt lat="38.62665" lon="-0.55066"><ele>773</ele></trkpt>
+      <trkpt lat="38.62659" lon="-0.55423"><ele>768</ele></trkpt>
+      <trkpt lat="38.6265" lon="-0.55708"><ele>763</ele></trkpt>
+      <trkpt lat="38.62604" lon="-0.55953"><ele>759</ele></trkpt>
+      <trkpt lat="38.62504" lon="-0.562"><ele>756</ele></trkpt>
+  </trkseg></trk>
+</gpx>

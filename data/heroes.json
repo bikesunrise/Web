@@ -562,5 +562,23 @@
   "credito": "Aitor Fdez-Ceballos · CC BY-SA 4.0 · Wikimedia Commons",
   "enlace": "https://commons.wikimedia.org/wiki/File:Cerro_del_hierro_2014_-_04.JPG",
   "alt": "Agujas de roca del Cerro del Hierro, final de la Vía Verde de la Sierra Norte de Sevilla"
+ },
+ "/rutas/via-verde-de-alcoi": {
+  "src": "/images/heroes/rutas-via-verde-de-alcoi.webp",
+  "credito": "mandoft · CC BY-SA 2.0 · Wikimedia Commons",
+  "enlace": "https://commons.wikimedia.org/wiki/File:Pont_de_les_Set_Llunes.jpg",
+  "alt": "Pont de les Set Llunes, el viaducto de la Vía Verde de Alcoi"
+ },
+ "/rutas/via-verde-vegas-del-guadiana": {
+  "src": "/images/heroes/rutas-via-verde-vegas-del-guadiana.webp",
+  "credito": "Mokinsky · Public domain · Wikimedia Commons",
+  "enlace": "https://commons.wikimedia.org/wiki/File:Vegas_guadiana_102.JPG",
+  "alt": "Ciclista en la Vía Verde de las Vegas del Guadiana"
+ },
+ "/rutas/via-verde-sierra-de-alcaraz": {
+  "src": "/images/heroes/rutas-via-verde-sierra-de-alcaraz.webp",
+  "credito": "Marczoutendijk · CC BY-SA 4.0 · Wikimedia Commons",
+  "enlace": "https://commons.wikimedia.org/wiki/File:Church_and_Cityhall_in_Alcaraz.jpg",
+  "alt": "Iglesia de la Santísima Trinidad y ayuntamiento en la plaza Mayor de Alcaraz"
  }
 }

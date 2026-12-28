@@ -191,6 +191,18 @@
     ["/resenas/camelbak-mule-12-opiniones", "La Junta pide llevar agua y protección solar."],
     ["/resenas/amzoon-mini-bomba-opiniones", "La Junta recomienda llevar un kit de reparación de la bici."]
   ],
+  "/rutas/via-verde-de-alcoi": [
+    ["/resenas/mejores-luces-para-viajar-en-bici", "Tres túneles largos seguidos en la Font Roja, dos de 900 y 1.000 m."],
+    ["/resenas/blukar-linterna-frontal-opiniones", "La FFE no dice si los túneles largos tienen luz: mejor llevar una de reserva."]
+  ],
+  "/rutas/via-verde-vegas-del-guadiana": [
+    ["/resenas/camelbak-mule-12-opiniones", "Madrigalejo, a 4 km de la vía, es el único pueblo con comida y cama que cita la FFE."],
+    ["/resenas/uraqt-chaleco-reflectante-opiniones", "Hay dos tramos por pistas compartidas con vehículos y el cruce de la BA-060."]
+  ],
+  "/rutas/via-verde-sierra-de-alcaraz": [
+    ["/resenas/mejores-luces-para-viajar-en-bici", "Antes de El Jardín no todos los túneles tienen luz."],
+    ["/resenas/uraqt-chaleco-reflectante-opiniones", "Casi 4 km por el arcén de la N-322 en el desvío de Balazote."]
+  ],
   "/rutas/via-verde-del-noroeste": [
     ["/resenas/camelbak-mule-12-opiniones", "Entre Alguazas y Mula los «badlands» casi no tienen sombra: lleva al menos dos litros de agua."],
     ["/resenas/mejores-luces-para-viajar-en-bici", "Seis túneles, el más largo de unos 200 m."],
