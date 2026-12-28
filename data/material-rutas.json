@@ -1,5 +1,5 @@
 {
-  "_nota": "Reseñas que se enlazan al final de cada guía o página de material (bloque «Material para esta ruta», components/MaterialRuta.tsx). Cada motivo sale de un dato ya publicado en esa guía. 28/12/2026; ampliado con la tanda 3 de reseñas el mismo día.",
+  "_nota": "Reseñas que se enlazan al final de cada guía o página de material (bloque «Material para esta ruta», components/MaterialRuta.tsx). Cada motivo sale de un dato ya publicado en esa guía. 28/12/2026; ampliado con la tanda 3 de reseñas el mismo día; con las comparativas «mejor X» el mismo día.",
   "/rutas/via-verde-santander-mediterraneo": [
     ["/resenas/lifestraw-filtro-personal-opiniones", "Entre Soria y Calatayud y en las parameras de Teruel hay tramos largos sin fuentes seguras."],
     ["/resenas/camelbak-mule-12-opiniones", "Para llevar 3 litros más en los tramos sin fuentes."],
@@ -13,14 +13,17 @@
     ["/resenas/rhinowalk-bolsa-manillar-12l-opiniones", "La asociación recomienda una bolsa de manillar para lo de uso frecuente."],
     ["/resenas/zefal-z-adventure-r17-opiniones", "La asociación también recomienda una bolsa trasera o alforjas pequeñas."],
     ["/resenas/garmin-edge-540-opiniones", "76 tramos sin señalizar: se sigue con los tracks gratuitos de la asociación."],
-    ["/resenas/buff-original-ecostretch-opiniones", "De mediados de julio a mediados de agosto puede hacer mucho calor."]
+    ["/resenas/buff-original-ecostretch-opiniones", "De mediados de julio a mediados de agosto puede hacer mucho calor."],
+    ["/resenas/mejor-gps-para-bicicleta-de-viaje", "No está señalizada: se sigue con el track. Cinco GPS comparados."],
+    ["/resenas/mejor-multiherramienta-para-viajar-en-bici", "76 tramos por pistas y caminos, lejos de talleres."]
   ],
   "/rutas/transnevada-en-bicicleta": [
     ["/resenas/amzoon-mini-bomba-opiniones", "La etapa 3 tiene 76,8 km sin pueblos en el trazado."],
     ["/resenas/muc-off-kit-tubeless-opiniones", "Para reparar un pinchazo tubeless en los arenales y las pistas."],
     ["/resenas/bigblue-cargador-solar-28w-opiniones", "Varios días con pocos enchufes si duermes en tienda."],
     ["/resenas/jetboil-flash-opiniones", "La etapa 3 tiene 76,8 km sin pueblos en el trazado: cocina tú."],
-    ["/resenas/zefal-cyclop-espejo-opiniones", "La etapa 3 cruza la A-337 del Puerto de la Ragua con mucha precaución."]
+    ["/resenas/zefal-cyclop-espejo-opiniones", "La etapa 3 cruza la A-337 del Puerto de la Ragua con mucha precaución."],
+    ["/resenas/mejor-gps-para-bicicleta-de-viaje", "La etapa 3 tiene 76,8 km y +1.860 m: el mapa en el manillar ayuda."]
   ],
   "/rutas/transpirenaica-en-bicicleta": [
     ["/resenas/anker-power-bank-20000-87w-opiniones", "La guía recomienda llevar una batería externa o un panel solar."],
@@ -36,7 +39,8 @@
     ["/resenas/continental-contact-plus-opiniones", "Para los tramos de asfalto y pistas buenas con carga."],
     ["/resenas/vaude-aqua-back-opiniones", "Alforjas que se sacan en un segundo para entrar al albergue."],
     ["/resenas/slime-liquido-antipinchazos-camaras-opiniones", "Hay tramos de piedra suelta, arena o barro."],
-    ["/resenas/sks-speedrocker-guardabarros-opiniones", "Guardabarros para los tramos de barro."]
+    ["/resenas/sks-speedrocker-guardabarros-opiniones", "Guardabarros para los tramos de barro."],
+    ["/resenas/mejor-bomba-para-viajar-en-bici", "Tramos de piedra suelta, arena o barro: una bomba con manómetro."]
   ],
   "/rutas/camino-frances-en-bicicleta": [
     ["/resenas/abus-bordo-6000k-opiniones", "Un candado para dejar la bici en los albergues."],
@@ -55,7 +59,8 @@
   "/rutas/via-verde-de-la-sierra": [
     ["/resenas/glangeh-luces-bicicleta-opiniones", "Los túneles 11 a 15 no tienen luz: lleva la tuya."],
     ["/resenas/blukar-linterna-frontal-opiniones", "Una frontal de apoyo para mirar el suelo dentro de los túneles."],
-    ["/resenas/unigear-bolsa-estanca-opiniones", "De diciembre a marzo llueve más."]
+    ["/resenas/unigear-bolsa-estanca-opiniones", "De diciembre a marzo llueve más."],
+    ["/resenas/mejores-luces-para-viajar-en-bici", "Los túneles 6, 7, 10, 11 y 14 no tienen luz: compara delanteras y frontales."]
   ],
   "/rutas/via-verde-del-plazaola": [
     ["/resenas/glangeh-luces-bicicleta-opiniones", "53 túneles: la fundación recomienda llevar luz."],
@@ -78,7 +83,12 @@
     ["/resenas/kryptonite-evolution-mini-7-opiniones", "Candado en U con cable de 1,2 m."],
     ["/resenas/shimano-pd-eh500-pedales-opiniones", "Pedales SPD por un lado y plataforma por el otro."],
     ["/resenas/abus-macator-casco-opiniones", "Casco ventilado: 5 entradas y 8 salidas de aire."],
-    ["/resenas/sks-speedrocker-guardabarros-opiniones", "Guardabarros para gravel sin anclajes."]
+    ["/resenas/sks-speedrocker-guardabarros-opiniones", "Guardabarros para gravel sin anclajes."],
+    ["/resenas/mejor-gps-para-bicicleta-de-viaje", "Cinco GPS comparados por batería, pantalla y peso."],
+    ["/resenas/mejor-candado-para-viajar-en-bici", "Plegable, en U o localizador: cuál llevar."],
+    ["/resenas/mejores-luces-para-viajar-en-bici", "Delantera, trasera y frontal para viajar."],
+    ["/resenas/mejor-bomba-para-viajar-en-bici", "Mini bomba, de pie o compresor."],
+    ["/resenas/mejor-multiherramienta-para-viajar-en-bici", "Qué herramienta arregla qué en un viaje."]
   ],
   "/bolsas-bikepacking": [
     ["/resenas/zefal-z-adventure-r17-opiniones", "Bolsa de sillín de 8 a 17 litros."],
@@ -141,7 +151,8 @@
     ["/resenas/glangeh-luces-bicicleta-opiniones", "44 túneles: la ficha oficial recomienda llevar luz."],
     ["/resenas/blukar-linterna-frontal-opiniones", "Una frontal de apoyo para los túneles largos."],
     ["/resenas/camelbak-mule-12-opiniones", "Entre Bot y la Fontcalda no hay fuentes."],
-    ["/resenas/cateye-ampp-400-opiniones", "La ficha recomienda linterna, frontal o luces en la bici para los 44 túneles."]
+    ["/resenas/cateye-ampp-400-opiniones", "La ficha recomienda linterna, frontal o luces en la bici para los 44 túneles."],
+    ["/resenas/mejores-luces-para-viajar-en-bici", "44 túneles: la ficha oficial recomienda linterna, frontal o luces."]
   ],
   "/rutas/canal-de-castilla-en-bicicleta": [
     ["/resenas/continental-contact-plus-opiniones", "El camino de sirga es de tierra: mejor con ruedas anchas."],
