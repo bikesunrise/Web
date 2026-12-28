@@ -821,6 +821,7 @@ main:not(.illustrated-story) .magazine-body .editorial-chapter>header .chapter-n
 .cuaderno{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:56px 34px;align-items:start}
 .cq-item{display:flex;flex-direction:column;min-width:0;color:#22352b;text-decoration:none}
 .cq-item figure{position:relative;margin:0 0 18px}
+.cq-item figure.cq-producto>img:first-child{object-fit:contain;background:#fff;padding:18px 28px;box-sizing:border-box;filter:none}
 .cq-item figure>img:first-child{display:block;width:100%;aspect-ratio:3/2;object-fit:cover;object-position:center;border-radius:3px 34px 3px 34px;background:#e4e0d2;filter:saturate(.88);transition:filter .3s}
 .cq-item:nth-child(3n+2) figure>img:first-child{border-radius:34px 3px 34px 3px}
 .cq-item:hover figure>img:first-child{filter:none}
