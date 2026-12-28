@@ -18,6 +18,7 @@ import caminoFrancesEnBicicleta from '@/data/guias/camino-frances-en-bicicleta.j
 import caminoPortuguesEnBicicleta from '@/data/guias/camino-portugues-en-bicicleta.json';
 import caminoDelNorteEnBicicleta from '@/data/guias/camino-del-norte-en-bicicleta.json';
 import caminoPrimitivoEnBicicleta from '@/data/guias/camino-primitivo-en-bicicleta.json';
+import caminoDeInviernoEnBicicleta from '@/data/guias/camino-de-invierno-en-bicicleta.json';
 import donanaEnBicicleta from '@/data/guias/donana-en-bicicleta.json';
 import rutaMontanasVacias from '@/data/guias/ruta-montanas-vacias.json';
 import type { Guia } from '@/components/GuiaRuta';
@@ -41,6 +42,7 @@ export const GUIAS: Record<string, Guia> = {
   '/rutas/camino-portugues-en-bicicleta': caminoPortuguesEnBicicleta as unknown as Guia,
   '/rutas/camino-del-norte-en-bicicleta': caminoDelNorteEnBicicleta as unknown as Guia,
   '/rutas/camino-primitivo-en-bicicleta': caminoPrimitivoEnBicicleta as unknown as Guia,
+  '/rutas/camino-de-invierno-en-bicicleta': caminoDeInviernoEnBicicleta as unknown as Guia,
   '/rutas/donana-en-bicicleta': donanaEnBicicleta as unknown as Guia,
   '/rutas/ruta-montanas-vacias': rutaMontanasVacias as unknown as Guia,
 };

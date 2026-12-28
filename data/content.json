@@ -7695,7 +7695,7 @@
   },
   {
     "path": "/rutas/mejores-rutas-en-espana-para-cicloturismo",
-    "title": "Rutas de cicloturismo en España: 20 guías con mapa y etapas",
+    "title": "Rutas de cicloturismo en España: 21 guías con mapa y etapas",
     "excerpt": "Las mejores rutas de cicloturismo en España con guía propia: vías verdes para empezar y rutas de varios días como el Camino de Santiago, la Vía de la Plata, el Camino del Cid, la Transpirenaica o Montañas Vacías.",
     "image": "/images/content/1f9890c8041b315b.jpg",
     "date": "2026-12-26",
@@ -7715,11 +7715,11 @@
       },
       {
         "type": "html",
-        "value": "<h2>Las 20 rutas de un vistazo</h2>"
+        "value": "<h2>Las 21 rutas de un vistazo</h2>"
       },
       {
         "type": "html",
-        "value": "<table><thead><tr><th>Ruta</th><th>Distancia</th><th>Tipo</th><th>Plan de la guía</th></tr></thead><tbody><tr><td><a href=\"/rutas/donana-en-bicicleta/\">Doñana en bici</a></td><td>De 5,7 a 24,5 km</td><td>Carriles oficiales y playa</td><td>1 día por carril</td></tr><tr><td><a href=\"/rutas/senda-del-oso-en-bicicleta/\">Senda del Oso</a></td><td>Unos 34 km</td><td>Vía verde casi llana</td><td>1 día</td></tr><tr><td><a href=\"/rutas/via-verde-de-la-sierra/\">Vía Verde de la Sierra</a></td><td>36,5 km</td><td>Vía verde con túneles</td><td>1 día</td></tr><tr><td><a href=\"/rutas/via-verde-del-bidasoa/\">Vía Verde del Bidasoa</a></td><td>42 km</td><td>Vía verde junto al río</td><td>1 día</td></tr><tr><td><a href=\"/rutas/via-verde-del-tajuna/\">Vía Verde del Tajuña</a></td><td>66,67 km</td><td>Vía verde junto al río</td><td>1 o 2 días</td></tr><tr><td><a href=\"/rutas/via-verde-del-plazaola/\">Vía Verde del Plazaola</a></td><td>77 km</td><td>Vía verde con 53 túneles</td><td>1 o 2 días</td></tr><tr><td><a href=\"/rutas/ruta-del-carrilet/\">Ruta del Carrilet</a></td><td>93,7 km</td><td>Vía verde</td><td>En dos tramos</td></tr><tr><td><a href=\"/rutas/via-verde-ojos-negros/\">Vía Verde de Ojos Negros</a></td><td>221 km</td><td>Vía verde</td><td>3 etapas</td></tr><tr><td><a href=\"/rutas/camino-portugues-en-bicicleta/\">Camino Portugués</a></td><td>241,4 km desde Oporto</td><td>Camino de Santiago</td><td>3 a 5 días</td></tr><tr><td><a href=\"/rutas/camino-primitivo-en-bicicleta/\">Camino Primitivo</a></td><td>Unos 310 km desde Oviedo</td><td>Camino de Santiago de montaña</td><td>4 a 6 días</td></tr><tr><td><a href=\"/rutas/etapas-pirinexus/\">Pirinexus</a></td><td>360 km</td><td>Circular, terreno mixto</td><td>3 a 8 días</td></tr><tr><td><a href=\"/rutas/transnevada-en-bicicleta/\">Transnevada</a></td><td>429–453 km</td><td>Vuelta a Sierra Nevada</td><td>8 etapas</td></tr><tr><td><a href=\"/rutas/via-verde-santander-mediterraneo/\">Santander–Mediterráneo</a></td><td>535 km (unos 700 hasta el mar)</td><td>Camino Natural</td><td>10 días</td></tr><tr><td><a href=\"/rutas/ruta-montanas-vacias/\">Montañas Vacías</a></td><td>680 km</td><td>Bikepacking, circular</td><td>Varios días</td></tr><tr><td><a href=\"/rutas/camino-frances-en-bicicleta/\">Camino Francés</a></td><td>739,5 km desde Roncesvalles</td><td>Camino de Santiago</td><td>7 a 10 días</td></tr><tr><td><a href=\"/rutas/transpirenaica-en-bicicleta/\">Transpirenaica</a></td><td>720–1.125 km</td><td>Carretera, BTT o gravel</td><td>6 a 16 días</td></tr><tr><td><a href=\"/rutas/camino-del-norte-en-bicicleta/\">Camino del Norte</a></td><td>820,9 km desde Irún</td><td>Camino de Santiago por la costa</td><td>12 a 14 días</td></tr><tr><td><a href=\"/rutas/via-de-la-plata-en-bicicleta/\">Vía de la Plata</a></td><td>980 km</td><td>Camino histórico</td><td>15 días</td></tr><tr><td><a href=\"/rutas/camino-del-cid-en-bicicleta/\">Camino del Cid</a></td><td>1.485 km</td><td>Ruta señalizada</td><td>7 rutas, 25 etapas</td></tr><tr><td><a href=\"/rutas/transandalus-en-bicicleta/\">TransAndalus</a></td><td>2.188 km</td><td>BTT circular, sin señalizar</td><td>76 tramos</td></tr></tbody></table>"
+        "value": "<table><thead><tr><th>Ruta</th><th>Distancia</th><th>Tipo</th><th>Plan de la guía</th></tr></thead><tbody><tr><td><a href=\"/rutas/donana-en-bicicleta/\">Doñana en bici</a></td><td>De 5,7 a 24,5 km</td><td>Carriles oficiales y playa</td><td>1 día por carril</td></tr><tr><td><a href=\"/rutas/senda-del-oso-en-bicicleta/\">Senda del Oso</a></td><td>Unos 34 km</td><td>Vía verde casi llana</td><td>1 día</td></tr><tr><td><a href=\"/rutas/via-verde-de-la-sierra/\">Vía Verde de la Sierra</a></td><td>36,5 km</td><td>Vía verde con túneles</td><td>1 día</td></tr><tr><td><a href=\"/rutas/via-verde-del-bidasoa/\">Vía Verde del Bidasoa</a></td><td>42 km</td><td>Vía verde junto al río</td><td>1 día</td></tr><tr><td><a href=\"/rutas/via-verde-del-tajuna/\">Vía Verde del Tajuña</a></td><td>66,67 km</td><td>Vía verde junto al río</td><td>1 o 2 días</td></tr><tr><td><a href=\"/rutas/via-verde-del-plazaola/\">Vía Verde del Plazaola</a></td><td>77 km</td><td>Vía verde con 53 túneles</td><td>1 o 2 días</td></tr><tr><td><a href=\"/rutas/ruta-del-carrilet/\">Ruta del Carrilet</a></td><td>93,7 km</td><td>Vía verde</td><td>En dos tramos</td></tr><tr><td><a href=\"/rutas/via-verde-ojos-negros/\">Vía Verde de Ojos Negros</a></td><td>221 km</td><td>Vía verde</td><td>3 etapas</td></tr><tr><td><a href=\"/rutas/camino-portugues-en-bicicleta/\">Camino Portugués</a></td><td>241,4 km desde Oporto</td><td>Camino de Santiago</td><td>3 a 5 días</td></tr><tr><td><a href=\"/rutas/camino-de-invierno-en-bicicleta/\">Camino de Invierno</a></td><td>266,1 km desde Ponferrada</td><td>Camino de Santiago por la Ribeira Sacra</td><td>4 o 5 días</td></tr><tr><td><a href=\"/rutas/camino-primitivo-en-bicicleta/\">Camino Primitivo</a></td><td>Unos 310 km desde Oviedo</td><td>Camino de Santiago de montaña</td><td>4 a 6 días</td></tr><tr><td><a href=\"/rutas/etapas-pirinexus/\">Pirinexus</a></td><td>360 km</td><td>Circular, terreno mixto</td><td>3 a 8 días</td></tr><tr><td><a href=\"/rutas/transnevada-en-bicicleta/\">Transnevada</a></td><td>429–453 km</td><td>Vuelta a Sierra Nevada</td><td>8 etapas</td></tr><tr><td><a href=\"/rutas/via-verde-santander-mediterraneo/\">Santander–Mediterráneo</a></td><td>535 km (unos 700 hasta el mar)</td><td>Camino Natural</td><td>10 días</td></tr><tr><td><a href=\"/rutas/ruta-montanas-vacias/\">Montañas Vacías</a></td><td>680 km</td><td>Bikepacking, circular</td><td>Varios días</td></tr><tr><td><a href=\"/rutas/camino-frances-en-bicicleta/\">Camino Francés</a></td><td>739,5 km desde Roncesvalles</td><td>Camino de Santiago</td><td>7 a 10 días</td></tr><tr><td><a href=\"/rutas/transpirenaica-en-bicicleta/\">Transpirenaica</a></td><td>720–1.125 km</td><td>Carretera, BTT o gravel</td><td>6 a 16 días</td></tr><tr><td><a href=\"/rutas/camino-del-norte-en-bicicleta/\">Camino del Norte</a></td><td>820,9 km desde Irún</td><td>Camino de Santiago por la costa</td><td>12 a 14 días</td></tr><tr><td><a href=\"/rutas/via-de-la-plata-en-bicicleta/\">Vía de la Plata</a></td><td>980 km</td><td>Camino histórico</td><td>15 días</td></tr><tr><td><a href=\"/rutas/camino-del-cid-en-bicicleta/\">Camino del Cid</a></td><td>1.485 km</td><td>Ruta señalizada</td><td>7 rutas, 25 etapas</td></tr><tr><td><a href=\"/rutas/transandalus-en-bicicleta/\">TransAndalus</a></td><td>2.188 km</td><td>BTT circular, sin señalizar</td><td>76 tramos</td></tr></tbody></table>"
       },
       {
         "type": "html",
@@ -7800,6 +7800,10 @@
       {
         "type": "html",
         "value": "<h3><a href=\"/rutas/camino-primitivo-en-bicicleta/\">Camino Primitivo</a></h3><p>Unos 310 km de Oviedo a Santiago por la montaña de Asturias y Lugo. Corto pero duro, en 4 a 6 días. <a href=\"/rutas/camino-primitivo-en-bicicleta/\">Ver la guía</a>.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h3><a href=\"/rutas/camino-de-invierno-en-bicicleta/\">Camino de Invierno</a></h3><p>266,1 km de Ponferrada a Santiago por Las Médulas, el Sil y la Ribeira Sacra, sin subir a O Cebreiro. Se hace en 4 o 5 días. <a href=\"/rutas/camino-de-invierno-en-bicicleta/\">Ver la guía</a>.</p>"
       },
       {
         "type": "html",
@@ -11901,7 +11905,7 @@
       },
       {
         "type": "html",
-        "value": "<table><thead><tr><th>Ruta</th><th>Salida</th><th>Distancia</th><th>Cómo es</th></tr></thead><tbody><tr><td><a href=\"/rutas/camino-frances-en-bicicleta/\">Camino Francés</a></td><td>Roncesvalles</td><td>739,5 km</td><td>El más señalizado y con más servicios; también el más concurrido</td></tr><tr><td><a href=\"/rutas/camino-frances-en-bicicleta/\">Camino Francés</a></td><td>Saint-Jean-Pied-de-Port</td><td>763,7 km</td><td>Empieza cruzando los Pirineos</td></tr><tr><td><a href=\"/rutas/camino-del-norte-en-bicicleta/\">Camino del Norte</a></td><td>Irún</td><td>820,9 km</td><td>Por la costa cantábrica, con muchas subidas y tramos urbanos</td></tr><tr><td><a href=\"/rutas/camino-primitivo-en-bicicleta/\">Camino Primitivo</a></td><td>Oviedo</td><td>Unos 310 km; se une al Francés en Melide</td><td>Por el interior de Asturias y Galicia; duro y con menos gente</td></tr><tr><td><a href=\"/rutas/camino-portugues-en-bicicleta/\">Camino Portugués</a></td><td>Lisboa / Oporto / Tui</td><td>608,1 / 241,4 / 115,8 km</td><td>Desde Oporto es una buena opción corta; desde Tui no llegas a los 200 km de la Compostela</td></tr><tr><td>Vía de la Plata</td><td>Sevilla</td><td>Tienes los datos en <a href=\"/rutas/via-de-la-plata-en-bicicleta/\">nuestra guía</a></td><td>La más larga y solitaria, con mucho calor en verano</td></tr></tbody></table>"
+        "value": "<table><thead><tr><th>Ruta</th><th>Salida</th><th>Distancia</th><th>Cómo es</th></tr></thead><tbody><tr><td><a href=\"/rutas/camino-frances-en-bicicleta/\">Camino Francés</a></td><td>Roncesvalles</td><td>739,5 km</td><td>El más señalizado y con más servicios; también el más concurrido</td></tr><tr><td><a href=\"/rutas/camino-frances-en-bicicleta/\">Camino Francés</a></td><td>Saint-Jean-Pied-de-Port</td><td>763,7 km</td><td>Empieza cruzando los Pirineos</td></tr><tr><td><a href=\"/rutas/camino-del-norte-en-bicicleta/\">Camino del Norte</a></td><td>Irún</td><td>820,9 km</td><td>Por la costa cantábrica, con muchas subidas y tramos urbanos</td></tr><tr><td><a href=\"/rutas/camino-primitivo-en-bicicleta/\">Camino Primitivo</a></td><td>Oviedo</td><td>Unos 310 km; se une al Francés en Melide</td><td>Por el interior de Asturias y Galicia; duro y con menos gente</td></tr><tr><td><a href=\"/rutas/camino-de-invierno-en-bicicleta/\">Camino de Invierno</a></td><td>Ponferrada</td><td>266,1 km; se une a la Vía de la Plata en Silleda</td><td>Por el Sil y la Ribeira Sacra, sin subir a O Cebreiro; con poca gente</td></tr><tr><td><a href=\"/rutas/camino-portugues-en-bicicleta/\">Camino Portugués</a></td><td>Lisboa / Oporto / Tui</td><td>608,1 / 241,4 / 115,8 km</td><td>Desde Oporto es una buena opción corta; desde Tui no llegas a los 200 km de la Compostela</td></tr><tr><td>Vía de la Plata</td><td>Sevilla</td><td>Tienes los datos en <a href=\"/rutas/via-de-la-plata-en-bicicleta/\">nuestra guía</a></td><td>La más larga y solitaria, con mucho calor en verano</td></tr></tbody></table>"
       },
       {
         "type": "html",
@@ -11917,7 +11921,7 @@
       },
       {
         "type": "html",
-        "value": "<table><thead><tr><th>Camino</th><th>Desde</th><th>Km</th><th>Días en bici</th></tr></thead><tbody><tr><td><a href=\"/rutas/camino-frances-en-bicicleta/\">Francés</a></td><td>Roncesvalles</td><td>739,5</td><td>7 a 10</td></tr><tr><td><a href=\"/rutas/camino-frances-en-bicicleta/\">Francés</a></td><td>Burgos</td><td>482,4</td><td>7</td></tr><tr><td><a href=\"/rutas/camino-frances-en-bicicleta/\">Francés</a></td><td>León</td><td>304,5</td><td>4 o 5</td></tr><tr><td><a href=\"/rutas/camino-portugues-en-bicicleta/\">Portugués</a></td><td>Oporto</td><td>241,4 (unos 271 por la costa)</td><td>3 a 5</td></tr><tr><td><a href=\"/rutas/camino-del-norte-en-bicicleta/\">Norte</a></td><td>Irún</td><td>820,9</td><td>12 a 14</td></tr><tr><td><a href=\"/rutas/camino-del-norte-en-bicicleta/\">Norte</a></td><td>Gijón</td><td>341,0</td><td>6</td></tr><tr><td><a href=\"/rutas/camino-primitivo-en-bicicleta/\">Primitivo</a></td><td>Oviedo</td><td>Unos 310</td><td>4 a 6</td></tr></tbody></table>"
+        "value": "<table><thead><tr><th>Camino</th><th>Desde</th><th>Km</th><th>Días en bici</th></tr></thead><tbody><tr><td><a href=\"/rutas/camino-frances-en-bicicleta/\">Francés</a></td><td>Roncesvalles</td><td>739,5</td><td>7 a 10</td></tr><tr><td><a href=\"/rutas/camino-frances-en-bicicleta/\">Francés</a></td><td>Burgos</td><td>482,4</td><td>7</td></tr><tr><td><a href=\"/rutas/camino-frances-en-bicicleta/\">Francés</a></td><td>León</td><td>304,5</td><td>4 o 5</td></tr><tr><td><a href=\"/rutas/camino-portugues-en-bicicleta/\">Portugués</a></td><td>Oporto</td><td>241,4 (unos 271 por la costa)</td><td>3 a 5</td></tr><tr><td><a href=\"/rutas/camino-del-norte-en-bicicleta/\">Norte</a></td><td>Irún</td><td>820,9</td><td>12 a 14</td></tr><tr><td><a href=\"/rutas/camino-del-norte-en-bicicleta/\">Norte</a></td><td>Gijón</td><td>341,0</td><td>6</td></tr><tr><td><a href=\"/rutas/camino-primitivo-en-bicicleta/\">Primitivo</a></td><td>Oviedo</td><td>Unos 310</td><td>4 a 6</td></tr><tr><td><a href=\"/rutas/camino-de-invierno-en-bicicleta/\">Invierno</a></td><td>Ponferrada</td><td>266,1</td><td>4 o 5</td></tr></tbody></table>"
       },
       {
         "type": "html",
@@ -18224,6 +18228,10 @@
       },
       {
         "type": "html",
+        "value": "<p>En Ponferrada empieza también el <a href=\"/rutas/camino-de-invierno-en-bicicleta/\">Camino de Invierno</a>, que llega a Santiago por la Ribeira Sacra sin subir a O Cebreiro.</p>"
+      },
+      {
+        "type": "html",
         "value": "<table><thead><tr><th>Día</th><th>Tramo</th><th>Km</th></tr></thead><tbody><tr><td>1</td><td>Ponferrada – Triacastela</td><td>71,6</td></tr><tr><td>2</td><td>Triacastela – Palas de Rei</td><td>64,8</td></tr><tr><td>3</td><td>Palas de Rei – Santiago de Compostela</td><td>67,2</td></tr></tbody></table>"
       },
       {
@@ -18292,7 +18300,7 @@
       },
       {
         "type": "html",
-        "value": "<p>Si buscas otra opción, mira el <a href=\"/rutas/camino-portugues-en-bicicleta/\">Camino Portugués</a>, el <a href=\"/rutas/camino-del-norte-en-bicicleta/\">Camino del Norte</a>, el <a href=\"/rutas/camino-primitivo-en-bicicleta/\">Camino Primitivo</a> o la <a href=\"/rutas/via-de-la-plata-en-bicicleta/\">Vía de la Plata</a>. Tienes todas las guías en las <a href=\"/rutas/mejores-rutas-en-espana-para-cicloturismo/\">rutas de cicloturismo en España</a>.</p>"
+        "value": "<p>Si buscas otra opción, mira el <a href=\"/rutas/camino-portugues-en-bicicleta/\">Camino Portugués</a>, el <a href=\"/rutas/camino-del-norte-en-bicicleta/\">Camino del Norte</a>, el <a href=\"/rutas/camino-primitivo-en-bicicleta/\">Camino Primitivo</a>, el <a href=\"/rutas/camino-de-invierno-en-bicicleta/\">Camino de Invierno</a> o la <a href=\"/rutas/via-de-la-plata-en-bicicleta/\">Vía de la Plata</a>. Tienes todas las guías en las <a href=\"/rutas/mejores-rutas-en-espana-para-cicloturismo/\">rutas de cicloturismo en España</a>.</p>"
       },
       {
         "type": "html",
@@ -18815,6 +18823,168 @@
       {
         "type": "html",
         "value": "<ul><li>Etapas y distancias: <a href=\"https://www.gronze.com/camino-primitivo\" rel=\"noopener noreferrer\">Gronze, Camino Primitivo</a> y, de Arzúa a Santiago, <a href=\"https://www.gronze.com/camino-frances\" rel=\"noopener noreferrer\">Gronze, Camino Francés</a>. Los planes en bici juntan sus etapas a pie.</li><li>Requisitos de la Compostela: <a href=\"https://oficinadelperegrino.com/en/ufaq/where-can-i-get-the-credencial-del-peregrino/\" rel=\"noopener noreferrer\">Oficina del Peregrino</a>.</li><li>Prioridad en los albergues públicos: <a href=\"https://www.caminodesantiago.gal/es/descubre/el-camino-en-la-actualidad/la-red-de-albergues-publicos\" rel=\"noopener noreferrer\">Red Pública de Albergues de la Xunta</a>.</li><li>Envío de la bici: <a href=\"https://www.correos.es/es/es/particulares/enviar/envios-nacionales/envio-de-bicicletas\" rel=\"noopener noreferrer\">Correos, Paq Bicicleta</a>.</li><li>Trazado y tramo Melide–Arzúa: OpenStreetMap.</li></ul>"
+      },
+      {
+        "type": "html",
+        "value": "<p><strong>¿Preparando tu próxima ruta en bici?</strong></p>"
+      }
+    ]
+  },
+  {
+    "path": "/rutas/camino-de-invierno-en-bicicleta",
+    "title": "Camino de Invierno en bici: etapas desde Ponferrada en 3, 4 y 5 días",
+    "excerpt": "Camino de Invierno en bicicleta: unos 266 km de Ponferrada a Santiago por Las Médulas y la Ribeira Sacra, planes de 3 a 5 días, la subida de Belesar, desde dónde salir para la Compostela, mapa y GPX.",
+    "image": "/images/routes.jpg",
+    "date": "2026-12-28",
+    "kind": "article",
+    "blocks": [
+      {
+        "type": "html",
+        "value": "<p><strong>El Camino de Invierno en bici son unos 266 km de Ponferrada a Santiago de Compostela, por el valle del Sil, la Ribeira Sacra y el centro de Galicia.</strong> Es una alternativa al Camino Francés que no sube a O Cebreiro y lleva mucha menos gente. En bici se hace en 4 o 5 días, y desde Ponferrada ya tienes los 200 km que pide la Compostela.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Aquí tienes planes de etapas en bici hechos juntando etapas a pie de <a href=\"https://www.gronze.com/camino-invierno\" rel=\"noopener noreferrer\">Gronze</a>, las subidas que conviene conocer y desde dónde salir para la Compostela. Para comparar con otros caminos, mira la <a href=\"/viajar/camino-de-santiago-en-bicicleta/\">guía general del Camino de Santiago en bici</a>.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<div class=\"bs-ficha\"><div><i class=\"bs-i\" data-i=\"distancia\"></i><span>Desde Ponferrada</span><strong>266 km</strong></div><div><i class=\"bs-i\" data-i=\"dias\"></i><span>En bici</span><strong>4 o 5 días</strong></div></div>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Camino de Invierno en bici: datos clave</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<table><tbody><tr><th>Salida</th><td>Ponferrada, en el Camino Francés</td></tr><tr><th>Distancia</th><td>266,1 km sumando las etapas de Gronze hasta Santiago</td></tr><tr><th>Final</th><td>Se une a la Vía de la Plata en Silleda, a 40,6 km de Santiago</td></tr><tr><th>Compostela en bici</th><td>Últimos 200 km: desde O Barco de Valdeorras (211,1 km) o antes</td></tr><tr><th>Cómo es</th><td>Dificultad media-alta según la Xunta: valles, viñedos en ladera y subidas cortas pero duras</td></tr><tr><th>Dónde dormir</th><td>Menos albergues que en el Francés: reserva o mira antes qué hay en cada pueblo</td></tr></tbody></table>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Las fuentes no dan la misma distancia. La <a href=\"https://www.caminodesantiago.gal/es/planifica/las-rutas/camino-de-inverno\" rel=\"noopener noreferrer\">Xunta</a> da 239,2 km, la traza de OpenStreetMap mide unos 245 km y la suma de etapas de Gronze sale 266,1 km. Los planes de esta guía usan las etapas de Gronze, porque cada día acaba en un pueblo con alojamiento.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Mapa del Camino de Invierno</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<div class=\"bs-mapa-ruta\" data-mapa=\"camino-de-invierno-en-bicicleta\"></div>"
+      },
+      {
+        "type": "html",
+        "value": "<p>El trazado es el del camino a pie en OpenStreetMap, de Ponferrada a A Laxe, y desde ahí el de la Vía de la Plata hasta Santiago. Puedes descargar el GPX.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Por dónde pasa</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<ul><li><strong>El Bierzo</strong>: sales de Ponferrada hacia el sur y pasas por Las Médulas, las antiguas minas de oro romanas.</li><li><strong>Valdeorras</strong>: sigues el río Sil por O Barco y A Rúa de Valdeorras.</li><li><strong>La Ribeira Sacra</strong>: Quiroga, Monforte de Lemos y el cruce del Miño en Belesar, entre viñedos en ladera.</li><li><strong>El Deza</strong>: Chantada, Rodeiro, Lalín y Silleda, y desde ahí la Vía de la Plata hasta Santiago.</li></ul>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Plan de etapas en bici</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Cada plan junta etapas a pie enteras, así que siempre terminas el día en un pueblo con alojamiento.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h3>Desde Ponferrada en 5 días</h3>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Unos 53 km al día. El plan más tranquilo con alforjas.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<table><thead><tr><th>Día</th><th>Tramo</th><th>Km</th></tr></thead><tbody><tr><td>1</td><td>Ponferrada – O Barco de Valdeorras</td><td>55,0</td></tr><tr><td>2</td><td>O Barco de Valdeorras – A Pobra do Brollón</td><td>64,6</td></tr><tr><td>3</td><td>A Pobra do Brollón – Chantada</td><td>42,9</td></tr><tr><td>4</td><td>Chantada – Lalín</td><td>47,3</td></tr><tr><td>5</td><td>Lalín – Santiago de Compostela</td><td>56,3</td></tr></tbody></table>"
+      },
+      {
+        "type": "html",
+        "value": "<h3>Desde Ponferrada en 4 días</h3>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Unos 67 km al día. El tercer día pasa por la subida de Belesar.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<table><thead><tr><th>Día</th><th>Tramo</th><th>Km</th></tr></thead><tbody><tr><td>1</td><td>Ponferrada – A Rúa de Valdeorras</td><td>67,9</td></tr><tr><td>2</td><td>A Rúa de Valdeorras – Monforte de Lemos</td><td>64,2</td></tr><tr><td>3</td><td>Monforte de Lemos – Lalín</td><td>77,7</td></tr><tr><td>4</td><td>Lalín – Santiago de Compostela</td><td>56,3</td></tr></tbody></table>"
+      },
+      {
+        "type": "html",
+        "value": "<h3>Desde Ponferrada en 3 días</h3>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Unos 89 km al día. Solo si vas ligero y entrenado.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<table><thead><tr><th>Día</th><th>Tramo</th><th>Km</th></tr></thead><tbody><tr><td>1</td><td>Ponferrada – Quiroga</td><td>96,1</td></tr><tr><td>2</td><td>Quiroga – Rodeiro</td><td>91,8</td></tr><tr><td>3</td><td>Rodeiro – Santiago de Compostela</td><td>78,2</td></tr></tbody></table>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Las subidas que conviene conocer</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<ul><li><strong>Belesar</strong>: en la etapa de Monforte de Lemos a Chantada, que la <a href=\"https://www.caminodesantiago.gal/es/planifica/las-rutas/camino-invierno/etapa-monforte-de-lemos-chantada\" rel=\"noopener noreferrer\">Xunta</a> da como de dificultad alta, cruzas el Miño en Belesar. Después viene una dura subida de unos 3 km hasta San Pedro de Líncora. Con alforjas, tómatela con calma.</li><li><strong>Al salir de Monforte</strong>: la Xunta avisa de que en época de lluvias son frecuentes las inundaciones en los tramos llanos del principio de esa etapa.</li><li><strong>Monte Faro</strong>: entre Chantada y Rodeiro, el camino pasa por el monte Faro y la ermita de Nosa Señora do Faro, por pistas abiertas al viento.</li></ul>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>La Compostela en bici</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<ul><li>En bici, la Oficina del Peregrino pide <strong>al menos dos sellos al día en los últimos 200 km</strong>, con la credencial del peregrino.</li><li>Por las etapas de Gronze, <strong>O Barco de Valdeorras</strong> está a 211,1 km de Santiago, muy cerca del límite. Para ir tranquilo, sal de Las Médulas (238,3 km) o de Ponferrada.</li><li>Desde A Rúa de Valdeorras hay 198,2 km: ya no basta en bici.</li></ul>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Dónde dormir</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Es un camino con poca gente y hay menos albergues que en el Francés. En los pueblos grandes, como O Barco, Quiroga, Monforte de Lemos, Chantada o Lalín, hay más opciones. Mira antes qué hay en cada pueblo de etapa y lleva agua y comida para los tramos entre aldeas.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Cómo llegar y cómo volver</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<ul><li><strong>A Ponferrada</strong> llega el tren. Consulta en Renfe las condiciones para llevar la bici.</li><li><strong>Volver con la bici</strong>: Correos tiene el Paq Bicicleta para enviarla desde Santiago, con caja de 150 × 30 × 90 cm y hasta 20 kg.</li></ul>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Preguntas frecuentes sobre el Camino de Invierno en bici</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<div class=\"bs-faq\"><details><summary>¿Cuántos días se tarda en hacer el Camino de Invierno en bici?</summary><div><p>Entre 4 y 5 días desde Ponferrada, a unos 53 a 67 km al día. En 3 días, si vas ligero y entrenado.</p></div></details><details><summary>¿Cuántos kilómetros tiene el Camino de Invierno?</summary><div><p>Depende de la fuente: la Xunta da 239,2 km y la suma de etapas de Gronze, 266,1 km de Ponferrada a Santiago.</p></div></details><details><summary>¿Sirve el Camino de Invierno para la Compostela en bici?</summary><div><p>Sí, si sales de Ponferrada, de Las Médulas o de O Barco de Valdeorras. Desde A Rúa ya no llegas a los 200 km.</p></div></details><details><summary>¿Hay GPX del Camino de Invierno?</summary><div><p>Sí. Lo descargas en el mapa de esta guía. Está sacado de OpenStreetMap.</p></div></details></div>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Otras rutas del Camino de Santiago en bici</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p>El Camino de Invierno sale del <a href=\"/rutas/camino-frances-en-bicicleta/\">Camino Francés</a> en Ponferrada y acaba por la <a href=\"/rutas/via-de-la-plata-en-bicicleta/\">Vía de la Plata</a>. Si buscas otra opción, mira el <a href=\"/rutas/camino-primitivo-en-bicicleta/\">Camino Primitivo</a> o el <a href=\"/rutas/camino-del-norte-en-bicicleta/\">Camino del Norte</a>. Tienes todas las guías en las <a href=\"/rutas/mejores-rutas-en-espana-para-cicloturismo/\">rutas de cicloturismo en España</a>.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h2 id=\"bsv-fuentes\">Fuentes y última actualización</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p><strong>Última revisión:</strong> 28 de diciembre de 2026.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<ul><li>Etapas y distancias: <a href=\"https://www.gronze.com/camino-invierno\" rel=\"noopener noreferrer\">Gronze, Camino de Invierno</a> y, de Silleda a Santiago, <a href=\"https://www.gronze.com/via-plata\" rel=\"noopener noreferrer\">Gronze, Vía de la Plata</a>. Los planes en bici juntan sus etapas a pie.</li><li>Longitud oficial, dificultad y avisos de la etapa Monforte–Chantada: <a href=\"https://www.caminodesantiago.gal/es/planifica/las-rutas/camino-de-inverno\" rel=\"noopener noreferrer\">Xunta, Camino de Invierno</a>.</li><li>Requisitos de la Compostela: <a href=\"https://oficinadelperegrino.com/en/ufaq/where-can-i-get-the-credencial-del-peregrino/\" rel=\"noopener noreferrer\">Oficina del Peregrino</a>.</li><li>Envío de la bici: <a href=\"https://www.correos.es/es/es/particulares/enviar/envios-nacionales/envio-de-bicicletas\" rel=\"noopener noreferrer\">Correos, Paq Bicicleta</a>.</li><li>Trazado: OpenStreetMap.</li></ul>"
       },
       {
         "type": "html",
