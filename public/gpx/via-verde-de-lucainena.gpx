@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="Bikesunrise" xmlns="http://www.topografix.com/GPX/1/1">
+  <metadata>
+    <name>Vía Verde de Lucainena de las Torres en bicicleta: tramos, túnel y mapa</name>
+    <desc>Traza de OpenStreetMap (© colaboradores de OpenStreetMap, ODbL). Altitudes: EU-DEM vía OpenTopoData. Bikesunrise.</desc>
+    <copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+  </metadata>
+  <trk><name>Vía Verde de Lucainena de las Torres en bicicleta: tramos, túnel y mapa</name><trkseg>
+      <trkpt lat="37.04347" lon="-2.20217"><ele>516</ele></trkpt>
+      <trkpt lat="37.04321" lon="-2.19959"><ele>514</ele></trkpt>
+      <trkpt lat="37.04244" lon="-2.19763"><ele>511</ele></trkpt>
+      <trkpt lat="37.04205" lon="-2.19521"><ele>506</ele></trkpt>
+      <trkpt lat="37.04204" lon="-2.19279"><ele>501</ele></trkpt>
+      <trkpt lat="37.04211" lon="-2.19036"><ele>495</ele></trkpt>
+      <trkpt lat="37.04137" lon="-2.18766"><ele>490</ele></trkpt>
+      <trkpt lat="37.04085" lon="-2.18541"><ele>484</ele></trkpt>
+      <trkpt lat="37.04002" lon="-2.18298"><ele>477</ele></trkpt>
+      <trkpt lat="37.04008" lon="-2.18072"><ele>470</ele></trkpt>
+      <trkpt lat="37.03856" lon="-2.17867"><ele>465</ele></trkpt>
+      <trkpt lat="37.03806" lon="-2.17627"><ele>458</ele></trkpt>
+      <trkpt lat="37.03749" lon="-2.17384"><ele>451</ele></trkpt>
+      <trkpt lat="37.03828" lon="-2.17148"><ele>445</ele></trkpt>
+      <trkpt lat="37.03908" lon="-2.16928"><ele>441</ele></trkpt>
+      <trkpt lat="37.03826" lon="-2.16696"><ele>437</ele></trkpt>
+      <trkpt lat="37.03697" lon="-2.16506"><ele>432</ele></trkpt>
+      <trkpt lat="37.03729" lon="-2.16283"><ele>428</ele></trkpt>
+      <trkpt lat="37.0372" lon="-2.16081"><ele>424</ele></trkpt>
+      <trkpt lat="37.03619" lon="-2.15879"><ele>419</ele></trkpt>
+      <trkpt lat="37.03422" lon="-2.15632"><ele>413</ele></trkpt>
+      <trkpt lat="37.0326" lon="-2.15504"><ele>411</ele></trkpt>
+      <trkpt lat="37.03256" lon="-2.1512"><ele>407</ele></trkpt>
+      <trkpt lat="37.03213" lon="-2.14892"><ele>403</ele></trkpt>
+      <trkpt lat="37.02954" lon="-2.14558"><ele>400</ele></trkpt>
+      <trkpt lat="37.02934" lon="-2.14324"><ele>394</ele></trkpt>
+      <trkpt lat="37.02811" lon="-2.14128"><ele>388</ele></trkpt>
+      <trkpt lat="37.02851" lon="-2.13916"><ele>384</ele></trkpt>
+      <trkpt lat="37.02822" lon="-2.13745"><ele>380</ele></trkpt>
+      <trkpt lat="37.02831" lon="-2.13414"><ele>376</ele></trkpt>
+      <trkpt lat="37.02774" lon="-2.13177"><ele>374</ele></trkpt>
+      <trkpt lat="37.02825" lon="-2.12963"><ele>374</ele></trkpt>
+      <trkpt lat="37.02918" lon="-2.12728"><ele>370</ele></trkpt>
+      <trkpt lat="37.02982" lon="-2.12512"><ele>367</ele></trkpt>
+      <trkpt lat="37.02939" lon="-2.12306"><ele>364</ele></trkpt>
+      <trkpt lat="37.02884" lon="-2.12026"><ele>359</ele></trkpt>
+      <trkpt lat="37.0281" lon="-2.11821"><ele>353</ele></trkpt>
+      <trkpt lat="37.0262" lon="-2.11666"><ele>350</ele></trkpt>
+      <trkpt lat="37.02523" lon="-2.11371"><ele>347</ele></trkpt>
+      <trkpt lat="37.02477" lon="-2.11137"><ele>345</ele></trkpt>
+      <trkpt lat="37.02571" lon="-2.10903"><ele>345</ele></trkpt>
+      <trkpt lat="37.02668" lon="-2.10661"><ele>342</ele></trkpt>
+      <trkpt lat="37.02552" lon="-2.10484"><ele>336</ele></trkpt>
+      <trkpt lat="37.02391" lon="-2.10344"><ele>337</ele></trkpt>
+      <trkpt lat="37.02291" lon="-2.10137"><ele>336</ele></trkpt>
+      <trkpt lat="37.02161" lon="-2.09976"><ele>328</ele></trkpt>
+      <trkpt lat="37.02053" lon="-2.09768"><ele>322</ele></trkpt>
+      <trkpt lat="37.02007" lon="-2.09514"><ele>318</ele></trkpt>
+      <trkpt lat="37.01955" lon="-2.09343"><ele>307</ele></trkpt>
+      <trkpt lat="37.01826" lon="-2.09164"><ele>297</ele></trkpt>
+      <trkpt lat="37.01643" lon="-2.09069"><ele>292</ele></trkpt>
+      <trkpt lat="37.0146" lon="-2.09019"><ele>287</ele></trkpt>
+      <trkpt lat="37.01296" lon="-2.08932"><ele>281</ele></trkpt>
+      <trkpt lat="37.01217" lon="-2.08724"><ele>277</ele></trkpt>
+      <trkpt lat="37.01232" lon="-2.08495"><ele>272</ele></trkpt>
+      <trkpt lat="37.01176" lon="-2.08261"><ele>269</ele></trkpt>
+      <trkpt lat="37.01182" lon="-2.07997"><ele>265</ele></trkpt>
+      <trkpt lat="37.01218" lon="-2.07771"><ele>264</ele></trkpt>
+      <trkpt lat="37.01093" lon="-2.07579"><ele>261</ele></trkpt>
+      <trkpt lat="37.00916" lon="-2.07525"><ele>258</ele></trkpt>
+      <trkpt lat="37.00678" lon="-2.07458"><ele>255</ele></trkpt>
+      <trkpt lat="37.00502" lon="-2.07405"><ele>252</ele></trkpt>
+      <trkpt lat="37.00323" lon="-2.07294"><ele>248</ele></trkpt>
+      <trkpt lat="37.00175" lon="-2.07171"><ele>243</ele></trkpt>
+      <trkpt lat="36.99989" lon="-2.07056"><ele>238</ele></trkpt>
+      <trkpt lat="36.99734" lon="-2.07006"><ele>234</ele></trkpt>
+      <trkpt lat="36.99551" lon="-2.06959"><ele>232</ele></trkpt>
+      <trkpt lat="36.99403" lon="-2.06814"><ele>230</ele></trkpt>
+  </trkseg></trk>
+</gpx>

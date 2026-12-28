@@ -191,6 +191,12 @@
     ["/resenas/camelbak-mule-12-opiniones", "La Junta pide llevar agua y protección solar."],
     ["/resenas/amzoon-mini-bomba-opiniones", "La Junta recomienda llevar un kit de reparación de la bici."]
   ],
+  "/rutas/via-verde-del-xixarra": [
+    ["/resenas/uraqt-chaleco-reflectante-opiniones", "Cruza Villena por calles y va junto a la carretera de Biar, donde la FFE avisa de que los coches van muy rápido."]
+  ],
+  "/rutas/via-verde-de-lucainena": [
+    ["/resenas/camelbak-mule-12-opiniones", "El único punto con agua que cita la FFE es la Cerradilla, en el km 2,5."]
+  ],
   "/rutas/via-verde-de-alcoi": [
     ["/resenas/mejores-luces-para-viajar-en-bici", "Tres túneles largos seguidos en la Font Roja, dos de 900 y 1.000 m."],
     ["/resenas/blukar-linterna-frontal-opiniones", "La FFE no dice si los túneles largos tienen luz: mejor llevar una de reserva."]

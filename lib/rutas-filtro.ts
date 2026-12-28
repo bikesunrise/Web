@@ -55,6 +55,8 @@ export const RUTAS_FILTRO: RutaFiltro[] = [
   { path: '/rutas/via-verde-del-maigmo', tipo: 'faciles', dias: [1, 1] },
   { path: '/rutas/via-verde-sierra-norte-de-sevilla', tipo: 'faciles', dias: [1, 1] },
   { path: '/rutas/via-verde-de-alcoi', tipo: 'faciles', dias: [1, 1] },
+  { path: '/rutas/via-verde-del-xixarra', tipo: 'faciles', dias: [1, 1] },
+  { path: '/rutas/via-verde-de-lucainena', tipo: 'faciles', dias: [1, 1] },
   { path: '/rutas/via-verde-vegas-del-guadiana', tipo: 'faciles', dias: [1, 2] },
   { path: '/rutas/via-verde-sierra-de-alcaraz', tipo: 'faciles', dias: [1, 2] },
   { path: '/rutas/camino-de-la-lana-en-bicicleta', tipo: 'camino', dias: [9, 11] },

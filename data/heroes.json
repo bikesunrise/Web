@@ -580,5 +580,17 @@
   "credito": "Marczoutendijk · CC BY-SA 4.0 · Wikimedia Commons",
   "enlace": "https://commons.wikimedia.org/wiki/File:Church_and_Cityhall_in_Alcaraz.jpg",
   "alt": "Iglesia de la Santísima Trinidad y ayuntamiento en la plaza Mayor de Alcaraz"
+ },
+ "/rutas/via-verde-del-xixarra": {
+  "src": "/images/heroes/rutas-via-verde-del-xixarra.webp",
+  "credito": "Bsanchez · CC BY-SA 3.0 es · Wikimedia Commons",
+  "enlace": "https://commons.wikimedia.org/wiki/File:Pueblo_y_castillo_de_Biar,_Alicante.jpg",
+  "alt": "Biar y su castillo, final de la Vía Verde del Xixarra"
+ },
+ "/rutas/via-verde-de-lucainena": {
+  "src": "/images/heroes/rutas-via-verde-de-lucainena.webp",
+  "credito": "MdeVicente · Public domain · Wikimedia Commons",
+  "enlace": "https://commons.wikimedia.org/wiki/File:HPIM0392.JPG",
+  "alt": "Hornos de calcinación de las antiguas minas de Lucainena de las Torres"
  }
 }

@@ -7767,7 +7767,7 @@
   },
   {
     "path": "/rutas/mejores-rutas-en-espana-para-cicloturismo",
-    "title": "Rutas de cicloturismo en España: 35 guías con mapa y etapas",
+    "title": "Rutas de cicloturismo en España: 37 guías con mapa y etapas",
     "excerpt": "Las mejores rutas de cicloturismo en España con guía propia: vías verdes para empezar y rutas de varios días como el Camino de Santiago, la Vía de la Plata, el Camino del Cid, la Transpirenaica o Montañas Vacías.",
     "image": "/images/content/1f9890c8041b315b.jpg",
     "date": "2026-12-26",
@@ -7787,11 +7787,11 @@
       },
       {
         "type": "html",
-        "value": "<h2>Las 35 rutas de un vistazo</h2>"
+        "value": "<h2>Las 37 rutas de un vistazo</h2>"
       },
       {
         "type": "html",
-        "value": "<table><thead><tr><th>Ruta</th><th>Distancia</th><th>Tipo</th><th>Plan de la guía</th></tr></thead><tbody><tr><td><a href=\"/rutas/donana-en-bicicleta/\">Doñana en bici</a></td><td>De 5,7 a 24,5 km</td><td>Carriles oficiales y playa</td><td>1 día por carril</td></tr><tr><td><a href=\"/rutas/via-verde-sierra-norte-de-sevilla/\">Vía Verde de la Sierra Norte de Sevilla</a></td><td>18,27 km</td><td>Vía verde junto al río</td><td>1 día</td></tr><tr><td><a href=\"/rutas/via-verde-del-maigmo/\">Vía Verde del Maigmó</a></td><td>21,14 km</td><td>Vía verde con túneles</td><td>1 día</td></tr><tr><td><a href=\"/rutas/via-verde-de-alcoi/\">Vía Verde de Alcoi</a></td><td>21,77 km</td><td>Vía verde con túneles y viaductos</td><td>1 día</td></tr><tr><td><a href=\"/rutas/senda-del-oso-en-bicicleta/\">Senda del Oso</a></td><td>Unos 34 km</td><td>Vía verde casi llana</td><td>1 día</td></tr><tr><td><a href=\"/rutas/via-verde-de-la-sierra/\">Vía Verde de la Sierra</a></td><td>36,5 km</td><td>Vía verde con túneles</td><td>1 día</td></tr><tr><td><a href=\"/rutas/via-verde-del-bidasoa/\">Vía Verde del Bidasoa</a></td><td>42 km</td><td>Vía verde junto al río</td><td>1 día</td></tr><tr><td><a href=\"/rutas/via-verde-montes-de-hierro/\">Vía Verde de los Montes de Hierro</a></td><td>39,07 km</td><td>Vía verde minera hasta el mar</td><td>1 día</td></tr><tr><td><a href=\"/rutas/via-verde-sierra-de-la-demanda/\">Vía Verde de la Sierra de la Demanda</a></td><td>54,41 km</td><td>Vía verde de montaña</td><td>1 o 2 días</td></tr><tr><td><a href=\"/rutas/via-verde-vegas-del-guadiana/\">Vía Verde de las Vegas del Guadiana</a></td><td>57,69 km</td><td>Vía verde llana entre arrozales</td><td>1 o 2 días</td></tr><tr><td><a href=\"/rutas/via-verde-del-tajuna/\">Vía Verde del Tajuña</a></td><td>66,67 km</td><td>Vía verde junto al río</td><td>1 o 2 días</td></tr><tr><td><a href=\"/rutas/via-verde-del-eresma/\">Vía Verde del Eresma</a></td><td>73,05 km</td><td>Vía verde junto al río</td><td>1 o 2 días</td></tr><tr><td><a href=\"/rutas/via-verde-del-plazaola/\">Vía Verde del Plazaola</a></td><td>77 km</td><td>Vía verde con 53 túneles</td><td>1 o 2 días</td></tr><tr><td><a href=\"/rutas/via-verde-sierra-de-alcaraz/\">Vía Verde de la Sierra de Alcaraz</a></td><td>77,37 km</td><td>Vía verde con 19 túneles</td><td>1 o 2 días</td></tr><tr><td><a href=\"/rutas/via-verde-del-noroeste/\">Vía Verde del Noroeste</a></td><td>78,03 km</td><td>Vía verde con albergues</td><td>1 o 2 días</td></tr><tr><td><a href=\"/rutas/ruta-del-carrilet/\">Ruta del Carrilet</a></td><td>93,7 km</td><td>Vía verde</td><td>En dos tramos</td></tr><tr><td><a href=\"/rutas/via-verde-vasco-navarro/\">Vía Verde del Vasco-Navarro</a></td><td>96 km hasta Arlabán</td><td>Vía verde con 12 túneles</td><td>2 o 3 días</td></tr><tr><td><a href=\"/rutas/via-verde-val-de-zafan/\">Vía Verde de la Val de Zafán</a></td><td>112,28 km</td><td>Vía verde con 44 túneles</td><td>2 o 3 días</td></tr><tr><td><a href=\"/rutas/via-verde-del-aceite/\">Vía Verde del Aceite</a></td><td>127,38 km</td><td>Vía verde entre olivos</td><td>2 o 3 días</td></tr><tr><td><a href=\"/rutas/canal-de-castilla-en-bicicleta/\">Canal de Castilla</a></td><td>207 km en tres ramales</td><td>Camino de sirga junto al canal</td><td>3 o 4 días</td></tr><tr><td><a href=\"/rutas/via-verde-ojos-negros/\">Vía Verde de Ojos Negros</a></td><td>221 km</td><td>Vía verde</td><td>3 etapas</td></tr><tr><td><a href=\"/rutas/camino-portugues-en-bicicleta/\">Camino Portugués</a></td><td>241,4 km desde Oporto</td><td>Camino de Santiago</td><td>3 a 5 días</td></tr><tr><td><a href=\"/rutas/camino-de-invierno-en-bicicleta/\">Camino de Invierno</a></td><td>266,1 km desde Ponferrada</td><td>Camino de Santiago por la Ribeira Sacra</td><td>4 o 5 días</td></tr><tr><td><a href=\"/rutas/camino-primitivo-en-bicicleta/\">Camino Primitivo</a></td><td>Unos 310 km desde Oviedo</td><td>Camino de Santiago de montaña</td><td>4 a 6 días</td></tr><tr><td><a href=\"/rutas/etapas-pirinexus/\">Pirinexus</a></td><td>340 km</td><td>Circular, terreno mixto</td><td>2 a 7 días</td></tr><tr><td><a href=\"/rutas/transnevada-en-bicicleta/\">Transnevada</a></td><td>429–453 km</td><td>Vuelta a Sierra Nevada</td><td>8 etapas</td></tr><tr><td><a href=\"/rutas/via-verde-santander-mediterraneo/\">Santander–Mediterráneo</a></td><td>535 km (unos 700 hasta el mar)</td><td>Camino Natural</td><td>10 días</td></tr><tr><td><a href=\"/rutas/camino-de-la-lana-en-bicicleta/\">Camino de la Lana</a></td><td>676,94 km hasta Burgos</td><td>Camino de Santiago desde Alicante</td><td>10 días</td></tr><tr><td><a href=\"/rutas/ruta-montanas-vacias/\">Montañas Vacías</a></td><td>680 km</td><td>Bikepacking, circular</td><td>Varios días</td></tr><tr><td><a href=\"/rutas/camino-frances-en-bicicleta/\">Camino Francés</a></td><td>739,5 km desde Roncesvalles</td><td>Camino de Santiago</td><td>7 a 10 días</td></tr><tr><td><a href=\"/rutas/transpirenaica-en-bicicleta/\">Transpirenaica</a></td><td>720–1.125 km</td><td>Carretera, BTT o gravel</td><td>6 a 16 días</td></tr><tr><td><a href=\"/rutas/camino-del-norte-en-bicicleta/\">Camino del Norte</a></td><td>820,9 km desde Irún</td><td>Camino de Santiago por la costa</td><td>12 a 14 días</td></tr><tr><td><a href=\"/rutas/via-de-la-plata-en-bicicleta/\">Vía de la Plata</a></td><td>980 km</td><td>Camino histórico</td><td>15 días</td></tr><tr><td><a href=\"/rutas/camino-del-cid-en-bicicleta/\">Camino del Cid</a></td><td>1.485 km</td><td>Ruta señalizada</td><td>7 rutas, 25 etapas</td></tr><tr><td><a href=\"/rutas/transandalus-en-bicicleta/\">TransAndalus</a></td><td>2.188 km</td><td>BTT circular, sin señalizar</td><td>76 tramos</td></tr></tbody></table>"
+        "value": "<table><thead><tr><th>Ruta</th><th>Distancia</th><th>Tipo</th><th>Plan de la guía</th></tr></thead><tbody><tr><td><a href=\"/rutas/donana-en-bicicleta/\">Doñana en bici</a></td><td>De 5,7 a 24,5 km</td><td>Carriles oficiales y playa</td><td>1 día por carril</td></tr><tr><td><a href=\"/rutas/via-verde-de-lucainena/\">Vía Verde de Lucainena de las Torres</a></td><td>15,54 km</td><td>Vía verde minera en el desierto</td><td>1 día</td></tr><tr><td><a href=\"/rutas/via-verde-del-xixarra/\">Vía Verde del Xixarra</a></td><td>15,87 km</td><td>Vía verde entre viñas</td><td>1 día</td></tr><tr><td><a href=\"/rutas/via-verde-sierra-norte-de-sevilla/\">Vía Verde de la Sierra Norte de Sevilla</a></td><td>18,27 km</td><td>Vía verde junto al río</td><td>1 día</td></tr><tr><td><a href=\"/rutas/via-verde-del-maigmo/\">Vía Verde del Maigmó</a></td><td>21,14 km</td><td>Vía verde con túneles</td><td>1 día</td></tr><tr><td><a href=\"/rutas/via-verde-de-alcoi/\">Vía Verde de Alcoi</a></td><td>21,77 km</td><td>Vía verde con túneles y viaductos</td><td>1 día</td></tr><tr><td><a href=\"/rutas/senda-del-oso-en-bicicleta/\">Senda del Oso</a></td><td>Unos 34 km</td><td>Vía verde casi llana</td><td>1 día</td></tr><tr><td><a href=\"/rutas/via-verde-de-la-sierra/\">Vía Verde de la Sierra</a></td><td>36,5 km</td><td>Vía verde con túneles</td><td>1 día</td></tr><tr><td><a href=\"/rutas/via-verde-del-bidasoa/\">Vía Verde del Bidasoa</a></td><td>42 km</td><td>Vía verde junto al río</td><td>1 día</td></tr><tr><td><a href=\"/rutas/via-verde-montes-de-hierro/\">Vía Verde de los Montes de Hierro</a></td><td>39,07 km</td><td>Vía verde minera hasta el mar</td><td>1 día</td></tr><tr><td><a href=\"/rutas/via-verde-sierra-de-la-demanda/\">Vía Verde de la Sierra de la Demanda</a></td><td>54,41 km</td><td>Vía verde de montaña</td><td>1 o 2 días</td></tr><tr><td><a href=\"/rutas/via-verde-vegas-del-guadiana/\">Vía Verde de las Vegas del Guadiana</a></td><td>57,69 km</td><td>Vía verde llana entre arrozales</td><td>1 o 2 días</td></tr><tr><td><a href=\"/rutas/via-verde-del-tajuna/\">Vía Verde del Tajuña</a></td><td>66,67 km</td><td>Vía verde junto al río</td><td>1 o 2 días</td></tr><tr><td><a href=\"/rutas/via-verde-del-eresma/\">Vía Verde del Eresma</a></td><td>73,05 km</td><td>Vía verde junto al río</td><td>1 o 2 días</td></tr><tr><td><a href=\"/rutas/via-verde-del-plazaola/\">Vía Verde del Plazaola</a></td><td>77 km</td><td>Vía verde con 53 túneles</td><td>1 o 2 días</td></tr><tr><td><a href=\"/rutas/via-verde-sierra-de-alcaraz/\">Vía Verde de la Sierra de Alcaraz</a></td><td>77,37 km</td><td>Vía verde con 19 túneles</td><td>1 o 2 días</td></tr><tr><td><a href=\"/rutas/via-verde-del-noroeste/\">Vía Verde del Noroeste</a></td><td>78,03 km</td><td>Vía verde con albergues</td><td>1 o 2 días</td></tr><tr><td><a href=\"/rutas/ruta-del-carrilet/\">Ruta del Carrilet</a></td><td>93,7 km</td><td>Vía verde</td><td>En dos tramos</td></tr><tr><td><a href=\"/rutas/via-verde-vasco-navarro/\">Vía Verde del Vasco-Navarro</a></td><td>96 km hasta Arlabán</td><td>Vía verde con 12 túneles</td><td>2 o 3 días</td></tr><tr><td><a href=\"/rutas/via-verde-val-de-zafan/\">Vía Verde de la Val de Zafán</a></td><td>112,28 km</td><td>Vía verde con 44 túneles</td><td>2 o 3 días</td></tr><tr><td><a href=\"/rutas/via-verde-del-aceite/\">Vía Verde del Aceite</a></td><td>127,38 km</td><td>Vía verde entre olivos</td><td>2 o 3 días</td></tr><tr><td><a href=\"/rutas/canal-de-castilla-en-bicicleta/\">Canal de Castilla</a></td><td>207 km en tres ramales</td><td>Camino de sirga junto al canal</td><td>3 o 4 días</td></tr><tr><td><a href=\"/rutas/via-verde-ojos-negros/\">Vía Verde de Ojos Negros</a></td><td>221 km</td><td>Vía verde</td><td>3 etapas</td></tr><tr><td><a href=\"/rutas/camino-portugues-en-bicicleta/\">Camino Portugués</a></td><td>241,4 km desde Oporto</td><td>Camino de Santiago</td><td>3 a 5 días</td></tr><tr><td><a href=\"/rutas/camino-de-invierno-en-bicicleta/\">Camino de Invierno</a></td><td>266,1 km desde Ponferrada</td><td>Camino de Santiago por la Ribeira Sacra</td><td>4 o 5 días</td></tr><tr><td><a href=\"/rutas/camino-primitivo-en-bicicleta/\">Camino Primitivo</a></td><td>Unos 310 km desde Oviedo</td><td>Camino de Santiago de montaña</td><td>4 a 6 días</td></tr><tr><td><a href=\"/rutas/etapas-pirinexus/\">Pirinexus</a></td><td>340 km</td><td>Circular, terreno mixto</td><td>2 a 7 días</td></tr><tr><td><a href=\"/rutas/transnevada-en-bicicleta/\">Transnevada</a></td><td>429–453 km</td><td>Vuelta a Sierra Nevada</td><td>8 etapas</td></tr><tr><td><a href=\"/rutas/via-verde-santander-mediterraneo/\">Santander–Mediterráneo</a></td><td>535 km (unos 700 hasta el mar)</td><td>Camino Natural</td><td>10 días</td></tr><tr><td><a href=\"/rutas/camino-de-la-lana-en-bicicleta/\">Camino de la Lana</a></td><td>676,94 km hasta Burgos</td><td>Camino de Santiago desde Alicante</td><td>10 días</td></tr><tr><td><a href=\"/rutas/ruta-montanas-vacias/\">Montañas Vacías</a></td><td>680 km</td><td>Bikepacking, circular</td><td>Varios días</td></tr><tr><td><a href=\"/rutas/camino-frances-en-bicicleta/\">Camino Francés</a></td><td>739,5 km desde Roncesvalles</td><td>Camino de Santiago</td><td>7 a 10 días</td></tr><tr><td><a href=\"/rutas/transpirenaica-en-bicicleta/\">Transpirenaica</a></td><td>720–1.125 km</td><td>Carretera, BTT o gravel</td><td>6 a 16 días</td></tr><tr><td><a href=\"/rutas/camino-del-norte-en-bicicleta/\">Camino del Norte</a></td><td>820,9 km desde Irún</td><td>Camino de Santiago por la costa</td><td>12 a 14 días</td></tr><tr><td><a href=\"/rutas/via-de-la-plata-en-bicicleta/\">Vía de la Plata</a></td><td>980 km</td><td>Camino histórico</td><td>15 días</td></tr><tr><td><a href=\"/rutas/camino-del-cid-en-bicicleta/\">Camino del Cid</a></td><td>1.485 km</td><td>Ruta señalizada</td><td>7 rutas, 25 etapas</td></tr><tr><td><a href=\"/rutas/transandalus-en-bicicleta/\">TransAndalus</a></td><td>2.188 km</td><td>BTT circular, sin señalizar</td><td>76 tramos</td></tr></tbody></table>"
       },
       {
         "type": "html",
@@ -7812,6 +7812,14 @@
       {
         "type": "html",
         "value": "<h3><a href=\"/rutas/via-verde-del-maigmo/\">Vía Verde del Maigmó</a></h3><p>21,14 km de Agost al puerto del Maigmó con siete túneles sin luz y dos viaductos. La fundación recomienda hacerla en bajada. <a href=\"/rutas/via-verde-del-maigmo/\">Ver la guía</a>.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h3><a href=\"/rutas/via-verde-de-lucainena/\">Vía Verde de Lucainena de las Torres</a></h3><p>15,54 km por el antiguo tren minero de Almería, con un túnel en la roca. La guía explica el tramo compartido y el proyecto hasta Agua Amarga. <a href=\"/rutas/via-verde-de-lucainena/\">Ver la guía</a>.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h3><a href=\"/rutas/via-verde-del-xixarra/\">Vía Verde del Xixarra</a></h3><p>15,87 km de Las Virtudes (Villena) a Biar entre viñas. La guía explica el paso por Villena y dónde alquilar bicis. <a href=\"/rutas/via-verde-del-xixarra/\">Ver la guía</a>.</p>"
       },
       {
         "type": "html",
@@ -17327,7 +17335,7 @@
   {
     "path": "/rutas/vias-verdes-de-espana",
     "title": "Vías verdes de España en bici: las mejores, con mapa y datos",
-    "excerpt": "Vías verdes de España en bicicleta: qué son, cuántas hay (más de 3.600 km en 145 itinerarios) y las mejores con guía: Senda del Oso, Vía Verde de la Sierra, Sierra Norte de Sevilla, Maigmó, Alcoi, Vegas del Guadiana, Sierra de Alcaraz, Bidasoa, Montes de Hierro, Sierra de la Demanda, Tajuña, Eresma, Plazaola, Noroeste, Carrilet, Vasco-Navarro, Val de Zafán, Aceite, Ojos Negros y Santander–Mediterráneo.",
+    "excerpt": "Vías verdes de España en bicicleta: qué son, cuántas hay (más de 3.600 km en 145 itinerarios) y las mejores con guía: Senda del Oso, Vía Verde de la Sierra, Lucainena, Xixarra, Sierra Norte de Sevilla, Maigmó, Alcoi, Vegas del Guadiana, Sierra de Alcaraz, Bidasoa, Montes de Hierro, Sierra de la Demanda, Tajuña, Eresma, Plazaola, Noroeste, Carrilet, Vasco-Navarro, Val de Zafán, Aceite, Ojos Negros y Santander–Mediterráneo.",
     "image": "/images/routes.jpg",
     "date": "2026-12-27",
     "kind": "article",
@@ -17350,7 +17358,7 @@
       },
       {
         "type": "html",
-        "value": "<table><thead><tr><th>Vía verde</th><th>Dónde</th><th>Distancia</th><th>Firme</th><th>Dificultad</th><th>Días</th></tr></thead><tbody><tr><td><a href=\"/rutas/via-verde-sierra-norte-de-sevilla/\">Sierra Norte de Sevilla</a></td><td>Sevilla</td><td>18,27 km</td><td>Asfalto desde el km 4, 1 túnel</td><td>1/10</td><td>1</td></tr><tr><td><a href=\"/rutas/via-verde-del-maigmo/\">Vía Verde del Maigmó</a></td><td>Alicante</td><td>21,14 km</td><td>Tierra compactada, 7 túneles sin luz</td><td>2/10</td><td>1</td></tr><tr><td><a href=\"/rutas/via-verde-de-alcoi/\">Vía Verde de Alcoi</a></td><td>Alicante</td><td>21,77 km</td><td>Asfalto y tierra, 10 túneles</td><td>2/10</td><td>1</td></tr><tr><td><a href=\"/rutas/senda-del-oso-en-bicicleta/\">Senda del Oso</a></td><td>Asturias</td><td>34,3 km (tronco y dos ramales)</td><td>Sin coches</td><td>4/10</td><td>1</td></tr><tr><td><a href=\"/rutas/via-verde-de-la-sierra/\">Vía Verde de la Sierra</a></td><td>Cádiz y Sevilla</td><td>36,5 km</td><td>Tierra, con 30 túneles</td><td>2/10</td><td>1</td></tr><tr><td><a href=\"/rutas/via-verde-del-bidasoa/\">Vía Verde del Bidasoa</a></td><td>Navarra y Gipuzkoa</td><td>42 km (más 15 desde Elizondo)</td><td>Asfalto, hormigón y tierra, 7 túneles</td><td>2/10</td><td>1</td></tr><tr><td><a href=\"/rutas/via-verde-montes-de-hierro/\">Montes de Hierro</a></td><td>Bizkaia</td><td>39,07 km</td><td>Asfalto y tierra, 7 túneles</td><td>2/10</td><td>1</td></tr><tr><td><a href=\"/rutas/via-verde-sierra-de-la-demanda/\">Sierra de la Demanda</a></td><td>Burgos</td><td>54,41 km</td><td>Tierra y gravilla, sube a 1.400 m</td><td>3/10</td><td>1 o 2</td></tr><tr><td><a href=\"/rutas/via-verde-vegas-del-guadiana/\">Vegas del Guadiana</a></td><td>Badajoz y Cáceres</td><td>57,69 km</td><td>Tierra compactada, 3 viaductos</td><td>2/10</td><td>1 o 2</td></tr><tr><td><a href=\"/rutas/via-verde-del-tajuna/\">Vía Verde del Tajuña</a></td><td>Madrid y Guadalajara</td><td>66,67 km</td><td>Asfalto rojizo y tierra compactada</td><td>2/10</td><td>1 o 2</td></tr><tr><td><a href=\"/rutas/via-verde-del-eresma/\">Valle del Eresma</a></td><td>Segovia y Valladolid</td><td>73,05 km</td><td>Tierra compactada, 2 túneles</td><td>2/10</td><td>1 o 2</td></tr><tr><td><a href=\"/rutas/via-verde-del-plazaola/\">Vía Verde del Plazaola</a></td><td>Navarra y Gipuzkoa</td><td>77 km</td><td>Tierra compactada, 53 túneles</td><td>3/10</td><td>1 o 2</td></tr><tr><td><a href=\"/rutas/via-verde-sierra-de-alcaraz/\">Sierra de Alcaraz</a></td><td>Albacete</td><td>77,37 km</td><td>Tierra compactada, 19 túneles</td><td>4/10</td><td>1 o 2</td></tr><tr><td><a href=\"/rutas/via-verde-del-noroeste/\">Vía Verde del Noroeste</a></td><td>Región de Murcia</td><td>78,03 km</td><td>Tierra compactada, 6 túneles y 9 viaductos</td><td>3/10</td><td>1 o 2</td></tr><tr><td><a href=\"/rutas/ruta-del-carrilet/\">Ruta del Carrilet</a></td><td>Girona</td><td>93,7 km</td><td>Tierra compactada y asfalto</td><td>3/10</td><td>1 o 2</td></tr><tr><td><a href=\"/rutas/via-verde-vasco-navarro/\">Vasco-Navarro</a></td><td>Navarra, Álava y Gipuzkoa</td><td>96 km hasta Arlabán (124,8 en total)</td><td>Tierra y asfalto, 12 túneles</td><td>3/10</td><td>2 o 3</td></tr><tr><td><a href=\"/rutas/via-verde-val-de-zafan/\">Val de Zafán</a></td><td>Teruel y Tarragona</td><td>112,28 km</td><td>Tierra compactada, 44 túneles</td><td>3/10</td><td>2 o 3</td></tr><tr><td><a href=\"/rutas/via-verde-del-aceite/\">Vía Verde del Aceite</a></td><td>Jaén y Córdoba</td><td>127,38 km</td><td>Asfalto y tierra, 13 viaductos</td><td>3/10</td><td>2 o 3</td></tr><tr><td><a href=\"/rutas/via-verde-ojos-negros/\">Ojos Negros</a></td><td>Teruel, Castellón y Valencia</td><td>Unos 221 km</td><td>67 % tierra, 22 % asfalto</td><td>3/10</td><td>2 o 3</td></tr><tr><td><a href=\"/rutas/via-verde-santander-mediterraneo/\">Santander–Mediterráneo</a></td><td>De Burgos a Valencia</td><td>535 km de Camino Natural</td><td>Vía verde y enlaces</td><td>7/10</td><td>10</td></tr></tbody></table>"
+        "value": "<table><thead><tr><th>Vía verde</th><th>Dónde</th><th>Distancia</th><th>Firme</th><th>Dificultad</th><th>Días</th></tr></thead><tbody><tr><td><a href=\"/rutas/via-verde-de-lucainena/\">Lucainena de las Torres</a></td><td>Almería</td><td>15,54 km</td><td>Tierra compactada, 1 túnel</td><td>1/10</td><td>1</td></tr><tr><td><a href=\"/rutas/via-verde-del-xixarra/\">Vía Verde del Xixarra</a></td><td>Alicante</td><td>15,87 km</td><td>Tierra compactada, calles en Villena</td><td>1/10</td><td>1</td></tr><tr><td><a href=\"/rutas/via-verde-sierra-norte-de-sevilla/\">Sierra Norte de Sevilla</a></td><td>Sevilla</td><td>18,27 km</td><td>Asfalto desde el km 4, 1 túnel</td><td>1/10</td><td>1</td></tr><tr><td><a href=\"/rutas/via-verde-del-maigmo/\">Vía Verde del Maigmó</a></td><td>Alicante</td><td>21,14 km</td><td>Tierra compactada, 7 túneles sin luz</td><td>2/10</td><td>1</td></tr><tr><td><a href=\"/rutas/via-verde-de-alcoi/\">Vía Verde de Alcoi</a></td><td>Alicante</td><td>21,77 km</td><td>Asfalto y tierra, 10 túneles</td><td>2/10</td><td>1</td></tr><tr><td><a href=\"/rutas/senda-del-oso-en-bicicleta/\">Senda del Oso</a></td><td>Asturias</td><td>34,3 km (tronco y dos ramales)</td><td>Sin coches</td><td>4/10</td><td>1</td></tr><tr><td><a href=\"/rutas/via-verde-de-la-sierra/\">Vía Verde de la Sierra</a></td><td>Cádiz y Sevilla</td><td>36,5 km</td><td>Tierra, con 30 túneles</td><td>2/10</td><td>1</td></tr><tr><td><a href=\"/rutas/via-verde-del-bidasoa/\">Vía Verde del Bidasoa</a></td><td>Navarra y Gipuzkoa</td><td>42 km (más 15 desde Elizondo)</td><td>Asfalto, hormigón y tierra, 7 túneles</td><td>2/10</td><td>1</td></tr><tr><td><a href=\"/rutas/via-verde-montes-de-hierro/\">Montes de Hierro</a></td><td>Bizkaia</td><td>39,07 km</td><td>Asfalto y tierra, 7 túneles</td><td>2/10</td><td>1</td></tr><tr><td><a href=\"/rutas/via-verde-sierra-de-la-demanda/\">Sierra de la Demanda</a></td><td>Burgos</td><td>54,41 km</td><td>Tierra y gravilla, sube a 1.400 m</td><td>3/10</td><td>1 o 2</td></tr><tr><td><a href=\"/rutas/via-verde-vegas-del-guadiana/\">Vegas del Guadiana</a></td><td>Badajoz y Cáceres</td><td>57,69 km</td><td>Tierra compactada, 3 viaductos</td><td>2/10</td><td>1 o 2</td></tr><tr><td><a href=\"/rutas/via-verde-del-tajuna/\">Vía Verde del Tajuña</a></td><td>Madrid y Guadalajara</td><td>66,67 km</td><td>Asfalto rojizo y tierra compactada</td><td>2/10</td><td>1 o 2</td></tr><tr><td><a href=\"/rutas/via-verde-del-eresma/\">Valle del Eresma</a></td><td>Segovia y Valladolid</td><td>73,05 km</td><td>Tierra compactada, 2 túneles</td><td>2/10</td><td>1 o 2</td></tr><tr><td><a href=\"/rutas/via-verde-del-plazaola/\">Vía Verde del Plazaola</a></td><td>Navarra y Gipuzkoa</td><td>77 km</td><td>Tierra compactada, 53 túneles</td><td>3/10</td><td>1 o 2</td></tr><tr><td><a href=\"/rutas/via-verde-sierra-de-alcaraz/\">Sierra de Alcaraz</a></td><td>Albacete</td><td>77,37 km</td><td>Tierra compactada, 19 túneles</td><td>4/10</td><td>1 o 2</td></tr><tr><td><a href=\"/rutas/via-verde-del-noroeste/\">Vía Verde del Noroeste</a></td><td>Región de Murcia</td><td>78,03 km</td><td>Tierra compactada, 6 túneles y 9 viaductos</td><td>3/10</td><td>1 o 2</td></tr><tr><td><a href=\"/rutas/ruta-del-carrilet/\">Ruta del Carrilet</a></td><td>Girona</td><td>93,7 km</td><td>Tierra compactada y asfalto</td><td>3/10</td><td>1 o 2</td></tr><tr><td><a href=\"/rutas/via-verde-vasco-navarro/\">Vasco-Navarro</a></td><td>Navarra, Álava y Gipuzkoa</td><td>96 km hasta Arlabán (124,8 en total)</td><td>Tierra y asfalto, 12 túneles</td><td>3/10</td><td>2 o 3</td></tr><tr><td><a href=\"/rutas/via-verde-val-de-zafan/\">Val de Zafán</a></td><td>Teruel y Tarragona</td><td>112,28 km</td><td>Tierra compactada, 44 túneles</td><td>3/10</td><td>2 o 3</td></tr><tr><td><a href=\"/rutas/via-verde-del-aceite/\">Vía Verde del Aceite</a></td><td>Jaén y Córdoba</td><td>127,38 km</td><td>Asfalto y tierra, 13 viaductos</td><td>3/10</td><td>2 o 3</td></tr><tr><td><a href=\"/rutas/via-verde-ojos-negros/\">Ojos Negros</a></td><td>Teruel, Castellón y Valencia</td><td>Unos 221 km</td><td>67 % tierra, 22 % asfalto</td><td>3/10</td><td>2 o 3</td></tr><tr><td><a href=\"/rutas/via-verde-santander-mediterraneo/\">Santander–Mediterráneo</a></td><td>De Burgos a Valencia</td><td>535 km de Camino Natural</td><td>Vía verde y enlaces</td><td>7/10</td><td>10</td></tr></tbody></table>"
       },
       {
         "type": "html",
@@ -17359,6 +17367,14 @@
       {
         "type": "html",
         "value": "<figure><img src=\"/images/guias/via-verde-ojos-negros/2020-08-09-tunel-a-la-via-verda-d-ojos-negros-a-x-rica.webp\" loading=\"lazy\" alt=\"Túnel de la Vía Verde de Ojos Negros cerca de Jérica\"><figcaption>Túnel de la Vía Verde de Ojos Negros cerca de Jérica · foto: Pacopac (CC BY-SA 4.0), <a href=\"https://commons.wikimedia.org/wiki/File:2020-08-09_T%C3%BAnel_a_la_Via_Verda_d%27Ojos_Negros_a_X%C3%A8rica.jpg\" rel=\"noopener\">Wikimedia Commons</a></figcaption></figure>"
+      },
+      {
+        "type": "html",
+        "value": "<h3><a href=\"/rutas/via-verde-de-lucainena/\">Vía Verde de Lucainena de las Torres</a></h3><p>Por el antiguo tren minero de Almería: 15,54 km de Lucainena a la Venta del Pobre, con un túnel en la roca y arrecifes fósiles. Baja hacia Níjar, así que la vuelta es de subida. <a href=\"/rutas/via-verde-de-lucainena/\">Ver la guía</a>.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h3><a href=\"/rutas/via-verde-del-xixarra/\">Vía Verde del Xixarra</a></h3><p>De Las Virtudes (Villena) a Biar: 15,87 km entre viñas y salinas, con el puente del Vinalopó y dos castillos. Cruza Villena por calles. <a href=\"/rutas/via-verde-del-xixarra/\">Ver la guía</a>.</p>"
       },
       {
         "type": "html",
@@ -33775,6 +33791,326 @@
       {
         "type": "html",
         "value": "<ul><li>Fundación de los Ferrocarriles Españoles, Vías Verdes: <a href=\"https://viasverdes.com/itinerarios/fc-baeza-utiel/\" rel=\"noopener noreferrer\">ficha técnica</a>, <a href=\"https://viasverdes.com/itinerarios/fc-baeza-utiel/descripcion-de-la-ruta.asp\" rel=\"noopener noreferrer\">descripción de la ruta</a> y <a href=\"https://viasverdes.com/itinerarios/fc-baeza-utiel/datos-practicos.asp\" rel=\"noopener noreferrer\">datos prácticos</a>.</li><li>OpenStreetMap: traza de la vía verde, para el mapa y el perfil.</li></ul>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Si has hecho la vía hace poco y algo ha cambiado (obras, cortes, servicios), avísanos para actualizar la guía.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<p><strong>¿Preparando tu próxima ruta en bici?</strong></p>"
+      }
+    ]
+  },
+  {
+    "path": "/rutas/via-verde-del-xixarra",
+    "title": "Vía Verde del Xixarra en bicicleta: de Villena a Biar, tramos y mapa",
+    "excerpt": "Vía Verde del Xixarra en bici: 16 km llanos de Las Virtudes (Villena) a Biar entre viñas, salinas y el puente del Vinalopó. Tramos con kilómetros, paso por Villena, alquiler de bicis y mapa.",
+    "image": "/images/routes.jpg",
+    "date": "2026-12-28",
+    "kind": "article",
+    "blocks": [
+      {
+        "type": "html",
+        "value": "<p><strong>La Vía Verde del Xixarra va de Las Virtudes (Villena) a Biar, en el interior de Alicante: 15,87 km entre viñas, con las salinas de Peñalva y un puente sobre el río Vinalopó.</strong> Une dos castillos, el de Villena y el de Biar, y cruza Villena por calles.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Guía hecha con la ficha de la Fundación de los Ferrocarriles Españoles (<a href=\"#bsv-fuentes\">ver fuentes</a>). Tienes los tramos con kilómetros, el paso por Villena, dónde alquilar bicis y cómo seguir.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<div class=\"bs-ficha\"><div><i class=\"bs-i\" data-i=\"distancia\"></i><span>Distancia</span><strong>16 km</strong></div><div><i class=\"bs-i\" data-i=\"dias\"></i><span>Días</span><strong>1</strong></div></div>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Qué es la Vía Verde del Xixarra</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Va sobre el antiguo ferrocarril de vía estrecha del Xixarra, también escrito Chicharra. En la estación de Villena aún se ven el edificio de viajeros, los muelles de mercancías y los talleres del antiguo tren.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<p>La ruta cruza la llanura de Villena entre viñas y salinas y termina frente a Biar y su castillo. La FFE cuenta que las bóvedas de la torre del homenaje del castillo de Villena solo tienen igual en España en el castillo de Biar.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Vía Verde del Xixarra: datos clave</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<table><tbody><tr><th>Recorrido</th><td>Apeadero de Las Virtudes (Villena) – estación de Biar (Alicante)</td></tr><tr><th>Distancia</th><td><strong>15,87 km</strong> según la ficha de la FFE</td></tr><tr><th>Firme</th><td>Tierra compactada, con calles en Villena y un tramo asfaltado cerca de Biar</td></tr><tr><th>Para quién</th><td>Senderistas y ciclistas. Apta para personas con movilidad reducida, según la FFE</td></tr><tr><th>Obras</th><td>1 viaducto: el puente sobre el Vinalopó, del km 12</td></tr><tr><th>Desnivel</th><td>Subida suave de unos 130 m hacia Biar, según el perfil de OpenStreetMap</td></tr><tr><th>Tráfico</th><td>Calles en Villena y unos kilómetros junto a la carretera de Biar, hasta el polideportivo</td></tr><tr><th>Enlaces</th><td>Desde Biar sale el Camino de Santiago del Sureste</td></tr><tr><th>Otras guías</th><td><a href=\"/rutas/via-verde-de-alcoi/\">Vía Verde de Alcoi</a>, <a href=\"/rutas/via-verde-del-maigmo/\">Vía Verde del Maigmó</a> y <a href=\"/rutas/vias-verdes-de-espana/\">todas las vías verdes</a></td></tr></tbody></table>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Mapa de la Vía Verde del Xixarra</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<div class=\"bs-mapa-ruta\" data-mapa=\"via-verde-del-xixarra\"></div>"
+      },
+      {
+        "type": "html",
+        "value": "<p>La línea y el perfil salen de OpenStreetMap, de Las Virtudes a Biar.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Tramos de la Vía Verde del Xixarra</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Puntos kilométricos de la descripción de la FFE, de Las Virtudes a Biar:</p>"
+      },
+      {
+        "type": "html",
+        "value": "<table><thead><tr><th>Km</th><th>Lugar</th><th>Qué hay</th></tr></thead><tbody><tr><td>0</td><td>Apeadero de Las Virtudes (Villena)</td><td>Inicio. Vista del Santuario de las Virtudes</td></tr><tr><td>2</td><td>Estación de Las Virtudes</td><td>La vía va junto a la carretera del santuario</td></tr><tr><td>3</td><td>Salinas de Peñalva</td><td>Puentes sobre la Acequia del Rey</td></tr><tr><td>4</td><td>Ermita de San Bartolomé</td><td>La vía cruza la carretera y sigue entre viñas</td></tr><tr><td>6</td><td>Estación de Villena</td><td>Hay que cruzar las vías y seguir por calles</td></tr><tr><td>8</td><td>Paso bajo la A-3</td><td>Tramo junto a la carretera de Biar, con coches, hasta el polideportivo</td></tr><tr><td>12</td><td>Puente sobre el Vinalopó</td><td>Repuesto a finales de 2005 con su diseño original</td></tr><tr><td>13</td><td>Tramo asfaltado</td><td>Para el paso de vehículos agrícolas</td></tr><tr><td>16</td><td>Estación de Biar</td><td>Final. Biar queda a poco más de 1 km</td></tr></tbody></table>"
+      },
+      {
+        "type": "html",
+        "value": "<h3>De Las Virtudes a Villena: salinas y viñas</h3>"
+      },
+      {
+        "type": "html",
+        "value": "<p>La ruta sale de la casilla del apeadero de Las Virtudes, con vistas al santuario de la patrona de Villena. A los 2 km está la estación de Las Virtudes y la vía sigue junto a la carretera del santuario hasta las Salinas de Peñalva (km 3), donde dos puentes, el de la vía y el de la carretera, cruzan la Acequia del Rey. Pasada la ermita de San Bartolomé (km 4) la vía cruza la carretera y sigue entre viñas hasta la estación de Villena, pasado el km 6.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h3>El paso por Villena</h3>"
+      },
+      {
+        "type": "html",
+        "value": "<p>En Villena hay que cruzar las vías del tren en activo y, al otro lado de la estación, seguir hacia la derecha la calle paralela a las vías. Tras una curva a la izquierda, la calle va sobre el antiguo trazado: un pequeño pontón lo confirma. Por la calle Rosalía de Castro se llega al paso bajo la A-3 (km 8). Desde ahí la ruta va junto a la carretera de Biar hasta el polideportivo, al pie de la sierra de la Villa. La FFE avisa de que los coches van muy rápido.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h3>Del polideportivo a Biar: el puente del Vinalopó</h3>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Desde el polideportivo la vía es un camino cómodo entre cultivos. Se acerca al tajo del río Vinalopó, casi siempre seco, y tras una curva cerrada cruza el puente del km 12, repuesto a finales de 2005 según su diseño original, 33 años después de que lo desmontaran. Un kilómetro después la vía está asfaltada para los vehículos agrícolas. En el km 16 llega a la estación de Biar, hoy una vivienda, con vistas al pueblo y a su castillo templario. El casco urbano queda a poco más de 1 km.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>En qué sentido hacerla</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p>La FFE la describe de Las Virtudes a Biar. Según el perfil de OpenStreetMap, en ese sentido sube unos 130 m, poco a poco. Estos planes son una propuesta nuestra:</p>"
+      },
+      {
+        "type": "html",
+        "value": "<table><thead><tr><th>Plan</th><th>Recorrido</th><th>Para quién</th></tr></thead><tbody><tr><td>Corta</td><td>Las Virtudes – estación de Villena, ida y vuelta (unos 12 km)</td><td>Con niños: sin el tramo de la carretera de Biar</td></tr><tr><td>Media</td><td>Polideportivo de Villena – Biar, ida y vuelta</td><td>Para ver el puente del Vinalopó y subir al castillo de Biar</td></tr><tr><td>Entera</td><td>Las Virtudes – Biar (16 km)</td><td>Ida en bici y vuelta por la misma vía, o con alguien que te recoja</td></tr></tbody></table>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Alquiler de bicis y servicios</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p>La ficha de la FFE da dos sitios de alquiler de bicis en Villena: <strong>Bicicletas Malpi</strong> y <strong>Bicicletas El Flecha</strong>. En Biar alquilan bicis en el albergue juvenil, y los hoteles Villa de Biar y Façana también ofrecen rutas y alquiler. Para comer y dormir están Villena y Biar. La vía la gestionan los ayuntamientos de Villena y Biar.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Más datos en los <a href=\"https://viasverdes.com/itinerarios/xixarra/datos-practicos.asp\" rel=\"noopener noreferrer\">datos prácticos de la ficha</a>. Si la vas a hacer con alforjas, mira nuestra guía de <a href=\"/equipo-cicloturismo/\">equipo de cicloturismo</a>.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Más allá de Biar</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Desde Biar se puede seguir por el <strong>Camino de Santiago del Sureste</strong>. El antiguo tren continuaba hasta Alcoi, pero la FFE avisa de que ese tramo está en peores condiciones, con varias dificultades, y aconseja informarse bien antes. En Alcoi empieza la <a href=\"/rutas/via-verde-de-alcoi/\">Vía Verde de Alcoi</a>.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<p>El mismo ferrocarril se está recuperando en la Región de Murcia: desde finales de 2019 hay un tramo nuevo en Cieza, y se prevén otros hasta Jumilla y Yecla, con 71 km en total.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Preguntas frecuentes sobre la Vía Verde del Xixarra</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<div class=\"bs-faq\"><details><summary>¿Cuántos kilómetros tiene la Vía Verde del Xixarra?</summary><div><p>15,87 km de Las Virtudes (Villena) a Biar según la ficha de la FFE.</p></div></details><details><summary>¿Dónde empieza?</summary><div><p>En el apeadero de Las Virtudes, una pedanía de Villena junto al santuario de la patrona.</p></div></details><details><summary>¿Es apta para niños?</summary><div><p>Sí: sube poco a poco hacia Biar, unos 130 m según el perfil de OpenStreetMap. Ojo con el paso por Villena y con el tramo junto a la carretera de Biar hasta el polideportivo.</p></div></details><details><summary>¿Tiene túneles?</summary><div><p>No. Tiene un viaducto: el puente sobre el Vinalopó del km 12.</p></div></details><details><summary>¿Se puede llegar a Alcoi?</summary><div><p>El antiguo tren seguía hasta Alcoi, pero la FFE avisa de que ese tramo está en malas condiciones y tiene dificultades.</p></div></details><details><summary>¿Dónde alquilar bicis?</summary><div><p>En Villena, Bicicletas Malpi y Bicicletas El Flecha. En Biar, el albergue juvenil y dos hoteles.</p></div></details><details><summary>¿Qué ver cerca?</summary><div><p>Los castillos de Villena y Biar, las salinas de Peñalva y el santuario de las Virtudes.</p></div></details></div>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Otras rutas cerca</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p>En la misma provincia tienes la <a href=\"/rutas/via-verde-de-alcoi/\">Vía Verde de Alcoi</a> y la <a href=\"/rutas/via-verde-del-maigmo/\">Vía Verde del Maigmó</a>. Tienes todas las vías verdes comparadas en <a href=\"/rutas/vias-verdes-de-espana/\">vías verdes de España</a>.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h2 id=\"bsv-fuentes\">Fuentes y última actualización</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p><strong>Última revisión:</strong> 28 de diciembre de 2026. La guía se actualiza cuando cambia el estado de la vía.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<ul><li>Fundación de los Ferrocarriles Españoles, Vías Verdes: <a href=\"https://viasverdes.com/itinerarios/xixarra/\" rel=\"noopener noreferrer\">ficha técnica</a>, <a href=\"https://viasverdes.com/itinerarios/xixarra/descripcion-de-la-ruta.asp\" rel=\"noopener noreferrer\">descripción de la ruta</a> y <a href=\"https://viasverdes.com/itinerarios/xixarra/datos-practicos.asp\" rel=\"noopener noreferrer\">datos prácticos</a>.</li><li>OpenStreetMap: traza de la vía verde, para el mapa y el perfil.</li></ul>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Si has hecho la vía hace poco y algo ha cambiado (obras, cortes, servicios), avísanos para actualizar la guía.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<p><strong>¿Preparando tu próxima ruta en bici?</strong></p>"
+      }
+    ]
+  },
+  {
+    "path": "/rutas/via-verde-de-lucainena",
+    "title": "Vía Verde de Lucainena de las Torres en bicicleta: tramos, túnel y mapa",
+    "excerpt": "Vía Verde de Lucainena de las Torres en bici: 16 km por el antiguo tren minero de Almería hasta la Venta del Pobre (Níjar), con un túnel en la roca y arrecifes fósiles. Tramos, alquiler de bicis y mapa.",
+    "image": "/images/routes.jpg",
+    "date": "2026-12-28",
+    "kind": "article",
+    "blocks": [
+      {
+        "type": "html",
+        "value": "<p><strong>La Vía Verde de Lucainena de las Torres va de Lucainena (Almería) a la Venta del Pobre, en Níjar: 15,54 km de tierra compactada por el antiguo tren minero, con un túnel excavado en la roca y arrecifes fósiles.</strong> Va por la Comarca del Desierto, entre olivos, espartales y ramblas, hacia el Cabo de Gata.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Guía hecha con la ficha de la Fundación de los Ferrocarriles Españoles (<a href=\"#bsv-fuentes\">ver fuentes</a>). Tienes los tramos con kilómetros, el tramo compartido, dónde alquilar bicis y qué pasa con el proyecto hasta Agua Amarga.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<div class=\"bs-ficha\"><div><i class=\"bs-i\" data-i=\"distancia\"></i><span>Distancia</span><strong>16 km</strong></div><div><i class=\"bs-i\" data-i=\"dias\"></i><span>Días</span><strong>1</strong></div></div>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Qué es la Vía Verde de Lucainena</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Va sobre el antiguo ferrocarril minero de Lucainena de las Torres, que iba hacia el mar. La ruta empieza junto a la antigua oficina de las minas y la chimenea de las fraguas de la estación.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Por ahora llega a la Venta del Pobre, en Níjar. El objetivo, según la FFE, es que llegue un día al mar, al cargadero de Agua Amarga, en el Parque Natural de Cabo de Gata-Níjar. La FFE recuerda que Lucainena es uno de los pueblos más bonitos de España.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Vía Verde de Lucainena: datos clave</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<table><tbody><tr><th>Recorrido</th><td>Lucainena de las Torres – barriada de la Venta del Pobre (Níjar), Almería</td></tr><tr><th>Distancia</th><td><strong>15,54 km</strong> según la ficha de la FFE</td></tr><tr><th>Firme</th><td>Tierra compactada</td></tr><tr><th>Para quién</th><td>Senderistas y ciclistas. Apta para personas con movilidad reducida, según la FFE</td></tr><tr><th>Obras</th><td>Puentes y pasarelas de madera, y un túnel excavado en la roca</td></tr><tr><th>Desnivel</th><td>Baja unos 290 m de Lucainena a la Venta del Pobre, según el perfil de OpenStreetMap</td></tr><tr><th>Tráfico</th><td>Desde el km 5 hay un tramo compartido con muy poco tráfico</td></tr><tr><th>Agua y sombra</th><td>Área de la Cerradilla, en el km 2,5, con agua y sombra artificial</td></tr><tr><th>Otras guías</th><td><a href=\"/rutas/via-verde-del-noroeste/\">Vía Verde del Noroeste</a>, <a href=\"/rutas/transandalus-en-bicicleta/\">TransAndalus</a> y <a href=\"/rutas/vias-verdes-de-espana/\">todas las vías verdes</a></td></tr></tbody></table>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Mapa de la Vía Verde de Lucainena</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<div class=\"bs-mapa-ruta\" data-mapa=\"via-verde-de-lucainena\"></div>"
+      },
+      {
+        "type": "html",
+        "value": "<p>La línea y el perfil salen de OpenStreetMap. El ayuntamiento tiene la web <a href=\"https://www.viaverdelucainenadelastorres.org/\" rel=\"noopener noreferrer\">viaverdelucainenadelastorres.org</a>.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Tramos de la Vía Verde de Lucainena</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Puntos kilométricos de la descripción de la FFE, de Lucainena a la Venta del Pobre:</p>"
+      },
+      {
+        "type": "html",
+        "value": "<table><thead><tr><th>Km</th><th>Lugar</th><th>Qué hay</th></tr></thead><tbody><tr><td>0</td><td>Antigua oficina de las minas</td><td>Inicio, en el km 4,5 de la AL-3107. Punto de información y alquiler de bicis a 100 m</td></tr><tr><td>1,2</td><td>Área del Algarrobo</td><td>Restos de los antiguos baños medicinales</td></tr><tr><td>2,5</td><td>Área de la Cerradilla</td><td>Bancos, mesas, agua y sombra</td></tr><tr><td>5</td><td>Noria de sangre y Rambla Honda</td><td>Pasarela y área de descanso. Empieza un tramo compartido con poco tráfico</td></tr><tr><td>6,5</td><td>Puente de la Rafaela</td><td>En proyecto de recuperación</td></tr><tr><td>8</td><td>Estación de Peralejos</td><td>Restos de las balsas donde repostaban las locomotoras</td></tr><tr><td>9–10</td><td>Túnel y Puente del Molinillo</td><td>El único túnel, excavado en roca, y arrecifes fósiles</td></tr><tr><td>15</td><td>Venta del Pobre (Níjar)</td><td>Final por ahora de la vía verde</td></tr></tbody></table>"
+      },
+      {
+        "type": "html",
+        "value": "<h3>De Lucainena a la Rambla Honda</h3>"
+      },
+      {
+        "type": "html",
+        "value": "<p>El acceso está en el km 4,5 de la carretera AL-3107, con carteles sobre la ruta y su historia. A 100 m hay un punto de información con forma de estación, con atención turística y alquiler de bicis. La vía sale entre olivos y huertas y cruza los antiguos puentes por pasarelas de madera. En el km 1,2 está el área del Algarrobo, junto a los restos de los baños medicinales, y en el km 2,5 el área de la Cerradilla, con agua y sombra. En el km 5 se ve una noria de sangre, movida por personas o animales, y se cruza la Rambla Honda por una pasarela.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h3>El tramo compartido y la estación de Peralejos</h3>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Desde la Rambla Honda la ruta va por un tramo compartido con muy poco tráfico. La FFE pide algo más de prudencia. Se pasa por barriadas como Los Olivillos, el puente de la Rafaela (en proyecto de recuperación), Los Ramos, Los Munueras y Los Franciscos. En el km 8 quedan las balsas de la estación de Peralejos, donde las locomotoras cargaban agua.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h3>El túnel, el Puente del Molinillo y la Venta del Pobre</h3>"
+      },
+      {
+        "type": "html",
+        "value": "<p>La vía sigue por el margen izquierdo de la rambla Alias hasta el único túnel de la ruta, excavado en la roca. Arriba a la derecha aún se ven los anclajes de los cables que le daban luz. A la salida, la rambla se estrecha y a los lados hay arrecifes fosilizados. Llega después el Puente del Molinillo, en el punto más estrecho de la rambla. En el km 10, pasado el puente, la ruta cruza al lado derecho y baja entre explotaciones agrícolas hasta la Venta del Pobre, final por ahora de la vía verde.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>En qué sentido hacerla</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p>La FFE la describe de Lucainena hacia el mar. Según el perfil de OpenStreetMap, en ese sentido <strong>baja unos 290 m</strong>: la vuelta a Lucainena es toda de subida. Estos planes son una propuesta nuestra:</p>"
+      },
+      {
+        "type": "html",
+        "value": "<table><thead><tr><th>Plan</th><th>Recorrido</th><th>Para quién</th></tr></thead><tbody><tr><td>Corta</td><td>Lucainena – área de la Cerradilla, ida y vuelta (5 km)</td><td>Con niños: hay agua y sombra en la Cerradilla</td></tr><tr><td>Media</td><td>Lucainena – Puente del Molinillo, ida y vuelta (unos 20 km)</td><td>Para ver el túnel y los arrecifes fósiles</td></tr><tr><td>Entera</td><td>Lucainena – Venta del Pobre (16 km)</td><td>Con alguien que te recoja o volviendo por la vía</td></tr></tbody></table>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Avisos antes de salir</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<ul><li><strong>Agua:</strong> la ruta cruza la Comarca del Desierto. El único punto con agua que cita la FFE es la Cerradilla, en el km 2,5. Lleva agua.</li><li><strong>Tramo compartido:</strong> desde el km 5 puede haber algún vehículo.</li><li><strong>La vuelta:</strong> la ruta es lineal y termina en la Venta del Pobre, una barriada de Níjar. Organiza la vuelta antes de salir.</li></ul>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Alquiler de bicis y servicios</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p>En el punto de información de la vía, en Lucainena de las Torres, hay atención turística y <strong>alquiler de bicis</strong>. Allí también se sella el Pasaporte de Caminos Naturales y Vías Verdes. La vía la gestionan el Ayuntamiento de Lucainena de las Torres y la Mancomunidad de Municipios Filabres-Alhamilla. La antigua estación se rehabilitará como centro turístico.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Más datos en los <a href=\"https://viasverdes.com/itinerarios/lucainena/datos-practicos.asp\" rel=\"noopener noreferrer\">datos prácticos de la ficha</a>. Si la vas a hacer con alforjas, mira nuestra guía de <a href=\"/equipo-cicloturismo/\">equipo de cicloturismo</a>.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Preguntas frecuentes sobre la Vía Verde de Lucainena</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<div class=\"bs-faq\"><details><summary>¿Cuántos kilómetros tiene la Vía Verde de Lucainena?</summary><div><p>15,54 km de Lucainena de las Torres a la Venta del Pobre (Níjar) según la ficha de la FFE.</p></div></details><details><summary>¿Llega a Agua Amarga?</summary><div><p>Todavía no. Termina en la Venta del Pobre. El proyecto es llevarla hasta el cargadero de mineral de Agua Amarga, en el Cabo de Gata.</p></div></details><details><summary>¿Dónde empieza?</summary><div><p>Junto a la antigua oficina de las minas, en el km 4,5 de la carretera AL-3107. A 100 m está el punto de información.</p></div></details><details><summary>¿Tiene túneles?</summary><div><p>Uno, excavado en la roca, pasado el km 8, junto a la rambla Alias.</p></div></details><details><summary>¿Es apta para niños?</summary><div><p>Sí. El tramo hasta la Cerradilla es el más cómodo, con agua y sombra. Desde el km 5 hay un tramo con algún vehículo.</p></div></details><details><summary>¿Dónde alquilar bicis?</summary><div><p>En el punto de información de la vía, en Lucainena de las Torres.</p></div></details><details><summary>¿Cuándo ir?</summary><div><p>Va por la Comarca del Desierto, en Almería: en verano evita las horas de más calor y lleva agua.</p></div></details></div>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Otras rutas en el sureste</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p>En Murcia tienes la <a href=\"/rutas/via-verde-del-noroeste/\">Vía Verde del Noroeste</a>, y por Andalucía pasa la <a href=\"/rutas/transandalus-en-bicicleta/\">TransAndalus</a>. Tienes todas las vías verdes comparadas en <a href=\"/rutas/vias-verdes-de-espana/\">vías verdes de España</a>.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h2 id=\"bsv-fuentes\">Fuentes y última actualización</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p><strong>Última revisión:</strong> 28 de diciembre de 2026. La guía se actualiza cuando cambia el estado de la vía.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<ul><li>Fundación de los Ferrocarriles Españoles, Vías Verdes: <a href=\"https://viasverdes.com/itinerarios/lucainena/\" rel=\"noopener noreferrer\">ficha técnica</a>, <a href=\"https://viasverdes.com/itinerarios/lucainena/descripcion-de-la-ruta.asp\" rel=\"noopener noreferrer\">descripción de la ruta</a> y <a href=\"https://viasverdes.com/itinerarios/lucainena/datos-practicos.asp\" rel=\"noopener noreferrer\">datos prácticos</a>.</li><li>OpenStreetMap: traza de la vía verde, para el mapa y el perfil.</li></ul>"
       },
       {
         "type": "html",

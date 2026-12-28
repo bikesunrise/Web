@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="Bikesunrise" xmlns="http://www.topografix.com/GPX/1/1">
+  <metadata>
+    <name>Vía Verde del Xixarra en bicicleta: de Villena a Biar, tramos y mapa</name>
+    <desc>Traza de OpenStreetMap (© colaboradores de OpenStreetMap, ODbL). Altitudes: EU-DEM vía OpenTopoData. Bikesunrise.</desc>
+    <copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+  </metadata>
+  <trk><name>Vía Verde del Xixarra en bicicleta: de Villena a Biar, tramos y mapa</name><trkseg>
+      <trkpt lat="38.62106" lon="-0.93469"><ele>502</ele></trkpt>
+      <trkpt lat="38.6201" lon="-0.93206"><ele>500</ele></trkpt>
+      <trkpt lat="38.6185" lon="-0.92839"><ele>498</ele></trkpt>
+      <trkpt lat="38.61745" lon="-0.926"><ele>495</ele></trkpt>
+      <trkpt lat="38.61642" lon="-0.92361"><ele>492</ele></trkpt>
+      <trkpt lat="38.61583" lon="-0.92142"><ele>489</ele></trkpt>
+      <trkpt lat="38.61605" lon="-0.91833"><ele>488</ele></trkpt>
+      <trkpt lat="38.61632" lon="-0.91542"><ele>488</ele></trkpt>
+      <trkpt lat="38.61654" lon="-0.91316"><ele>488</ele></trkpt>
+      <trkpt lat="38.61694" lon="-0.91072"><ele>489</ele></trkpt>
+      <trkpt lat="38.61784" lon="-0.90815"><ele>490</ele></trkpt>
+      <trkpt lat="38.61882" lon="-0.90544"><ele>492</ele></trkpt>
+      <trkpt lat="38.61978" lon="-0.90282"><ele>496</ele></trkpt>
+      <trkpt lat="38.62078" lon="-0.90007"><ele>499</ele></trkpt>
+      <trkpt lat="38.62133" lon="-0.89751"><ele>503</ele></trkpt>
+      <trkpt lat="38.62151" lon="-0.89496"><ele>505</ele></trkpt>
+      <trkpt lat="38.62235" lon="-0.89251"><ele>505</ele></trkpt>
+      <trkpt lat="38.62315" lon="-0.89037"><ele>503</ele></trkpt>
+      <trkpt lat="38.6244" lon="-0.88811"><ele>502</ele></trkpt>
+      <trkpt lat="38.62574" lon="-0.88637"><ele>500</ele></trkpt>
+      <trkpt lat="38.62849" lon="-0.88286"><ele>499</ele></trkpt>
+      <trkpt lat="38.63346" lon="-0.87647"><ele>499</ele></trkpt>
+      <trkpt lat="38.63471" lon="-0.87481"><ele>500</ele></trkpt>
+      <trkpt lat="38.6353" lon="-0.87268"><ele>500</ele></trkpt>
+      <trkpt lat="38.63467" lon="-0.87053"><ele>500</ele></trkpt>
+      <trkpt lat="38.63245" lon="-0.86922"><ele>500</ele></trkpt>
+      <trkpt lat="38.63082" lon="-0.8683"><ele>501</ele></trkpt>
+      <trkpt lat="38.62934" lon="-0.86695"><ele>502</ele></trkpt>
+      <trkpt lat="38.62822" lon="-0.86528"><ele>503</ele></trkpt>
+      <trkpt lat="38.62735" lon="-0.86295"><ele>504</ele></trkpt>
+      <trkpt lat="38.62742" lon="-0.86244"><ele>504</ele></trkpt>
+      <trkpt lat="38.6279" lon="-0.86024"><ele>505</ele></trkpt>
+      <trkpt lat="38.62837" lon="-0.8579"><ele>506</ele></trkpt>
+      <trkpt lat="38.62889" lon="-0.8554"><ele>506</ele></trkpt>
+      <trkpt lat="38.62946" lon="-0.85283"><ele>508</ele></trkpt>
+      <trkpt lat="38.62996" lon="-0.85036"><ele>510</ele></trkpt>
+      <trkpt lat="38.63049" lon="-0.8483"><ele>513</ele></trkpt>
+      <trkpt lat="38.63109" lon="-0.84617"><ele>517</ele></trkpt>
+      <trkpt lat="38.63307" lon="-0.84065"><ele>522</ele></trkpt>
+      <trkpt lat="38.63421" lon="-0.83741"><ele>527</ele></trkpt>
+      <trkpt lat="38.63544" lon="-0.83392"><ele>531</ele></trkpt>
+      <trkpt lat="38.63688" lon="-0.82999"><ele>536</ele></trkpt>
+      <trkpt lat="38.63847" lon="-0.82554"><ele>540</ele></trkpt>
+      <trkpt lat="38.63965" lon="-0.82224"><ele>544</ele></trkpt>
+      <trkpt lat="38.64083" lon="-0.8196"><ele>548</ele></trkpt>
+      <trkpt lat="38.64184" lon="-0.81744"><ele>551</ele></trkpt>
+      <trkpt lat="38.64299" lon="-0.81493"><ele>553</ele></trkpt>
+      <trkpt lat="38.64311" lon="-0.81271"><ele>555</ele></trkpt>
+      <trkpt lat="38.63918" lon="-0.80766"><ele>557</ele></trkpt>
+      <trkpt lat="38.63719" lon="-0.80534"><ele>560</ele></trkpt>
+      <trkpt lat="38.63566" lon="-0.80353"><ele>566</ele></trkpt>
+      <trkpt lat="38.63378" lon="-0.80134"><ele>573</ele></trkpt>
+      <trkpt lat="38.63237" lon="-0.79953"><ele>580</ele></trkpt>
+      <trkpt lat="38.63179" lon="-0.79706"><ele>588</ele></trkpt>
+      <trkpt lat="38.63169" lon="-0.79302"><ele>596</ele></trkpt>
+      <trkpt lat="38.63204" lon="-0.79023"><ele>604</ele></trkpt>
+      <trkpt lat="38.63626" lon="-0.78331"><ele>608</ele></trkpt>
+      <trkpt lat="38.63757" lon="-0.78124"><ele>612</ele></trkpt>
+  </trkseg></trk>
+</gpx>
