@@ -15,7 +15,8 @@ const SECCIONES: [string, string][] = [
 
 const limpia = (t: string | undefined, titulo: string) => {
   let x = (t || '').replace(/\s+/g, ' ').trim();
-  if (x.toLowerCase().startsWith(titulo.toLowerCase())) x = x.slice(titulo.length).trim();
+  // sin el título repetido ni los dos puntos o la raya que lo separaban («Vía verde Ojos Negros: guía…» → «guía…»)
+  if (x.toLowerCase().startsWith(titulo.toLowerCase())) x = x.slice(titulo.length).replace(/^[\s:–—-]+/, '').trim();
   return x.length > 180 ? x.slice(0, 177).replace(/\s+\S*$/, '') + '…' : x;
 };
 const linea = (e: { title: string; path: string; excerpt?: string }) => { const d = limpia(e.excerpt, e.title); return `- [${e.title}](${SITIO}${e.path}/)${d ? ': ' + d : ''}`; };
