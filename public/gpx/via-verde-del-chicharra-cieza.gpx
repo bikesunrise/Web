@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="Bikesunrise" xmlns="http://www.topografix.com/GPX/1/1">
+  <metadata>
+    <name>Vía Verde del Chicharra en Cieza: ruta en bici y floración</name>
+    <desc>Traza de OpenStreetMap (© colaboradores de OpenStreetMap, ODbL). Altitudes: EU-DEM vía OpenTopoData. Bikesunrise.</desc>
+    <copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+  </metadata>
+  <trk><name>Vía Verde del Chicharra en Cieza: ruta en bici y floración</name><trkseg>
+      <trkpt lat="38.27356" lon="-1.43903"><ele>218</ele></trkpt>
+      <trkpt lat="38.2753" lon="-1.43949"><ele>222</ele></trkpt>
+      <trkpt lat="38.27703" lon="-1.44071"><ele>224</ele></trkpt>
+      <trkpt lat="38.27811" lon="-1.44283"><ele>228</ele></trkpt>
+      <trkpt lat="38.27934" lon="-1.44602"><ele>233</ele></trkpt>
+      <trkpt lat="38.28066" lon="-1.44794"><ele>239</ele></trkpt>
+      <trkpt lat="38.28227" lon="-1.44954"><ele>243</ele></trkpt>
+      <trkpt lat="38.28272" lon="-1.45236"><ele>248</ele></trkpt>
+      <trkpt lat="38.28251" lon="-1.45478"><ele>251</ele></trkpt>
+      <trkpt lat="38.28393" lon="-1.45691"><ele>257</ele></trkpt>
+      <trkpt lat="38.28684" lon="-1.45813"><ele>263</ele></trkpt>
+      <trkpt lat="38.29017" lon="-1.45962"><ele>267</ele></trkpt>
+      <trkpt lat="38.29339" lon="-1.46088"><ele>272</ele></trkpt>
+      <trkpt lat="38.29513" lon="-1.46178"><ele>277</ele></trkpt>
+      <trkpt lat="38.29691" lon="-1.46101"><ele>283</ele></trkpt>
+      <trkpt lat="38.29898" lon="-1.46025"><ele>287</ele></trkpt>
+      <trkpt lat="38.30388" lon="-1.45833"><ele>293</ele></trkpt>
+      <trkpt lat="38.30604" lon="-1.45778"><ele>300</ele></trkpt>
+      <trkpt lat="38.30828" lon="-1.45914"><ele>305</ele></trkpt>
+      <trkpt lat="38.30915" lon="-1.4612"><ele>308</ele></trkpt>
+      <trkpt lat="38.3106" lon="-1.46265"><ele>314</ele></trkpt>
+      <trkpt lat="38.31253" lon="-1.46268"><ele>318</ele></trkpt>
+      <trkpt lat="38.31426" lon="-1.46204"><ele>319</ele></trkpt>
+      <trkpt lat="38.31868" lon="-1.46215"><ele>322</ele></trkpt>
+      <trkpt lat="38.32467" lon="-1.46268"><ele>326</ele></trkpt>
+      <trkpt lat="38.32655" lon="-1.46249"><ele>328</ele></trkpt>
+      <trkpt lat="38.32942" lon="-1.4617"><ele>329</ele></trkpt>
+      <trkpt lat="38.33181" lon="-1.46109"><ele>332</ele></trkpt>
+      <trkpt lat="38.34024" lon="-1.45878"><ele>334</ele></trkpt>
+      <trkpt lat="38.34323" lon="-1.45796"><ele>336</ele></trkpt>
+      <trkpt lat="38.34602" lon="-1.45723"><ele>338</ele></trkpt>
+      <trkpt lat="38.35037" lon="-1.45394"><ele>341</ele></trkpt>
+      <trkpt lat="38.35298" lon="-1.45542"><ele>344</ele></trkpt>
+      <trkpt lat="38.35731" lon="-1.45414"><ele>347</ele></trkpt>
+      <trkpt lat="38.36363" lon="-1.45263"><ele>349</ele></trkpt>
+      <trkpt lat="38.36687" lon="-1.4516"><ele>350</ele></trkpt>
+  </trkseg></trk>
+</gpx>

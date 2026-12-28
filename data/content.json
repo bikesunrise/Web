@@ -7767,7 +7767,7 @@
   },
   {
     "path": "/rutas/mejores-rutas-en-espana-para-cicloturismo",
-    "title": "Rutas de cicloturismo en España: 43 guías con mapa y etapas",
+    "title": "Rutas de cicloturismo en España: 52 guías con mapa y etapas",
     "excerpt": "Las mejores rutas de cicloturismo en España con guía propia: vías verdes para empezar y rutas de varios días como el Camino de Santiago, la Vía de la Plata, el Camino del Cid, la Transpirenaica o Montañas Vacías.",
     "image": "/images/content/1f9890c8041b315b.jpg",
     "date": "2026-12-26",
@@ -7787,11 +7787,11 @@
       },
       {
         "type": "html",
-        "value": "<h2>Las 43 rutas de un vistazo</h2>"
+        "value": "<h2>Las 52 rutas de un vistazo</h2>"
       },
       {
         "type": "html",
-        "value": "<table><thead><tr><th>Ruta</th><th>Distancia</th><th>Tipo</th><th>Plan de la guía</th></tr></thead><tbody><tr><td><a href=\"/rutas/donana-en-bicicleta/\">Doñana en bici</a></td><td>De 5,7 a 24,5 km</td><td>Carriles oficiales y playa</td><td>1 día por carril</td></tr><tr><td><a href=\"/rutas/via-verde-del-mar/\">Vía Verde del Mar</a></td><td>5,74 km</td><td>Vía verde junto al mar</td><td>1 día</td></tr><tr><td><a href=\"/rutas/via-verde-de-denia/\">Vía Verde de Dénia</a></td><td>5,9 km</td><td>Vía verde entre naranjos</td><td>1 día</td></tr><tr><td><a href=\"/rutas/via-verde-de-la-camocha/\">Vía Verde de La Camocha</a></td><td>6,97 km</td><td>Vía verde minera en Gijón</td><td>1 día</td></tr><tr><td><a href=\"/rutas/via-verde-de-fuso/\">Vía Verde de Fuso</a></td><td>8,46 km</td><td>Vía verde desde Oviedo</td><td>1 día</td></tr><tr><td><a href=\"/rutas/via-verde-del-eo/\">Vía Verde del Eo</a></td><td>11,42 km</td><td>Vía verde con túneles junto al río</td><td>1 día</td></tr><tr><td><a href=\"/rutas/via-verde-de-lucainena/\">Vía Verde de Lucainena de las Torres</a></td><td>15,54 km</td><td>Vía verde minera en el desierto</td><td>1 día</td></tr><tr><td><a href=\"/rutas/via-verde-del-xixarra/\">Vía Verde del Xixarra</a></td><td>15,87 km</td><td>Vía verde entre viñas</td><td>1 día</td></tr><tr><td><a href=\"/rutas/via-verde-sierra-norte-de-sevilla/\">Vía Verde de la Sierra Norte de Sevilla</a></td><td>18,27 km</td><td>Vía verde junto al río</td><td>1 día</td></tr><tr><td><a href=\"/rutas/via-verde-del-maigmo/\">Vía Verde del Maigmó</a></td><td>21,14 km</td><td>Vía verde con túneles</td><td>1 día</td></tr><tr><td><a href=\"/rutas/via-verde-de-alcoi/\">Vía Verde de Alcoi</a></td><td>21,77 km</td><td>Vía verde con túneles y viaductos</td><td>1 día</td></tr><tr><td><a href=\"/rutas/via-verde-compostela-tambre/\">Vía Verde Compostela-Tambre-Lengüelle</a></td><td>31,43 km</td><td>Vía verde por bosque atlántico</td><td>1 día</td></tr><tr><td><a href=\"/rutas/senda-del-oso-en-bicicleta/\">Senda del Oso</a></td><td>Unos 34 km</td><td>Vía verde casi llana</td><td>1 día</td></tr><tr><td><a href=\"/rutas/via-verde-de-la-sierra/\">Vía Verde de la Sierra</a></td><td>36,5 km</td><td>Vía verde con túneles</td><td>1 día</td></tr><tr><td><a href=\"/rutas/via-verde-del-bidasoa/\">Vía Verde del Bidasoa</a></td><td>42 km</td><td>Vía verde junto al río</td><td>1 día</td></tr><tr><td><a href=\"/rutas/via-verde-montes-de-hierro/\">Vía Verde de los Montes de Hierro</a></td><td>39,07 km</td><td>Vía verde minera hasta el mar</td><td>1 día</td></tr><tr><td><a href=\"/rutas/via-verde-sierra-de-la-demanda/\">Vía Verde de la Sierra de la Demanda</a></td><td>54,41 km</td><td>Vía verde de montaña</td><td>1 o 2 días</td></tr><tr><td><a href=\"/rutas/via-verde-vegas-del-guadiana/\">Vía Verde de las Vegas del Guadiana</a></td><td>57,69 km</td><td>Vía verde llana entre arrozales</td><td>1 o 2 días</td></tr><tr><td><a href=\"/rutas/via-verde-del-tajuna/\">Vía Verde del Tajuña</a></td><td>66,67 km</td><td>Vía verde junto al río</td><td>1 o 2 días</td></tr><tr><td><a href=\"/rutas/via-verde-del-eresma/\">Vía Verde del Eresma</a></td><td>73,05 km</td><td>Vía verde junto al río</td><td>1 o 2 días</td></tr><tr><td><a href=\"/rutas/via-verde-del-plazaola/\">Vía Verde del Plazaola</a></td><td>77 km</td><td>Vía verde con 53 túneles</td><td>1 o 2 días</td></tr><tr><td><a href=\"/rutas/via-verde-sierra-de-alcaraz/\">Vía Verde de la Sierra de Alcaraz</a></td><td>77,37 km</td><td>Vía verde con 19 túneles</td><td>1 o 2 días</td></tr><tr><td><a href=\"/rutas/via-verde-del-noroeste/\">Vía Verde del Noroeste</a></td><td>78,03 km</td><td>Vía verde con albergues</td><td>1 o 2 días</td></tr><tr><td><a href=\"/rutas/ruta-del-carrilet/\">Ruta del Carrilet</a></td><td>93,7 km</td><td>Vía verde</td><td>En dos tramos</td></tr><tr><td><a href=\"/rutas/via-verde-vasco-navarro/\">Vía Verde del Vasco-Navarro</a></td><td>96 km hasta Arlabán</td><td>Vía verde con 12 túneles</td><td>2 o 3 días</td></tr><tr><td><a href=\"/rutas/via-verde-val-de-zafan/\">Vía Verde de la Val de Zafán</a></td><td>112,28 km</td><td>Vía verde con 44 túneles</td><td>2 o 3 días</td></tr><tr><td><a href=\"/rutas/via-verde-del-aceite/\">Vía Verde del Aceite</a></td><td>127,38 km</td><td>Vía verde entre olivos</td><td>2 o 3 días</td></tr><tr><td><a href=\"/rutas/canal-de-castilla-en-bicicleta/\">Canal de Castilla</a></td><td>207 km en tres ramales</td><td>Camino de sirga junto al canal</td><td>3 o 4 días</td></tr><tr><td><a href=\"/rutas/via-verde-ojos-negros/\">Vía Verde de Ojos Negros</a></td><td>221 km</td><td>Vía verde</td><td>3 etapas</td></tr><tr><td><a href=\"/rutas/camino-portugues-en-bicicleta/\">Camino Portugués</a></td><td>241,4 km desde Oporto</td><td>Camino de Santiago</td><td>3 a 5 días</td></tr><tr><td><a href=\"/rutas/camino-de-invierno-en-bicicleta/\">Camino de Invierno</a></td><td>266,1 km desde Ponferrada</td><td>Camino de Santiago por la Ribeira Sacra</td><td>4 o 5 días</td></tr><tr><td><a href=\"/rutas/camino-primitivo-en-bicicleta/\">Camino Primitivo</a></td><td>Unos 310 km desde Oviedo</td><td>Camino de Santiago de montaña</td><td>4 a 6 días</td></tr><tr><td><a href=\"/rutas/etapas-pirinexus/\">Pirinexus</a></td><td>340 km</td><td>Circular, terreno mixto</td><td>2 a 7 días</td></tr><tr><td><a href=\"/rutas/transnevada-en-bicicleta/\">Transnevada</a></td><td>429–453 km</td><td>Vuelta a Sierra Nevada</td><td>8 etapas</td></tr><tr><td><a href=\"/rutas/via-verde-santander-mediterraneo/\">Santander–Mediterráneo</a></td><td>535 km (unos 700 hasta el mar)</td><td>Camino Natural</td><td>10 días</td></tr><tr><td><a href=\"/rutas/camino-de-la-lana-en-bicicleta/\">Camino de la Lana</a></td><td>676,94 km hasta Burgos</td><td>Camino de Santiago desde Alicante</td><td>10 días</td></tr><tr><td><a href=\"/rutas/ruta-montanas-vacias/\">Montañas Vacías</a></td><td>680 km</td><td>Bikepacking, circular</td><td>Varios días</td></tr><tr><td><a href=\"/rutas/camino-frances-en-bicicleta/\">Camino Francés</a></td><td>739,5 km desde Roncesvalles</td><td>Camino de Santiago</td><td>7 a 10 días</td></tr><tr><td><a href=\"/rutas/transpirenaica-en-bicicleta/\">Transpirenaica</a></td><td>720–1.125 km</td><td>Carretera, BTT o gravel</td><td>6 a 16 días</td></tr><tr><td><a href=\"/rutas/camino-del-norte-en-bicicleta/\">Camino del Norte</a></td><td>820,9 km desde Irún</td><td>Camino de Santiago por la costa</td><td>12 a 14 días</td></tr><tr><td><a href=\"/rutas/via-de-la-plata-en-bicicleta/\">Vía de la Plata</a></td><td>980 km</td><td>Camino histórico</td><td>15 días</td></tr><tr><td><a href=\"/rutas/camino-del-cid-en-bicicleta/\">Camino del Cid</a></td><td>1.485 km</td><td>Ruta señalizada</td><td>7 rutas, 25 etapas</td></tr><tr><td><a href=\"/rutas/transandalus-en-bicicleta/\">TransAndalus</a></td><td>2.188 km</td><td>BTT circular, sin señalizar</td><td>76 tramos</td></tr></tbody></table>"
+        "value": "<table><thead><tr><th>Ruta</th><th>Distancia</th><th>Tipo</th><th>Plan de la guía</th></tr></thead><tbody><tr><td><a href=\"/rutas/donana-en-bicicleta/\">Doñana en bici</a></td><td>De 5,7 a 24,5 km</td><td>Carriles oficiales y playa</td><td>1 día por carril</td></tr><tr><td><a href=\"/rutas/via-verde-del-mar/\">Vía Verde del Mar</a></td><td>5,74 km</td><td>Vía verde junto al mar</td><td>1 día</td></tr><tr><td><a href=\"/rutas/via-verde-de-denia/\">Vía Verde de Dénia</a></td><td>5,9 km</td><td>Vía verde entre naranjos</td><td>1 día</td></tr><tr><td><a href=\"/rutas/via-verde-de-la-safor/\">Vía Verde de La Safor</a></td><td>6,2 km</td><td>Vía verde entre naranjos</td><td>1 día</td></tr><tr><td><a href=\"/rutas/via-verde-del-irati/\">Vía Verde del Irati</a></td><td>6,4 km</td><td>Vía verde por la foz de Lumbier</td><td>1 día</td></tr><tr><td><a href=\"/rutas/via-verde-de-torrevieja/\">Vía Verde de Torrevieja</a></td><td>6,61 km</td><td>Vía verde junto a la laguna rosa</td><td>1 día</td></tr><tr><td><a href=\"/rutas/via-verde-de-la-camocha/\">Vía Verde de La Camocha</a></td><td>6,97 km</td><td>Vía verde minera en Gijón</td><td>1 día</td></tr><tr><td><a href=\"/rutas/via-verde-de-fuso/\">Vía Verde de Fuso</a></td><td>8,46 km</td><td>Vía verde desde Oviedo</td><td>1 día</td></tr><tr><td><a href=\"/rutas/via-verde-del-chicharra-yecla/\">Vía Verde del Chicharra en Yecla</a></td><td>8,91 km</td><td>Vía verde entre viñedos</td><td>1 día</td></tr><tr><td><a href=\"/rutas/via-verde-del-eo/\">Vía Verde del Eo</a></td><td>11,42 km</td><td>Vía verde con túneles junto al río</td><td>1 día</td></tr><tr><td><a href=\"/rutas/via-verde-del-chicharra-cieza/\">Vía Verde del Chicharra en Cieza</a></td><td>13,7 km</td><td>Vía verde entre frutales</td><td>1 día</td></tr><tr><td><a href=\"/rutas/via-verde-de-lucainena/\">Vía Verde de Lucainena de las Torres</a></td><td>15,54 km</td><td>Vía verde minera en el desierto</td><td>1 día</td></tr><tr><td><a href=\"/rutas/via-verde-del-xixarra/\">Vía Verde del Xixarra</a></td><td>15,87 km</td><td>Vía verde entre viñas</td><td>1 día</td></tr><tr><td><a href=\"/rutas/via-verde-sierra-norte-de-sevilla/\">Vía Verde de la Sierra Norte de Sevilla</a></td><td>18,27 km</td><td>Vía verde junto al río</td><td>1 día</td></tr><tr><td><a href=\"/rutas/via-verde-del-maigmo/\">Vía Verde del Maigmó</a></td><td>21,14 km</td><td>Vía verde con túneles</td><td>1 día</td></tr><tr><td><a href=\"/rutas/via-verde-de-alcoi/\">Vía Verde de Alcoi</a></td><td>21,77 km</td><td>Vía verde con túneles y viaductos</td><td>1 día</td></tr><tr><td><a href=\"/rutas/via-verde-compostela-tambre/\">Vía Verde Compostela-Tambre-Lengüelle</a></td><td>31,43 km</td><td>Vía verde por bosque atlántico</td><td>1 día</td></tr><tr><td><a href=\"/rutas/via-verde-del-cidacos/\">Vía Verde del Cidacos</a></td><td>33,71 km</td><td>Vía verde hasta las termas</td><td>1 día</td></tr><tr><td><a href=\"/rutas/senda-del-oso-en-bicicleta/\">Senda del Oso</a></td><td>Unos 34 km</td><td>Vía verde casi llana</td><td>1 día</td></tr><tr><td><a href=\"/rutas/via-verde-del-pas/\">Vía Verde del Pas</a></td><td>34,82 km</td><td>Vía verde en bajada hasta el mar</td><td>1 día</td></tr><tr><td><a href=\"/rutas/via-verde-de-la-sierra/\">Vía Verde de la Sierra</a></td><td>36,5 km</td><td>Vía verde con túneles</td><td>1 día</td></tr><tr><td><a href=\"/rutas/via-verde-del-rio-oja/\">Vía Verde del Río Oja</a></td><td>39,55 km (vía verde y Ruta Verde)</td><td>Vía verde de la sierra al Ebro</td><td>1 día</td></tr><tr><td><a href=\"/rutas/via-verde-del-urola/\">Vía Verde del Urola</a></td><td>40,19 km</td><td>Vía verde con túneles por el valle</td><td>1 día</td></tr><tr><td><a href=\"/rutas/via-verde-del-bidasoa/\">Vía Verde del Bidasoa</a></td><td>42 km</td><td>Vía verde junto al río</td><td>1 día</td></tr><tr><td><a href=\"/rutas/via-verde-montes-de-hierro/\">Vía Verde de los Montes de Hierro</a></td><td>39,07 km</td><td>Vía verde minera hasta el mar</td><td>1 día</td></tr><tr><td><a href=\"/rutas/via-verde-sierra-de-la-demanda/\">Vía Verde de la Sierra de la Demanda</a></td><td>54,41 km</td><td>Vía verde de montaña</td><td>1 o 2 días</td></tr><tr><td><a href=\"/rutas/via-verde-vegas-del-guadiana/\">Vía Verde de las Vegas del Guadiana</a></td><td>57,69 km</td><td>Vía verde llana entre arrozales</td><td>1 o 2 días</td></tr><tr><td><a href=\"/rutas/via-verde-del-tajuna/\">Vía Verde del Tajuña</a></td><td>66,67 km</td><td>Vía verde junto al río</td><td>1 o 2 días</td></tr><tr><td><a href=\"/rutas/via-verde-del-eresma/\">Vía Verde del Eresma</a></td><td>73,05 km</td><td>Vía verde junto al río</td><td>1 o 2 días</td></tr><tr><td><a href=\"/rutas/via-verde-del-plazaola/\">Vía Verde del Plazaola</a></td><td>77 km</td><td>Vía verde con 53 túneles</td><td>1 o 2 días</td></tr><tr><td><a href=\"/rutas/via-verde-sierra-de-alcaraz/\">Vía Verde de la Sierra de Alcaraz</a></td><td>77,37 km</td><td>Vía verde con 19 túneles</td><td>1 o 2 días</td></tr><tr><td><a href=\"/rutas/via-verde-del-noroeste/\">Vía Verde del Noroeste</a></td><td>78,03 km</td><td>Vía verde con albergues</td><td>1 o 2 días</td></tr><tr><td><a href=\"/rutas/ruta-del-carrilet/\">Ruta del Carrilet</a></td><td>93,7 km</td><td>Vía verde</td><td>En dos tramos</td></tr><tr><td><a href=\"/rutas/via-verde-vasco-navarro/\">Vía Verde del Vasco-Navarro</a></td><td>96 km hasta Arlabán</td><td>Vía verde con 12 túneles</td><td>2 o 3 días</td></tr><tr><td><a href=\"/rutas/via-verde-val-de-zafan/\">Vía Verde de la Val de Zafán</a></td><td>112,28 km</td><td>Vía verde con 44 túneles</td><td>2 o 3 días</td></tr><tr><td><a href=\"/rutas/via-verde-del-aceite/\">Vía Verde del Aceite</a></td><td>127,38 km</td><td>Vía verde entre olivos</td><td>2 o 3 días</td></tr><tr><td><a href=\"/rutas/canal-de-castilla-en-bicicleta/\">Canal de Castilla</a></td><td>207 km en tres ramales</td><td>Camino de sirga junto al canal</td><td>3 o 4 días</td></tr><tr><td><a href=\"/rutas/via-verde-ojos-negros/\">Vía Verde de Ojos Negros</a></td><td>221 km</td><td>Vía verde</td><td>3 etapas</td></tr><tr><td><a href=\"/rutas/camino-portugues-en-bicicleta/\">Camino Portugués</a></td><td>241,4 km desde Oporto</td><td>Camino de Santiago</td><td>3 a 5 días</td></tr><tr><td><a href=\"/rutas/camino-de-invierno-en-bicicleta/\">Camino de Invierno</a></td><td>266,1 km desde Ponferrada</td><td>Camino de Santiago por la Ribeira Sacra</td><td>4 o 5 días</td></tr><tr><td><a href=\"/rutas/camino-primitivo-en-bicicleta/\">Camino Primitivo</a></td><td>Unos 310 km desde Oviedo</td><td>Camino de Santiago de montaña</td><td>4 a 6 días</td></tr><tr><td><a href=\"/rutas/etapas-pirinexus/\">Pirinexus</a></td><td>340 km</td><td>Circular, terreno mixto</td><td>2 a 7 días</td></tr><tr><td><a href=\"/rutas/transnevada-en-bicicleta/\">Transnevada</a></td><td>429–453 km</td><td>Vuelta a Sierra Nevada</td><td>8 etapas</td></tr><tr><td><a href=\"/rutas/via-verde-santander-mediterraneo/\">Santander–Mediterráneo</a></td><td>535 km (unos 700 hasta el mar)</td><td>Camino Natural</td><td>10 días</td></tr><tr><td><a href=\"/rutas/camino-de-la-lana-en-bicicleta/\">Camino de la Lana</a></td><td>676,94 km hasta Burgos</td><td>Camino de Santiago desde Alicante</td><td>10 días</td></tr><tr><td><a href=\"/rutas/ruta-montanas-vacias/\">Montañas Vacías</a></td><td>680 km</td><td>Bikepacking, circular</td><td>Varios días</td></tr><tr><td><a href=\"/rutas/camino-frances-en-bicicleta/\">Camino Francés</a></td><td>739,5 km desde Roncesvalles</td><td>Camino de Santiago</td><td>7 a 10 días</td></tr><tr><td><a href=\"/rutas/transpirenaica-en-bicicleta/\">Transpirenaica</a></td><td>720–1.125 km</td><td>Carretera, BTT o gravel</td><td>6 a 16 días</td></tr><tr><td><a href=\"/rutas/camino-del-norte-en-bicicleta/\">Camino del Norte</a></td><td>820,9 km desde Irún</td><td>Camino de Santiago por la costa</td><td>12 a 14 días</td></tr><tr><td><a href=\"/rutas/via-de-la-plata-en-bicicleta/\">Vía de la Plata</a></td><td>980 km</td><td>Camino histórico</td><td>15 días</td></tr><tr><td><a href=\"/rutas/camino-del-cid-en-bicicleta/\">Camino del Cid</a></td><td>1.485 km</td><td>Ruta señalizada</td><td>7 rutas, 25 etapas</td></tr><tr><td><a href=\"/rutas/transandalus-en-bicicleta/\">TransAndalus</a></td><td>2.188 km</td><td>BTT circular, sin señalizar</td><td>76 tramos</td></tr></tbody></table>"
       },
       {
         "type": "html",
@@ -7820,6 +7820,42 @@
       {
         "type": "html",
         "value": "<h3><a href=\"/rutas/via-verde-de-denia/\">Vía Verde de Dénia</a></h3><p>5,9 km entre naranjos de Dénia a Els Poblets. La guía explica cómo llegar al inicio y cómo seguir hasta Gandía. <a href=\"/rutas/via-verde-de-denia/\">Ver la guía</a>.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h3><a href=\"/rutas/via-verde-de-la-safor/\">Vía Verde de La Safor</a></h3><p>6,2 km asfaltados de Gandía a Oliva entre naranjos. La guía explica el enlace por la Marjal hasta la Vía Verde de Dénia. <a href=\"/rutas/via-verde-de-la-safor/\">Ver la guía</a>.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h3><a href=\"/rutas/via-verde-del-irati/\">Vía Verde del Irati</a></h3><p>6,4 km de Lumbier a Liédena por dentro de la foz de Lumbier. La guía explica dónde aparcar y qué túnel pide luz. <a href=\"/rutas/via-verde-del-irati/\">Ver la guía</a>.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h3><a href=\"/rutas/via-verde-de-torrevieja/\">Vía Verde de Torrevieja</a></h3><p>6,61 km por el antiguo tren de la sal, junto a la laguna rosa. La guía explica los cruces y la vuelta circular por el carril bici. <a href=\"/rutas/via-verde-de-torrevieja/\">Ver la guía</a>.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h3><a href=\"/rutas/via-verde-del-chicharra-yecla/\">Vía Verde del Chicharra en Yecla</a></h3><p>8,91 km de tierra entre viñedos, de Yecla a El Patojo. La guía explica cómo seguir hasta Villena por el Xixarra. <a href=\"/rutas/via-verde-del-chicharra-yecla/\">Ver la guía</a>.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h3><a href=\"/rutas/via-verde-del-chicharra-cieza/\">Vía Verde del Chicharra en Cieza</a></h3><p>13,7 km de tierra al norte de Cieza, mejor en la floración de febrero y marzo. La guía explica cómo llegar desde la estación. <a href=\"/rutas/via-verde-del-chicharra-cieza/\">Ver la guía</a>.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h3><a href=\"/rutas/via-verde-del-cidacos/\">Vía Verde del Cidacos</a></h3><p>33,71 km asfaltados de Calahorra a Arnedillo. La guía explica el aviso de cierre por obras, los túneles y qué ver. <a href=\"/rutas/via-verde-del-cidacos/\">Ver la guía</a>.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h3><a href=\"/rutas/via-verde-del-pas/\">Vía Verde del Pas</a></h3><p>34,82 km de Ontaneda a Astillero, en bajada hasta la bahía de Santander. La guía explica los cruces de Sarón y el túnel de Obregón. <a href=\"/rutas/via-verde-del-pas/\">Ver la guía</a>.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h3><a href=\"/rutas/via-verde-del-rio-oja/\">Vía Verde del Río Oja</a></h3><p>39,55 km de Ezcaray a Haro, en bajada. La guía explica el tramo de vía verde, la Ruta Verde y los cruces. <a href=\"/rutas/via-verde-del-rio-oja/\">Ver la guía</a>.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h3><a href=\"/rutas/via-verde-del-urola/\">Vía Verde del Urola</a></h3><p>40,19 km de Zumaia a Legazpi con 29 túneles. La guía explica dónde empezar, dónde se corta el trazado y el tren de vuelta. <a href=\"/rutas/via-verde-del-urola/\">Ver la guía</a>.</p>"
       },
       {
         "type": "html",
@@ -17359,7 +17395,7 @@
   {
     "path": "/rutas/vias-verdes-de-espana",
     "title": "Vías verdes de España en bici: las mejores, con mapa y datos",
-    "excerpt": "Vías verdes de España en bicicleta: qué son, cuántas hay (más de 3.600 km en 145 itinerarios) y las mejores con guía: Senda del Oso, Vía Verde de la Sierra, Dénia, Mar, Eo, Fuso, La Camocha, Compostela-Tambre, Lucainena, Xixarra, Sierra Norte de Sevilla, Maigmó, Alcoi, Vegas del Guadiana, Sierra de Alcaraz, Bidasoa, Montes de Hierro, Sierra de la Demanda, Tajuña, Eresma, Plazaola, Noroeste, Carrilet, Vasco-Navarro, Val de Zafán, Aceite, Ojos Negros y Santander–Mediterráneo.",
+    "excerpt": "Vías verdes de España en bicicleta: qué son, cuántas hay (más de 3.600 km en 145 itinerarios) y las mejores con guía: Senda del Oso, Vía Verde de la Sierra, Urola, Pas, Cidacos, Río Oja, Irati, Torrevieja, Chicharra, La Safor, Dénia, Mar, Eo, Fuso, La Camocha, Compostela-Tambre, Lucainena, Xixarra, Sierra Norte de Sevilla, Maigmó, Alcoi, Vegas del Guadiana, Sierra de Alcaraz, Bidasoa, Montes de Hierro, Sierra de la Demanda, Tajuña, Eresma, Plazaola, Noroeste, Carrilet, Vasco-Navarro, Val de Zafán, Aceite, Ojos Negros y Santander–Mediterráneo.",
     "image": "/images/routes.jpg",
     "date": "2026-12-27",
     "kind": "article",
@@ -17382,7 +17418,7 @@
       },
       {
         "type": "html",
-        "value": "<table><thead><tr><th>Vía verde</th><th>Dónde</th><th>Distancia</th><th>Firme</th><th>Dificultad</th><th>Días</th></tr></thead><tbody><tr><td><a href=\"/rutas/via-verde-del-mar/\">Vía Verde del Mar</a></td><td>Castellón</td><td>5,74 km</td><td>Asfalto y tierra, 1 túnel iluminado</td><td>2/10</td><td>1</td></tr><tr><td><a href=\"/rutas/via-verde-de-denia/\">Vía Verde de Dénia</a></td><td>Alicante</td><td>5,9 km</td><td>Asfalto y tierra, 4 pasarelas</td><td>2/10</td><td>1</td></tr><tr><td><a href=\"/rutas/via-verde-de-la-camocha/\">La Camocha</a></td><td>Asturias (Gijón)</td><td>6,97 km</td><td>Asfalto y tierra, 1 túnel</td><td>3/10</td><td>1</td></tr><tr><td><a href=\"/rutas/via-verde-de-fuso/\">Vía Verde de Fuso</a></td><td>Asturias (Oviedo)</td><td>8,46 km</td><td>Asfalto, 4 túneles</td><td>2/10</td><td>1</td></tr><tr><td><a href=\"/rutas/via-verde-del-eo/\">Vía Verde del Eo</a></td><td>Asturias y Lugo</td><td>11,42 km</td><td>Tierra y asfalto, 6 túneles iluminados</td><td>2/10</td><td>1</td></tr><tr><td><a href=\"/rutas/via-verde-de-lucainena/\">Lucainena de las Torres</a></td><td>Almería</td><td>15,54 km</td><td>Tierra compactada, 1 túnel</td><td>1/10</td><td>1</td></tr><tr><td><a href=\"/rutas/via-verde-del-xixarra/\">Vía Verde del Xixarra</a></td><td>Alicante</td><td>15,87 km</td><td>Tierra compactada, calles en Villena</td><td>1/10</td><td>1</td></tr><tr><td><a href=\"/rutas/via-verde-sierra-norte-de-sevilla/\">Sierra Norte de Sevilla</a></td><td>Sevilla</td><td>18,27 km</td><td>Asfalto desde el km 4, 1 túnel</td><td>1/10</td><td>1</td></tr><tr><td><a href=\"/rutas/via-verde-del-maigmo/\">Vía Verde del Maigmó</a></td><td>Alicante</td><td>21,14 km</td><td>Tierra compactada, 7 túneles sin luz</td><td>2/10</td><td>1</td></tr><tr><td><a href=\"/rutas/via-verde-de-alcoi/\">Vía Verde de Alcoi</a></td><td>Alicante</td><td>21,77 km</td><td>Asfalto y tierra, 10 túneles</td><td>2/10</td><td>1</td></tr><tr><td><a href=\"/rutas/via-verde-compostela-tambre/\">Compostela-Tambre-Lengüelle</a></td><td>A Coruña</td><td>31,43 km</td><td>Asfalto y tierra, 1 túnel</td><td>3/10</td><td>1</td></tr><tr><td><a href=\"/rutas/senda-del-oso-en-bicicleta/\">Senda del Oso</a></td><td>Asturias</td><td>34,3 km (tronco y dos ramales)</td><td>Sin coches</td><td>4/10</td><td>1</td></tr><tr><td><a href=\"/rutas/via-verde-de-la-sierra/\">Vía Verde de la Sierra</a></td><td>Cádiz y Sevilla</td><td>36,5 km</td><td>Tierra, con 30 túneles</td><td>2/10</td><td>1</td></tr><tr><td><a href=\"/rutas/via-verde-del-bidasoa/\">Vía Verde del Bidasoa</a></td><td>Navarra y Gipuzkoa</td><td>42 km (más 15 desde Elizondo)</td><td>Asfalto, hormigón y tierra, 7 túneles</td><td>2/10</td><td>1</td></tr><tr><td><a href=\"/rutas/via-verde-montes-de-hierro/\">Montes de Hierro</a></td><td>Bizkaia</td><td>39,07 km</td><td>Asfalto y tierra, 7 túneles</td><td>2/10</td><td>1</td></tr><tr><td><a href=\"/rutas/via-verde-sierra-de-la-demanda/\">Sierra de la Demanda</a></td><td>Burgos</td><td>54,41 km</td><td>Tierra y gravilla, sube a 1.400 m</td><td>3/10</td><td>1 o 2</td></tr><tr><td><a href=\"/rutas/via-verde-vegas-del-guadiana/\">Vegas del Guadiana</a></td><td>Badajoz y Cáceres</td><td>57,69 km</td><td>Tierra compactada, 3 viaductos</td><td>2/10</td><td>1 o 2</td></tr><tr><td><a href=\"/rutas/via-verde-del-tajuna/\">Vía Verde del Tajuña</a></td><td>Madrid y Guadalajara</td><td>66,67 km</td><td>Asfalto rojizo y tierra compactada</td><td>2/10</td><td>1 o 2</td></tr><tr><td><a href=\"/rutas/via-verde-del-eresma/\">Valle del Eresma</a></td><td>Segovia y Valladolid</td><td>73,05 km</td><td>Tierra compactada, 2 túneles</td><td>2/10</td><td>1 o 2</td></tr><tr><td><a href=\"/rutas/via-verde-del-plazaola/\">Vía Verde del Plazaola</a></td><td>Navarra y Gipuzkoa</td><td>77 km</td><td>Tierra compactada, 53 túneles</td><td>3/10</td><td>1 o 2</td></tr><tr><td><a href=\"/rutas/via-verde-sierra-de-alcaraz/\">Sierra de Alcaraz</a></td><td>Albacete</td><td>77,37 km</td><td>Tierra compactada, 19 túneles</td><td>4/10</td><td>1 o 2</td></tr><tr><td><a href=\"/rutas/via-verde-del-noroeste/\">Vía Verde del Noroeste</a></td><td>Región de Murcia</td><td>78,03 km</td><td>Tierra compactada, 6 túneles y 9 viaductos</td><td>3/10</td><td>1 o 2</td></tr><tr><td><a href=\"/rutas/ruta-del-carrilet/\">Ruta del Carrilet</a></td><td>Girona</td><td>93,7 km</td><td>Tierra compactada y asfalto</td><td>3/10</td><td>1 o 2</td></tr><tr><td><a href=\"/rutas/via-verde-vasco-navarro/\">Vasco-Navarro</a></td><td>Navarra, Álava y Gipuzkoa</td><td>96 km hasta Arlabán (124,8 en total)</td><td>Tierra y asfalto, 12 túneles</td><td>3/10</td><td>2 o 3</td></tr><tr><td><a href=\"/rutas/via-verde-val-de-zafan/\">Val de Zafán</a></td><td>Teruel y Tarragona</td><td>112,28 km</td><td>Tierra compactada, 44 túneles</td><td>3/10</td><td>2 o 3</td></tr><tr><td><a href=\"/rutas/via-verde-del-aceite/\">Vía Verde del Aceite</a></td><td>Jaén y Córdoba</td><td>127,38 km</td><td>Asfalto y tierra, 13 viaductos</td><td>3/10</td><td>2 o 3</td></tr><tr><td><a href=\"/rutas/via-verde-ojos-negros/\">Ojos Negros</a></td><td>Teruel, Castellón y Valencia</td><td>Unos 221 km</td><td>67 % tierra, 22 % asfalto</td><td>3/10</td><td>2 o 3</td></tr><tr><td><a href=\"/rutas/via-verde-santander-mediterraneo/\">Santander–Mediterráneo</a></td><td>De Burgos a Valencia</td><td>535 km de Camino Natural</td><td>Vía verde y enlaces</td><td>7/10</td><td>10</td></tr></tbody></table>"
+        "value": "<table><thead><tr><th>Vía verde</th><th>Dónde</th><th>Distancia</th><th>Firme</th><th>Dificultad</th><th>Días</th></tr></thead><tbody><tr><td><a href=\"/rutas/via-verde-del-mar/\">Vía Verde del Mar</a></td><td>Castellón</td><td>5,74 km</td><td>Asfalto y tierra, 1 túnel iluminado</td><td>2/10</td><td>1</td></tr><tr><td><a href=\"/rutas/via-verde-de-denia/\">Vía Verde de Dénia</a></td><td>Alicante</td><td>5,9 km</td><td>Asfalto y tierra, 4 pasarelas</td><td>2/10</td><td>1</td></tr><tr><td><a href=\"/rutas/via-verde-de-la-safor/\">Vía Verde de La Safor</a></td><td>Valencia</td><td>6,2 km</td><td>Asfalto, llana</td><td>2/10</td><td>1</td></tr><tr><td><a href=\"/rutas/via-verde-del-irati/\">Vía Verde del Irati</a></td><td>Navarra</td><td>6,4 km</td><td>Tierra compactada, 2 túneles</td><td>2/10</td><td>1</td></tr><tr><td><a href=\"/rutas/via-verde-de-torrevieja/\">Vía Verde de Torrevieja</a></td><td>Alicante</td><td>6,61 km</td><td>Asfalto y tierra, 6 cruces</td><td>2/10</td><td>1</td></tr><tr><td><a href=\"/rutas/via-verde-de-la-camocha/\">La Camocha</a></td><td>Asturias (Gijón)</td><td>6,97 km</td><td>Asfalto y tierra, 1 túnel</td><td>3/10</td><td>1</td></tr><tr><td><a href=\"/rutas/via-verde-de-fuso/\">Vía Verde de Fuso</a></td><td>Asturias (Oviedo)</td><td>8,46 km</td><td>Asfalto, 4 túneles</td><td>2/10</td><td>1</td></tr><tr><td><a href=\"/rutas/via-verde-del-chicharra-yecla/\">Chicharra (Yecla)</a></td><td>Región de Murcia</td><td>8,91 km</td><td>Tierra compactada, entre viñedos</td><td>3/10</td><td>1</td></tr><tr><td><a href=\"/rutas/via-verde-del-eo/\">Vía Verde del Eo</a></td><td>Asturias y Lugo</td><td>11,42 km</td><td>Tierra y asfalto, 6 túneles iluminados</td><td>2/10</td><td>1</td></tr><tr><td><a href=\"/rutas/via-verde-del-chicharra-cieza/\">Chicharra (Cieza)</a></td><td>Región de Murcia</td><td>13,7 km</td><td>Tierra compactada, 1 pasarela</td><td>3/10</td><td>1</td></tr><tr><td><a href=\"/rutas/via-verde-de-lucainena/\">Lucainena de las Torres</a></td><td>Almería</td><td>15,54 km</td><td>Tierra compactada, 1 túnel</td><td>1/10</td><td>1</td></tr><tr><td><a href=\"/rutas/via-verde-del-xixarra/\">Vía Verde del Xixarra</a></td><td>Alicante</td><td>15,87 km</td><td>Tierra compactada, calles en Villena</td><td>1/10</td><td>1</td></tr><tr><td><a href=\"/rutas/via-verde-sierra-norte-de-sevilla/\">Sierra Norte de Sevilla</a></td><td>Sevilla</td><td>18,27 km</td><td>Asfalto desde el km 4, 1 túnel</td><td>1/10</td><td>1</td></tr><tr><td><a href=\"/rutas/via-verde-del-maigmo/\">Vía Verde del Maigmó</a></td><td>Alicante</td><td>21,14 km</td><td>Tierra compactada, 7 túneles sin luz</td><td>2/10</td><td>1</td></tr><tr><td><a href=\"/rutas/via-verde-de-alcoi/\">Vía Verde de Alcoi</a></td><td>Alicante</td><td>21,77 km</td><td>Asfalto y tierra, 10 túneles</td><td>2/10</td><td>1</td></tr><tr><td><a href=\"/rutas/via-verde-compostela-tambre/\">Compostela-Tambre-Lengüelle</a></td><td>A Coruña</td><td>31,43 km</td><td>Asfalto y tierra, 1 túnel</td><td>3/10</td><td>1</td></tr><tr><td><a href=\"/rutas/via-verde-del-cidacos/\">Vía Verde del Cidacos</a></td><td>La Rioja</td><td>33,71 km</td><td>Asfalto, 3 túneles</td><td>2/10</td><td>1</td></tr><tr><td><a href=\"/rutas/senda-del-oso-en-bicicleta/\">Senda del Oso</a></td><td>Asturias</td><td>34,3 km (tronco y dos ramales)</td><td>Sin coches</td><td>4/10</td><td>1</td></tr><tr><td><a href=\"/rutas/via-verde-del-pas/\">Vía Verde del Pas</a></td><td>Cantabria</td><td>34,82 km</td><td>Asfalto y tierra, 1 túnel</td><td>2/10</td><td>1</td></tr><tr><td><a href=\"/rutas/via-verde-de-la-sierra/\">Vía Verde de la Sierra</a></td><td>Cádiz y Sevilla</td><td>36,5 km</td><td>Tierra, con 30 túneles</td><td>2/10</td><td>1</td></tr><tr><td><a href=\"/rutas/via-verde-del-rio-oja/\">Vía Verde del Río Oja</a></td><td>La Rioja</td><td>39,55 km (vía verde y Ruta Verde)</td><td>Asfalto y tierra, 3 puentes</td><td>2/10</td><td>1</td></tr><tr><td><a href=\"/rutas/via-verde-del-urola/\">Vía Verde del Urola</a></td><td>Gipuzkoa</td><td>40,19 km</td><td>Tierra compactada, 29 túneles</td><td>3/10</td><td>1</td></tr><tr><td><a href=\"/rutas/via-verde-del-bidasoa/\">Vía Verde del Bidasoa</a></td><td>Navarra y Gipuzkoa</td><td>42 km (más 15 desde Elizondo)</td><td>Asfalto, hormigón y tierra, 7 túneles</td><td>2/10</td><td>1</td></tr><tr><td><a href=\"/rutas/via-verde-montes-de-hierro/\">Montes de Hierro</a></td><td>Bizkaia</td><td>39,07 km</td><td>Asfalto y tierra, 7 túneles</td><td>2/10</td><td>1</td></tr><tr><td><a href=\"/rutas/via-verde-sierra-de-la-demanda/\">Sierra de la Demanda</a></td><td>Burgos</td><td>54,41 km</td><td>Tierra y gravilla, sube a 1.400 m</td><td>3/10</td><td>1 o 2</td></tr><tr><td><a href=\"/rutas/via-verde-vegas-del-guadiana/\">Vegas del Guadiana</a></td><td>Badajoz y Cáceres</td><td>57,69 km</td><td>Tierra compactada, 3 viaductos</td><td>2/10</td><td>1 o 2</td></tr><tr><td><a href=\"/rutas/via-verde-del-tajuna/\">Vía Verde del Tajuña</a></td><td>Madrid y Guadalajara</td><td>66,67 km</td><td>Asfalto rojizo y tierra compactada</td><td>2/10</td><td>1 o 2</td></tr><tr><td><a href=\"/rutas/via-verde-del-eresma/\">Valle del Eresma</a></td><td>Segovia y Valladolid</td><td>73,05 km</td><td>Tierra compactada, 2 túneles</td><td>2/10</td><td>1 o 2</td></tr><tr><td><a href=\"/rutas/via-verde-del-plazaola/\">Vía Verde del Plazaola</a></td><td>Navarra y Gipuzkoa</td><td>77 km</td><td>Tierra compactada, 53 túneles</td><td>3/10</td><td>1 o 2</td></tr><tr><td><a href=\"/rutas/via-verde-sierra-de-alcaraz/\">Sierra de Alcaraz</a></td><td>Albacete</td><td>77,37 km</td><td>Tierra compactada, 19 túneles</td><td>4/10</td><td>1 o 2</td></tr><tr><td><a href=\"/rutas/via-verde-del-noroeste/\">Vía Verde del Noroeste</a></td><td>Región de Murcia</td><td>78,03 km</td><td>Tierra compactada, 6 túneles y 9 viaductos</td><td>3/10</td><td>1 o 2</td></tr><tr><td><a href=\"/rutas/ruta-del-carrilet/\">Ruta del Carrilet</a></td><td>Girona</td><td>93,7 km</td><td>Tierra compactada y asfalto</td><td>3/10</td><td>1 o 2</td></tr><tr><td><a href=\"/rutas/via-verde-vasco-navarro/\">Vasco-Navarro</a></td><td>Navarra, Álava y Gipuzkoa</td><td>96 km hasta Arlabán (124,8 en total)</td><td>Tierra y asfalto, 12 túneles</td><td>3/10</td><td>2 o 3</td></tr><tr><td><a href=\"/rutas/via-verde-val-de-zafan/\">Val de Zafán</a></td><td>Teruel y Tarragona</td><td>112,28 km</td><td>Tierra compactada, 44 túneles</td><td>3/10</td><td>2 o 3</td></tr><tr><td><a href=\"/rutas/via-verde-del-aceite/\">Vía Verde del Aceite</a></td><td>Jaén y Córdoba</td><td>127,38 km</td><td>Asfalto y tierra, 13 viaductos</td><td>3/10</td><td>2 o 3</td></tr><tr><td><a href=\"/rutas/via-verde-ojos-negros/\">Ojos Negros</a></td><td>Teruel, Castellón y Valencia</td><td>Unos 221 km</td><td>67 % tierra, 22 % asfalto</td><td>3/10</td><td>2 o 3</td></tr><tr><td><a href=\"/rutas/via-verde-santander-mediterraneo/\">Santander–Mediterráneo</a></td><td>De Burgos a Valencia</td><td>535 km de Camino Natural</td><td>Vía verde y enlaces</td><td>7/10</td><td>10</td></tr></tbody></table>"
       },
       {
         "type": "html",
@@ -17399,6 +17435,42 @@
       {
         "type": "html",
         "value": "<h3><a href=\"/rutas/via-verde-de-denia/\">Vía Verde de Dénia</a></h3><p>De Dénia a Els Poblets: 5,9 km entre naranjos por la antigua línea de FEVE. Por la Marjal de Pego-Oliva se puede seguir hasta Gandía. <a href=\"/rutas/via-verde-de-denia/\">Ver la guía</a>.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h3><a href=\"/rutas/via-verde-de-la-safor/\">Vía Verde de La Safor</a></h3><p>De Gandía a Oliva: 6,2 km asfaltados entre naranjos y acequias. La guía explica cómo seguir por la Marjal hasta Dénia. <a href=\"/rutas/via-verde-de-la-safor/\">Ver la guía</a>.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h3><a href=\"/rutas/via-verde-del-irati/\">Vía Verde del Irati</a></h3><p>De Lumbier a Liédena: 6,4 km por dentro de la foz de Lumbier, con dos túneles del antiguo tren. Uno es curvo y pide luz. <a href=\"/rutas/via-verde-del-irati/\">Ver la guía</a>.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h3><a href=\"/rutas/via-verde-de-torrevieja/\">Vía Verde de Torrevieja</a></h3><p>De la antigua estación de Torrevieja a Los Montesinos: 6,61 km por el tren de la sal, junto a la laguna rosa. Se puede hacer circular. <a href=\"/rutas/via-verde-de-torrevieja/\">Ver la guía</a>.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h3><a href=\"/rutas/via-verde-del-chicharra-yecla/\">Vía Verde del Chicharra en Yecla</a></h3><p>De la antigua estación de Yecla a El Patojo: 8,91 km entre viñedos. Desde el final se puede seguir hacia Villena por el Xixarra. <a href=\"/rutas/via-verde-del-chicharra-yecla/\">Ver la guía</a>.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h3><a href=\"/rutas/via-verde-del-chicharra-cieza/\">Vía Verde del Chicharra en Cieza</a></h3><p>Del polígono de Los Prados a la Casa del Manchego: 13,7 km sobre el tren Cieza–Alcoy. En febrero y marzo, con la floración de Cieza. <a href=\"/rutas/via-verde-del-chicharra-cieza/\">Ver la guía</a>.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h3><a href=\"/rutas/via-verde-del-cidacos/\">Vía Verde del Cidacos</a></h3><p>De Calahorra a Arnedillo: 33,71 km asfaltados por el valle del Cidacos, con túneles iluminados y las termas al final. Mira el aviso de obras. <a href=\"/rutas/via-verde-del-cidacos/\">Ver la guía</a>.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h3><a href=\"/rutas/via-verde-del-pas/\">Vía Verde del Pas</a></h3><p>De Ontaneda a Astillero: 34,82 km en bajada suave del valle del Pas a la bahía de Santander, con el túnel iluminado de Obregón. <a href=\"/rutas/via-verde-del-pas/\">Ver la guía</a>.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h3><a href=\"/rutas/via-verde-del-rio-oja/\">Vía Verde del Río Oja</a></h3><p>De Ezcaray a Casalarreina por el antiguo tren, y por la Ruta Verde hasta Haro. Cruza el Camino de Santiago en Santo Domingo de la Calzada. <a href=\"/rutas/via-verde-del-rio-oja/\">Ver la guía</a>.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h3><a href=\"/rutas/via-verde-del-urola/\">Vía Verde del Urola</a></h3><p>De Zumaia a Legazpi: 40,19 km por el valle del Urola, con 29 túneles, el santuario de Loyola y el museo del tren de Azpeitia. <a href=\"/rutas/via-verde-del-urola/\">Ver la guía</a>.</p>"
       },
       {
         "type": "html",
@@ -35015,6 +35087,1384 @@
       {
         "type": "html",
         "value": "<ul><li>Fundación de los Ferrocarriles Españoles, Vías Verdes: <a href=\"https://viasverdes.com/itinerarios/denia/\" rel=\"noopener noreferrer\">ficha técnica</a>, <a href=\"https://viasverdes.com/itinerarios/denia/descripcion-de-la-ruta.asp\" rel=\"noopener noreferrer\">descripción de la ruta</a> y <a href=\"https://viasverdes.com/itinerarios/denia/datos-practicos.asp\" rel=\"noopener noreferrer\">datos prácticos</a>.</li><li>OpenStreetMap: traza de la vía verde, para el mapa y el perfil.</li></ul>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Si has hecho la vía hace poco y algo ha cambiado (obras, cortes, servicios), avísanos para actualizar la guía.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<p><strong>¿Preparando tu próxima ruta en bici?</strong></p>"
+      }
+    ]
+  },
+  {
+    "path": "/rutas/via-verde-del-pas",
+    "title": "Vía Verde del Pas en bicicleta: de Ontaneda a Astillero",
+    "excerpt": "Vía Verde del Pas en bici: 35 km de Ontaneda a Astillero por el antiguo tren del valle del Pas, en bajada suave hasta la bahía de Santander. Tramos, túnel de Obregón, cruces, alquiler de bicis y cómo volver.",
+    "image": "/images/routes.jpg",
+    "date": "2026-12-28",
+    "kind": "article",
+    "blocks": [
+      {
+        "type": "html",
+        "value": "<p><strong>La Vía Verde del Pas une Ontaneda y Astillero (Cantabria): 34,82 km por el antiguo ferrocarril de Ontaneda, del valle del Pas a la bahía de Santander, casi siempre en suave bajada.</strong> Pasa por Puente Viesgo y Sarón, y tiene un ramal por el túnel de Obregón, iluminado.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Guía hecha con la ficha de la Fundación de los Ferrocarriles Españoles (<a href=\"#bsv-fuentes\">ver fuentes</a>). Tienes por dónde empezar, los tramos con kilómetros, los cruces con carretera, alquiler de bicis y cómo seguir hasta Santander.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<div class=\"bs-ficha\"><div><i class=\"bs-i\" data-i=\"distancia\"></i><span>Distancia</span><strong>35 km</strong></div><div><i class=\"bs-i\" data-i=\"dias\"></i><span>Días</span><strong>1</strong></div></div>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Qué es la Vía Verde del Pas</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Sigue el trazado del tren que unía la villa pasiega de Ontaneda con Astillero, junto a la bahía de Santander. Baja por el valle del río Pas y después por el del Pisueña, entre prados, pueblos y antiguas estaciones.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<p>No es una vía verde continua. Según la FFE, los dos extremos están bien acondicionados: Ontaneda–San Vicente de Toranzo y Obregón–Astillero. Entre ellos hay tramos acondicionados sin señalización propia, que pasan por dentro de Puente Viesgo, La Penilla y Sarón. La gestiona el Grupo de Acción Local «Valles Pasiegos».</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Vía Verde del Pas: datos clave</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<table><tbody><tr><th>Recorrido</th><td>Alceda-Ontaneda – Astillero (Cantabria)</td></tr><tr><th>Distancia</th><td><strong>34,82 km</strong> según la ficha de la FFE</td></tr><tr><th>Desnivel</th><td>De los 178 m de Ontaneda al nivel del mar, en bajada suave si se empieza arriba</td></tr><tr><th>Firme</th><td>Asfalto y tierra compactada</td></tr><tr><th>Obras</th><td>1 túnel, 2 puentes metálicos y 1 viaducto</td></tr><tr><th>Para quién</th><td>Senderistas, patinadores y ciclistas</td></tr><tr><th>Movilidad reducida</th><td>Apta en Astillero–Penagos (8,9 km) y Sarón–Alceda-Ontaneda (23 km), según la FFE</td></tr><tr><th>Otras guías</th><td><a href=\"/rutas/via-verde-santander-mediterraneo/\">Santander–Mediterráneo</a> y <a href=\"/rutas/vias-verdes-de-espana/\">todas las vías verdes</a></td></tr></tbody></table>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Mapa de la Vía Verde del Pas</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<div class=\"bs-mapa-ruta\" data-mapa=\"via-verde-del-pas\"></div>"
+      },
+      {
+        "type": "html",
+        "value": "<p>La línea y el perfil salen de OpenStreetMap. Tienes el mapa oficial en la <a href=\"https://viasverdes.com/itinerarios/pas/\" rel=\"noopener noreferrer\">ficha de la FFE</a>.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>En qué sentido hacerla</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p>La FFE recomienda <strong>empezar en Ontaneda</strong>: así se aprovecha la suave pendiente que, en 34 km, baja de los 178 m de Ontaneda hasta el mar. La antigua estación de Ontaneda es hoy la oficina de turismo. Para volver desde Astillero está el tren de cercanías de Renfe (antigua FEVE) hasta Santander.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Tramos de la Vía Verde del Pas</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Puntos kilométricos de la descripción de la FFE, de Ontaneda a Astillero:</p>"
+      },
+      {
+        "type": "html",
+        "value": "<table><thead><tr><th>Km</th><th>Lugar</th><th>Qué hay</th></tr></thead><tbody><tr><td>0</td><td>Ontaneda</td><td>Antigua estación, hoy oficina de turismo. Parque con agua</td></tr><tr><td>2</td><td>San Vicente de Toranzo</td><td>Circuito de Ontaneda: vuelta circular por el balneario de Alceda</td></tr><tr><td>3–5</td><td>Puente de hierro y San Martín</td><td>Primer puente metálico sobre el Pas y apeadero</td></tr><tr><td>6</td><td>Santiurde de Toranzo</td><td>Arquería de un antiguo acueducto junto a la vía</td></tr><tr><td>9</td><td>Soto Iruz</td><td>Estación al pie de la torre del convento de los Franciscanos</td></tr><tr><td>12</td><td>Puente Viesgo</td><td>Estación con turismo y centro de la Red Natura 2000. Locomotora «La Reyerta» (1912)</td></tr><tr><td>17</td><td>Pomaluengo</td><td>Puente sobre el Pisueña. Antigua estación con área de descanso</td></tr><tr><td>23</td><td>Sarón</td><td>Se deja la vía: carriles bici y cruces señalizados de la N-634</td></tr><tr><td>—</td><td>Alto de Sobarzo</td><td>Área de descanso. Ramal por el túnel de Obregón (230 m, iluminado)</td></tr><tr><td>29</td><td>Estación de La Concha</td><td>Finca de Rosequillo, punto de descanso</td></tr><tr><td>34</td><td>Astillero</td><td>Puente metálico sobre la ría de Solía y tren a Santander</td></tr></tbody></table>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Entre Pomaluengo y Sarón la vía va en paralelo a la N-634, con un solo cruce señalizado y con buena visibilidad entre Pomaluengo y La Penilla. En La Penilla huele a chocolate por la fábrica de Nestlé, como cuenta la FFE.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Túnel de Obregón</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p>En Sarón se deja el trazado del tren. Por los carriles bici del pueblo se cruza la N-634, se sigue junto a la vía de servicio de la A-8, se pasa por debajo y se cruzan en la rotonda norte el vial de entrada al pueblo y la carretera de Pámanes. La FFE dice que estos cruces están señalizados y tienen buena visibilidad, pero pide precaución.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Desde el alto de Sobarzo hay dos opciones:</p>"
+      },
+      {
+        "type": "html",
+        "value": "<ul><li><strong>Por el trazado de Ontaneda:</strong> atraviesa Obregón por la vía verde asfaltada y llega a la entrada del Parque de la Naturaleza de Cabárceno.</li><li><strong>Por el ramal del Santander–Mediterráneo</strong>, el que la FFE ve más cómodo: recorre la ladera de Peña Cabarga y cruza el <strong>túnel de Obregón, de 230 m, pavimentado e iluminado</strong>. Tiene vistas del valle de Villaescusa y vuelve a enlazar con el trazado de Ontaneda tras una pasarela.</li></ul>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Desde ahí quedan 6,3 km de bajada hacia el mar por una pista solo para ciclistas y paseantes, con fuentes y áreas de descanso, hasta la ría de Solía y Astillero.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Cómo seguir hasta Santander</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Desde Astillero, la FFE cuenta que se puede seguir hacia Santander por un carril continuo junto a la bahía: pasa por las marismas de la cabecera de la bahía, el aeropuerto de Parayas y el puerto deportivo de Marina del Cantábrico, y enlaza con los carriles bici de Santander. La otra opción es el tren desde Astillero.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Ideas de recorrido</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Estos planes son una propuesta nuestra:</p>"
+      },
+      {
+        "type": "html",
+        "value": "<table><thead><tr><th>Plan</th><th>Recorrido</th><th>Para quién</th></tr></thead><tbody><tr><td>Corta</td><td>Ontaneda – Puente Viesgo (12 km)</td><td>Con niños: tramo acondicionado y la locomotora al final</td></tr><tr><td>Bahía</td><td>Sobarzo – túnel de Obregón – Astillero</td><td>Para ver Peña Cabarga y la ría de Solía</td></tr><tr><td>Entera</td><td>Ontaneda – Astillero (35 km) y tren a Santander</td><td>Un día entero en bajada</td></tr></tbody></table>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Avisos antes de salir</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<ul><li><strong>Tramos urbanos:</strong> en Puente Viesgo, La Penilla y Sarón la vía va por dentro del pueblo y sin señalización propia.</li><li><strong>Cruces:</strong> en Sarón hay que cruzar la N-634 y la carretera de Pámanes por pasos señalizados.</li><li><strong>Puente Viesgo:</strong> el tramo junto a la estación y el balneario está muy concurrido, según la FFE.</li></ul>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Bicis y servicios</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p>La ficha de la FFE cita para alquilar bicis, guías o transfer a <strong>Bicis del Pas</strong>, Cantabria Experience y Smart Tour Santander. La Posada La Anjana, en Puente Viesgo, también alquila bicis. Hay antiguas estaciones con servicios turísticos en La Concha, Obregón, Ontaneda y Puente Viesgo.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Más datos en los <a href=\"https://viasverdes.com/itinerarios/pas/datos-practicos.asp\" rel=\"noopener noreferrer\">datos prácticos de la ficha</a>. Si la vas a hacer con alforjas, mira nuestra guía de <a href=\"/equipo-cicloturismo/\">equipo de cicloturismo</a>.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Preguntas frecuentes sobre la Vía Verde del Pas</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<div class=\"bs-faq\"><details><summary>¿Cuántos kilómetros tiene la Vía Verde del Pas?</summary><div><p>34,82 km de Alceda-Ontaneda a Astillero según la ficha de la FFE.</p></div></details><details><summary>¿Dónde empieza?</summary><div><p>En Ontaneda, en la antigua estación, hoy oficina de turismo. La FFE recomienda empezar allí para ir en bajada hasta el mar.</p></div></details><details><summary>¿Es apta para niños?</summary><div><p>Los tramos Astillero–Penagos (8,9 km) y Sarón–Alceda-Ontaneda (23 km) son aptos para personas con movilidad reducida. En Sarón hay cruces con carretera.</p></div></details><details><summary>¿Tiene túneles?</summary><div><p>Uno: el túnel de Obregón, de 230 m, pavimentado e iluminado, en el ramal del antiguo Santander–Mediterráneo.</p></div></details><details><summary>¿Cómo se vuelve desde Astillero?</summary><div><p>En el tren de cercanías de Renfe (antigua FEVE) hacia Santander, o por el carril bici junto a la bahía.</p></div></details><details><summary>¿Dónde alquilar bicis?</summary><div><p>La FFE cita Bicis del Pas, Cantabria Experience y Smart Tour Santander. La Posada La Anjana, en Puente Viesgo, también alquila.</p></div></details><details><summary>¿Qué firme tiene?</summary><div><p>Asfalto y tierra compactada.</p></div></details></div>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Otras rutas en el norte</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p>En Asturias tienes la <a href=\"/rutas/senda-del-oso-en-bicicleta/\">Senda del Oso</a> y la <a href=\"/rutas/via-verde-de-fuso/\">Vía Verde de Fuso</a>. El <a href=\"/rutas/camino-del-norte-en-bicicleta/\">Camino del Norte</a> pasa por Santander. Tienes todas las vías verdes comparadas en <a href=\"/rutas/vias-verdes-de-espana/\">vías verdes de España</a>.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h2 id=\"bsv-fuentes\">Fuentes y última actualización</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p><strong>Última revisión:</strong> 28 de diciembre de 2026. La guía se actualiza cuando cambia el estado de la vía.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<ul><li>Fundación de los Ferrocarriles Españoles, Vías Verdes: <a href=\"https://viasverdes.com/itinerarios/pas/\" rel=\"noopener noreferrer\">ficha técnica</a>, <a href=\"https://viasverdes.com/itinerarios/pas/descripcion-de-la-ruta.asp\" rel=\"noopener noreferrer\">descripción de la ruta</a> y <a href=\"https://viasverdes.com/itinerarios/pas/datos-practicos.asp\" rel=\"noopener noreferrer\">datos prácticos</a>.</li><li>OpenStreetMap: traza de la vía verde, para el mapa y el perfil.</li></ul>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Si has hecho la vía hace poco y algo ha cambiado (obras, cortes, servicios), avísanos para actualizar la guía.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<p><strong>¿Preparando tu próxima ruta en bici?</strong></p>"
+      }
+    ]
+  },
+  {
+    "path": "/rutas/via-verde-del-cidacos",
+    "title": "Vía Verde del Cidacos en bicicleta: de Calahorra a Arnedillo",
+    "excerpt": "Vía Verde del Cidacos en bici: 34 km asfaltados de Calahorra a Arnedillo por el valle del Cidacos, con túneles iluminados y las termas al final. Aviso de obras, tramos, qué ver y alquiler de bicis.",
+    "image": "/images/routes.jpg",
+    "date": "2026-12-28",
+    "kind": "article",
+    "blocks": [
+      {
+        "type": "html",
+        "value": "<p><strong>La Vía Verde del Cidacos sube de Calahorra a Arnedillo (La Rioja): 33,71 km asfaltados por el antiguo tren del valle del Cidacos, con 3 túneles y 3 puentes, de la vega del Ebro a la sierra.</strong> Pasa por Autol, Quel, Arnedo y Herce, y acaba junto a las termas de Arnedillo.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Guía hecha con la ficha de la Fundación de los Ferrocarriles Españoles (<a href=\"#bsv-fuentes\">ver fuentes</a>). Tienes el aviso de obras, los tramos con kilómetros, los túneles, alquiler de bicis y qué ver por el camino.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<div class=\"bs-ficha\"><div><i class=\"bs-i\" data-i=\"distancia\"></i><span>Distancia</span><strong>34 km</strong></div><div><i class=\"bs-i\" data-i=\"dias\"></i><span>Días</span><strong>1</strong></div></div>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Estado de la Vía Verde del Cidacos</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p><strong>Ojo:</strong> la ficha de la FFE, leída el 28 de diciembre de 2026, aún mostraba un aviso del 17 de febrero de 2026. Decía que la vía estaba <strong>cerrada entre Arnedillo y el puente de Herce</strong> por las obras de abastecimiento del Sistema Cidacos, con previsión de apertura en mayo. No sabemos si ya ha reabierto. Antes de ir, mira la ficha o llama al Gobierno de La Rioja, que es quien la gestiona.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Qué es la Vía Verde del Cidacos</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p>El Cidacos es un afluente del Ebro que riega un valle de huertas e industria hasta Calahorra. Por él circulaba un tren de vía estrecha de Calahorra a Arnedillo. Hoy su trazado es un Camino Natural, hecho por el Ministerio de Medio Ambiente y el Gobierno de La Rioja. En la comarca hay huellas de dinosaurios del Jurásico, como recuerda la FFE.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Vía Verde del Cidacos: datos clave</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<table><tbody><tr><th>Recorrido</th><td>Calahorra – Arnedillo, por Autol, Quel, Arnedo, Herce, Santa Eulalia Bajera y Préjano (La Rioja)</td></tr><tr><th>Distancia</th><td><strong>33,71 km</strong> según la ficha de la FFE</td></tr><tr><th>Firme</th><td>Asfalto</td></tr><tr><th>Obras</th><td>3 túneles y 3 puentes</td></tr><tr><th>Pendiente</th><td>Sube de Calahorra a Arnedillo, aguas arriba del Cidacos</td></tr><tr><th>Para quién</th><td>Senderistas y ciclistas. Apta para personas con movilidad reducida, según la FFE</td></tr><tr><th>Tráfico</th><td>Tramos compartidos con vehículos en Calahorra, entre las huertas de Autol y Quel y antes de Herce</td></tr><tr><th>Otras guías</th><td><a href=\"/rutas/via-verde-sierra-de-la-demanda/\">Sierra de la Demanda</a> y <a href=\"/rutas/vias-verdes-de-espana/\">todas las vías verdes</a></td></tr></tbody></table>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Mapa de la Vía Verde del Cidacos</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<div class=\"bs-mapa-ruta\" data-mapa=\"via-verde-del-cidacos\"></div>"
+      },
+      {
+        "type": "html",
+        "value": "<p>La línea y el perfil salen de OpenStreetMap, donde la vía verde está trazada desde Arnedillo hasta Autol: el primer tramo desde Calahorra no está en el mapa. Tienes el mapa oficial en la <a href=\"https://viasverdes.com/itinerarios/cidacos/\" rel=\"noopener noreferrer\">ficha de la FFE</a>.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Tramos de la Vía Verde del Cidacos</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Puntos kilométricos de la descripción de la FFE, de Calahorra a Arnedillo:</p>"
+      },
+      {
+        "type": "html",
+        "value": "<table><thead><tr><th>Km</th><th>Lugar</th><th>Qué hay</th></tr></thead><tbody><tr><td>0</td><td>Calahorra</td><td>Parque del Cidacos. Primer tramo compartido con vehículos y restos de un acueducto romano</td></tr><tr><td>6</td><td>Apeadero del río Livillos</td><td>Cerca, humedales para ver aves: La Degollada, el Recuenco y el Perdiguero</td></tr><tr><td>—</td><td>Autol</td><td>Antigua estación con agua. En el parque, los monolitos del Picuezo y la Picueza (más de 45 m)</td></tr><tr><td>12,4</td><td>Túnel del Gollizo</td><td>Casi medio kilómetro, iluminado. Después, huertas con algún vehículo</td></tr><tr><td>15,2</td><td>Quel</td><td>Paseo junto al río y el castillo que da nombre al pueblo</td></tr><tr><td>20</td><td>Arnedo</td><td>Variante de 2018 junto al río, fuera de la zona industrial. Cuevas de los Cien Pilares</td></tr><tr><td>23,9</td><td>Monasterio de Vico</td><td>Pasarela de acceso y vistas del valle</td></tr><tr><td>26,9</td><td>Herce</td><td>Tramo de algo más de 1 km con vehículos. Estación con fuente, hoy albergue juvenil</td></tr><tr><td>30,4</td><td>Estación de Préjano</td><td>Junto a la LR-382. Desvío a la Vía Verde de Préjano</td></tr><tr><td>—</td><td>Cañón de Arnedillo</td><td>Espacio Red Natura 2000 con rapaces. Mirador del Buitre a 800 m del pueblo</td></tr><tr><td>34</td><td>Arnedillo</td><td>Último túnel, iluminado (con camino lateral). Estación-piscina y termas</td></tr></tbody></table>"
+      },
+      {
+        "type": "html",
+        "value": "<p>De Calahorra a Arnedo la vía va por la vega, entre huertas. Desde Arnedo, unos 14 km aguas arriba, el paisaje pasa de vega a sierra. El tramo junto a Arnedo y su parque del Cidacos está muy concurrido, a pie y en bici.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Túneles</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p>La ficha cuenta 3 túneles. La descripción detalla dos, los dos iluminados:</p>"
+      },
+      {
+        "type": "html",
+        "value": "<ul><li><strong>Túnel del Gollizo (km 12,4):</strong> de casi medio kilómetro, a la salida de Autol.</li><li><strong>Túnel de Arnedillo:</strong> el último, justo antes del pueblo, revestido con arquillos de ladrillo. Hay un camino lateral para quien prefiera no entrar.</li></ul>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Qué ver en la Vía Verde del Cidacos</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<ul><li><strong>El Picuezo y la Picueza</strong>, en Autol: dos monolitos de roca de más de 45 m.</li><li><strong>Castillo de Quel</strong> y <strong>cuevas de los Cien Pilares</strong> de Arnedo, con visita guiada.</li><li><strong>Monasterio de Vico</strong> (km 23,9), al que se llega por una pasarela.</li><li><strong>Mirador del Buitre</strong>, en el antiguo cargadero de la cantera, a 800 m de Arnedillo: una cámara muestra la colonia de buitre leonado.</li><li><strong>Termas de Arnedillo:</strong> el agua puede llegar a 52 grados, y hay pozas naturales de baño libre.</li></ul>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Ideas de recorrido</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Estos planes son una propuesta nuestra:</p>"
+      },
+      {
+        "type": "html",
+        "value": "<table><thead><tr><th>Plan</th><th>Recorrido</th><th>Para quién</th></tr></thead><tbody><tr><td>Corta</td><td>Arnedo – monasterio de Vico, ida y vuelta (unos 8 km)</td><td>Con niños: tramo junto al río</td></tr><tr><td>Cañón</td><td>Herce – Arnedillo (7 km)</td><td>Para el tramo más bonito, si está abierto</td></tr><tr><td>Entera</td><td>Calahorra – Arnedillo (34 km) y baño en las termas</td><td>Un día entero, en subida suave</td></tr></tbody></table>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Bicis y alojamiento</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p>La ficha de la FFE cita en Arnedo a <strong>Moscaventur</strong> (rutas en BTT) y <strong>La Rioja Bike Tours</strong>. En Arnedillo, la Casa rural La Fuente alquila bicis y organiza rutas. La antigua estación de Herce es el mini albergue juvenil «La Estación», y la de Arnedillo es la piscina municipal.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Más datos en los <a href=\"https://viasverdes.com/itinerarios/cidacos/datos-practicos.asp\" rel=\"noopener noreferrer\">datos prácticos de la ficha</a>. Si la vas a hacer con alforjas, mira nuestra guía de <a href=\"/equipo-cicloturismo/\">equipo de cicloturismo</a>.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Preguntas frecuentes sobre la Vía Verde del Cidacos</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<div class=\"bs-faq\"><details><summary>¿Cuántos kilómetros tiene la Vía Verde del Cidacos?</summary><div><p>33,71 km de Calahorra a Arnedillo según la ficha de la FFE.</p></div></details><details><summary>¿Está abierta?</summary><div><p>En diciembre de 2026 la ficha de la FFE aún mostraba un aviso de febrero: cerrada entre Arnedillo y el puente de Herce por obras, con previsión de abrir en mayo. Compruébalo antes de ir.</p></div></details><details><summary>¿Tiene túneles?</summary><div><p>Tres según la ficha. El del Gollizo, de casi medio kilómetro, y el de Arnedillo están iluminados.</p></div></details><details><summary>¿Es apta para niños?</summary><div><p>La FFE la considera apta para personas con movilidad reducida. Hay tramos cortos compartidos con vehículos.</p></div></details><details><summary>¿Dónde alquilar bicis?</summary><div><p>En Arnedo, Moscaventur y La Rioja Bike Tours. En Arnedillo, la Casa rural La Fuente.</p></div></details><details><summary>¿Qué firme tiene?</summary><div><p>Asfalto en todo el recorrido.</p></div></details><details><summary>¿Se puede uno bañar en Arnedillo?</summary><div><p>Sí. Frente a la antigua estación están las termas y hay pozas naturales acondicionadas, de uso libre.</p></div></details></div>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Otras rutas cerca</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p>En La Rioja tienes la <a href=\"/rutas/via-verde-sierra-de-la-demanda/\">Vía Verde de la Sierra de la Demanda</a>. En Navarra, la del <a href=\"/rutas/via-verde-del-plazaola/\">Plazaola</a> y el <a href=\"/rutas/via-verde-vasco-navarro/\">Vasco-Navarro</a>. Tienes todas comparadas en <a href=\"/rutas/vias-verdes-de-espana/\">vías verdes de España</a>.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h2 id=\"bsv-fuentes\">Fuentes y última actualización</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p><strong>Última revisión:</strong> 28 de diciembre de 2026. La guía se actualiza cuando cambia el estado de la vía.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<ul><li>Fundación de los Ferrocarriles Españoles, Vías Verdes: <a href=\"https://viasverdes.com/itinerarios/cidacos/\" rel=\"noopener noreferrer\">ficha técnica y aviso</a>, <a href=\"https://viasverdes.com/itinerarios/cidacos/descripcion-de-la-ruta.asp\" rel=\"noopener noreferrer\">descripción de la ruta</a> y <a href=\"https://viasverdes.com/itinerarios/cidacos/datos-practicos.asp\" rel=\"noopener noreferrer\">datos prácticos</a>.</li><li>OpenStreetMap: traza de la vía verde, para el mapa y el perfil.</li></ul>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Si has hecho la vía hace poco y algo ha cambiado (obras, cortes, servicios), avísanos para actualizar la guía.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<p><strong>¿Preparando tu próxima ruta en bici?</strong></p>"
+      }
+    ]
+  },
+  {
+    "path": "/rutas/via-verde-del-urola",
+    "title": "Vía Verde del Urola en bicicleta: de Zumaia a Legazpi",
+    "excerpt": "Vía Verde del Urola en bici: 40 km por el valle del Urola, de Zumaia a Legazpi, con túneles, puentes y el santuario de Loyola. Dónde empezar, tramos, cortes del trazado, alquiler de bicis y tren de vuelta.",
+    "image": "/images/routes.jpg",
+    "date": "2026-12-28",
+    "kind": "article",
+    "blocks": [
+      {
+        "type": "html",
+        "value": "<p><strong>La Vía Verde del Urola sube por el valle del Urola (Gipuzkoa) de Zumaia a Legazpi: 40,19 km por el antiguo ferrocarril del Urola, con 29 túneles y 19 puentes y viaductos según la FFE.</strong> Pasa por Azpeitia, el santuario de Loyola, Azkoitia y Zumarraga, y la FFE la cuenta entre las imprescindibles.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Guía hecha con la ficha de la Fundación de los Ferrocarriles Españoles (<a href=\"#bsv-fuentes\">ver fuentes</a>). Tienes dónde empezar, los tramos con kilómetros, los cortes del trazado, dónde alquilar bicis y cómo volver en tren.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<div class=\"bs-ficha\"><div><i class=\"bs-i\" data-i=\"distancia\"></i><span>Distancia</span><strong>40 km</strong></div><div><i class=\"bs-i\" data-i=\"dias\"></i><span>Días</span><strong>1</strong></div></div>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Qué es la Vía Verde del Urola</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p>El ferrocarril del Urola iba de Zumarraga a Zumaia junto al río, donde enlazaba con el tren de la costa. Hoy buena parte de su trazado es una vía verde por el Urola Medio y el Alto Urola, entre pueblos industriales, caseríos y montaña. La hizo y la gestiona la Diputación Foral de Gipuzkoa.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Coincide con el Camino Ignaciano y el Camino de Santiago del Norte. Su primera etapa, de Loyola a Zumarraga, va por la vía verde.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Vía Verde del Urola: datos clave</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<table><tbody><tr><th>Recorrido</th><td>Zumaia – Legazpi, por Iraeta, Zestoa, Azpeitia, Azkoitia, Urretxu y Zumarraga (Gipuzkoa)</td></tr><tr><th>Distancia</th><td><strong>40,19 km</strong> según la ficha de la FFE. La descripción llega a Mirandaola, en el km 44,3</td></tr><tr><th>Firme</th><td>Tierra compactada según la ficha, con tramos asfaltados en los pueblos y de Azpeitia a Loyola</td></tr><tr><th>Obras</th><td>29 túneles y 19 puentes y viaductos</td></tr><tr><th>Pendiente</th><td>Sube de la costa a la montaña. La FFE propone hacerla de Iraeta a Mirandaola</td></tr><tr><th>Para quién</th><td>Senderistas y ciclistas. Apta para personas con movilidad reducida, según la FFE</td></tr><tr><th>Caminos</th><td>Camino Ignaciano y Camino de Santiago del Norte</td></tr><tr><th>Otras guías</th><td><a href=\"/rutas/via-verde-vasco-navarro/\">Vasco-Navarro</a>, <a href=\"/rutas/via-verde-del-plazaola/\">Plazaola</a> y <a href=\"/rutas/vias-verdes-de-espana/\">todas las vías verdes</a></td></tr></tbody></table>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Mapa de la Vía Verde del Urola</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<div class=\"bs-mapa-ruta\" data-mapa=\"via-verde-del-urola\"></div>"
+      },
+      {
+        "type": "html",
+        "value": "<p>La línea y el perfil salen de OpenStreetMap. Tienes el mapa oficial en la <a href=\"https://viasverdes.com/itinerarios/urola/\" rel=\"noopener noreferrer\">ficha de la FFE</a>.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Dónde empezar</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p>La FFE propone empezar en <strong>Iraeta (km 6,8)</strong> e ir subiendo hasta Mirandaola, en Legazpi. Se puede salir desde la playa de Zumaia, pero solo los primeros 2,9 km, hasta Narrondo, son bidegorri. De Narrondo a Iraeta hay que ir <strong>3,9 km por la carretera GI-631, que tiene bastante tráfico</strong>.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Para volver, en Zumarraga (o en Brinkola) está el tren de cercanías hacia Donostia/San Sebastián.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Tramos de la Vía Verde del Urola</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Puntos kilométricos de la descripción de la FFE, contados desde Zumaia:</p>"
+      },
+      {
+        "type": "html",
+        "value": "<table><thead><tr><th>Km</th><th>Lugar</th><th>Qué hay</th></tr></thead><tbody><tr><td>0</td><td>Zumaia</td><td>Antigua estación del Urola. Bidegorri de 2,9 km hasta Narrondo</td></tr><tr><td>2,9–6,8</td><td>Narrondo – Iraeta</td><td>3,9 km por la carretera GI-631, con bastante tráfico</td></tr><tr><td>6,8</td><td>Iraeta</td><td>Inicio recomendado por la FFE. Tren de Iraeta, circuito de trenes en miniatura</td></tr><tr><td>8,3</td><td>Zestoa</td><td>Museo de la cueva de Ekain y palacio Lili. Primeros 2 puentes sobre el Urola</td></tr><tr><td>12,3</td><td>Lasao</td><td>Tramo sinuoso junto al río. Puede pasar el tren de vapor del museo</td></tr><tr><td>18,3</td><td>Azpeitia</td><td>Museo Vasco del Ferrocarril, en la antigua estación</td></tr><tr><td>20,3</td><td>Loyola</td><td>El carril se corta: se cruza por los jardines del santuario</td></tr><tr><td>23,8</td><td>Azkoitia</td><td>Bidegorri por la antigua estación y paso por el casco histórico</td></tr><tr><td>—</td><td>Garganta del Urola</td><td>9 puentes y 9 túneles hasta la estación de Aizpurutxo</td></tr><tr><td>30,8</td><td>Aizpurutxo</td><td>Bares en el pueblo, bajo la vía, y una fuente al borde del camino</td></tr><tr><td>32,8</td><td>Urretxu y Zumarraga</td><td>Estación de Villareal, hoy bar. Tren de cercanías en Zumarraga</td></tr><tr><td>42,3</td><td>Legazpi</td><td>Zona industrial con camiones. Museo-fábrica de Chillida</td></tr><tr><td>44,3</td><td>Mirandaola</td><td>Ferrería del siglo XVI y museo del Hierro Vasco</td></tr></tbody></table>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Dónde se corta el trazado</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p>No todo el antiguo tren está recuperado. Según la FFE:</p>"
+      },
+      {
+        "type": "html",
+        "value": "<ul><li><strong>Loyola (km 20,3):</strong> un túnel impracticable corta el carril. Se pasa por los jardines del santuario.</li><li><strong>Salida de Azkoitia:</strong> el trazado no está recuperado y hay que callejear por el casco histórico, por la calle Xabier Munibe, junto al río, hasta una explanada donde vuelve la vía verde.</li><li><strong>Zumarraga – Legazpi:</strong> la vía sigue junto a la línea de tren en activo, entre naves industriales. Hay que estar atento a los camiones.</li></ul>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>La garganta del Urola</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Pasado Azkoitia, la vía cruza el río y la GI-631 por un puente y entra en un valle estrecho. Desde ahí se suceden puentes y túneles: hasta 9 de cada hasta la antigua estación de Aizpurutxo. La FFE describe los túneles con el suelo hormigonado e iluminados, y ve este tramo como el más espectacular de la ruta. Después de Aizpurutxo los túneles se espacian y son más largos, curvos y oscuros.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Ideas de recorrido</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Estos planes son una propuesta nuestra:</p>"
+      },
+      {
+        "type": "html",
+        "value": "<table><thead><tr><th>Plan</th><th>Recorrido</th><th>Para quién</th></tr></thead><tbody><tr><td>Corta</td><td>Azpeitia – Loyola – Azkoitia (unos 6 km)</td><td>Con niños: tramo llano y concurrido, con el museo del tren</td></tr><tr><td>Túneles</td><td>Azkoitia – Aizpurutxo – Zumarraga (unos 9 km)</td><td>Para la garganta, con sus puentes y túneles</td></tr><tr><td>Entera</td><td>Iraeta – Mirandaola (37,5 km) y tren de vuelta</td><td>Un día entero, en subida suave</td></tr></tbody></table>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Avisos antes de salir</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<ul><li><strong>Carretera:</strong> de Narrondo a Iraeta, 3,9 km por la GI-631 con bastante tráfico.</li><li><strong>Luces:</strong> después de Aizpurutxo hay túneles largos, curvos y más oscuros.</li><li><strong>Incidencias:</strong> la Diputación de Gipuzkoa publica las incidencias de sus vías verdes y bidegorris. La ficha de la FFE enlaza a esa página.</li></ul>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Bicis y servicios</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p>La ficha de la FFE cita para alquilar bicis a <strong>Aitzaki Kirolak</strong> en Azpeitia, <strong>Godoy Bike &amp; Ride</strong> en Urretxu y Zatika Bike and Race en Zumarraga. En Zestoa, los agroturismos Tolare Berri y Kortakar también alquilan bicis. El Museo Vasco del Ferrocarril está en la antigua estación de Azpeitia.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Más datos en los <a href=\"https://viasverdes.com/itinerarios/urola/datos-practicos.asp\" rel=\"noopener noreferrer\">datos prácticos de la ficha</a>. Si la vas a hacer con alforjas, mira nuestra guía de <a href=\"/equipo-cicloturismo/\">equipo de cicloturismo</a>.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Preguntas frecuentes sobre la Vía Verde del Urola</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<div class=\"bs-faq\"><details><summary>¿Cuántos kilómetros tiene la Vía Verde del Urola?</summary><div><p>40,19 km de Zumaia a Legazpi según la ficha de la FFE. La descripción llega hasta Mirandaola, en el km 44,3.</p></div></details><details><summary>¿Dónde empezar?</summary><div><p>La FFE propone empezar en Iraeta (km 6,8) y subir hacia Legazpi. Entre Zumaia e Iraeta hay 3,9 km por la GI-631, con tráfico.</p></div></details><details><summary>¿Cuántos túneles tiene?</summary><div><p>29 túneles y 19 puentes y viaductos según la ficha. Los más largos y oscuros están pasado Aizpurutxo.</p></div></details><details><summary>¿Cómo se vuelve?</summary><div><p>En tren de cercanías desde Zumarraga o Brinkola hacia Donostia/San Sebastián.</p></div></details><details><summary>¿Es apta para niños?</summary><div><p>La FFE la considera apta para personas con movilidad reducida. El tramo Azpeitia–Loyola es llano y muy concurrido.</p></div></details><details><summary>¿Dónde alquilar bicis?</summary><div><p>Aitzaki Kirolak en Azpeitia, Godoy Bike & Ride en Urretxu, Zatika en Zumarraga, y los agroturismos Tolare Berri y Kortakar en Zestoa.</p></div></details><details><summary>¿Pasa por el santuario de Loyola?</summary><div><p>Sí, en el km 20,3. Allí un túnel impracticable corta el carril y se cruza por los jardines del santuario.</p></div></details></div>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Otras rutas en Euskadi y Navarra</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Cerca tienes la <a href=\"/rutas/via-verde-del-plazaola/\">Vía Verde del Plazaola</a>, la del <a href=\"/rutas/via-verde-del-bidasoa/\">Bidasoa</a> y la del <a href=\"/rutas/via-verde-vasco-navarro/\">Vasco-Navarro</a>. El <a href=\"/rutas/camino-del-norte-en-bicicleta/\">Camino del Norte</a> cruza Gipuzkoa por la costa. Tienes todas las vías verdes en <a href=\"/rutas/vias-verdes-de-espana/\">vías verdes de España</a>.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h2 id=\"bsv-fuentes\">Fuentes y última actualización</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p><strong>Última revisión:</strong> 28 de diciembre de 2026. La guía se actualiza cuando cambia el estado de la vía.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<ul><li>Fundación de los Ferrocarriles Españoles, Vías Verdes: <a href=\"https://viasverdes.com/itinerarios/urola/\" rel=\"noopener noreferrer\">ficha técnica</a>, <a href=\"https://viasverdes.com/itinerarios/urola/descripcion-de-la-ruta.asp\" rel=\"noopener noreferrer\">descripción de la ruta</a> y <a href=\"https://viasverdes.com/itinerarios/urola/datos-practicos.asp\" rel=\"noopener noreferrer\">datos prácticos</a>.</li><li>OpenStreetMap: traza de la vía verde, para el mapa y el perfil.</li></ul>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Si has hecho la vía hace poco y algo ha cambiado (obras, cortes, servicios), avísanos para actualizar la guía.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<p><strong>¿Preparando tu próxima ruta en bici?</strong></p>"
+      }
+    ]
+  },
+  {
+    "path": "/rutas/via-verde-del-rio-oja",
+    "title": "Vía Verde del Río Oja en bicicleta: de Ezcaray a Haro",
+    "excerpt": "Vía Verde del Río Oja en bici: de Ezcaray a Casalarreina por el antiguo tren, y por la Ruta Verde hasta Haro, unos 40 km en bajada. Tramos, Santo Domingo de la Calzada, cruces y alquiler de bicis.",
+    "image": "/images/routes.jpg",
+    "date": "2026-12-28",
+    "kind": "article",
+    "blocks": [
+      {
+        "type": "html",
+        "value": "<p><strong>La Vía Verde del Río Oja baja de Ezcaray, al pie de la sierra de la Demanda, hacia el valle del Ebro: 26,3 km de vía verde hasta Casalarreina y unos 12 km más de Ruta Verde hasta Haro.</strong> La ficha de la FFE da 39,55 km en total. A mitad cruza el Camino de Santiago en Santo Domingo de la Calzada.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Guía hecha con la ficha de la Fundación de los Ferrocarriles Españoles (<a href=\"#bsv-fuentes\">ver fuentes</a>). Tienes los tramos con kilómetros, el enlace hasta Haro, los cruces con carretera y dónde alquilar bicis.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<div class=\"bs-ficha\"><div><i class=\"bs-i\" data-i=\"distancia\"></i><span>Distancia</span><strong>40 km</strong></div><div><i class=\"bs-i\" data-i=\"dias\"></i><span>Días</span><strong>1</strong></div></div>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Qué es la Vía Verde del Río Oja</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Durante décadas, un tren de vía estrecha unió Haro y Ezcaray. La Vía Verde del Río Oja recupera buena parte de ese camino, de Ezcaray a Casalarreina. La Ruta Verde del Oja-Tirón completa la unión hasta Haro, pero no por la vía del tren: va junto al río, porque el trazado original era difícil de recuperar.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Es un Camino Natural, hecho por el Ministerio de Medio Ambiente. La Ruta Verde la acondicionó el Gobierno de La Rioja, que gestiona las dos.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Vía Verde del Río Oja: datos clave</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<table><tbody><tr><th>Recorrido</th><td>Ezcaray – Casalarreina, por Ojacastro, Santurde, Santo Domingo de la Calzada y Castañares de Rioja (La Rioja)</td></tr><tr><th>Distancia</th><td><strong>39,55 km</strong> según la ficha de la FFE: 26,3 km de vía verde y unos 12 km de Ruta Verde hasta Haro</td></tr><tr><th>Firme</th><td>Asfalto y tierra compactada. La vía verde está asfaltada casi entera</td></tr><tr><th>Obras</th><td>3 puentes</td></tr><tr><th>Pendiente</th><td>Baja de la sierra de la Demanda hacia el Ebro</td></tr><tr><th>Para quién</th><td>Senderistas y ciclistas. Apta para personas con movilidad reducida, según la FFE</td></tr><tr><th>Caminos</th><td>Cruza el Camino de Santiago francés en Santo Domingo de la Calzada</td></tr><tr><th>Otras guías</th><td><a href=\"/rutas/via-verde-sierra-de-la-demanda/\">Sierra de la Demanda</a>, <a href=\"/rutas/via-verde-del-cidacos/\">Cidacos</a> y <a href=\"/rutas/vias-verdes-de-espana/\">todas las vías verdes</a></td></tr></tbody></table>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Mapa de la Vía Verde del Río Oja</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<div class=\"bs-mapa-ruta\" data-mapa=\"via-verde-del-rio-oja\"></div>"
+      },
+      {
+        "type": "html",
+        "value": "<p>La línea y el perfil salen de OpenStreetMap y llegan hasta Casalarreina: la Ruta Verde hasta Haro no está en el mapa. Tienes el mapa oficial en la <a href=\"https://viasverdes.com/itinerarios/rio-oja/\" rel=\"noopener noreferrer\">ficha de la FFE</a>.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Tramos de la Vía Verde del Río Oja</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Puntos kilométricos de la descripción de la FFE, de Ezcaray a Casalarreina. Los que no da la FFE (Santurde, La Carrasquilla y Bañares) los hemos calculado con sus distancias:</p>"
+      },
+      {
+        "type": "html",
+        "value": "<table><thead><tr><th>Km</th><th>Lugar</th><th>Qué hay</th></tr></thead><tbody><tr><td>0</td><td>Ezcaray</td><td>Antigua estación, hoy restaurante con terraza. Cerca, la ermita de Allende</td></tr><tr><td>0–3</td><td>Peña de San Torcuato</td><td>Rebollares, choperas y prados: uno de los tramos más bellos, sobre todo en otoño</td></tr><tr><td>3</td><td>Ojacastro</td><td>Puente y tramos en trinchera junto a la antigua estación</td></tr><tr><td>5</td><td>Santurde-Santurdejo</td><td>Cruce de la LR-414 junto a la antigua estación. Precaución</td></tr><tr><td>—</td><td>Carretera de Gallinero de Rioja</td><td>Área de descanso con bancos y fuentes, entre campos de cereal</td></tr><tr><td>10</td><td>La Carrasquilla</td><td>Réplica del antiguo apeadero, a 3 km de Santo Domingo</td></tr><tr><td>13</td><td>Santo Domingo de la Calzada</td><td>Cruce con el Camino de Santiago francés. Catedral y su gallinero</td></tr><tr><td>17,5</td><td>Bañares</td><td>Ruinas de la estación. Larga recta con encinas sueltas</td></tr><tr><td>20</td><td>Castañares de Rioja</td><td>Tramo breve sin pavimento junto a la circunvalación</td></tr><tr><td>26,3</td><td>Casalarreina</td><td>Fin de la vía verde. Por caminos agrícolas se llega a la Ruta Verde</td></tr></tbody></table>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Pasado Santurde el paisaje cambia: se deja la sierra y empiezan los campos de cereal junto al río. En primavera y verano son zona de cría del aguilucho cenizo, una rapaz que anida en el suelo.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Cómo seguir hasta Haro</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p>En Casalarreina se deja el trazado del tren y se sigue por un camino agrícola hasta la circunvalación. Tras pasar bajo un paso elevado empieza la <strong>Ruta Verde del Oja-Tirón</strong>, junto a la LR-111. Son unos 12 km hasta Haro:</p>"
+      },
+      {
+        "type": "html",
+        "value": "<ol><li>Por el parque fluvial de Casalarreina hasta la pasarela del Oja, donde se cambia de orilla.</li><li>Entre cereal, huertas y viñas hasta Cihuri, con su puente romano. A 400 m está el mirador de «Junta los ríos», donde el Oja se une al Tirón.</li><li>Por Anguciana y el camino de la Zarzuela, junto al río, hasta la presa de Arrauri.</li><li>Bajo la autopista, en bici, mejor por el camino de la Fuente del Moro: la senda de «El Viano» es para ir a pie.</li><li>Una subida corta lleva al parque de Vista Alegre, ya en Haro, sobre el antiguo trazado del tren.</li></ol>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Ideas de recorrido</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Estos planes son una propuesta nuestra:</p>"
+      },
+      {
+        "type": "html",
+        "value": "<table><thead><tr><th>Plan</th><th>Recorrido</th><th>Para quién</th></tr></thead><tbody><tr><td>Corta</td><td>Ezcaray – Ojacastro, ida y vuelta (6 km)</td><td>Con niños, por el tramo con más bosque</td></tr><tr><td>Camino</td><td>Ezcaray – Santo Domingo de la Calzada (13 km)</td><td>Para visitar la ciudad del Camino de Santiago</td></tr><tr><td>Entera</td><td>Ezcaray – Haro (unos 38 km)</td><td>Un día entero, de la sierra al vino</td></tr></tbody></table>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Avisos antes de salir</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<ul><li><strong>Cruces:</strong> la vía cruza la LR-414 en Santurde y la LR-413 después. La FFE pide precaución.</li><li><strong>Sombra:</strong> de Castañares a Casalarreina hay poca sombra, salvo en las choperas.</li><li><strong>Firme:</strong> cerca de Castañares desaparece el pavimento en un tramo breve.</li></ul>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Bicis y alojamiento</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p>La ficha de la FFE cita en Ezcaray el albergue <strong>La Cuculla</strong> y el hostal <strong>Casa Masip</strong>, que alquilan bicis. En Santurde de la Rioja, la casa rural Los Mochuelos. En Haro, <strong>Oja Sport</strong> alquila bicis y organiza rutas. La antigua estación de Ezcaray es el restaurante «La Estación».</p>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Más datos en los <a href=\"https://viasverdes.com/itinerarios/rio-oja/datos-practicos.asp\" rel=\"noopener noreferrer\">datos prácticos de la ficha</a>. Si la vas a hacer con alforjas, mira nuestra guía de <a href=\"/equipo-cicloturismo/\">equipo de cicloturismo</a>.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Preguntas frecuentes sobre la Vía Verde del Río Oja</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<div class=\"bs-faq\"><details><summary>¿Cuántos kilómetros tiene la Vía Verde del Río Oja?</summary><div><p>La ficha de la FFE da 39,55 km. Son 26,3 km de vía verde de Ezcaray a Casalarreina y unos 12 km de Ruta Verde hasta Haro.</p></div></details><details><summary>¿Dónde empieza?</summary><div><p>En la antigua estación de Ezcaray, hoy un restaurante con terraza.</p></div></details><details><summary>¿Es en bajada?</summary><div><p>Sí, de Ezcaray hacia el valle del Ebro. Por eso conviene empezar en Ezcaray.</p></div></details><details><summary>¿Es apta para niños?</summary><div><p>La FFE la considera apta para personas con movilidad reducida. Hay cruces con carretera en Santurde.</p></div></details><details><summary>¿Pasa por el Camino de Santiago?</summary><div><p>Sí: en Santo Domingo de la Calzada, en el km 13, se cruza con el Camino francés.</p></div></details><details><summary>¿Dónde alquilar bicis?</summary><div><p>En Ezcaray, el albergue La Cuculla y el hostal Casa Masip. En Santurde, la casa rural Los Mochuelos. En Haro, Oja Sport.</p></div></details><details><summary>¿Qué firme tiene?</summary><div><p>Asfalto casi todo el recorrido de la vía verde, y tierra compactada en algunos tramos.</p></div></details></div>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Otras rutas cerca</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p>En La Rioja tienes la <a href=\"/rutas/via-verde-del-cidacos/\">Vía Verde del Cidacos</a> y la de la <a href=\"/rutas/via-verde-sierra-de-la-demanda/\">Sierra de la Demanda</a>. Si quieres seguir el Camino, mira el <a href=\"/rutas/camino-frances-en-bicicleta/\">Camino francés en bicicleta</a>. Tienes todas las vías verdes en <a href=\"/rutas/vias-verdes-de-espana/\">vías verdes de España</a>.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h2 id=\"bsv-fuentes\">Fuentes y última actualización</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p><strong>Última revisión:</strong> 28 de diciembre de 2026. La guía se actualiza cuando cambia el estado de la vía.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<ul><li>Fundación de los Ferrocarriles Españoles, Vías Verdes: <a href=\"https://viasverdes.com/itinerarios/rio-oja/\" rel=\"noopener noreferrer\">ficha técnica</a>, <a href=\"https://viasverdes.com/itinerarios/rio-oja/descripcion-de-la-ruta.asp\" rel=\"noopener noreferrer\">descripción de la ruta</a> y <a href=\"https://viasverdes.com/itinerarios/rio-oja/datos-practicos.asp\" rel=\"noopener noreferrer\">datos prácticos</a>.</li><li>OpenStreetMap: traza de la vía verde, para el mapa y el perfil.</li></ul>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Si has hecho la vía hace poco y algo ha cambiado (obras, cortes, servicios), avísanos para actualizar la guía.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<p><strong>¿Preparando tu próxima ruta en bici?</strong></p>"
+      }
+    ]
+  },
+  {
+    "path": "/rutas/via-verde-del-irati",
+    "title": "Vía Verde del Irati en bicicleta: la foz de Lumbier",
+    "excerpt": "Vía Verde del Irati en bici: 6 km de Lumbier a Liédena por dentro de la foz de Lumbier, con dos túneles del antiguo tren. Dónde aparcar, tramos, si hace falta linterna, alquiler de bicis y ruta circular.",
+    "image": "/images/routes.jpg",
+    "date": "2026-12-28",
+    "kind": "article",
+    "blocks": [
+      {
+        "type": "html",
+        "value": "<p><strong>La Vía Verde del Irati cruza la foz de Lumbier (Navarra): 6,4 km de tierra compactada entre Lumbier y Liédena, por el antiguo tren del Irati, con 2 túneles dentro de un cañón de paredes de hasta 120 m.</strong> Es corta y llana, y la FFE la cuenta entre las vías verdes más impresionantes del país.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Guía hecha con la ficha de la Fundación de los Ferrocarriles Españoles (<a href=\"#bsv-fuentes\">ver fuentes</a>). Tienes dónde empezar y aparcar, los tramos con kilómetros, los túneles, alquiler de bicis y la vuelta circular a pie.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<div class=\"bs-ficha\"><div><i class=\"bs-i\" data-i=\"distancia\"></i><span>Distancia</span><strong>6 km</strong></div><div><i class=\"bs-i\" data-i=\"dias\"></i><span>Días</span><strong>1</strong></div></div>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Qué es la Vía Verde del Irati</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p>De 1911 a 1955 los trenes del Irati, con automotores eléctricos, cruzaban la foz de Lumbier por dos túneles. Sus ingenieros aprovecharon el paso que el río Irati abrió en la sierra de Leire, en vez de rodearla. Hoy ese trazado es la principal vía de acceso a la Reserva Natural de la Foz de Lumbier, y aún se conservan los postes de la catenaria.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<p>La acondicionaron y la gestionan los ayuntamientos de Lumbier y Liédena. La FFE cuenta que está previsto alargarla hacia Pamplona y Sangüesa, hasta un itinerario de 49 km.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Vía Verde del Irati: datos clave</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<table><tbody><tr><th>Recorrido</th><td>Lumbier – Liédena (Navarra)</td></tr><tr><th>Distancia</th><td><strong>6,4 km</strong> según la ficha de la FFE</td></tr><tr><th>Firme</th><td>Tierra compactada. Tramo asfaltado hasta el aparcamiento de la foz</td></tr><tr><th>Obras</th><td>2 túneles y 1 puente</td></tr><tr><th>Para quién</th><td>Senderistas y ciclistas. Apta para personas con movilidad reducida, según la FFE</td></tr><tr><th>Espacio protegido</th><td>Reserva Natural de la Foz de Lumbier, con buitres y otras rapaces</td></tr><tr><th>Otras guías</th><td><a href=\"/rutas/via-verde-del-plazaola/\">Plazaola</a>, <a href=\"/rutas/via-verde-vasco-navarro/\">Vasco-Navarro</a> y <a href=\"/rutas/vias-verdes-de-espana/\">todas las vías verdes</a></td></tr></tbody></table>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Mapa de la Vía Verde del Irati</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<div class=\"bs-mapa-ruta\" data-mapa=\"via-verde-del-irati\"></div>"
+      },
+      {
+        "type": "html",
+        "value": "<p>La línea y el perfil salen de OpenStreetMap. Tienes el mapa oficial en la <a href=\"https://viasverdes.com/itinerarios/fc-del-irati/\" rel=\"noopener noreferrer\">ficha de la FFE</a>.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Dónde empezar y aparcar</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p>La ruta empieza en <strong>Lumbier</strong>, en la glorieta con la carretera de Aoiz (NA-150). La vieja estación ya no existe: su solar es hoy una residencia de ancianos. A 1,5 km, antes de la foz, hay un <strong>aparcamiento vigilado</strong> con área recreativa, baños, punto de información y fuente. Si vas a pie o en bici, hay un sendero aparte de la carretera local que lleva hasta allí.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Tramos de la Vía Verde del Irati</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Puntos kilométricos de la descripción de la FFE, de Lumbier a Liédena:</p>"
+      },
+      {
+        "type": "html",
+        "value": "<table><thead><tr><th>Km</th><th>Lugar</th><th>Qué hay</th></tr></thead><tbody><tr><td>0</td><td>Lumbier</td><td>Glorieta con la carretera de Aoiz (NA-150), al noroeste del pueblo</td></tr><tr><td>0–1,5</td><td>Puente sobre el Salazar</td><td>Recuerdo del antiguo puente de los Hierros. Sendero aparte de la carretera local</td></tr><tr><td>1,5</td><td>Aparcamiento y área recreativa</td><td>Baños, punto de información, agua potable, mesas y bancos</td></tr><tr><td>2</td><td>Reserva Natural Foz de Lumbier</td><td>Entrada a la foz, con acceso adaptado</td></tr><tr><td>2–3</td><td>Interior de la foz</td><td>Poco más de 1 km en curva, entre paredes de hasta 120 m. Primer túnel</td></tr><tr><td>3</td><td>Segundo túnel</td><td>100 m tallados en la roca, en curva: lleva luz</td></tr><tr><td>3–6</td><td>Hacia Liédena</td><td>Junto al Irati y la sierra de Leire. Paso inferior bajo la A-21</td></tr><tr><td>6</td><td>Estación de Liédena</td><td>Fin de la ruta. Por la calle de los Mártires se llega al pueblo</td></tr></tbody></table>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Foz y túneles</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p>El paso por la foz es un tramo curvo de poco más de 1 km, siempre por la orilla izquierda del río. La FFE recomienda ir sin prisa: los buitres cruzan de un lado a otro sobre el camino.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<ul><li><strong>Primer túnel:</strong> recto y asfaltado. A su entrada, una barandilla sobre el Irati. Si miras arriba, verás el «carrico», una barquilla de hierros y tablas colgada de un cable que usaban guardas y ganaderos para cruzar la foz.</li><li><strong>Segundo túnel (km 3):</strong> 100 m tallados en la roca. Como es curvo, la FFE recomienda <strong>linterna o luces en la bici</strong>.</li></ul>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Junto al primer túnel sale una ruta a pie, marcada en los mapas del área de descanso, que sube a lo alto de la foz y baja de nuevo a la vía entre el segundo túnel y Liédena. Desde arriba están las mejores vistas, a la altura de los buitres.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Ideas de recorrido</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Estos planes son una propuesta nuestra:</p>"
+      },
+      {
+        "type": "html",
+        "value": "<table><thead><tr><th>Plan</th><th>Recorrido</th><th>Para quién</th></tr></thead><tbody><tr><td>Corta</td><td>Aparcamiento – foz – segundo túnel, ida y vuelta (3 km)</td><td>Con niños: lo más bonito en poco rato</td></tr><tr><td>Entera</td><td>Lumbier – Liédena, ida y vuelta (unos 13 km)</td><td>Para una mañana sin prisa</td></tr><tr><td>Con subida</td><td>Vía verde y ruta a pie por lo alto de la foz</td><td>Para quien quiera las vistas desde arriba</td></tr></tbody></table>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Bicis y servicios</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p>La ficha de la FFE cita para alquilar bicis o hacer actividades a <strong>Irati E-bike</strong>, <strong>Ekia</strong>, Mirua y el centro de montaña Irati-Abodi. El camping Cantolagua, en Sangüesa, también alquila bicis y organiza rutas. En Lumbier está el Centro de Interpretación de las Foces de Lumbier y Arbaiun, con acceso adaptado.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Más datos en los <a href=\"https://viasverdes.com/itinerarios/fc-del-irati/datos-practicos.asp\" rel=\"noopener noreferrer\">datos prácticos de la ficha</a>. Si la vas a hacer con alforjas, mira nuestra guía de <a href=\"/equipo-cicloturismo/\">equipo de cicloturismo</a>.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Preguntas frecuentes sobre la Vía Verde del Irati</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<div class=\"bs-faq\"><details><summary>¿Cuántos kilómetros tiene la Vía Verde del Irati?</summary><div><p>6,4 km de Lumbier a Liédena según la ficha de la FFE.</p></div></details><details><summary>¿Dónde se aparca para la foz de Lumbier?</summary><div><p>En el aparcamiento vigilado del km 1,5, con área recreativa, baños, punto de información y fuente.</p></div></details><details><summary>¿Hace falta linterna?</summary><div><p>Para el segundo túnel, sí: tiene 100 m en curva y la FFE recomienda linterna o luces en la bici.</p></div></details><details><summary>¿Es apta para niños?</summary><div><p>Sí. Es corta y llana, y la FFE la considera apta para personas con movilidad reducida.</p></div></details><details><summary>¿Se puede hacer circular?</summary><div><p>A pie, sí: una ruta sube desde el primer túnel a lo alto de la foz y baja a la vía antes de Liédena.</p></div></details><details><summary>¿Dónde alquilar bicis?</summary><div><p>La FFE cita Irati E-bike, Ekia, Mirua, el centro de montaña Irati-Abodi y el camping Cantolagua de Sangüesa.</p></div></details><details><summary>¿Qué firme tiene?</summary><div><p>Tierra compactada, con el primer tramo asfaltado hasta el aparcamiento de la foz.</p></div></details></div>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Otras rutas en Navarra</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Tienes la <a href=\"/rutas/via-verde-del-plazaola/\">Vía Verde del Plazaola</a>, la del <a href=\"/rutas/via-verde-del-bidasoa/\">Bidasoa</a> y la del <a href=\"/rutas/via-verde-vasco-navarro/\">Vasco-Navarro</a>. Si buscas algo más largo, la <a href=\"/rutas/transpirenaica-en-bicicleta/\">Transpirenaica</a> pasa por el Pirineo navarro. Tienes todas las vías verdes en <a href=\"/rutas/vias-verdes-de-espana/\">vías verdes de España</a>.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h2 id=\"bsv-fuentes\">Fuentes y última actualización</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p><strong>Última revisión:</strong> 28 de diciembre de 2026. La guía se actualiza cuando cambia el estado de la vía.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<ul><li>Fundación de los Ferrocarriles Españoles, Vías Verdes: <a href=\"https://viasverdes.com/itinerarios/fc-del-irati/\" rel=\"noopener noreferrer\">ficha técnica</a>, <a href=\"https://viasverdes.com/itinerarios/fc-del-irati/descripcion-de-la-ruta.asp\" rel=\"noopener noreferrer\">descripción de la ruta</a> y <a href=\"https://viasverdes.com/itinerarios/fc-del-irati/datos-practicos.asp\" rel=\"noopener noreferrer\">datos prácticos</a>.</li><li>OpenStreetMap: traza de la vía verde, para el mapa y el perfil.</li></ul>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Si has hecho la vía hace poco y algo ha cambiado (obras, cortes, servicios), avísanos para actualizar la guía.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<p><strong>¿Preparando tu próxima ruta en bici?</strong></p>"
+      }
+    ]
+  },
+  {
+    "path": "/rutas/via-verde-de-torrevieja",
+    "title": "Vía Verde de Torrevieja en bicicleta: la ruta junto a la laguna rosa",
+    "excerpt": "Vía Verde de Torrevieja en bici: 7 km llanos por el antiguo tren de la sal, de la estación a Los Montesinos, junto a la laguna rosa. Dónde empieza, cruces, vuelta circular por el carril bici y alquiler de bicis.",
+    "image": "/images/routes.jpg",
+    "date": "2026-12-28",
+    "kind": "article",
+    "blocks": [
+      {
+        "type": "html",
+        "value": "<p><strong>La Vía Verde de Torrevieja (Alicante) va de la antigua estación de Torrevieja a la carretera de Los Montesinos: 6,61 km llanos por el antiguo tren de la sal, primero entre casas y después junto a la laguna rosa.</strong> Con el carril bici de la CV-90 se puede hacer circular.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Guía hecha con la ficha de la Fundación de los Ferrocarriles Españoles (<a href=\"#bsv-fuentes\">ver fuentes</a>). Tienes dónde empezar, los tramos con kilómetros, los cruces, la vuelta circular y dónde alquilar bicis.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<div class=\"bs-ficha\"><div><i class=\"bs-i\" data-i=\"distancia\"></i><span>Distancia</span><strong>7 km</strong></div><div><i class=\"bs-i\" data-i=\"dias\"></i><span>Días</span><strong>1</strong></div></div>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Qué es la Vía Verde de Torrevieja</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Va sobre el ramal salinero de la línea Albatera–Torrevieja, que existía para sacar la sal de las salinas. La FFE dice que bien podría llamarse «de las Salinas». Se hizo a la vez que se quitaba una línea de alta tensión que cruzaba la laguna, en un acuerdo entre Iberdrola y la Generalitat Valenciana. La gestiona el Ayuntamiento de Torrevieja.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Vía Verde de Torrevieja: datos clave</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<table><tbody><tr><th>Recorrido</th><td>Torrevieja – carretera a Los Montesinos (Alicante)</td></tr><tr><th>Distancia</th><td><strong>6,61 km</strong> según la ficha de la FFE</td></tr><tr><th>Firme</th><td>Asfalto y tierra compactada</td></tr><tr><th>Para quién</th><td>Senderistas y ciclistas. Apta para personas con movilidad reducida, según la FFE</td></tr><tr><th>Cruces</th><td>Seis cruces a nivel en el tramo urbano</td></tr><tr><th>Espacio natural</th><td>Lagunas de Torrevieja y La Mata, con muchas aves</td></tr><tr><th>Otras guías</th><td><a href=\"/rutas/via-verde-del-maigmo/\">Maigmó</a>, <a href=\"/rutas/via-verde-de-alcoi/\">Alcoi</a> y <a href=\"/rutas/vias-verdes-de-espana/\">todas las vías verdes</a></td></tr></tbody></table>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Mapa de la Vía Verde de Torrevieja</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<div class=\"bs-mapa-ruta\" data-mapa=\"via-verde-de-torrevieja\"></div>"
+      },
+      {
+        "type": "html",
+        "value": "<p>La línea y el perfil salen de OpenStreetMap. Tienes el mapa oficial en la <a href=\"https://viasverdes.com/itinerarios/torrevieja/\" rel=\"noopener noreferrer\">ficha de la FFE</a>.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Dónde empieza</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p>En la antigua estación de Torrevieja, donde se juntan la avenida de la Estación y la de Urbano Arreguí, cerca de la playa del Acequión. El Acequión no es un río: es el canal que lleva el agua del mar a las salinas. El antiguo almacén de mercancías es hoy un centro de interpretación de la sal; conviene mirar los horarios antes de ir.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Tramos de la Vía Verde de Torrevieja</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Puntos kilométricos de la descripción de la FFE:</p>"
+      },
+      {
+        "type": "html",
+        "value": "<table><thead><tr><th>Km</th><th>Lugar</th><th>Qué hay</th></tr></thead><tbody><tr><td>0</td><td>Antigua estación de Torrevieja</td><td>Avenidas de la Estación y Urbano Arreguí, junto a la playa del Acequión. Centro de interpretación de la sal</td></tr><tr><td>0–3,4</td><td>Tramo urbano</td><td>Larga recta entre adosados, con doble carril y seis cruces a nivel</td></tr><tr><td>3,4</td><td>Sexto cruce</td><td>El último y el más peligroso. Empieza el tramo natural</td></tr><tr><td>—</td><td>Cañaveral y área de descanso</td><td>Primera vista de la laguna rosa de Torrevieja</td></tr><tr><td>5,5</td><td>Segunda área de descanso</td><td>La vía se aleja de la laguna por El Chaparral</td></tr><tr><td>6,6</td><td>Carretera de Los Montesinos</td><td>Final. Vistas de la laguna de La Mata y carril bici de vuelta</td></tr></tbody></table>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Del sexto cruce en adelante, el doble carril para peatones y ciclistas pasa a ser un solo camino asfaltado. Junto a la laguna, la orilla está cerrada con una malla metálica. <strong>El baño en las lagunas está prohibido.</strong></p>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Vuelta circular</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Al final, en la carretera de Los Montesinos, a unos 200 m a la derecha, se enlaza con el <strong>carril bici que vuelve a Torrevieja junto a la CV-90</strong>. Así la ruta se hace circular casi sin compartir camino con coches. Allí mismo hay puestos de observación de aves que miran a la laguna de La Mata.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Aves de las lagunas</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p>El cañaveral que rodea la laguna es refugio de muchas aves. La FFE cita cigüeñuelas, tarros blancos, aguiluchos cenizos, avocetas, chorlitejos patinegros, charranes, charrancitos y alcaravanes. Las lagunas de Torrevieja y La Mata tienen un gran interés ecológico. Lleva prismáticos.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Ideas de recorrido</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Estos planes son una propuesta nuestra:</p>"
+      },
+      {
+        "type": "html",
+        "value": "<table><thead><tr><th>Plan</th><th>Recorrido</th><th>Para quién</th></tr></thead><tbody><tr><td>Corta</td><td>Estación – primera área de descanso, ida y vuelta</td><td>Con niños, para ver la laguna rosa</td></tr><tr><td>Entera</td><td>Estación – Los Montesinos, ida y vuelta (unos 13 km)</td><td>Para una mañana tranquila</td></tr><tr><td>Circular</td><td>Vía verde y carril bici de la CV-90</td><td>Para volver por otro camino</td></tr></tbody></table>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Avisos antes de salir</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<ul><li><strong>Cruces:</strong> hay seis cruces a nivel en el tramo urbano. El sexto (km 3,4) es el más peligroso.</li><li><strong>Sombra:</strong> el cañaveral es la única vegetación verde todo el año. Lleva agua y protección para el sol.</li><li><strong>Lagunas:</strong> están valladas y el baño está prohibido.</li></ul>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Alquiler de bicis</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p>La ficha de la FFE cita muchas empresas de alquiler en Torrevieja: <strong>Bikemania</strong>, Parker, Forestbike, Grupo Rubio Experience, Inter Bike, MTB Torrevieja, Krono 12 y Bike Tours Torrevieja. La antigua estación alberga el Museo de Historia Natural de Torrevieja.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Más datos en los <a href=\"https://viasverdes.com/itinerarios/torrevieja/datos-practicos.asp\" rel=\"noopener noreferrer\">datos prácticos de la ficha</a>.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Preguntas frecuentes sobre la Vía Verde de Torrevieja</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<div class=\"bs-faq\"><details><summary>¿Cuántos kilómetros tiene la Vía Verde de Torrevieja?</summary><div><p>6,61 km de la antigua estación de Torrevieja a la carretera de Los Montesinos, según la ficha de la FFE.</p></div></details><details><summary>¿Dónde empieza?</summary><div><p>En la antigua estación, entre las avenidas de la Estación y Urbano Arreguí, cerca de la playa del Acequión.</p></div></details><details><summary>¿Cómo llegar a la laguna rosa?</summary><div><p>Por la vía verde: pasado el sexto cruce (km 3,4) se entra en el cañaveral y en el área de descanso ya se ve la laguna.</p></div></details><details><summary>¿Se puede hacer circular?</summary><div><p>Sí. Al final, 200 m a la derecha, sale el carril bici que vuelve a Torrevieja junto a la CV-90.</p></div></details><details><summary>¿Es apta para niños?</summary><div><p>La FFE la considera apta para personas con movilidad reducida. Ojo con los seis cruces del tramo urbano.</p></div></details><details><summary>¿Se puede uno bañar en la laguna?</summary><div><p>No. El baño está prohibido y la orilla está vallada.</p></div></details><details><summary>¿Dónde alquilar bicis?</summary><div><p>La FFE cita Bikemania, Parker, Forestbike, Grupo Rubio Experience, Inter Bike, MTB Torrevieja, Krono 12 y Bike Tours Torrevieja.</p></div></details></div>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Otras rutas en Alicante y Murcia</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p>En Alicante tienes la <a href=\"/rutas/via-verde-del-maigmo/\">Vía Verde del Maigmó</a>, la de <a href=\"/rutas/via-verde-de-alcoi/\">Alcoi</a>, la del <a href=\"/rutas/via-verde-del-xixarra/\">Xixarra</a> y la de <a href=\"/rutas/via-verde-de-denia/\">Dénia</a>. En Murcia, la del <a href=\"/rutas/via-verde-del-noroeste/\">Noroeste</a>. Tienes todas en <a href=\"/rutas/vias-verdes-de-espana/\">vías verdes de España</a>.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h2 id=\"bsv-fuentes\">Fuentes y última actualización</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p><strong>Última revisión:</strong> 28 de diciembre de 2026. La guía se actualiza cuando cambia el estado de la vía.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<ul><li>Fundación de los Ferrocarriles Españoles, Vías Verdes: <a href=\"https://viasverdes.com/itinerarios/torrevieja/\" rel=\"noopener noreferrer\">ficha técnica</a>, <a href=\"https://viasverdes.com/itinerarios/torrevieja/descripcion-de-la-ruta.asp\" rel=\"noopener noreferrer\">descripción de la ruta</a> y <a href=\"https://viasverdes.com/itinerarios/torrevieja/datos-practicos.asp\" rel=\"noopener noreferrer\">datos prácticos</a>.</li><li>OpenStreetMap: traza de la vía verde, para el mapa y el perfil.</li></ul>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Si has hecho la vía hace poco y algo ha cambiado (obras, cortes, servicios), avísanos para actualizar la guía.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<p><strong>¿Preparando tu próxima ruta en bici?</strong></p>"
+      }
+    ]
+  },
+  {
+    "path": "/rutas/via-verde-del-chicharra-cieza",
+    "title": "Vía Verde del Chicharra en Cieza: ruta en bici y floración",
+    "excerpt": "Vía Verde del Chicharra en Cieza en bici: 14 km de tierra del polígono de Los Prados a la Casa del Manchego, por el antiguo tren Cieza–Alcoy. Cómo llegar desde la estación, tramos y la floración de febrero y marzo.",
+    "image": "/images/routes.jpg",
+    "date": "2026-12-28",
+    "kind": "article",
+    "blocks": [
+      {
+        "type": "html",
+        "value": "<p><strong>La Vía Verde del Chicharra en Cieza (Murcia) tiene 13,7 km de tierra compactada sobre el antiguo tren Cieza–Alcoy, del polígono de Los Prados a la Casa del Manchego.</strong> En febrero y marzo pasa junto a la floración de los melocotoneros de Cieza.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Guía hecha con la ficha de la Fundación de los Ferrocarriles Españoles (<a href=\"#bsv-fuentes\">ver fuentes</a>). Tienes cómo llegar desde la estación, los tramos con kilómetros, cuándo ir y quién alquila bicis.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<div class=\"bs-ficha\"><div><i class=\"bs-i\" data-i=\"distancia\"></i><span>Distancia</span><strong>14 km</strong></div><div><i class=\"bs-i\" data-i=\"dias\"></i><span>Días</span><strong>1</strong></div></div>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Qué es la Vía Verde del Chicharra</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p>El «Chicharra» era el tren de vía estrecha que unía Cieza con Jumilla, Yecla, Villena y Alcoy. Hoy tiene dos tramos recuperados como vía verde en la Región de Murcia: este de Cieza y el de <a href=\"/rutas/via-verde-del-chicharra-yecla/\">Yecla</a>, de 8,9 km. Los hizo la Región de Murcia sobre un trazado de Adif, y los gestiona el Consorcio de las Vías Verdes de la Región de Murcia.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Vía Verde del Chicharra en Cieza: datos clave</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<table><tbody><tr><th>Recorrido</th><td>Polígono de Los Prados – área de la Casa del Manchego (Cieza, Murcia)</td></tr><tr><th>Distancia</th><td><strong>13,7 km</strong> según la ficha de la FFE, más unos 6 km de itinerario ciclista desde la estación de Cieza</td></tr><tr><th>Firme</th><td>Tierra compactada</td></tr><tr><th>Obras</th><td>1 pasarela metálica</td></tr><tr><th>Para quién</th><td>Senderistas y ciclistas. Apta para personas con movilidad reducida, según la FFE</td></tr><tr><th>Mejor época</th><td>Febrero y marzo, con la floración de Cieza</td></tr><tr><th>Otras guías</th><td><a href=\"/rutas/via-verde-del-chicharra-yecla/\">Chicharra en Yecla</a>, <a href=\"/rutas/via-verde-del-noroeste/\">Noroeste</a> y <a href=\"/rutas/vias-verdes-de-espana/\">todas las vías verdes</a></td></tr></tbody></table>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Mapa de la Vía Verde del Chicharra en Cieza</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<div class=\"bs-mapa-ruta\" data-mapa=\"via-verde-del-chicharra-cieza\"></div>"
+      },
+      {
+        "type": "html",
+        "value": "<p>La línea y el perfil salen de OpenStreetMap. Tienes el mapa oficial en la <a href=\"https://viasverdes.com/itinerarios/chicharra-cieza/\" rel=\"noopener noreferrer\">ficha de la FFE</a>.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Cómo llegar al inicio</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p>La vía verde empieza al norte de Cieza, en el <strong>polígono de Los Prados</strong>. Desde la antigua estación de Cieza hay unos 6 km de itinerario ciclista señalizado hasta el km 0, pensado para no cruzar vías con mucho tráfico como la A-30 y la RM-B19. Del área de acogida sale un carril bici que, en 1 km, se une a la antigua traza del tren.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Tramos de la Vía Verde del Chicharra en Cieza</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Puntos kilométricos de la descripción de la FFE:</p>"
+      },
+      {
+        "type": "html",
+        "value": "<table><thead><tr><th>Km</th><th>Lugar</th><th>Qué hay</th></tr></thead><tbody><tr><td>−6–0</td><td>Estación de Cieza – polígono Los Prados</td><td>Itinerario ciclista señalizado que evita la A-30 y la RM-B19</td></tr><tr><td>0</td><td>Área de acogida Los Prados</td><td>Inicio, con área de descanso. 1 km de carril bici hasta la antigua vía</td></tr><tr><td>2</td><td>Pasarela metálica</td><td>40 m sobre los estribos del antiguo puente. Mirador hacia el embalse del Judío</td></tr><tr><td>6</td><td>Área de descanso El Felipe</td><td>Segundo mirador y sombra del «Olivo del Argaz», árbol singular</td></tr><tr><td>9,6</td><td>Apeadero de Las Lomas</td><td>Cruce con la RM-714 (Venta del Olivo–Jumilla). Área de acogida</td></tr><tr><td>13,7</td><td>Casa del Manchego</td><td>Final, con área de descanso. Empieza el Camino de la Vera Cruz de Caravaca</td></tr></tbody></table>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Desde la pasarela del km 2, la vía va casi en paralelo a la autovía A-30 durante unos 4 km. En el apeadero de Las Lomas empieza también el itinerario ecoturístico de «El Picarcho», por la sierra del mismo nombre.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Cuándo ir: la floración de Cieza</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p>La FFE destaca la <strong>floración de Cieza</strong>, en febrero y marzo, como uno de los grandes atractivos de la ruta: los campos de melocotoneros del valle de Ricote se llenan de flor. Es la mejor época para hacerla.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Cómo seguir</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p>En la Casa del Manchego empieza el <strong>Camino de la Vera Cruz de Caravaca</strong>, que bordea la umbría de la Sierra Larga. El otro tramo del Chicharra, el de <a href=\"/rutas/via-verde-del-chicharra-yecla/\">Yecla</a>, suma 8,9 km más, aunque no está unido a este por vía verde.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Ideas de recorrido</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Estos planes son una propuesta nuestra:</p>"
+      },
+      {
+        "type": "html",
+        "value": "<table><thead><tr><th>Plan</th><th>Recorrido</th><th>Para quién</th></tr></thead><tbody><tr><td>Corta</td><td>Los Prados – pasarela, ida y vuelta (4 km)</td><td>Con niños, hasta el mirador</td></tr><tr><td>Entera</td><td>Los Prados – Casa del Manchego, ida y vuelta (unos 27 km)</td><td>Para una mañana en bici</td></tr><tr><td>Desde el tren</td><td>Estación de Cieza – Casa del Manchego (unos 20 km)</td><td>Si llegas a Cieza sin coche</td></tr></tbody></table>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Bicis y actividades</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p>La ficha de la FFE cita a <strong>Sobikes</strong> (Southern Bike Escape), Agromarketing Experiencias Turísticas, Avennatura, Buitre Aventuras, que lleva el centro de interpretación de Almadenes, y Stipa Servicios Turísticos. Para información, la oficina de turismo de Cieza.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Más datos en los <a href=\"https://viasverdes.com/itinerarios/chicharra-cieza/datos-practicos.asp\" rel=\"noopener noreferrer\">datos prácticos de la ficha</a>.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Preguntas frecuentes sobre la Vía Verde del Chicharra en Cieza</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<div class=\"bs-faq\"><details><summary>¿Cuántos kilómetros tiene la Vía Verde del Chicharra en Cieza?</summary><div><p>13,7 km del polígono de Los Prados a la Casa del Manchego, según la ficha de la FFE.</p></div></details><details><summary>¿Dónde empieza?</summary><div><p>En el área de acogida del polígono de Los Prados, al norte de Cieza. Desde la antigua estación hay 6 km de itinerario ciclista señalizado.</p></div></details><details><summary>¿Cuándo es la floración?</summary><div><p>En febrero y marzo, según la FFE. Es la mejor época para hacer la ruta.</p></div></details><details><summary>¿Es apta para niños?</summary><div><p>Sí. La FFE la considera apta para personas con movilidad reducida.</p></div></details><details><summary>¿Está unida al tramo de Yecla?</summary><div><p>No por vía verde. Son dos tramos recuperados del mismo tren, el de Yecla tiene 8,9 km.</p></div></details><details><summary>¿Qué firme tiene?</summary><div><p>Tierra compactada.</p></div></details></div>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Otras rutas en Murcia y Alicante</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p>En Murcia tienes la <a href=\"/rutas/via-verde-del-noroeste/\">Vía Verde del Noroeste</a> y el tramo del Chicharra en <a href=\"/rutas/via-verde-del-chicharra-yecla/\">Yecla</a>. En Alicante, la del <a href=\"/rutas/via-verde-del-xixarra/\">Xixarra</a> y la de <a href=\"/rutas/via-verde-de-torrevieja/\">Torrevieja</a>. Tienes todas en <a href=\"/rutas/vias-verdes-de-espana/\">vías verdes de España</a>.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h2 id=\"bsv-fuentes\">Fuentes y última actualización</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p><strong>Última revisión:</strong> 28 de diciembre de 2026. La guía se actualiza cuando cambia el estado de la vía.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<ul><li>Fundación de los Ferrocarriles Españoles, Vías Verdes: <a href=\"https://viasverdes.com/itinerarios/chicharra-cieza/\" rel=\"noopener noreferrer\">ficha técnica</a>, <a href=\"https://viasverdes.com/itinerarios/chicharra-cieza/descripcion-de-la-ruta.asp\" rel=\"noopener noreferrer\">descripción de la ruta</a> y <a href=\"https://viasverdes.com/itinerarios/chicharra-cieza/datos-practicos.asp\" rel=\"noopener noreferrer\">datos prácticos</a>.</li><li>OpenStreetMap: traza de la vía verde, para el mapa y el perfil.</li></ul>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Si has hecho la vía hace poco y algo ha cambiado (obras, cortes, servicios), avísanos para actualizar la guía.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<p><strong>¿Preparando tu próxima ruta en bici?</strong></p>"
+      }
+    ]
+  },
+  {
+    "path": "/rutas/via-verde-del-chicharra-yecla",
+    "title": "Vía Verde del Chicharra en Yecla: ruta en bici entre viñedos",
+    "excerpt": "Vía Verde del Chicharra en Yecla en bici: 9 km de tierra entre viñedos, de la antigua estación a El Patojo, por el tren Cieza–Alcoy. Tramos, cruce de la N-344, cómo seguir hasta Villena y alquiler de bicis.",
+    "image": "/images/routes.jpg",
+    "date": "2026-12-28",
+    "kind": "article",
+    "blocks": [
+      {
+        "type": "html",
+        "value": "<p><strong>La Vía Verde del Chicharra en Yecla (Murcia) tiene 8,91 km de tierra compactada entre viñedos, de la antigua estación de Yecla al paraje de El Patojo, sobre el tren de vía estrecha Cieza–Alcoy.</strong> Desde el final se puede seguir hacia Villena por la Vía Verde del Xixarra.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Guía hecha con la ficha de la Fundación de los Ferrocarriles Españoles (<a href=\"#bsv-fuentes\">ver fuentes</a>). Tienes dónde empieza, los tramos con kilómetros, el cruce con la N-344, cómo seguir hasta Villena y quién alquila bicis.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<div class=\"bs-ficha\"><div><i class=\"bs-i\" data-i=\"distancia\"></i><span>Distancia</span><strong>9 km</strong></div><div><i class=\"bs-i\" data-i=\"dias\"></i><span>Días</span><strong>1</strong></div></div>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Qué es la Vía Verde del Chicharra en Yecla</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p>El «Chicharra» era el tren de vía estrecha que unía Cieza con Jumilla, Yecla, Villena y Alcoy. En la Región de Murcia tiene dos tramos recuperados: este de Yecla y el de <a href=\"/rutas/via-verde-del-chicharra-cieza/\">Cieza</a>, de 13,7 km. Los hizo la Región de Murcia sobre un trazado de Adif, y los gestiona el Consorcio de las Vías Verdes de la Región de Murcia.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Vía Verde del Chicharra en Yecla: datos clave</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<table><tbody><tr><th>Recorrido</th><td>Antigua estación de Yecla – paraje de El Patojo (Murcia)</td></tr><tr><th>Distancia</th><td><strong>8,91 km</strong> según la ficha de la FFE</td></tr><tr><th>Firme</th><td>Tierra compactada</td></tr><tr><th>Obras</th><td>1 puente</td></tr><tr><th>Pendiente</th><td>Sube en el tramo urbano y baja suave hacia el este en el tramo rural</td></tr><tr><th>Para quién</th><td>Senderistas, patinadores y ciclistas. Apta para personas con movilidad reducida, según la FFE</td></tr><tr><th>Enlace</th><td>Con la <a href=\"/rutas/via-verde-del-xixarra/\">Vía Verde del Xixarra</a>, por 6,8 km de antigua vía sin acondicionar</td></tr><tr><th>Otras guías</th><td><a href=\"/rutas/via-verde-del-chicharra-cieza/\">Chicharra en Cieza</a> y <a href=\"/rutas/vias-verdes-de-espana/\">todas las vías verdes</a></td></tr></tbody></table>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Mapa de la Vía Verde del Chicharra en Yecla</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<div class=\"bs-mapa-ruta\" data-mapa=\"via-verde-del-chicharra-yecla\"></div>"
+      },
+      {
+        "type": "html",
+        "value": "<p>La línea y el perfil salen de OpenStreetMap, donde solo está trazado el tramo rural: el tramo urbano desde la estación no aparece. Tienes el mapa oficial en la <a href=\"https://viasverdes.com/itinerarios/chicharra-yecla/\" rel=\"noopener noreferrer\">ficha de la FFE</a>.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Tramos de la Vía Verde del Chicharra en Yecla</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Puntos kilométricos de la descripción de la FFE:</p>"
+      },
+      {
+        "type": "html",
+        "value": "<table><thead><tr><th>Km</th><th>Lugar</th><th>Qué hay</th></tr></thead><tbody><tr><td>0</td><td>Antigua estación de Yecla</td><td>Área de descanso y panel con el recorrido</td></tr><tr><td>1</td><td>Puente restaurado</td><td>Pequeño puente del tren sobre la Travesía Cartagena 1</td></tr><tr><td>0–2,5</td><td>Tramo urbano</td><td>En subida, por calles y por el carril bici junto a la RM-425</td></tr><tr><td>—</td><td>Cruce de la N-344</td><td>Hay que cruzar con precaución</td></tr><tr><td>—</td><td>Casa del Hoyo</td><td>Área de descanso. Empieza el tramo rural, en bajada suave entre viñedos</td></tr><tr><td>5,5</td><td>Los Marrañaos</td><td>Área de descanso donde estaba un antiguo apeadero</td></tr><tr><td>8,9</td><td>El Patojo</td><td>Final, tras pasar bajo la autovía A-33. Área de descanso con acceso desde la RM-425</td></tr></tbody></table>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Por el camino se conservan algunos paneles de señalización del antiguo tren. La FFE describía la autovía A-33 en construcción al pasar bajo ella, junto al final.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Cómo seguir hasta Villena</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Desde El Patojo se puede seguir por el antiguo trazado del tren hacia la comarca alicantina del Alto Vinalopó. Son <strong>6,8 km sin acondicionar, aunque transitables</strong>, hasta el antiguo apeadero de Las Virtudes. Allí empieza la <a href=\"/rutas/via-verde-del-xixarra/\">Vía Verde del Xixarra</a>, que suma otros 16 km hasta Villena y Biar.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Qué ver en Yecla</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Antes de salir, la FFE recomienda conocer Yecla. En el Monte Arabí, primer Monumento Natural de la Región de Murcia, están las pinturas rupestres de Cantos de la Visera y la Cueva del Mediodía, Patrimonio de la Humanidad.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Ideas de recorrido</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Estos planes son una propuesta nuestra:</p>"
+      },
+      {
+        "type": "html",
+        "value": "<table><thead><tr><th>Plan</th><th>Recorrido</th><th>Para quién</th></tr></thead><tbody><tr><td>Rural</td><td>Casa del Hoyo – El Patojo, ida y vuelta</td><td>Con niños: solo el tramo rural, entre viñedos</td></tr><tr><td>Entera</td><td>Estación – El Patojo, ida y vuelta (unos 18 km)</td><td>Para una mañana en bici</td></tr><tr><td>Larga</td><td>Yecla – Las Virtudes – Villena por el Xixarra</td><td>Con bici de tierra, por el tramo sin acondicionar</td></tr></tbody></table>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Avisos antes de salir</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<ul><li><strong>Carretera:</strong> hay que cruzar la N-344 con precaución.</li><li><strong>Hacia Las Virtudes:</strong> los 6,8 km después de El Patojo no están acondicionados como vía verde.</li></ul>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Alquiler de bicis</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p>La ficha de la FFE cita en Yecla a <strong>Ciclosport Yecla</strong>, Viok Sport, La Ibicense 3, Bicicletas Malpi y Rentalby, que alquilan bicis, y a AKAVI Aventuras y Avennatura para otras actividades. Para información, la oficina de turismo de Yecla.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Más datos en los <a href=\"https://viasverdes.com/itinerarios/chicharra-yecla/datos-practicos.asp\" rel=\"noopener noreferrer\">datos prácticos de la ficha</a>. Si la vas a enlazar con el Xixarra, mira nuestra guía de <a href=\"/equipo-cicloturismo/\">equipo de cicloturismo</a>.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Preguntas frecuentes sobre la Vía Verde del Chicharra en Yecla</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<div class=\"bs-faq\"><details><summary>¿Cuántos kilómetros tiene la Vía Verde del Chicharra en Yecla?</summary><div><p>8,91 km de la antigua estación de Yecla al paraje de El Patojo, según la ficha de la FFE.</p></div></details><details><summary>¿Dónde empieza?</summary><div><p>En la antigua estación de tren de Yecla, con un área de descanso y un panel informativo.</p></div></details><details><summary>¿Se puede llegar a Villena?</summary><div><p>Sí. Desde El Patojo hay 6,8 km de antigua vía sin acondicionar hasta Las Virtudes, donde empieza la Vía Verde del Xixarra hacia Villena y Biar.</p></div></details><details><summary>¿Es apta para niños?</summary><div><p>La FFE la considera apta para personas con movilidad reducida. Hay que cruzar la N-344.</p></div></details><details><summary>¿Dónde alquilar bicis?</summary><div><p>La FFE cita Ciclosport Yecla, Viok Sport, La Ibicense 3, Bicicletas Malpi y Rentalby.</p></div></details><details><summary>¿Qué firme tiene?</summary><div><p>Tierra compactada.</p></div></details></div>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Otras rutas cerca</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Tienes el otro tramo del Chicharra en <a href=\"/rutas/via-verde-del-chicharra-cieza/\">Cieza</a>, la <a href=\"/rutas/via-verde-del-noroeste/\">Vía Verde del Noroeste</a> y, en Alicante, la del <a href=\"/rutas/via-verde-del-xixarra/\">Xixarra</a> y la de <a href=\"/rutas/via-verde-de-alcoi/\">Alcoi</a>. Tienes todas en <a href=\"/rutas/vias-verdes-de-espana/\">vías verdes de España</a>.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h2 id=\"bsv-fuentes\">Fuentes y última actualización</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p><strong>Última revisión:</strong> 28 de diciembre de 2026. La guía se actualiza cuando cambia el estado de la vía.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<ul><li>Fundación de los Ferrocarriles Españoles, Vías Verdes: <a href=\"https://viasverdes.com/itinerarios/chicharra-yecla/\" rel=\"noopener noreferrer\">ficha técnica</a>, <a href=\"https://viasverdes.com/itinerarios/chicharra-yecla/descripcion-de-la-ruta.asp\" rel=\"noopener noreferrer\">descripción de la ruta</a> y <a href=\"https://viasverdes.com/itinerarios/chicharra-yecla/datos-practicos.asp\" rel=\"noopener noreferrer\">datos prácticos</a>.</li><li>OpenStreetMap: traza del tramo rural, para el mapa y el perfil.</li></ul>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Si has hecho la vía hace poco y algo ha cambiado (obras, cortes, servicios), avísanos para actualizar la guía.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<p><strong>¿Preparando tu próxima ruta en bici?</strong></p>"
+      }
+    ]
+  },
+  {
+    "path": "/rutas/via-verde-de-la-safor",
+    "title": "Vía Verde de La Safor en bicicleta: de Gandía a Oliva",
+    "excerpt": "Vía Verde de La Safor en bici: 6 km asfaltados y llanos entre naranjos, de Gandía a Oliva. Datos de la vía, mapa y cómo seguir por la Marjal de Pego-Oliva hasta la Vía Verde de Dénia.",
+    "image": "/images/routes.jpg",
+    "date": "2026-12-28",
+    "kind": "article",
+    "blocks": [
+      {
+        "type": "html",
+        "value": "<p><strong>La Vía Verde de La Safor une Gandía y Oliva (Valencia): 6,2 km asfaltados y llanos, en una larga recta entre naranjos y acequias de la huerta del sur de Valencia.</strong> Por la Marjal de Pego-Oliva enlaza con la Vía Verde de Dénia.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Guía hecha con la ficha de la Fundación de los Ferrocarriles Españoles (<a href=\"#bsv-fuentes\">ver fuentes</a>). Tienes los datos de la vía, el mapa y cómo seguir hasta Dénia.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<div class=\"bs-ficha\"><div><i class=\"bs-i\" data-i=\"distancia\"></i><span>Distancia</span><strong>6 km</strong></div><div><i class=\"bs-i\" data-i=\"dias\"></i><span>Días</span><strong>1</strong></div></div>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Qué es la Vía Verde de La Safor</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p>La FFE la llama «las rectas del azahar»: una larga recta entre naranjos para conocer la huerta del sur de Valencia, entre el laberinto de acequias y el olor a azahar. Es un Camino Natural, hecho por el Ministerio de Medio Ambiente, y la gestionan los ayuntamientos de Gandía y Oliva.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Vía Verde de La Safor: datos clave</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<table><tbody><tr><th>Recorrido</th><td>Gandía – Oliva (Valencia)</td></tr><tr><th>Distancia</th><td><strong>6,2 km</strong> según la ficha de la FFE</td></tr><tr><th>Firme</th><td>Asfalto</td></tr><tr><th>Obras</th><td>1 puente, 2 pasos inferiores y 1 paso superior</td></tr><tr><th>Para quién</th><td>Senderistas, patinadores y ciclistas. Apta para personas con movilidad reducida, según la FFE</td></tr><tr><th>Conexión</th><td>Con la <a href=\"/rutas/via-verde-de-denia/\">Vía Verde de Dénia</a>, por caminos que cruzan la Marjal de Pego-Oliva</td></tr><tr><th>Pasaporte</th><td>Punto de sellado del Pasaporte de Caminos Naturales y Vías Verdes en la Tourist Info de Oliva</td></tr><tr><th>Otras guías</th><td><a href=\"/rutas/via-verde-de-alcoi/\">Alcoi</a> y <a href=\"/rutas/vias-verdes-de-espana/\">todas las vías verdes</a></td></tr></tbody></table>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Mapa de la Vía Verde de La Safor</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<div class=\"bs-mapa-ruta\" data-mapa=\"via-verde-de-la-safor\"></div>"
+      },
+      {
+        "type": "html",
+        "value": "<p>La línea y el perfil salen de OpenStreetMap. Tienes el mapa oficial en la <a href=\"https://viasverdes.com/itinerarios/la-safor/\" rel=\"noopener noreferrer\">ficha de la FFE</a>.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Cómo seguir al sur</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p>El enlace con Dénia no es vía verde: va por carril bici, caminos rurales y la Marjal. La <a href=\"https://viasverdes.com/itinerarios/denia/descripcion-de-la-ruta.asp\" rel=\"noopener noreferrer\">descripción de la ruta de Dénia</a> lo cuenta en sentido contrario. Desde Oliva, hacia el sur:</p>"
+      },
+      {
+        "type": "html",
+        "value": "<ol><li>Desde el final de La Safor, el carril bici lleva al centro de Oliva. Crúzala de norte a sur.</li><li>Sigue por caminos rurales hasta el Parque Natural de la Marjal de Pego-Oliva.</li><li>Cruza la Marjal hasta la pasarela de las compuertas del río Bullent. A 400 m está la Font Salada, una piscina natural de aguas termales.</li><li>Por un camino de tierra junto a un canal y el carril bici de la carretera de Pego, llega a El Verger.</li><li>Desde la antigua estación de El Verger, 1 km de camino asfaltado lleva a Els Poblets, final de la <a href=\"/rutas/via-verde-de-denia/\">Vía Verde de Dénia</a>.</li></ol>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Son unos 35 km llanos entre las dos vías verdes. De Gandía a Dénia, la FFE cuenta una ruta de casi 50 km.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Ideas de recorrido</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Estos planes son una propuesta nuestra:</p>"
+      },
+      {
+        "type": "html",
+        "value": "<table><thead><tr><th>Plan</th><th>Recorrido</th><th>Para quién</th></tr></thead><tbody><tr><td>Entera</td><td>Gandía – Oliva, ida y vuelta (unos 12 km)</td><td>Con niños o en patines: asfalto y llano</td></tr><tr><td>Larga</td><td>Gandía – Oliva – Dénia (casi 50 km)</td><td>Con alforjas o con vuelta en otro transporte</td></tr></tbody></table>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Servicios</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p>La ficha de la FFE no cita alquiler de bicis para esta vía. Sí cita el punto de sellado del Pasaporte de Caminos Naturales y Vías Verdes: la <strong>Tourist Info de Oliva</strong>, en el paseo Luis Vives, junto al mercado municipal.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Más datos en los <a href=\"https://viasverdes.com/itinerarios/la-safor/datos-practicos.asp\" rel=\"noopener noreferrer\">datos prácticos de la ficha</a>. Si la vas a enlazar con Dénia, mira nuestra guía de <a href=\"/equipo-cicloturismo/\">equipo de cicloturismo</a>.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Preguntas frecuentes sobre la Vía Verde de La Safor</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<div class=\"bs-faq\"><details><summary>¿Cuántos kilómetros tiene la Vía Verde de La Safor?</summary><div><p>6,2 km de Gandía a Oliva según la ficha de la FFE.</p></div></details><details><summary>¿Qué firme tiene?</summary><div><p>Asfalto en todo el recorrido.</p></div></details><details><summary>¿Es apta para niños?</summary><div><p>Sí. Es llana y asfaltada, y la FFE la considera apta para personas con movilidad reducida y para patinadores.</p></div></details><details><summary>¿Se puede llegar a Dénia?</summary><div><p>Sí, por caminos rurales y la Marjal de Pego-Oliva hasta El Verger y la Vía Verde de Dénia. De Gandía a Dénia son casi 50 km, según la FFE.</p></div></details><details><summary>¿Dónde se sella el Pasaporte de Vías Verdes?</summary><div><p>En la Tourist Info de Oliva, en el paseo Luis Vives, junto al mercado municipal.</p></div></details></div>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Otras rutas cerca</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Al sur tienes la <a href=\"/rutas/via-verde-de-denia/\">Vía Verde de Dénia</a>. En el interior, la de <a href=\"/rutas/via-verde-de-alcoi/\">Alcoi</a> y la del <a href=\"/rutas/via-verde-del-maigmo/\">Maigmó</a>. Tienes todas en <a href=\"/rutas/vias-verdes-de-espana/\">vías verdes de España</a>.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h2 id=\"bsv-fuentes\">Fuentes y última actualización</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p><strong>Última revisión:</strong> 28 de diciembre de 2026. La guía se actualiza cuando cambia el estado de la vía.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<ul><li>Fundación de los Ferrocarriles Españoles, Vías Verdes: <a href=\"https://viasverdes.com/itinerarios/la-safor/\" rel=\"noopener noreferrer\">ficha técnica</a> y <a href=\"https://viasverdes.com/itinerarios/la-safor/datos-practicos.asp\" rel=\"noopener noreferrer\">datos prácticos</a> de La Safor, y <a href=\"https://viasverdes.com/itinerarios/denia/descripcion-de-la-ruta.asp\" rel=\"noopener noreferrer\">descripción de la Vía Verde de Dénia</a> para el enlace.</li><li>OpenStreetMap: traza de la vía verde, para el mapa y el perfil.</li></ul>"
       },
       {
         "type": "html",

@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="Bikesunrise" xmlns="http://www.topografix.com/GPX/1/1">
+  <metadata>
+    <name>Vía Verde de La Safor en bicicleta: de Gandía a Oliva</name>
+    <desc>Traza de OpenStreetMap (© colaboradores de OpenStreetMap, ODbL). Altitudes: EU-DEM vía OpenTopoData. Bikesunrise.</desc>
+    <copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+  </metadata>
+  <trk><name>Vía Verde de La Safor en bicicleta: de Gandía a Oliva</name><trkseg>
+      <trkpt lat="38.96929" lon="-0.17886"><ele>24</ele></trkpt>
+      <trkpt lat="38.96847" lon="-0.17691"><ele>24</ele></trkpt>
+      <trkpt lat="38.96616" lon="-0.1751"><ele>24</ele></trkpt>
+      <trkpt lat="38.96464" lon="-0.17368"><ele>22</ele></trkpt>
+      <trkpt lat="38.96307" lon="-0.17191"><ele>21</ele></trkpt>
+      <trkpt lat="38.96152" lon="-0.17018"><ele>22</ele></trkpt>
+      <trkpt lat="38.95952" lon="-0.168"><ele>21</ele></trkpt>
+      <trkpt lat="38.95691" lon="-0.16498"><ele>22</ele></trkpt>
+      <trkpt lat="38.95539" lon="-0.16327"><ele>22</ele></trkpt>
+      <trkpt lat="38.95395" lon="-0.16165"><ele>21</ele></trkpt>
+      <trkpt lat="38.95163" lon="-0.15902"><ele>21</ele></trkpt>
+      <trkpt lat="38.94906" lon="-0.15614"><ele>21</ele></trkpt>
+      <trkpt lat="38.9473" lon="-0.15415"><ele>21</ele></trkpt>
+      <trkpt lat="38.94431" lon="-0.15079"><ele>20</ele></trkpt>
+      <trkpt lat="38.94191" lon="-0.14807"><ele>20</ele></trkpt>
+      <trkpt lat="38.94049" lon="-0.14647"><ele>20</ele></trkpt>
+      <trkpt lat="38.93913" lon="-0.14483"><ele>19</ele></trkpt>
+      <trkpt lat="38.93788" lon="-0.14299"><ele>17</ele></trkpt>
+      <trkpt lat="38.93569" lon="-0.13954"><ele>15</ele></trkpt>
+      <trkpt lat="38.93325" lon="-0.1357"><ele>14</ele></trkpt>
+      <trkpt lat="38.93109" lon="-0.1323"><ele>11</ele></trkpt>
+      <trkpt lat="38.92764" lon="-0.12686"><ele>11</ele></trkpt>
+      <trkpt lat="38.92639" lon="-0.12502"><ele>10</ele></trkpt>
+      <trkpt lat="38.92519" lon="-0.12278"><ele>10</ele></trkpt>
+  </trkseg></trk>
+</gpx>

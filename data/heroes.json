@@ -628,5 +628,59 @@
   "credito": "Vicenç Salvador Torres Guerola · CC BY-SA 3.0 · Wikimedia Commons",
   "enlace": "https://commons.wikimedia.org/wiki/File:0.1._Castell_de_D%C3%A9nia_(Pa%C3%ADs_Valenci%C3%A0).jpg",
   "alt": "El castillo de Dénia, a cuyos pies sale el carril bici hacia la vía verde"
+ },
+ "/rutas/via-verde-del-pas": {
+  "src": "/images/heroes/rutas-via-verde-del-pas.webp",
+  "credito": "Mentxuwiki · CC BY-SA 4.0 · Wikimedia Commons",
+  "enlace": "https://commons.wikimedia.org/wiki/File:V%C3%ADa_verde_del_Pas.jpg",
+  "alt": "Cartel de la Vía Verde del Pas junto a la pista, en Cantabria"
+ },
+ "/rutas/via-verde-del-cidacos": {
+  "src": "/images/heroes/rutas-via-verde-del-cidacos.webp",
+  "credito": "Jmblancoarnedillo · CC0 · Wikimedia Commons",
+  "enlace": "https://commons.wikimedia.org/wiki/File:Photo_6553703_DJI_103_jpg_10225030_0_20218918344_photo_original.jpg",
+  "alt": "Valle del Cidacos y el pueblo de Arnedillo, final de la vía verde, vistos desde lo alto"
+ },
+ "/rutas/via-verde-del-urola": {
+  "src": "/images/heroes/rutas-via-verde-del-urola.webp",
+  "credito": "Juanje Orío from Logroño, España (Europa) · CC BY-SA 2.0 · Wikimedia Commons",
+  "enlace": "https://commons.wikimedia.org/wiki/File:%F0%9F%87%AA%F0%9F%87%B8_%F0%9F%87%AA%F0%9F%87%BA_V%C3%ADa_Verde_del_Urola_(Pa%C3%ADs_Vasco,_Espa%C3%B1a,_17-5-2025)_(54529609673).jpg",
+  "alt": "Puente y túnel de la Vía Verde del Urola, en Gipuzkoa"
+ },
+ "/rutas/via-verde-del-rio-oja": {
+  "src": "/images/heroes/rutas-via-verde-del-rio-oja.webp",
+  "credito": "Gonabmo · CC BY 4.0 · Wikimedia Commons",
+  "enlace": "https://commons.wikimedia.org/wiki/File:Vistas_banco_ermita_de_santa_barbara_ezcaray2.jpg",
+  "alt": "Ezcaray y el valle del Oja, inicio de la vía verde, desde la ermita de Santa Bárbara"
+ },
+ "/rutas/via-verde-del-irati": {
+  "src": "/images/heroes/rutas-via-verde-del-irati.webp",
+  "credito": "Sílvia Martín · CC BY 2.0 · Wikimedia Commons",
+  "enlace": "https://commons.wikimedia.org/wiki/File:VV_Foz_de_Lumbier_(9422289749).jpg",
+  "alt": "La Vía Verde del Irati entre las paredes de la foz de Lumbier"
+ },
+ "/rutas/via-verde-de-torrevieja": {
+  "src": "/images/heroes/rutas-via-verde-de-torrevieja.webp",
+  "credito": "Werner Wilmes · CC BY 2.0 · Wikimedia Commons",
+  "enlace": "https://commons.wikimedia.org/wiki/File:Spuren_im_Salz_-_52491472707.jpg",
+  "alt": "Orilla de sal de la laguna rosa de Torrevieja"
+ },
+ "/rutas/via-verde-del-chicharra-cieza": {
+  "src": "/images/heroes/rutas-via-verde-del-chicharra-cieza.webp",
+  "credito": "Zarateman · CC0 · Wikimedia Commons",
+  "enlace": "https://commons.wikimedia.org/wiki/File:Cieza_-_Antigua_Estaci%C3%B3n_de_Adif_3.jpg",
+  "alt": "Antigua estación de Cieza, donde empieza el itinerario ciclista hacia la Vía Verde del Chicharra"
+ },
+ "/rutas/via-verde-del-chicharra-yecla": {
+  "src": "/images/heroes/rutas-via-verde-del-chicharra-yecla.webp",
+  "credito": "Arturo Martínez Rubio · CC BY-SA 3.0 · Wikimedia Commons",
+  "enlace": "https://commons.wikimedia.org/wiki/File:Arabi.JPG",
+  "alt": "Camino de tierra y el Monte Arabí, en Yecla"
+ },
+ "/rutas/via-verde-de-la-safor": {
+  "src": "/images/heroes/rutas-via-verde-de-la-safor.webp",
+  "credito": "19Tarrestnom65 · CC BY-SA 4.0 · Wikimedia Commons",
+  "enlace": "https://commons.wikimedia.org/wiki/File:S%C3%A8quia_Comuna_Gandia-Oliva_02.jpg",
+  "alt": "Acequia Comuna de Gandia y Oliva junto a un camino entre naranjos"
  }
 }

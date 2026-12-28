@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="Bikesunrise" xmlns="http://www.topografix.com/GPX/1/1">
+  <metadata>
+    <name>Vía Verde del Chicharra en Yecla: ruta en bici entre viñedos</name>
+    <desc>Traza de OpenStreetMap (© colaboradores de OpenStreetMap, ODbL). Altitudes: EU-DEM vía OpenTopoData. Bikesunrise.</desc>
+    <copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+  </metadata>
+  <trk><name>Vía Verde del Chicharra en Yecla: ruta en bici entre viñedos</name><trkseg>
+      <trkpt lat="38.61257" lon="-1.07685"><ele>569</ele></trkpt>
+      <trkpt lat="38.61249" lon="-1.07301"><ele>568</ele></trkpt>
+      <trkpt lat="38.6134" lon="-1.05951"><ele>567</ele></trkpt>
+      <trkpt lat="38.61357" lon="-1.05707"><ele>565</ele></trkpt>
+      <trkpt lat="38.61387" lon="-1.05271"><ele>564</ele></trkpt>
+      <trkpt lat="38.61403" lon="-1.04984"><ele>564</ele></trkpt>
+      <trkpt lat="38.6145" lon="-1.04271"><ele>564</ele></trkpt>
+      <trkpt lat="38.6148" lon="-1.03791"><ele>563</ele></trkpt>
+      <trkpt lat="38.61508" lon="-1.03382"><ele>562</ele></trkpt>
+      <trkpt lat="38.61555" lon="-1.02673"><ele>559</ele></trkpt>
+      <trkpt lat="38.6159" lon="-1.02121"><ele>558</ele></trkpt>
+      <trkpt lat="38.61637" lon="-1.01394"><ele>556</ele></trkpt>
+  </trkseg></trk>
+</gpx>

@@ -230,5 +230,15 @@
     ["/mejores-alforjas-para-bicicleta", "Son 677 km y unos 10 días: hace falta llevar equipaje para varias etapas."],
     ["/resenas/mejor-gps-para-bicicleta-de-viaje", "Pasa poca gente: lleva el track en el GPS o en el móvil."],
     ["/resenas/mejor-candado-para-viajar-en-bici", "Para dejar la bici en albergues y hostales de pueblo."]
+  ],
+  "/rutas/via-verde-del-irati": [
+    ["/resenas/mejores-luces-para-viajar-en-bici", "El segundo túnel tiene 100 m en curva y la FFE recomienda llevar luces en la bici."]
+  ],
+  "/rutas/via-verde-del-urola": [
+    ["/resenas/mejores-luces-para-viajar-en-bici", "Pasado Aizpurutxo los túneles son más largos, curvos y oscuros."],
+    ["/resenas/uraqt-chaleco-reflectante-opiniones", "De Narrondo a Iraeta hay 3,9 km por la GI-631, con bastante tráfico."]
+  ],
+  "/rutas/via-verde-del-pas": [
+    ["/resenas/uraqt-chaleco-reflectante-opiniones", "En Sarón hay que cruzar la N-634 y la carretera de Pámanes."]
   ]
 }

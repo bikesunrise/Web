@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="Bikesunrise" xmlns="http://www.topografix.com/GPX/1/1">
+  <metadata>
+    <name>Vía Verde del Irati en bicicleta: la foz de Lumbier</name>
+    <desc>Traza de OpenStreetMap (© colaboradores de OpenStreetMap, ODbL). Altitudes: EU-DEM vía OpenTopoData. Bikesunrise.</desc>
+    <copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+  </metadata>
+  <trk><name>Vía Verde del Irati en bicicleta: la foz de Lumbier</name><trkseg>
+      <trkpt lat="42.64983" lon="-1.3109"><ele>432</ele></trkpt>
+      <trkpt lat="42.64829" lon="-1.30964"><ele>431</ele></trkpt>
+      <trkpt lat="42.64651" lon="-1.3099"><ele>430</ele></trkpt>
+      <trkpt lat="42.64429" lon="-1.31033"><ele>430</ele></trkpt>
+      <trkpt lat="42.64239" lon="-1.31031"><ele>430</ele></trkpt>
+      <trkpt lat="42.64049" lon="-1.30987"><ele>427</ele></trkpt>
+      <trkpt lat="42.63887" lon="-1.30852"><ele>426</ele></trkpt>
+      <trkpt lat="42.63729" lon="-1.30675"><ele>431</ele></trkpt>
+      <trkpt lat="42.63559" lon="-1.30543"><ele>436</ele></trkpt>
+      <trkpt lat="42.63403" lon="-1.30351"><ele>444</ele></trkpt>
+      <trkpt lat="42.63253" lon="-1.30144"><ele>448</ele></trkpt>
+      <trkpt lat="42.63082" lon="-1.30034"><ele>452</ele></trkpt>
+      <trkpt lat="42.62902" lon="-1.30102"><ele>451</ele></trkpt>
+      <trkpt lat="42.62698" lon="-1.3019"><ele>447</ele></trkpt>
+      <trkpt lat="42.62516" lon="-1.30174"><ele>440</ele></trkpt>
+      <trkpt lat="42.62453" lon="-1.29919"><ele>436</ele></trkpt>
+      <trkpt lat="42.62428" lon="-1.29645"><ele>431</ele></trkpt>
+      <trkpt lat="42.62405" lon="-1.29399"><ele>426</ele></trkpt>
+      <trkpt lat="42.62364" lon="-1.29132"><ele>422</ele></trkpt>
+      <trkpt lat="42.62245" lon="-1.28909"><ele>419</ele></trkpt>
+      <trkpt lat="42.62071" lon="-1.28898"><ele>417</ele></trkpt>
+      <trkpt lat="42.6194" lon="-1.28725"><ele>415</ele></trkpt>
+      <trkpt lat="42.61847" lon="-1.2851"><ele>414</ele></trkpt>
+      <trkpt lat="42.61784" lon="-1.28228"><ele>414</ele></trkpt>
+      <trkpt lat="42.61732" lon="-1.27962"><ele>414</ele></trkpt>
+      <trkpt lat="42.61681" lon="-1.27694"><ele>413</ele></trkpt>
+  </trkseg></trk>
+</gpx>

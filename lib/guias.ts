@@ -35,6 +35,15 @@ import viaVerdeDelMar from '@/data/guias/via-verde-del-mar.json';
 import viaVerdeDeLaCamocha from '@/data/guias/via-verde-de-la-camocha.json';
 import viaVerdeDeFuso from '@/data/guias/via-verde-de-fuso.json';
 import viaVerdeDeDenia from '@/data/guias/via-verde-de-denia.json';
+import viaVerdeDelPas from '@/data/guias/via-verde-del-pas.json';
+import viaVerdeDelCidacos from '@/data/guias/via-verde-del-cidacos.json';
+import viaVerdeDelUrola from '@/data/guias/via-verde-del-urola.json';
+import viaVerdeDelRioOja from '@/data/guias/via-verde-del-rio-oja.json';
+import viaVerdeDelIrati from '@/data/guias/via-verde-del-irati.json';
+import viaVerdeDeTorrevieja from '@/data/guias/via-verde-de-torrevieja.json';
+import viaVerdeDelChicharraCieza from '@/data/guias/via-verde-del-chicharra-cieza.json';
+import viaVerdeDelChicharraYecla from '@/data/guias/via-verde-del-chicharra-yecla.json';
+import viaVerdeDeLaSafor from '@/data/guias/via-verde-de-la-safor.json';
 import canalDeCastillaEnBicicleta from '@/data/guias/canal-de-castilla-en-bicicleta.json';
 import caminoFrancesEnBicicleta from '@/data/guias/camino-frances-en-bicicleta.json';
 import caminoPortuguesEnBicicleta from '@/data/guias/camino-portugues-en-bicicleta.json';
@@ -81,6 +90,15 @@ export const GUIAS: Record<string, Guia> = {
   '/rutas/via-verde-de-la-camocha': viaVerdeDeLaCamocha as unknown as Guia,
   '/rutas/via-verde-de-fuso': viaVerdeDeFuso as unknown as Guia,
   '/rutas/via-verde-de-denia': viaVerdeDeDenia as unknown as Guia,
+  '/rutas/via-verde-del-pas': viaVerdeDelPas as unknown as Guia,
+  '/rutas/via-verde-del-cidacos': viaVerdeDelCidacos as unknown as Guia,
+  '/rutas/via-verde-del-urola': viaVerdeDelUrola as unknown as Guia,
+  '/rutas/via-verde-del-rio-oja': viaVerdeDelRioOja as unknown as Guia,
+  '/rutas/via-verde-del-irati': viaVerdeDelIrati as unknown as Guia,
+  '/rutas/via-verde-de-torrevieja': viaVerdeDeTorrevieja as unknown as Guia,
+  '/rutas/via-verde-del-chicharra-cieza': viaVerdeDelChicharraCieza as unknown as Guia,
+  '/rutas/via-verde-del-chicharra-yecla': viaVerdeDelChicharraYecla as unknown as Guia,
+  '/rutas/via-verde-de-la-safor': viaVerdeDeLaSafor as unknown as Guia,
   '/rutas/canal-de-castilla-en-bicicleta': canalDeCastillaEnBicicleta as unknown as Guia,
   '/rutas/camino-frances-en-bicicleta': caminoFrancesEnBicicleta as unknown as Guia,
   '/rutas/camino-portugues-en-bicicleta': caminoPortuguesEnBicicleta as unknown as Guia,
