@@ -178,6 +178,19 @@
     ["/resenas/mejores-luces-para-viajar-en-bici", "Tiene un túnel recuperado con luz artificial y tramos de bosque cerrado."],
     ["/resenas/camelbak-mule-12-opiniones", "Las fuentes oficiales solo citan el bar de la estación de Arlanzón: lleva agua para todo el día."]
   ],
+  "/rutas/via-verde-montes-de-hierro": [
+    ["/resenas/mejores-luces-para-viajar-en-bici", "Siete túneles y solo el de El Sobaco tiene luz."],
+    ["/resenas/mejor-candado-para-viajar-en-bici", "Para dejar la bici mientras visitas el Museo de la Minería de Gallarta."]
+  ],
+  "/rutas/via-verde-del-maigmo": [
+    ["/resenas/mejores-luces-para-viajar-en-bici", "Siete túneles sin luz: el más largo mide 525 m."],
+    ["/resenas/blukar-linterna-frontal-opiniones", "Una frontal de reserva para los túneles a oscuras."],
+    ["/resenas/camelbak-mule-12-opiniones", "Es muy calurosa y Agost es el único pueblo del recorrido."]
+  ],
+  "/rutas/via-verde-sierra-norte-de-sevilla": [
+    ["/resenas/camelbak-mule-12-opiniones", "La Junta pide llevar agua y protección solar."],
+    ["/resenas/amzoon-mini-bomba-opiniones", "La Junta recomienda llevar un kit de reparación de la bici."]
+  ],
   "/rutas/via-verde-del-noroeste": [
     ["/resenas/camelbak-mule-12-opiniones", "Entre Alguazas y Mula los «badlands» casi no tienen sombra: lleva al menos dos litros de agua."],
     ["/resenas/mejores-luces-para-viajar-en-bici", "Seis túneles, el más largo de unos 200 m."],

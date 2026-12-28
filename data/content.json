@@ -7767,7 +7767,7 @@
   },
   {
     "path": "/rutas/mejores-rutas-en-espana-para-cicloturismo",
-    "title": "Rutas de cicloturismo en España: 29 guías con mapa y etapas",
+    "title": "Rutas de cicloturismo en España: 32 guías con mapa y etapas",
     "excerpt": "Las mejores rutas de cicloturismo en España con guía propia: vías verdes para empezar y rutas de varios días como el Camino de Santiago, la Vía de la Plata, el Camino del Cid, la Transpirenaica o Montañas Vacías.",
     "image": "/images/content/1f9890c8041b315b.jpg",
     "date": "2026-12-26",
@@ -7787,11 +7787,11 @@
       },
       {
         "type": "html",
-        "value": "<h2>Las 29 rutas de un vistazo</h2>"
+        "value": "<h2>Las 32 rutas de un vistazo</h2>"
       },
       {
         "type": "html",
-        "value": "<table><thead><tr><th>Ruta</th><th>Distancia</th><th>Tipo</th><th>Plan de la guía</th></tr></thead><tbody><tr><td><a href=\"/rutas/donana-en-bicicleta/\">Doñana en bici</a></td><td>De 5,7 a 24,5 km</td><td>Carriles oficiales y playa</td><td>1 día por carril</td></tr><tr><td><a href=\"/rutas/senda-del-oso-en-bicicleta/\">Senda del Oso</a></td><td>Unos 34 km</td><td>Vía verde casi llana</td><td>1 día</td></tr><tr><td><a href=\"/rutas/via-verde-de-la-sierra/\">Vía Verde de la Sierra</a></td><td>36,5 km</td><td>Vía verde con túneles</td><td>1 día</td></tr><tr><td><a href=\"/rutas/via-verde-del-bidasoa/\">Vía Verde del Bidasoa</a></td><td>42 km</td><td>Vía verde junto al río</td><td>1 día</td></tr><tr><td><a href=\"/rutas/via-verde-sierra-de-la-demanda/\">Vía Verde de la Sierra de la Demanda</a></td><td>54,41 km</td><td>Vía verde de montaña</td><td>1 o 2 días</td></tr><tr><td><a href=\"/rutas/via-verde-del-tajuna/\">Vía Verde del Tajuña</a></td><td>66,67 km</td><td>Vía verde junto al río</td><td>1 o 2 días</td></tr><tr><td><a href=\"/rutas/via-verde-del-eresma/\">Vía Verde del Eresma</a></td><td>73,05 km</td><td>Vía verde junto al río</td><td>1 o 2 días</td></tr><tr><td><a href=\"/rutas/via-verde-del-plazaola/\">Vía Verde del Plazaola</a></td><td>77 km</td><td>Vía verde con 53 túneles</td><td>1 o 2 días</td></tr><tr><td><a href=\"/rutas/via-verde-del-noroeste/\">Vía Verde del Noroeste</a></td><td>78,03 km</td><td>Vía verde con albergues</td><td>1 o 2 días</td></tr><tr><td><a href=\"/rutas/ruta-del-carrilet/\">Ruta del Carrilet</a></td><td>93,7 km</td><td>Vía verde</td><td>En dos tramos</td></tr><tr><td><a href=\"/rutas/via-verde-vasco-navarro/\">Vía Verde del Vasco-Navarro</a></td><td>96 km hasta Arlabán</td><td>Vía verde con 12 túneles</td><td>2 o 3 días</td></tr><tr><td><a href=\"/rutas/via-verde-val-de-zafan/\">Vía Verde de la Val de Zafán</a></td><td>112,28 km</td><td>Vía verde con 44 túneles</td><td>2 o 3 días</td></tr><tr><td><a href=\"/rutas/via-verde-del-aceite/\">Vía Verde del Aceite</a></td><td>127,38 km</td><td>Vía verde entre olivos</td><td>2 o 3 días</td></tr><tr><td><a href=\"/rutas/canal-de-castilla-en-bicicleta/\">Canal de Castilla</a></td><td>207 km en tres ramales</td><td>Camino de sirga junto al canal</td><td>3 o 4 días</td></tr><tr><td><a href=\"/rutas/via-verde-ojos-negros/\">Vía Verde de Ojos Negros</a></td><td>221 km</td><td>Vía verde</td><td>3 etapas</td></tr><tr><td><a href=\"/rutas/camino-portugues-en-bicicleta/\">Camino Portugués</a></td><td>241,4 km desde Oporto</td><td>Camino de Santiago</td><td>3 a 5 días</td></tr><tr><td><a href=\"/rutas/camino-de-invierno-en-bicicleta/\">Camino de Invierno</a></td><td>266,1 km desde Ponferrada</td><td>Camino de Santiago por la Ribeira Sacra</td><td>4 o 5 días</td></tr><tr><td><a href=\"/rutas/camino-primitivo-en-bicicleta/\">Camino Primitivo</a></td><td>Unos 310 km desde Oviedo</td><td>Camino de Santiago de montaña</td><td>4 a 6 días</td></tr><tr><td><a href=\"/rutas/etapas-pirinexus/\">Pirinexus</a></td><td>340 km</td><td>Circular, terreno mixto</td><td>2 a 7 días</td></tr><tr><td><a href=\"/rutas/transnevada-en-bicicleta/\">Transnevada</a></td><td>429–453 km</td><td>Vuelta a Sierra Nevada</td><td>8 etapas</td></tr><tr><td><a href=\"/rutas/via-verde-santander-mediterraneo/\">Santander–Mediterráneo</a></td><td>535 km (unos 700 hasta el mar)</td><td>Camino Natural</td><td>10 días</td></tr><tr><td><a href=\"/rutas/camino-de-la-lana-en-bicicleta/\">Camino de la Lana</a></td><td>676,94 km hasta Burgos</td><td>Camino de Santiago desde Alicante</td><td>10 días</td></tr><tr><td><a href=\"/rutas/ruta-montanas-vacias/\">Montañas Vacías</a></td><td>680 km</td><td>Bikepacking, circular</td><td>Varios días</td></tr><tr><td><a href=\"/rutas/camino-frances-en-bicicleta/\">Camino Francés</a></td><td>739,5 km desde Roncesvalles</td><td>Camino de Santiago</td><td>7 a 10 días</td></tr><tr><td><a href=\"/rutas/transpirenaica-en-bicicleta/\">Transpirenaica</a></td><td>720–1.125 km</td><td>Carretera, BTT o gravel</td><td>6 a 16 días</td></tr><tr><td><a href=\"/rutas/camino-del-norte-en-bicicleta/\">Camino del Norte</a></td><td>820,9 km desde Irún</td><td>Camino de Santiago por la costa</td><td>12 a 14 días</td></tr><tr><td><a href=\"/rutas/via-de-la-plata-en-bicicleta/\">Vía de la Plata</a></td><td>980 km</td><td>Camino histórico</td><td>15 días</td></tr><tr><td><a href=\"/rutas/camino-del-cid-en-bicicleta/\">Camino del Cid</a></td><td>1.485 km</td><td>Ruta señalizada</td><td>7 rutas, 25 etapas</td></tr><tr><td><a href=\"/rutas/transandalus-en-bicicleta/\">TransAndalus</a></td><td>2.188 km</td><td>BTT circular, sin señalizar</td><td>76 tramos</td></tr></tbody></table>"
+        "value": "<table><thead><tr><th>Ruta</th><th>Distancia</th><th>Tipo</th><th>Plan de la guía</th></tr></thead><tbody><tr><td><a href=\"/rutas/donana-en-bicicleta/\">Doñana en bici</a></td><td>De 5,7 a 24,5 km</td><td>Carriles oficiales y playa</td><td>1 día por carril</td></tr><tr><td><a href=\"/rutas/via-verde-sierra-norte-de-sevilla/\">Vía Verde de la Sierra Norte de Sevilla</a></td><td>18,27 km</td><td>Vía verde junto al río</td><td>1 día</td></tr><tr><td><a href=\"/rutas/via-verde-del-maigmo/\">Vía Verde del Maigmó</a></td><td>21,14 km</td><td>Vía verde con túneles</td><td>1 día</td></tr><tr><td><a href=\"/rutas/senda-del-oso-en-bicicleta/\">Senda del Oso</a></td><td>Unos 34 km</td><td>Vía verde casi llana</td><td>1 día</td></tr><tr><td><a href=\"/rutas/via-verde-de-la-sierra/\">Vía Verde de la Sierra</a></td><td>36,5 km</td><td>Vía verde con túneles</td><td>1 día</td></tr><tr><td><a href=\"/rutas/via-verde-del-bidasoa/\">Vía Verde del Bidasoa</a></td><td>42 km</td><td>Vía verde junto al río</td><td>1 día</td></tr><tr><td><a href=\"/rutas/via-verde-montes-de-hierro/\">Vía Verde de los Montes de Hierro</a></td><td>39,07 km</td><td>Vía verde minera hasta el mar</td><td>1 día</td></tr><tr><td><a href=\"/rutas/via-verde-sierra-de-la-demanda/\">Vía Verde de la Sierra de la Demanda</a></td><td>54,41 km</td><td>Vía verde de montaña</td><td>1 o 2 días</td></tr><tr><td><a href=\"/rutas/via-verde-del-tajuna/\">Vía Verde del Tajuña</a></td><td>66,67 km</td><td>Vía verde junto al río</td><td>1 o 2 días</td></tr><tr><td><a href=\"/rutas/via-verde-del-eresma/\">Vía Verde del Eresma</a></td><td>73,05 km</td><td>Vía verde junto al río</td><td>1 o 2 días</td></tr><tr><td><a href=\"/rutas/via-verde-del-plazaola/\">Vía Verde del Plazaola</a></td><td>77 km</td><td>Vía verde con 53 túneles</td><td>1 o 2 días</td></tr><tr><td><a href=\"/rutas/via-verde-del-noroeste/\">Vía Verde del Noroeste</a></td><td>78,03 km</td><td>Vía verde con albergues</td><td>1 o 2 días</td></tr><tr><td><a href=\"/rutas/ruta-del-carrilet/\">Ruta del Carrilet</a></td><td>93,7 km</td><td>Vía verde</td><td>En dos tramos</td></tr><tr><td><a href=\"/rutas/via-verde-vasco-navarro/\">Vía Verde del Vasco-Navarro</a></td><td>96 km hasta Arlabán</td><td>Vía verde con 12 túneles</td><td>2 o 3 días</td></tr><tr><td><a href=\"/rutas/via-verde-val-de-zafan/\">Vía Verde de la Val de Zafán</a></td><td>112,28 km</td><td>Vía verde con 44 túneles</td><td>2 o 3 días</td></tr><tr><td><a href=\"/rutas/via-verde-del-aceite/\">Vía Verde del Aceite</a></td><td>127,38 km</td><td>Vía verde entre olivos</td><td>2 o 3 días</td></tr><tr><td><a href=\"/rutas/canal-de-castilla-en-bicicleta/\">Canal de Castilla</a></td><td>207 km en tres ramales</td><td>Camino de sirga junto al canal</td><td>3 o 4 días</td></tr><tr><td><a href=\"/rutas/via-verde-ojos-negros/\">Vía Verde de Ojos Negros</a></td><td>221 km</td><td>Vía verde</td><td>3 etapas</td></tr><tr><td><a href=\"/rutas/camino-portugues-en-bicicleta/\">Camino Portugués</a></td><td>241,4 km desde Oporto</td><td>Camino de Santiago</td><td>3 a 5 días</td></tr><tr><td><a href=\"/rutas/camino-de-invierno-en-bicicleta/\">Camino de Invierno</a></td><td>266,1 km desde Ponferrada</td><td>Camino de Santiago por la Ribeira Sacra</td><td>4 o 5 días</td></tr><tr><td><a href=\"/rutas/camino-primitivo-en-bicicleta/\">Camino Primitivo</a></td><td>Unos 310 km desde Oviedo</td><td>Camino de Santiago de montaña</td><td>4 a 6 días</td></tr><tr><td><a href=\"/rutas/etapas-pirinexus/\">Pirinexus</a></td><td>340 km</td><td>Circular, terreno mixto</td><td>2 a 7 días</td></tr><tr><td><a href=\"/rutas/transnevada-en-bicicleta/\">Transnevada</a></td><td>429–453 km</td><td>Vuelta a Sierra Nevada</td><td>8 etapas</td></tr><tr><td><a href=\"/rutas/via-verde-santander-mediterraneo/\">Santander–Mediterráneo</a></td><td>535 km (unos 700 hasta el mar)</td><td>Camino Natural</td><td>10 días</td></tr><tr><td><a href=\"/rutas/camino-de-la-lana-en-bicicleta/\">Camino de la Lana</a></td><td>676,94 km hasta Burgos</td><td>Camino de Santiago desde Alicante</td><td>10 días</td></tr><tr><td><a href=\"/rutas/ruta-montanas-vacias/\">Montañas Vacías</a></td><td>680 km</td><td>Bikepacking, circular</td><td>Varios días</td></tr><tr><td><a href=\"/rutas/camino-frances-en-bicicleta/\">Camino Francés</a></td><td>739,5 km desde Roncesvalles</td><td>Camino de Santiago</td><td>7 a 10 días</td></tr><tr><td><a href=\"/rutas/transpirenaica-en-bicicleta/\">Transpirenaica</a></td><td>720–1.125 km</td><td>Carretera, BTT o gravel</td><td>6 a 16 días</td></tr><tr><td><a href=\"/rutas/camino-del-norte-en-bicicleta/\">Camino del Norte</a></td><td>820,9 km desde Irún</td><td>Camino de Santiago por la costa</td><td>12 a 14 días</td></tr><tr><td><a href=\"/rutas/via-de-la-plata-en-bicicleta/\">Vía de la Plata</a></td><td>980 km</td><td>Camino histórico</td><td>15 días</td></tr><tr><td><a href=\"/rutas/camino-del-cid-en-bicicleta/\">Camino del Cid</a></td><td>1.485 km</td><td>Ruta señalizada</td><td>7 rutas, 25 etapas</td></tr><tr><td><a href=\"/rutas/transandalus-en-bicicleta/\">TransAndalus</a></td><td>2.188 km</td><td>BTT circular, sin señalizar</td><td>76 tramos</td></tr></tbody></table>"
       },
       {
         "type": "html",
@@ -7807,6 +7807,14 @@
       },
       {
         "type": "html",
+        "value": "<h3><a href=\"/rutas/via-verde-sierra-norte-de-sevilla/\">Vía Verde de la Sierra Norte de Sevilla</a></h3><p>18,27 km de la estación de Cazalla-Constantina al Cerro del Hierro, junto a la Rivera del Huesna. Desde el km 4 va por asfalto. <a href=\"/rutas/via-verde-sierra-norte-de-sevilla/\">Ver la guía</a>.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h3><a href=\"/rutas/via-verde-del-maigmo/\">Vía Verde del Maigmó</a></h3><p>21,14 km de Agost al puerto del Maigmó con siete túneles sin luz y dos viaductos. La fundación recomienda hacerla en bajada. <a href=\"/rutas/via-verde-del-maigmo/\">Ver la guía</a>.</p>"
+      },
+      {
+        "type": "html",
         "value": "<h3><a href=\"/rutas/senda-del-oso-en-bicicleta/\">Senda del Oso</a></h3><p>Vía verde casi llana de Asturias, de unos 34 km. La guía explica los tramos, dónde ver los osos, el alquiler de bicis y cómo volver. <a href=\"/rutas/senda-del-oso-en-bicicleta/\">Ver la guía</a>.</p>"
       },
       {
@@ -7816,6 +7824,10 @@
       {
         "type": "html",
         "value": "<h3><a href=\"/rutas/via-verde-del-bidasoa/\">Vía Verde del Bidasoa</a></h3><p>42 km de Oieregi a Irun junto al río, casi llanos, y 15 km más desde Elizondo. La guía explica el tramo cerrado y cómo enlazar con el Plazaola. <a href=\"/rutas/via-verde-del-bidasoa/\">Ver la guía</a>.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h3><a href=\"/rutas/via-verde-montes-de-hierro/\">Vía Verde de los Montes de Hierro</a></h3><p>39,07 km de Traslaviña al mar en Muskiz por antiguos trenes mineros, con el museo de Gallarta. Tiene cortes por obras en 2026. <a href=\"/rutas/via-verde-montes-de-hierro/\">Ver la guía</a>.</p>"
       },
       {
         "type": "html",
@@ -17303,7 +17315,7 @@
   {
     "path": "/rutas/vias-verdes-de-espana",
     "title": "Vías verdes de España en bici: las mejores, con mapa y datos",
-    "excerpt": "Vías verdes de España en bicicleta: qué son, cuántas hay (más de 3.600 km en 145 itinerarios) y las mejores con guía: Senda del Oso, Vía Verde de la Sierra, Bidasoa, Sierra de la Demanda, Tajuña, Eresma, Plazaola, Noroeste, Carrilet, Vasco-Navarro, Val de Zafán, Aceite, Ojos Negros y Santander–Mediterráneo.",
+    "excerpt": "Vías verdes de España en bicicleta: qué son, cuántas hay (más de 3.600 km en 145 itinerarios) y las mejores con guía: Senda del Oso, Vía Verde de la Sierra, Sierra Norte de Sevilla, Maigmó, Bidasoa, Montes de Hierro, Sierra de la Demanda, Tajuña, Eresma, Plazaola, Noroeste, Carrilet, Vasco-Navarro, Val de Zafán, Aceite, Ojos Negros y Santander–Mediterráneo.",
     "image": "/images/routes.jpg",
     "date": "2026-12-27",
     "kind": "article",
@@ -17326,7 +17338,7 @@
       },
       {
         "type": "html",
-        "value": "<table><thead><tr><th>Vía verde</th><th>Dónde</th><th>Distancia</th><th>Firme</th><th>Dificultad</th><th>Días</th></tr></thead><tbody><tr><td><a href=\"/rutas/senda-del-oso-en-bicicleta/\">Senda del Oso</a></td><td>Asturias</td><td>34,3 km (tronco y dos ramales)</td><td>Sin coches</td><td>4/10</td><td>1</td></tr><tr><td><a href=\"/rutas/via-verde-de-la-sierra/\">Vía Verde de la Sierra</a></td><td>Cádiz y Sevilla</td><td>36,5 km</td><td>Tierra, con 30 túneles</td><td>2/10</td><td>1</td></tr><tr><td><a href=\"/rutas/via-verde-del-bidasoa/\">Vía Verde del Bidasoa</a></td><td>Navarra y Gipuzkoa</td><td>42 km (más 15 desde Elizondo)</td><td>Asfalto, hormigón y tierra, 7 túneles</td><td>2/10</td><td>1</td></tr><tr><td><a href=\"/rutas/via-verde-sierra-de-la-demanda/\">Sierra de la Demanda</a></td><td>Burgos</td><td>54,41 km</td><td>Tierra y gravilla, sube a 1.400 m</td><td>3/10</td><td>1 o 2</td></tr><tr><td><a href=\"/rutas/via-verde-del-tajuna/\">Vía Verde del Tajuña</a></td><td>Madrid y Guadalajara</td><td>66,67 km</td><td>Asfalto rojizo y tierra compactada</td><td>2/10</td><td>1 o 2</td></tr><tr><td><a href=\"/rutas/via-verde-del-eresma/\">Valle del Eresma</a></td><td>Segovia y Valladolid</td><td>73,05 km</td><td>Tierra compactada, 2 túneles</td><td>2/10</td><td>1 o 2</td></tr><tr><td><a href=\"/rutas/via-verde-del-plazaola/\">Vía Verde del Plazaola</a></td><td>Navarra y Gipuzkoa</td><td>77 km</td><td>Tierra compactada, 53 túneles</td><td>3/10</td><td>1 o 2</td></tr><tr><td><a href=\"/rutas/via-verde-del-noroeste/\">Vía Verde del Noroeste</a></td><td>Región de Murcia</td><td>78,03 km</td><td>Tierra compactada, 6 túneles y 9 viaductos</td><td>3/10</td><td>1 o 2</td></tr><tr><td><a href=\"/rutas/ruta-del-carrilet/\">Ruta del Carrilet</a></td><td>Girona</td><td>93,7 km</td><td>Tierra compactada y asfalto</td><td>3/10</td><td>1 o 2</td></tr><tr><td><a href=\"/rutas/via-verde-vasco-navarro/\">Vasco-Navarro</a></td><td>Navarra, Álava y Gipuzkoa</td><td>96 km hasta Arlabán (124,8 en total)</td><td>Tierra y asfalto, 12 túneles</td><td>3/10</td><td>2 o 3</td></tr><tr><td><a href=\"/rutas/via-verde-val-de-zafan/\">Val de Zafán</a></td><td>Teruel y Tarragona</td><td>112,28 km</td><td>Tierra compactada, 44 túneles</td><td>3/10</td><td>2 o 3</td></tr><tr><td><a href=\"/rutas/via-verde-del-aceite/\">Vía Verde del Aceite</a></td><td>Jaén y Córdoba</td><td>127,38 km</td><td>Asfalto y tierra, 13 viaductos</td><td>3/10</td><td>2 o 3</td></tr><tr><td><a href=\"/rutas/via-verde-ojos-negros/\">Ojos Negros</a></td><td>Teruel, Castellón y Valencia</td><td>Unos 221 km</td><td>67 % tierra, 22 % asfalto</td><td>3/10</td><td>2 o 3</td></tr><tr><td><a href=\"/rutas/via-verde-santander-mediterraneo/\">Santander–Mediterráneo</a></td><td>De Burgos a Valencia</td><td>535 km de Camino Natural</td><td>Vía verde y enlaces</td><td>7/10</td><td>10</td></tr></tbody></table>"
+        "value": "<table><thead><tr><th>Vía verde</th><th>Dónde</th><th>Distancia</th><th>Firme</th><th>Dificultad</th><th>Días</th></tr></thead><tbody><tr><td><a href=\"/rutas/via-verde-sierra-norte-de-sevilla/\">Sierra Norte de Sevilla</a></td><td>Sevilla</td><td>18,27 km</td><td>Asfalto desde el km 4, 1 túnel</td><td>1/10</td><td>1</td></tr><tr><td><a href=\"/rutas/via-verde-del-maigmo/\">Vía Verde del Maigmó</a></td><td>Alicante</td><td>21,14 km</td><td>Tierra compactada, 7 túneles sin luz</td><td>2/10</td><td>1</td></tr><tr><td><a href=\"/rutas/senda-del-oso-en-bicicleta/\">Senda del Oso</a></td><td>Asturias</td><td>34,3 km (tronco y dos ramales)</td><td>Sin coches</td><td>4/10</td><td>1</td></tr><tr><td><a href=\"/rutas/via-verde-de-la-sierra/\">Vía Verde de la Sierra</a></td><td>Cádiz y Sevilla</td><td>36,5 km</td><td>Tierra, con 30 túneles</td><td>2/10</td><td>1</td></tr><tr><td><a href=\"/rutas/via-verde-del-bidasoa/\">Vía Verde del Bidasoa</a></td><td>Navarra y Gipuzkoa</td><td>42 km (más 15 desde Elizondo)</td><td>Asfalto, hormigón y tierra, 7 túneles</td><td>2/10</td><td>1</td></tr><tr><td><a href=\"/rutas/via-verde-montes-de-hierro/\">Montes de Hierro</a></td><td>Bizkaia</td><td>39,07 km</td><td>Asfalto y tierra, 7 túneles</td><td>2/10</td><td>1</td></tr><tr><td><a href=\"/rutas/via-verde-sierra-de-la-demanda/\">Sierra de la Demanda</a></td><td>Burgos</td><td>54,41 km</td><td>Tierra y gravilla, sube a 1.400 m</td><td>3/10</td><td>1 o 2</td></tr><tr><td><a href=\"/rutas/via-verde-del-tajuna/\">Vía Verde del Tajuña</a></td><td>Madrid y Guadalajara</td><td>66,67 km</td><td>Asfalto rojizo y tierra compactada</td><td>2/10</td><td>1 o 2</td></tr><tr><td><a href=\"/rutas/via-verde-del-eresma/\">Valle del Eresma</a></td><td>Segovia y Valladolid</td><td>73,05 km</td><td>Tierra compactada, 2 túneles</td><td>2/10</td><td>1 o 2</td></tr><tr><td><a href=\"/rutas/via-verde-del-plazaola/\">Vía Verde del Plazaola</a></td><td>Navarra y Gipuzkoa</td><td>77 km</td><td>Tierra compactada, 53 túneles</td><td>3/10</td><td>1 o 2</td></tr><tr><td><a href=\"/rutas/via-verde-del-noroeste/\">Vía Verde del Noroeste</a></td><td>Región de Murcia</td><td>78,03 km</td><td>Tierra compactada, 6 túneles y 9 viaductos</td><td>3/10</td><td>1 o 2</td></tr><tr><td><a href=\"/rutas/ruta-del-carrilet/\">Ruta del Carrilet</a></td><td>Girona</td><td>93,7 km</td><td>Tierra compactada y asfalto</td><td>3/10</td><td>1 o 2</td></tr><tr><td><a href=\"/rutas/via-verde-vasco-navarro/\">Vasco-Navarro</a></td><td>Navarra, Álava y Gipuzkoa</td><td>96 km hasta Arlabán (124,8 en total)</td><td>Tierra y asfalto, 12 túneles</td><td>3/10</td><td>2 o 3</td></tr><tr><td><a href=\"/rutas/via-verde-val-de-zafan/\">Val de Zafán</a></td><td>Teruel y Tarragona</td><td>112,28 km</td><td>Tierra compactada, 44 túneles</td><td>3/10</td><td>2 o 3</td></tr><tr><td><a href=\"/rutas/via-verde-del-aceite/\">Vía Verde del Aceite</a></td><td>Jaén y Córdoba</td><td>127,38 km</td><td>Asfalto y tierra, 13 viaductos</td><td>3/10</td><td>2 o 3</td></tr><tr><td><a href=\"/rutas/via-verde-ojos-negros/\">Ojos Negros</a></td><td>Teruel, Castellón y Valencia</td><td>Unos 221 km</td><td>67 % tierra, 22 % asfalto</td><td>3/10</td><td>2 o 3</td></tr><tr><td><a href=\"/rutas/via-verde-santander-mediterraneo/\">Santander–Mediterráneo</a></td><td>De Burgos a Valencia</td><td>535 km de Camino Natural</td><td>Vía verde y enlaces</td><td>7/10</td><td>10</td></tr></tbody></table>"
       },
       {
         "type": "html",
@@ -17335,6 +17347,14 @@
       {
         "type": "html",
         "value": "<figure><img src=\"/images/guias/via-verde-ojos-negros/2020-08-09-tunel-a-la-via-verda-d-ojos-negros-a-x-rica.webp\" loading=\"lazy\" alt=\"Túnel de la Vía Verde de Ojos Negros cerca de Jérica\"><figcaption>Túnel de la Vía Verde de Ojos Negros cerca de Jérica · foto: Pacopac (CC BY-SA 4.0), <a href=\"https://commons.wikimedia.org/wiki/File:2020-08-09_T%C3%BAnel_a_la_Via_Verda_d%27Ojos_Negros_a_X%C3%A8rica.jpg\" rel=\"noopener\">Wikimedia Commons</a></figcaption></figure>"
+      },
+      {
+        "type": "html",
+        "value": "<h3><a href=\"/rutas/via-verde-sierra-norte-de-sevilla/\">Vía Verde de la Sierra Norte de Sevilla</a></h3><p>De la estación de Cazalla-Constantina al Cerro del Hierro: 18,27 km junto a la Rivera del Huesna y sus cascadas, por un antiguo tren minero. Antes de ir, mira en la guía el aviso de firme deteriorado en los 4 primeros kilómetros. <a href=\"/rutas/via-verde-sierra-norte-de-sevilla/\">Ver la guía</a>.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h3><a href=\"/rutas/via-verde-del-maigmo/\">Vía Verde del Maigmó</a></h3><p>De Agost al puerto del Maigmó, en Alicante: 21,14 km con siete túneles sin luz y dos viaductos. La fundación recomienda hacerla en bajada, y hay que llevar luces. <a href=\"/rutas/via-verde-del-maigmo/\">Ver la guía</a>.</p>"
       },
       {
         "type": "html",
@@ -17347,6 +17367,10 @@
       {
         "type": "html",
         "value": "<h3><a href=\"/rutas/via-verde-del-bidasoa/\">Vía Verde del Bidasoa</a></h3><p>De Oieregi a Irun junto al río Bidasoa por el antiguo Tren Txikito: 42 km casi llanos, y 15 km más desde Elizondo. Antes de ir, mira en la guía el tramo cerrado entre Zalain Zoko y Endarlatsa. <a href=\"/rutas/via-verde-del-bidasoa/\">Ver la guía</a>.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h3><a href=\"/rutas/via-verde-montes-de-hierro/\">Vía Verde de los Montes de Hierro</a></h3><p>De la estación de Traslaviña al mar en Muskiz: 39,07 km por antiguos trenes mineros de Bizkaia, con minas, el museo de Gallarta y el paseo de Itsaslur. Antes de ir, mira en la guía los cortes por obras de 2026. <a href=\"/rutas/via-verde-montes-de-hierro/\">Ver la guía</a>.</p>"
       },
       {
         "type": "html",
@@ -32675,6 +32699,528 @@
       {
         "type": "html",
         "value": "<ul><li>Fundación de los Ferrocarriles Españoles, Vías Verdes: <a href=\"https://viasverdes.com/itinerarios/noroeste/\" rel=\"noopener noreferrer\">ficha técnica</a>, <a href=\"https://viasverdes.com/itinerarios/noroeste/descripcion-de-la-ruta.asp\" rel=\"noopener noreferrer\">descripción de la ruta</a> (puntos kilométricos, túneles, viaductos y variantes) y <a href=\"https://viasverdes.com/itinerarios/noroeste/datos-practicos.asp\" rel=\"noopener noreferrer\">datos prácticos</a> (albergues y alquiler de bicis).</li><li>OpenStreetMap: traza de la vía verde de Murcia a Caravaca de la Cruz, para el mapa y el perfil.</li></ul>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Si has hecho la vía hace poco y algo ha cambiado (obras, cortes, servicios), avísanos para actualizar la guía.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<p><strong>¿Preparando tu próxima ruta en bici?</strong></p>"
+      }
+    ]
+  },
+  {
+    "path": "/rutas/via-verde-del-maigmo",
+    "title": "Vía Verde del Maigmó en bicicleta: de Agost al puerto, túneles y dónde aparcar",
+    "excerpt": "Vía Verde del Maigmó en bici: 21 km de Agost al puerto del Maigmó (Alicante) con siete túneles sin luz y dos viaductos. Dónde empezar y aparcar, sentido recomendado, qué llevar y mapa.",
+    "image": "/images/routes.jpg",
+    "date": "2026-12-28",
+    "kind": "article",
+    "blocks": [
+      {
+        "type": "html",
+        "value": "<p><strong>La Vía Verde del Maigmó sube de Agost al puerto del Maigmó, en el interior de Alicante: 21,14 km de tierra compactada con siete túneles sin luz y dos grandes viaductos.</strong> Cruza ramblas, campos de cultivo y pinares, y la FFE recomienda hacerla en bajada, del puerto a Agost.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Guía hecha con la ficha de la Fundación de los Ferrocarriles Españoles (<a href=\"#bsv-fuentes\">ver fuentes</a>). Tienes dónde empezar y aparcar, los túneles con sus metros, qué llevar y cómo organizar la ida y vuelta.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<div class=\"bs-ficha\"><div><i class=\"bs-i\" data-i=\"distancia\"></i><span>Distancia</span><strong>21 km</strong></div><div><i class=\"bs-i\" data-i=\"dias\"></i><span>Días</span><strong>1</strong></div></div>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Qué es la Vía Verde del Maigmó</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Es un Camino Natural sobre un antiguo trazado de ferrocarril que sube desde la depresión de Agost hasta el puerto del Maigmó. La FFE la describe como un viaje de ascenso entre la llanura cultivada de Agost y los paisajes de la sierra del Maigmó, con pino carrasco, ramblas y cárcavas.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Su gran atractivo son los túneles: siete, todos con firme de cemento. Tuvieron luz cuando se abrió la vía verde, pero la instalación fue vandalizada y hoy están a oscuras.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Vía Verde del Maigmó: datos clave</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<table><tbody><tr><th>Recorrido</th><td>Agost – Puerto del Maigmó (Alicante). El final pertenece al municipio de Tibi, a 6 km</td></tr><tr><th>Distancia</th><td><strong>21,14 km</strong> según la ficha de la FFE. Los puntos kilométricos de la descripción llegan al km 22 en el área de descanso del puerto</td></tr><tr><th>Firme</th><td>Tierra compactada. Los túneles tienen suelo de cemento</td></tr><tr><th>Para quién</th><td>Senderistas y ciclistas. Apta para personas con movilidad reducida, con algún tramo de pendiente. El primer tramo no se recomienda en silla de ruedas por un puente que falta</td></tr><tr><th>Obras</th><td>7 túneles sin luz, 2 viaductos y 2 pasarelas</td></tr><tr><th>Sentido</th><td>La FFE recomienda hacerla en bajada, del puerto del Maigmó al área de descanso de Agost</td></tr><tr><th>Tráfico</th><td>Algunos tramos cortos compartidos con coches, como el viaducto del Palomaret</td></tr><tr><th>Otras guías</th><td><a href=\"/rutas/camino-de-la-lana-en-bicicleta/\">Camino de la Lana</a>, <a href=\"/rutas/via-verde-ojos-negros/\">Ojos Negros</a> y <a href=\"/rutas/vias-verdes-de-espana/\">todas las vías verdes</a></td></tr></tbody></table>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Mapa de la Vía Verde del Maigmó</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<div class=\"bs-mapa-ruta\" data-mapa=\"via-verde-del-maigmo\"></div>"
+      },
+      {
+        "type": "html",
+        "value": "<p>La línea y el perfil salen de OpenStreetMap, de Agost al puerto del Maigmó.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Tramos y túneles de la Vía Verde del Maigmó</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Puntos kilométricos de la descripción de la FFE, de Agost al puerto:</p>"
+      },
+      {
+        "type": "html",
+        "value": "<table><thead><tr><th>Km</th><th>Lugar</th><th>Qué hay</th></tr></thead><tbody><tr><td>0</td><td>Apeadero de Agost</td><td>Inicio, a 4 km del pueblo. Ya no paran trenes. Al poco, una bajada y subida fuertes por un puente que falta</td></tr><tr><td>4</td><td>Área de descanso de Agost</td><td>Paso superior y gran área con sombra junto al pueblo, el único de la ruta</td></tr><tr><td>4,8</td><td>Pasarela de FGV</td><td>Antiguo puente de tren de la línea de Dénia, sobre la CV-820, puesto en 2023</td></tr><tr><td>6,9</td><td>Pasarela de la rambla del Derramador</td><td>Vista desde lo alto de la rambla</td></tr><tr><td>9</td><td>Trinchera</td><td>Una de las más altas del recorrido, con dos arcos</td></tr><tr><td>10</td><td>Rambla del Tarraig</td><td>Alto terraplén en curva con vistas a la sierra</td></tr><tr><td>12,1</td><td>Primer túnel y viaducto de Forn del Vidre</td><td>El viaducto mide 140 m</td></tr><tr><td>14</td><td>Viaducto del Palomaret</td><td>200 m, en un tramo con coches</td></tr><tr><td>14,7 y 15,7</td><td>Túneles de 78 y 160 m</td><td>Sin luz</td></tr><tr><td>16,1</td><td>Túnel de 250 m</td><td>Sin luz: hace falta linterna</td></tr><tr><td>17,4</td><td>Túnel de 381 m</td><td>Completamente a oscuras. Después, área de descanso en un pinar</td></tr><tr><td>18,2</td><td>Túnel de la Horna, 525 m</td><td>El más largo. El séptimo túnel tiene dentro el km 19</td></tr><tr><td>22</td><td>Puerto del Maigmó</td><td>Área de descanso al final. Carril bici al área de servicio de la A-7</td></tr></tbody></table>"
+      },
+      {
+        "type": "html",
+        "value": "<h3>De Agost a la rambla del Tarraig: huertas y palmeras</h3>"
+      },
+      {
+        "type": "html",
+        "value": "<p>La vía sale del apeadero de Agost en paralelo al tren en servicio. Al poco falta un pequeño puente y hay que bajar y subir una cuesta corta y fuerte; con niños, lo normal es bajarse y empujar. Después avanza entre viñas, olivos y una repoblación de granados y palmeras. Hay cruces con caminos asfaltados: ve con cuidado. En el km 4 está el área de descanso de Agost, junto al pueblo, el único punto para comprar en toda la ruta. Agost es conocido por sus alfares y sus botijos blancos.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h3>Ramblas y viaductos</h3>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Desde el km 4,8 la vía cruza ramblas casi siempre secas. Pasa una trinchera alta en el km 9, el terraplén de la rambla del Tarraig en el km 10 y entra en los paisajes de yesos blancos. Tras el primer túnel (km 12,1) llega el viaducto de Forn del Vidre, de 140 m, y en el km 14 el del Palomaret, de 200 m, por donde pueden pasar coches.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h3>Los túneles de la sierra del Maigmó</h3>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Entre el km 14,7 y el 19 están cinco de los siete túneles: 78 m, 160 m, 250 m, 381 m y el de la Horna, de 525 m, el más largo. Ninguno tiene luz. La carretera CV-827 sube a la derecha con muchas curvas, mientras la vía verde lo hace con pendiente suave entre pinos. Los últimos 3 km tienen algo más de pendiente hasta el puerto.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>En qué sentido hacerla</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p>La FFE recomienda hacerla en <strong>bajada, del puerto del Maigmó a Agost</strong>. Para eso hay que llegar al inicio en coche: se deja la autovía A-7 pasada el área de servicio del puerto del Maigmó, se cambia de sentido por un paso inferior y una glorieta, y a pocos metros por la vía de servicio hay un área de descanso con aparcamiento. Esta propuesta de planes es nuestra:</p>"
+      },
+      {
+        "type": "html",
+        "value": "<table><thead><tr><th>Plan</th><th>Recorrido</th><th>Para quién</th></tr></thead><tbody><tr><td>En bajada</td><td>Puerto del Maigmó – Agost (21 km)</td><td>Con alguien que te suba al puerto o en dos coches</td></tr><tr><td>Ida y vuelta</td><td>Agost – puerto – Agost (unos 42 km)</td><td>Si vas solo: subida suave y bajada de vuelta</td></tr><tr><td>Corta</td><td>Puerto del Maigmó – túneles – vuelta</td><td>Para ver los túneles y el pinar sin hacerla entera</td></tr></tbody></table>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Qué llevar</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<ul><li><strong>Luces:</strong> la FFE aconseja linternas o luces en la bici. El túnel de 381 m está completamente a oscuras y el de 525 m también.</li><li><strong>Agua y sombra:</strong> la FFE dice que es muy calurosa buena parte del año. Agost es el único pueblo del recorrido.</li><li><strong>Precaución:</strong> hay cruces con caminos asfaltados y tramos cortos con coches.</li></ul>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Servicios</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p>La ficha de la FFE solo da un sitio de alquiler de bicis, guías y transporte: <strong>Casa del Mundo</strong>. En el puerto hay un área de servicio de la A-7 con restaurante y merendero, a la que se llega por un carril bici desde el final de la vía. La vía la gestiona la Diputación de Alicante.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Más datos en los <a href=\"https://viasverdes.com/itinerarios/maigmo/datos-practicos.asp\" rel=\"noopener noreferrer\">datos prácticos de la ficha</a>. Si la vas a hacer con alforjas, mira nuestra guía de <a href=\"/equipo-cicloturismo/\">equipo de cicloturismo</a>.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Cómo llegar y dónde aparcar</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p>En Agost hay dos opciones: el apeadero, a 4 km del pueblo por una carretera pequeña, o el área de descanso de la vía junto al pueblo, que tiene aparcamiento. En el apeadero ya no paran trenes. Arriba, el aparcamiento está en el área de descanso junto a la vía de servicio de la A-7, como se explica en el sentido de la ruta.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Preguntas frecuentes sobre la Vía Verde del Maigmó</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<div class=\"bs-faq\"><details><summary>¿Cuántos kilómetros tiene la Vía Verde del Maigmó?</summary><div><p>21,14 km de Agost al puerto del Maigmó según la ficha de la FFE.</p></div></details><details><summary>¿Dónde empieza y dónde se aparca?</summary><div><p>En el apeadero de Agost o en el área de descanso junto al pueblo, que tiene aparcamiento. Arriba se aparca en un área de descanso junto a la vía de servicio de la A-7, pasado el área de servicio del puerto.</p></div></details><details><summary>¿Los túneles tienen luz?</summary><div><p>No. Son siete y la iluminación fue vandalizada. Lleva luces: los dos más largos miden 381 y 525 m.</p></div></details><details><summary>¿En qué sentido es mejor?</summary><div><p>La FFE recomienda hacerla en bajada, del puerto del Maigmó a Agost.</p></div></details><details><summary>¿Es dura?</summary><div><p>No mucho: sube de forma tendida, con algo más de pendiente en los últimos 3 km. El calor es el mayor problema.</p></div></details><details><summary>¿Es apta para niños?</summary><div><p>Sí, con luces para los túneles. Al principio, en Agost, hay una bajada y subida fuertes que se pueden hacer andando.</p></div></details><details><summary>¿Hay sitios para comer?</summary><div><p>En Agost y en el área de servicio del puerto. No hay nada más en el camino.</p></div></details></div>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Otras rutas cerca del Maigmó</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Desde Alicante sale el <a href=\"/rutas/camino-de-la-lana-en-bicicleta/\">Camino de la Lana</a> hacia Burgos. Tienes todas las vías verdes comparadas en <a href=\"/rutas/vias-verdes-de-espana/\">vías verdes de España</a>.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h2 id=\"bsv-fuentes\">Fuentes y última actualización</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p><strong>Última revisión:</strong> 28 de diciembre de 2026. La guía se actualiza cuando cambia el estado de la vía.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<ul><li>Fundación de los Ferrocarriles Españoles, Vías Verdes: <a href=\"https://viasverdes.com/itinerarios/maigmo/\" rel=\"noopener noreferrer\">ficha técnica</a>, <a href=\"https://viasverdes.com/itinerarios/maigmo/descripcion-de-la-ruta.asp\" rel=\"noopener noreferrer\">descripción de la ruta</a> y <a href=\"https://viasverdes.com/itinerarios/maigmo/datos-practicos.asp\" rel=\"noopener noreferrer\">datos prácticos</a>.</li><li>OpenStreetMap: traza de la vía verde de Agost al puerto del Maigmó, para el mapa y el perfil.</li></ul>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Si has hecho la vía hace poco y algo ha cambiado (obras, cortes, servicios), avísanos para actualizar la guía.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<p><strong>¿Preparando tu próxima ruta en bici?</strong></p>"
+      }
+    ]
+  },
+  {
+    "path": "/rutas/via-verde-montes-de-hierro",
+    "title": "Vía Verde de los Montes de Hierro en bicicleta: tramos, cortes por obras y mapa",
+    "excerpt": "Vía Verde de los Montes de Hierro en bici: 39 km de Traslaviña al mar por antiguos trenes mineros de Bizkaia. Cortes por obras de 2026, tramos con kilómetros, túneles, alquiler de bicis y mapa.",
+    "image": "/images/routes.jpg",
+    "date": "2026-12-28",
+    "kind": "article",
+    "blocks": [
+      {
+        "type": "html",
+        "value": "<p><strong>La Vía Verde de los Montes de Hierro va de la estación de Traslaviña, en Artzentales, a la playa de La Arena y Pobeña, en Muskiz: 39,07 km por antiguos trenes mineros de Bizkaia, del monte al mar.</strong> Pasa por siete túneles, minas, hornos de calcinación y el Museo de la Minería de Gallarta, y termina en un paseo sobre los acantilados.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Guía hecha con la ficha de la Fundación de los Ferrocarriles Españoles y la web del gestor de la vía (<a href=\"#bsv-fuentes\">ver fuentes</a>). Tienes los cortes por obras, los tramos con kilómetros, cómo llegar en tren y qué ver por el camino.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<div class=\"bs-ficha\"><div><i class=\"bs-i\" data-i=\"distancia\"></i><span>Distancia</span><strong>39 km</strong></div><div><i class=\"bs-i\" data-i=\"dias\"></i><span>Días</span><strong>1</strong></div></div>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Qué es la Vía Verde de los Montes de Hierro</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Es la unión de dos vías verdes de Las Encartaciones y la zona minera de la ría de Bilbao: la de Itsaslur, junto al mar, y la de Galdames, que en 2011 se alargó 15 km hasta la estación de Traslaviña siguiendo el antiguo tren de Castro a Traslaviña. La FFE cuenta que todas nacieron para sacar el mineral de hierro de estos montes, que movió la industria del Gran Bilbao.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Es un Camino Natural del Ministerio de Agricultura. El gestor, la asociación Enkarterrialde, la llama Burdinmendi y cuenta en su web 12 fuentes, 23 áreas recreativas, 10 puntos de reparación de bicis y 9 aparcamientos a lo largo de la vía.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Cortes por obras: mira esto antes de salir</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p>El 3 de noviembre de 2026 el gestor avisó de <strong>varios cortes que impiden el paso</strong>, sobre todo por obras en pasarelas y puentes. Los tiene marcados en un mapa enlazado desde su <a href=\"https://burdinmendi.enkarterrialde.eus/cortes-por-obras-en-la-ruta-camino-natural-via-verde-montes-de-hierro/\" rel=\"noopener noreferrer\">aviso de cortes</a>. La ficha de la FFE detalla dos en Sopuerta:</p>"
+      },
+      {
+        "type": "html",
+        "value": "<ul><li><strong>Aviso del 16/02/2026:</strong> vía cortada entre el km 3,1 (puente de madera bajo la carretera Artzentales–Sopuerta) y el km 4,3 (cruce de subida al barrio de Alén).</li><li><strong>Aviso del 05/03/2026:</strong> corte en el puente de Aguas Juntas, entre Sopuerta y Galdames, por la obra que rehabilita los puentes de la vía en Sopuerta.</li></ul>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Con estos cortes, el tramo de Sopuerta no se puede hacer entero. El aviso de noviembre no dice en el texto qué otros puntos están cortados: míralo en el mapa del gestor o llama al centro de información de La Aceña (946 109 590).</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Montes de Hierro: datos clave</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<table><tbody><tr><th>Recorrido</th><td>Traslaviña (Artzentales) – Pobeña (Muskiz), por Sopuerta, Galdames, Abanto-Zierbena y Gallarta (Bizkaia)</td></tr><tr><th>Distancia</th><td><strong>39,07 km</strong> según la ficha de la FFE. La descripción de la FFE llega al km 42,5 en Kobaron, al final del paseo de Itsaslur. El gestor da 38,8 km de Traslaviña a Kobaron</td></tr><tr><th>Firme</th><td>Asfalto y tierra compactada. Entre Gallarta y la playa de La Arena va por bidegorri (carril bici)</td></tr><tr><th>Para quién</th><td>Senderistas, patinadores y ciclistas. Accesible, con algunos tramos de pendiente elevada</td></tr><tr><th>Obras</th><td>7 túneles, varias pasarelas y 7 edificios de las antiguas minas</td></tr><tr><th>Escaleras</th><td>En Pobeña hay un repecho de escaleras. La FFE recomienda entrar por Kobaron para evitarlas</td></tr><tr><th>Enlaces</th><td>En Pobeña cruza el Camino de Santiago del Norte. En Gallarta conecta con los bidegorris hacia Bilbao, a 20 km</td></tr><tr><th>Otras guías</th><td><a href=\"/rutas/camino-del-norte-en-bicicleta/\">Camino del Norte</a>, <a href=\"/rutas/via-verde-vasco-navarro/\">Vasco-Navarro</a> y <a href=\"/rutas/vias-verdes-de-espana/\">todas las vías verdes</a></td></tr></tbody></table>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Mapa de la Vía Verde de los Montes de Hierro</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<div class=\"bs-mapa-ruta\" data-mapa=\"via-verde-montes-de-hierro\"></div>"
+      },
+      {
+        "type": "html",
+        "value": "<p>La línea y el perfil salen de OpenStreetMap, de Traslaviña a Pobeña. Allí la vía mide unos 33 km, menos que en la ficha oficial: para las distancias, usa la tabla de tramos. El gestor tiene en su {a(GESTOR, 'web')} un mapa con fuentes, áreas de descanso y aparcamientos.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Tramos de la Vía Verde de los Montes de Hierro</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Puntos kilométricos de la descripción de la FFE, de Traslaviña a Kobaron:</p>"
+      },
+      {
+        "type": "html",
+        "value": "<table><thead><tr><th>Km</th><th>Lugar</th><th>Qué hay</th></tr></thead><tbody><tr><td>0</td><td>Estación de Traslaviña (Artzentales)</td><td>Inicio junto a la estación de tren de la línea Bilbao–Santander. Alquiler de bicis</td></tr><tr><td>0–4</td><td>Río Kolitza y Las Barrietas</td><td>Dos túneles (87 y 147 m), una pasarela de madera y ruinas de ferrerías</td></tr><tr><td>4</td><td>Cruce de Alén</td><td>Desvío al antiguo poblado minero y a las ferrerías de monte</td></tr><tr><td>4–14</td><td>Cantera de Sopuerta y El Castaño</td><td>Mina Catalina con sus hornos de calcinación y la boca del túnel de Los Herreros</td></tr><tr><td>14</td><td>Sopuerta Abentura</td><td>Parque de aventura en los árboles</td></tr><tr><td>16</td><td>La Aceña (Galdames)</td><td>Fuerte subida antes de llegar. Embalse, área de recreo, bar y punto de información en verano</td></tr><tr><td>16–23</td><td>Túnel de Vallejas y El Cerco</td><td>Bosque y restos de un cargadero</td></tr><tr><td>23</td><td>Santelices (Muskiz)</td><td>Desvío a la ferrería de El Pobal y a Peñas Negras</td></tr><tr><td>27</td><td>Gallarta (Abanto-Zierbena)</td><td>Museo de la Minería del País Vasco y mirador sobre la mina Concha</td></tr><tr><td>27–31</td><td>Túnel de El Sobaco y Los Castaños</td><td>Túnel de 150 m con luz y un tramo urbano con tráfico</td></tr><tr><td>31</td><td>Campo de fútbol de Gallarta</td><td>Se toma el bidegorri hacia el mar</td></tr><tr><td>39</td><td>Pobeña (Muskiz)</td><td>Playa de La Arena, escaleras y enlace con el Camino del Norte</td></tr><tr><td>42,5</td><td>Kobaron (Muskiz)</td><td>Final por el paseo de Itsaslur, sobre los acantilados</td></tr></tbody></table>"
+      },
+      {
+        "type": "html",
+        "value": "<h3>De Traslaviña a Sopuerta: el valle del Kolitza</h3>"
+      },
+      {
+        "type": "html",
+        "value": "<p>La vía sale de la estación de Traslaviña y sigue el río Kolitza por dos túneles, de 87 y 147 m, y una pasarela de madera. En el km 4 se cruza la carretera que sube al poblado minero de Alén. Después pasa sobre la cantera de Sopuerta y llega a El Castaño, donde está la mina Catalina con sus dos hornos de calcinación. Allí se ve la boca del túnel de Los Herreros, de 2 km, que no se puede cruzar. Este es el tramo afectado por los cortes de 2026.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h3>De Sopuerta a Galdames: la subida a La Aceña</h3>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Tras otro túnel se llega a Sopuerta Abentura (km 14). La vía pasa el cargadero de la presa de Jarralta, cruza la carretera y el río Barbadun por dos pasarelas de madera y sube una pendiente importante hasta La Aceña (km 16). Es un antiguo poblado minero con embalse, área de recreo, bar y, en verano, punto de información en la vieja estación.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h3>De Galdames a Gallarta: minas y museo</h3>"
+      },
+      {
+        "type": "html",
+        "value": "<p>El camino sigue entre bosques por el túnel de Vallejas hasta El Cerco y Santelices (km 23), desde donde se puede bajar a la ferrería de El Pobal. Ocho kilómetros después está Gallarta, con el Museo de la Minería del País Vasco y su mirador sobre la mina Concha (km 27). Luego viene el túnel de El Sobaco, de 150 m, con luz y acera, y un tramo urbano con tráfico compartido: ve con cuidado.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h3>De Gallarta al mar: bidegorri e Itsaslur</h3>"
+      },
+      {
+        "type": "html",
+        "value": "<p>En el área recreativa junto al campo de fútbol de Gallarta (km 31) se toma el bidegorri de la izquierda. Son unos 8 km hasta la playa de La Arena, siguiendo la antigua línea de baldes aéreos que llevaba el mineral a Pobeña. En Pobeña (km 39) hay unas escaleras y empieza el paseo de Itsaslur, sobre los acantilados, hasta Kobaron (km 42,5). Desde allí sigue la Vía Verde del Piquillo hacia Castro Urdiales.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>En qué sentido hacerla</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p>La FFE la describe de Traslaviña al mar. Mira el perfil del mapa para ver dónde están las subidas: la más marcada de la descripción es la de La Aceña. Estos planes son una propuesta nuestra:</p>"
+      },
+      {
+        "type": "html",
+        "value": "<table><thead><tr><th>Plan</th><th>Recorrido</th><th>Para quién</th></tr></thead><tbody><tr><td>Entera</td><td>Traslaviña – Kobaron (unos 42 km)</td><td>Cuando acaben los cortes de Sopuerta</td></tr><tr><td>Media</td><td>La Aceña – Pobeña (unos 23 km)</td><td>Si sigue cortado Sopuerta y este tramo está abierto en el mapa del gestor</td></tr><tr><td>Corta</td><td>Gallarta – playa de La Arena por el bidegorri (unos 8 km)</td><td>Con niños: sin tráfico y con playa al final</td></tr></tbody></table>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Alquiler de bicis y servicios</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p>La ficha de la FFE da estos sitios de alquiler de bicis, guías o transporte: <strong>ENKbike</strong>, <strong>Enkarterri Bike</strong>, <strong>Burdinkleta</strong>, <strong>Bizkairoute</strong> y <strong>Kvsport</strong>. En la estación de Traslaviña hay un centro de alquiler y rutas en bici.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Para comer, la descripción cita el bar-restaurante de La Aceña y los bares de la playa de La Arena. En Pobeña hay un albergue de peregrinos del Camino del Norte y la FFE nombra el albergue de Cotorrio, pasado Gallarta. Lleva luces: varios túneles no tienen iluminación según la ficha.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Más datos en los <a href=\"https://viasverdes.com/itinerarios/montes-de-hierro/datos-practicos.asp\" rel=\"noopener noreferrer\">datos prácticos de la ficha</a>. Si la vas a hacer con alforjas, mira nuestra guía de <a href=\"/equipo-cicloturismo/\">equipo de cicloturismo</a>.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Cómo llegar y cómo volver</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p>La vía empieza junto a la estación de tren de Traslaviña, en la línea de Renfe Bilbao–Santander, así que se puede llegar en tren con la bici. Gallarta queda a 20 km de Bilbao, con bidegorris todo el camino según el gestor. Para volver desde el mar, lo más cómodo es ir en dos coches o hacer solo un tramo de ida y vuelta.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Preguntas frecuentes sobre la Vía Verde de los Montes de Hierro</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<div class=\"bs-faq\"><details><summary>¿Cuántos kilómetros tiene la Vía Verde de los Montes de Hierro?</summary><div><p>39,07 km de Traslaviña a Pobeña según la ficha de la FFE. Con el paseo de Itsaslur hasta Kobaron, la descripción de la FFE llega al km 42,5.</p></div></details><details><summary>¿Está abierta?</summary><div><p>Con cortes. El 3 de noviembre de 2026 el gestor avisó de varios cortes por obras en pasarelas y puentes, dos de ellos en Sopuerta. Mira su mapa de cortes antes de salir.</p></div></details><details><summary>¿Dónde empieza?</summary><div><p>En la estación de tren de Traslaviña, en Artzentales. También se puede entrar por La Aceña, Gallarta, la playa de La Arena o Kobaron.</p></div></details><details><summary>¿Es apta para niños?</summary><div><p>El tramo de Gallarta a la playa de La Arena por el bidegorri sí. Hay una pendiente fuerte antes de La Aceña y un tramo urbano con tráfico en Gallarta.</p></div></details><details><summary>¿Hay túneles con luz?</summary><div><p>El de El Sobaco, de 150 m, está iluminado. Lleva luces para el resto.</p></div></details><details><summary>¿Dónde alquilar bicis?</summary><div><p>En la estación de Traslaviña y en las empresas que da la FFE: ENKbike, Enkarterri Bike, Burdinkleta, Bizkairoute y Kvsport.</p></div></details><details><summary>¿Se puede ir desde Bilbao?</summary><div><p>Sí. Gallarta está a 20 km de Bilbao y el gestor dice que todo el recorrido va por vías sin coches.</p></div></details></div>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Otras rutas cerca de los Montes de Hierro</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p>En Pobeña pasa el <a href=\"/rutas/camino-del-norte-en-bicicleta/\">Camino del Norte</a> a Santiago, y por la costa va la <a href=\"/eurovelo/eurovelo-1\">EuroVelo 1</a>. Tienes todas las vías verdes comparadas en <a href=\"/rutas/vias-verdes-de-espana/\">vías verdes de España</a>.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h2 id=\"bsv-fuentes\">Fuentes y última actualización</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p><strong>Última revisión:</strong> 28 de diciembre de 2026. La guía se actualiza cuando cambia el estado de la vía.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<ul><li>Fundación de los Ferrocarriles Españoles, Vías Verdes: <a href=\"https://viasverdes.com/itinerarios/montes-de-hierro/\" rel=\"noopener noreferrer\">ficha técnica y avisos</a>, <a href=\"https://viasverdes.com/itinerarios/montes-de-hierro/descripcion-de-la-ruta.asp\" rel=\"noopener noreferrer\">descripción de la ruta</a> y <a href=\"https://viasverdes.com/itinerarios/montes-de-hierro/datos-practicos.asp\" rel=\"noopener noreferrer\">datos prácticos</a>.</li><li>Enkarterrialde, gestor de la vía: <a href=\"https://burdinmendi.enkarterrialde.eus/\" rel=\"noopener noreferrer\">web Vía Verde Montes de Hierro</a> y <a href=\"https://burdinmendi.enkarterrialde.eus/cortes-por-obras-en-la-ruta-camino-natural-via-verde-montes-de-hierro/\" rel=\"noopener noreferrer\">aviso de cortes por obras</a> (3 de noviembre de 2026).</li><li>OpenStreetMap: traza de la vía verde, para el mapa y el perfil.</li></ul>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Si has hecho la vía hace poco y algo ha cambiado (obras, cortes, servicios), avísanos para actualizar la guía.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<p><strong>¿Preparando tu próxima ruta en bici?</strong></p>"
+      }
+    ]
+  },
+  {
+    "path": "/rutas/via-verde-sierra-norte-de-sevilla",
+    "title": "Vía Verde de la Sierra Norte de Sevilla en bicicleta: Cerro del Hierro, cascadas y mapa",
+    "excerpt": "Vía Verde de la Sierra Norte de Sevilla en bici: 18 km de la estación de Cazalla-Constantina al Cerro del Hierro junto a la Rivera del Huesna. Aviso de firme 2026, recorrido, sentido, cascadas y mapa.",
+    "image": "/images/routes.jpg",
+    "date": "2026-12-28",
+    "kind": "article",
+    "blocks": [
+      {
+        "type": "html",
+        "value": "<p><strong>La Vía Verde de la Sierra Norte de Sevilla va de la estación de Cazalla-Constantina al Cerro del Hierro: 18,27 km por el Parque Natural Sierra Morena de Sevilla, junto a la Rivera del Huesna y sus cascadas.</strong> Sigue un antiguo tren minero, tiene un solo túnel y desde el km 4 va por asfalto.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Guía hecha con la ficha de la Fundación de los Ferrocarriles Españoles y la de la Junta de Andalucía (<a href=\"#bsv-fuentes\">ver fuentes</a>). Tienes el aviso de firme de 2026, el recorrido, el sentido según dónde empieces y qué ver: las cascadas, San Nicolás del Puerto y la mina.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<div class=\"bs-ficha\"><div><i class=\"bs-i\" data-i=\"distancia\"></i><span>Distancia</span><strong>18 km</strong></div><div><i class=\"bs-i\" data-i=\"dias\"></i><span>Días</span><strong>1</strong></div></div>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Qué es la Vía Verde de la Sierra Norte de Sevilla</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Casi toda la vía va por el ramal que unía la línea de tren de Sevilla a Mérida con las minas del Cerro del Hierro. La FFE cuenta que una empresa escocesa compró los derechos de las minas en 1892 y que el ramal entró en servicio el 1 de mayo de 1895. Se hizo en vía ancha y nunca llevó viajeros. Cerró en 1970, cuando cayó la producción de la mina.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<p>El mineral bajaba en trenes hasta el puerto de Sevilla y de allí en barco a Glasgow, según la Junta. Hoy la FFE la llama «Vía Verde de la Sierra Morena de Sevilla», por el nombre actual del parque natural. El río aparece como Huesna en la ficha de la Junta y como Huéznar en la de la FFE.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Aviso: firme deteriorado en los primeros 4 km</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p>La FFE publicó el 9 de enero de 2026 este aviso: <strong>firme deteriorado en los 4 primeros kilómetros</strong>, hasta llegar al tramo asfaltado. Pide extremar las precauciones. Es el tramo de la vía pecuaria, entre la estación y la bifurcación de Los Prados. Si vas con niños o con bici de carretera, puedes salir del Cerro del Hierro y darte la vuelta en Los Prados, donde acaba el asfalto.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Sierra Norte de Sevilla: datos clave</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<table><tbody><tr><th>Recorrido</th><td>Estación de Cazalla-Constantina – Cerro del Hierro (San Nicolás del Puerto), por Cazalla de la Sierra, Constantina y Alanís (Sevilla)</td></tr><tr><th>Distancia</th><td><strong>18,27 km</strong> según la ficha de la FFE. La Junta da 19 km</td></tr><tr><th>Firme</th><td>Asfalto a partir del km 4. Los primeros 4 km, por una vía pecuaria, tienen el firme deteriorado</td></tr><tr><th>Dificultad</th><td>Baja, según la Junta</td></tr><tr><th>Para quién</th><td>Senderistas, patinadores y ciclistas. Apta para personas con movilidad reducida, según la FFE</td></tr><tr><th>Obras</th><td>1 túnel de 105 m, 2 pasarelas, y cargaderos, depósito y rotonda en la mina</td></tr><tr><th>Espacio protegido</th><td>Parque Natural Sierra Morena de Sevilla, Reserva de la Biosfera Dehesas de Sierra Morena y Geoparque Sierra Norte de Sevilla</td></tr><tr><th>Otras guías</th><td><a href=\"/rutas/via-verde-de-la-sierra/\">Vía Verde de la Sierra</a>, <a href=\"/rutas/transandalus-en-bicicleta/\">TransAndalus</a> y <a href=\"/rutas/vias-verdes-de-espana/\">todas las vías verdes</a></td></tr></tbody></table>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Mapa de la Vía Verde de la Sierra Norte de Sevilla</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<div class=\"bs-mapa-ruta\" data-mapa=\"via-verde-sierra-norte-de-sevilla\"></div>"
+      },
+      {
+        "type": "html",
+        "value": "<p>La línea y el perfil salen de OpenStreetMap. La Junta tiene un mapa en su <a href=\"https://www.juntadeandalucia.es/medioambiente/portal/web/ventanadelvisitante/detalle-buscador-mapa/-/asset_publisher/Jlbxh2qB3NwR/content/v%C3%ADa-verde-sierra-norte-de-sevilla/255035\" rel=\"noopener noreferrer\">ficha de la Ventana del Visitante</a>.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Tramos de la Vía Verde de la Sierra Norte</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Las fuentes oficiales no dan puntos kilométricos, salvo que el asfalto empieza en el km 4. Estos son los puntos de la descripción de la Junta, en orden, de la estación al Cerro del Hierro:</p>"
+      },
+      {
+        "type": "html",
+        "value": "<table><thead><tr><th>Lugar</th><th>Qué hay</th></tr></thead><tbody><tr><td>Estación de Cazalla-Constantina</td><td>Inicio. La FFE dice que la estación sigue en servicio</td></tr><tr><td>Vía pecuaria (unos 4 km)</td><td>Primer tramo, por un camino ganadero junto al río Huesna. Firme deteriorado según la FFE</td></tr><tr><td>Descansadero de la Rivera del Huesna</td><td>Ensanche de la vía pecuaria entre dehesas y cercados de piedra</td></tr><tr><td>Bifurcación de Los Prados</td><td>Empieza el antiguo ramal del tren minero. Desde aquí, asfalto</td></tr><tr><td>Puente de hierro sobre la Rivera del Huesna</td><td>Bosque de ribera</td></tr><tr><td>Cascadas del Huesna</td><td>Monumento Natural cerca de la vía. Se ve la antigua central eléctrica</td></tr><tr><td>Túnel</td><td>105 m, con hollín de las locomotoras en el techo</td></tr><tr><td>San Nicolás del Puerto</td><td>Pueblo con puente romano</td></tr><tr><td>Arroyo del Pozuelo y dehesas</td><td>Último tramo antes de la mina</td></tr><tr><td>Cerro del Hierro</td><td>Final en el poblado minero. Un sendero recorre la antigua corta</td></tr></tbody></table>"
+      },
+      {
+        "type": "html",
+        "value": "<h3>De la estación a Los Prados: la vía pecuaria</h3>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Los primeros 4 km van por una vía pecuaria, un camino por el que se movía el ganado, en pleno parque natural. Desde el principio acompaña el río Huesna. Se pasa el descansadero de la Rivera del Huesna, entre cortijos y dehesas con cercados de piedra. Es el tramo con el firme en mal estado.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h3>De Los Prados a las cascadas: la ribera</h3>"
+      },
+      {
+        "type": "html",
+        "value": "<p>En la bifurcación de Los Prados empieza el antiguo ramal del tren. Un puente de hierro cruza la Rivera del Huesna, con uno de los bosques de ribera de la zona. Después el paisaje se vuelve más escarpado, con vistas del valle. Cerca están las Cascadas del Huesna, Monumento Natural, y desde la vía se ve la antigua central eléctrica que usaba sus saltos de agua.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h3>Del túnel al Cerro del Hierro</h3>"
+      },
+      {
+        "type": "html",
+        "value": "<p>La vía pasa su único túnel, de 105 m, y varias construcciones del tren: estaciones, casas, almacenes y cocheras. Entre colinas suaves llega a San Nicolás del Puerto, con su puente romano. Tras el arroyo del Pozuelo y las dehesas termina en el poblado minero del Cerro del Hierro. Allí un sendero recorre la antigua corta a cielo abierto, entre agujas de roca.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>En qué sentido hacerla</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p>La Junta da dos accesos. Si empiezas en el <strong>Cerro del Hierro</strong>, el recorrido es en bajada. Si empiezas pasada la estación de Cazalla, en la carretera SE-168 a la altura del <strong>área recreativa Isla Margarita</strong>, es en subida. Mira el perfil del mapa. Estos planes son una propuesta nuestra:</p>"
+      },
+      {
+        "type": "html",
+        "value": "<table><thead><tr><th>Plan</th><th>Recorrido</th><th>Para quién</th></tr></thead><tbody><tr><td>En bajada</td><td>Cerro del Hierro – estación de Cazalla (18 km)</td><td>Con alguien que te recoja abajo o en dos coches</td></tr><tr><td>Ida y vuelta</td><td>Cerro del Hierro – Los Prados – Cerro del Hierro (unos 28 km)</td><td>Solo por asfalto, sin el tramo de firme deteriorado</td></tr><tr><td>Corta</td><td>Cerro del Hierro – San Nicolás del Puerto, ida y vuelta</td><td>Con niños: mina, pueblo y puente romano</td></tr></tbody></table>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Servicios y consejos</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Las fichas oficiales no dan sitios de alquiler de bicis. La vía la gestiona el Parque Natural Sierra Morena de Sevilla (tel. 600 163 653), y la acondicionó la Junta de Andalucía. Los pueblos con servicios cerca son Cazalla de la Sierra, Constantina y San Nicolás del Puerto.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<p>La Junta recomienda llevar agua, protección solar, un kit de reparación de la bici y el móvil cargado, porque no siempre hay cobertura. También pide usar casco y luces si hay poca luz, ceder el paso a quien va a pie y no salirse del camino.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Más datos en la <a href=\"https://www.juntadeandalucia.es/medioambiente/portal/web/ventanadelvisitante/detalle-buscador-mapa/-/asset_publisher/Jlbxh2qB3NwR/content/v%C3%ADa-verde-sierra-norte-de-sevilla/255035\" rel=\"noopener noreferrer\">ficha de la Junta</a>. Si la vas a hacer con alforjas, mira nuestra guía de <a href=\"/equipo-cicloturismo/\">equipo de cicloturismo</a>.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Cómo llegar</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p>La vía empieza en la estación de Cazalla-Constantina, que la FFE marca como estación en servicio. Para la versión en bajada, se llega en coche al poblado minero del Cerro del Hierro, junto a San Nicolás del Puerto. El acceso de Isla Margarita está en la carretera SE-168.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Preguntas frecuentes sobre la Vía Verde de la Sierra Norte de Sevilla</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<div class=\"bs-faq\"><details><summary>¿Cuántos kilómetros tiene la Vía Verde de la Sierra Norte de Sevilla?</summary><div><p>18,27 km de la estación de Cazalla-Constantina al Cerro del Hierro según la FFE. La Junta de Andalucía da 19 km.</p></div></details><details><summary>¿Dónde empieza?</summary><div><p>En la estación de Cazalla-Constantina, con el área recreativa Isla Margarita al lado, en la SE-168. También se puede empezar arriba, en el Cerro del Hierro.</p></div></details><details><summary>¿Está en buen estado?</summary><div><p>La FFE avisó el 9 de enero de 2026 de que los 4 primeros kilómetros tienen el firme deteriorado. El resto va por asfalto.</p></div></details><details><summary>¿Es apta para niños?</summary><div><p>Sí. La Junta le da dificultad baja. Con niños, mejor salir del Cerro del Hierro y no bajar más allá de Los Prados, donde empieza el tramo de firme deteriorado.</p></div></details><details><summary>¿Se pueden ver las Cascadas del Huesna?</summary><div><p>Sí. Están cerca de la vía, en el tramo después del puente de hierro.</p></div></details><details><summary>¿Cómo se llama ahora?</summary><div><p>La FFE la llama Vía Verde de la Sierra Morena de Sevilla. La Junta mantiene el nombre de Vía Verde de la Sierra Norte de Sevilla.</p></div></details><details><summary>¿Hay túneles?</summary><div><p>Uno, de 105 m.</p></div></details></div>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Otras rutas en Andalucía</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p>En la sierra de Cádiz está la <a href=\"/rutas/via-verde-de-la-sierra/\">Vía Verde de la Sierra</a>, y la <a href=\"/rutas/transandalus-en-bicicleta/\">TransAndalus</a> recorre toda Andalucía. Tienes todas las vías verdes comparadas en <a href=\"/rutas/vias-verdes-de-espana/\">vías verdes de España</a>.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h2 id=\"bsv-fuentes\">Fuentes y última actualización</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p><strong>Última revisión:</strong> 28 de diciembre de 2026. La guía se actualiza cuando cambia el estado de la vía.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<ul><li>Fundación de los Ferrocarriles Españoles, Vías Verdes: <a href=\"https://viasverdes.com/itinerarios/sierra-norte-sevilla/\" rel=\"noopener noreferrer\">ficha técnica y aviso</a>, <a href=\"https://viasverdes.com/itinerarios/sierra-norte-sevilla/historia-del-ferrocarril.asp\" rel=\"noopener noreferrer\">historia del ferrocarril</a> y <a href=\"https://viasverdes.com/itinerarios/sierra-norte-sevilla/datos-practicos.asp\" rel=\"noopener noreferrer\">datos prácticos</a>.</li><li>Junta de Andalucía, Ventana del Visitante: <a href=\"https://www.juntadeandalucia.es/medioambiente/portal/web/ventanadelvisitante/detalle-buscador-mapa/-/asset_publisher/Jlbxh2qB3NwR/content/v%C3%ADa-verde-sierra-norte-de-sevilla/255035\" rel=\"noopener noreferrer\">Vía Verde Sierra Norte de Sevilla</a> (descripción, ficha técnica, cómo llegar y buenas prácticas).</li><li>OpenStreetMap: traza de la vía verde, para el mapa y el perfil.</li></ul>"
       },
       {
         "type": "html",

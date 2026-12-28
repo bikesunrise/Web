@@ -519,30 +519,48 @@
   "src": "/images/heroes/rutas-via-verde-vasco-navarro.webp",
   "credito": "Asier Iturralde Sarasola · CC BY-SA 4.0 · Wikimedia Commons",
   "enlace": "https://commons.wikimedia.org/wiki/File:Anglo-Vasco-Navarro_trenaren_Arkijaseko_(Zu%C3%B1iga)_zubibidea_ipar-mendebaldeko_aldetik.jpg",
-  "alt": "Viaducto de Arquijas del antiguo ferrocarril Vasco-Navarro, entre bosque, cerca de Zúñiga"
+  "alt": "View of the viaduct of Arkijas (Zuñiga) of the Anglo-Vasco-Navarro railway from the north-western side"
  },
  "/rutas/via-verde-del-eresma": {
   "src": "/images/heroes/rutas-via-verde-del-eresma.webp",
   "credito": "Sergey Ashmarin · CC BY-SA 3.0 · Wikimedia Commons",
   "enlace": "https://commons.wikimedia.org/wiki/File:Bridge_across_the_Eresma_river_-_Segovia,_Spain_-_panoramio.jpg",
-  "alt": "Puente de piedra sobre el río Eresma en Segovia, en otoño"
+  "alt": "Bridge across the Eresma river / Segovia, Spain"
  },
  "/rutas/via-verde-sierra-de-la-demanda": {
   "src": "/images/heroes/rutas-via-verde-sierra-de-la-demanda.webp",
   "credito": "Bibinsu · CC BY-SA 4.0 · Wikimedia Commons",
   "enlace": "https://commons.wikimedia.org/wiki/File:V%C3%ADa_Verde_de_la_Sierra_de_la_Demanda.jpg",
-  "alt": "Ciclistas en la Vía Verde de la Sierra de la Demanda entre árboles de otoño"
+  "alt": "Vía Verde de la Sierra de la Demanda en otoño (2016)"
  },
  "/rutas/via-verde-del-noroeste": {
   "src": "/images/heroes/rutas-via-verde-del-noroeste.webp",
   "credito": "Ximonic (Simo Räsänen) · CC BY-SA 4.0 · Wikimedia Commons",
   "enlace": "https://commons.wikimedia.org/wiki/File:V%C3%ADa_Verde_del_Noroeste_or_Antigua_v%C3%ADa_Murcia-Caravaca_crosses_Rambla_de_Perea,_Los_Ba%C3%B1os_de_Mula,_R%C3%ADo_Mula,_Murcia,_Spain,_2025_February.jpg",
-  "alt": "La Vía Verde del Noroeste cruza la rambla de Perea entre tierras blancas, en Baños de Mula"
+  "alt": "The road Vía Verde del Noroeste or Antigua vía Murcia-Caravaca crosses the river canyon of Rambla de Perea via an old stone arch bridge in L"
  },
  "/rutas/camino-de-la-lana-en-bicicleta": {
   "src": "/images/heroes/rutas-camino-de-la-lana-en-bicicleta.webp",
   "credito": "Eliataes · CC BY-SA 4.0 · Wikimedia Commons",
   "enlace": "https://commons.wikimedia.org/wiki/File:Alcala_del_Jucar.jpg",
-  "alt": "Alcalá del Júcar, con sus casas colgadas sobre la hoz del río Júcar, en el Camino de la Lana"
+  "alt": "Vista de Alcalá del Júcar desde Las Eras"
+ },
+ "/rutas/via-verde-montes-de-hierro": {
+  "src": "/images/heroes/rutas-via-verde-montes-de-hierro.webp",
+  "credito": "Etxaburu (Etxaburu (talk)) · CC BY 3.0 · Wikimedia Commons",
+  "enlace": "https://commons.wikimedia.org/wiki/File:Itsaslur_Kobaron_Muskiz_01.jpeg",
+  "alt": "Área de descanso de la vía verde de Itsaslur en Kobaron (Muskiz), final de la Vía Verde de los Montes de Hierro"
+ },
+ "/rutas/via-verde-del-maigmo": {
+  "src": "/images/heroes/rutas-via-verde-del-maigmo.webp",
+  "credito": "Jesús Alenda · CC BY 2.0 · Wikimedia Commons",
+  "enlace": "https://commons.wikimedia.org/wiki/File:El_Maigm%C3%B3_(26112093673).jpg",
+  "alt": "La sierra del Maigmó, en el interior de Alicante"
+ },
+ "/rutas/via-verde-sierra-norte-de-sevilla": {
+  "src": "/images/heroes/rutas-via-verde-sierra-norte-de-sevilla.webp",
+  "credito": "Aitor Fdez-Ceballos · CC BY-SA 4.0 · Wikimedia Commons",
+  "enlace": "https://commons.wikimedia.org/wiki/File:Cerro_del_hierro_2014_-_04.JPG",
+  "alt": "Agujas de roca del Cerro del Hierro, final de la Vía Verde de la Sierra Norte de Sevilla"
  }
 }
