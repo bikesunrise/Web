@@ -7505,191 +7505,263 @@
   },
   {
     "path": "/rutas/etapas-pirinexus",
-    "title": "Etapas Pirinexus",
-    "excerpt": "Descubre las etapas Pirinexus, una ruta cicloturista de 360 km entre España y Francia. Guía completa con detalles, consejos y tracks.",
+    "title": "Etapas de la Pirinexus en bici: en 3, 4, 5 o 6 días y mapa",
+    "excerpt": "Las etapas de la Pirinexus, la vuelta de 340 km entre Girona y el Vallespir: los planes oficiales de 2, 4 y 6 días, propuestas en 3, 5 y 7, la subida de cada etapa, el Coll d'Ares y qué bici llevar.",
     "image": "/images/content/16d1f6b202f07ec0.jpg",
-    "date": "2024-12-22",
+    "date": "2026-12-28",
     "kind": "article",
     "blocks": [
       {
         "type": "html",
-        "value": "<p>Etapas Pirinexus</p>"
+        "value": "<p><strong>La Pirinexus es una vuelta en bici de 340 km entre las comarcas de Girona y el Vallespir, en Francia. Sale de Girona, sube por la vía verde del Carrilet hasta Olot, cruza el Pirineo por el Coll d'Ares (1.510 m) y vuelve por el Empordà y la Costa Brava.</strong> La web oficial la propone en 2, 4 o 6 días. Aquí tienes esas etapas, tres planes más (3, 5 y 7 días) y el desnivel de cada una.</p>"
       },
       {
         "type": "html",
-        "value": "<p>Si estás buscando una experiencia de cicloturismo inolvidable, la <strong>Pirinexus</strong> es una de las mejores opciones en Europa. Este circuito de 360 km, que combina la belleza natural de Cataluña y el sur de Francia, se ha convertido en una ruta imprescindible para ciclistas. En este artículo te explicaremos <strong>todo sobre las etapas de la Pirinexus</strong>, cómo planificarla, qué equipamiento necesitas, y hasta un desafío especial que no te querrás perder: la <strong>Canyon Pirinexus Challenge</strong>.</p>"
+        "value": "<p>Guía hecha con la información del Consorci de les Vies Verdes de Girona, que gestiona la ruta (<a href=\"#bsv-fuentes\">ver fuentes</a>). Los kilómetros y la subida de cada etapa están medidos en la traza del mapa.</p>"
       },
       {
         "type": "html",
-        "value": "<div class=\"bs-ficha\"><div><i class=\"bs-i\" data-i=\"distancia\"></i><span>Distancia</span><strong>360 km, circular</strong></div><div><i class=\"bs-i\" data-i=\"desnivel\"></i><span>Desnivel</span><strong>Unos 3.600 m</strong></div><div><i class=\"bs-i\" data-i=\"dias\"></i><span>Días</span><strong>De 3 a 8</strong></div><div><i class=\"bs-i\" data-i=\"mapa\"></i><span>Países</span><strong>España y Francia</strong></div></div>"
+        "value": "<div class=\"bs-ficha\"><div><i class=\"bs-i\" data-i=\"distancia\"></i><span>Distancia</span><strong>340 km, circular</strong></div><div><i class=\"bs-i\" data-i=\"dias\"></i><span>Días</span><strong>De 2 a 7</strong></div></div>"
       },
       {
         "type": "html",
-        "value": "<h2>¿Qué es la Pirinexus?</h2>"
+        "value": "<h2>Qué es la Pirinexus</h2>"
       },
       {
         "type": "html",
-        "value": "<p>La <strong>Pirinexus</strong> es una ruta circular de aproximadamente 360 kilómetros que atraviesa dos países: España (principalmente Cataluña) y Francia (región de Occitania). Diseñada para cicloturistas, combina caminos rurales, vías verdes y carreteras secundarias.</p>"
+        "value": "<p>Es una ruta cicloturista circular y transfronteriza. Pasa por vías verdes, pistas forestales y carreteras con poco tráfico, y une dos territorios: las comarcas de Girona y el Vallespir francés. Por el camino hay volcanes en la Garrotxa, el Pirineo, viñas, los Aiguamolls de l'Empordà, las ruinas griegas y romanas de Empúries y la costa.</p>"
       },
       {
         "type": "html",
-        "value": "<ul><li><strong>Distancia total:</strong> 360 km.</li><li><strong>Tipo de terreno:</strong> Mixto (asfalto, tierra compactada).</li><li><strong>Modalidades:</strong> Ideal para gravel, MTB o bicicletas de cicloturismo.</li><li><strong>Duración:</strong> De 3 a 8 días según tu nivel.</li></ul>"
+        "value": "<p>El consorcio avisa de que la Pirinexus no es una vía verde. Una parte va por el trazado de antiguos trenes, pero otra va por caminos rurales y carreteras, y hay tramos que no son para todo el mundo. Está señalizada en todo el recorrido.</p>"
       },
       {
         "type": "html",
-        "value": "<h3>Mapa general de la ruta</h3>"
+        "value": "<p>Algunas guías aún dan 353 km, la cifra que usaba antes la web del consorcio. La web oficial actual da 340 km, y la traza del mapa mide 340,1 km.</p>"
       },
       {
         "type": "html",
-        "value": "<table>\n    <thead>\n      <tr>\n        <th>Aspecto</th>\n        <th>Datos</th>\n      </tr>\n    </thead>\n    <tbody>\n      <tr>\n        <td>Distancia</td>\n        <td>360 km</td>\n      </tr>\n      <tr>\n        <td>Altitud acumulada</td>\n        <td>3.600 metros</td>\n      </tr>\n      <tr>\n        <td>Etapas recomendadas</td>\n        <td>6 a 8</td>\n      </tr>\n      <tr>\n        <td>Punto de inicio habitual</td>\n        <td>Girona</td>\n      </tr>\n      <tr>\n        <td>Mejor época del año</td>\n        <td>Primavera, Verano, Otoño</td>\n      </tr>\n    </tbody>\n  </table>"
+        "value": "<h2>Pirinexus: datos clave</h2>"
       },
       {
         "type": "html",
-        "value": "<p>La Pirinexus conecta la <strong>Vía Verde del Carrilet</strong> con otros tramos emblemáticos como los alrededores del Cap de Creus y las rutas francesas de los Pirineos Orientales, brindando vistas espectaculares y desafíos únicos.</p>"
+        "value": "<table><tbody><tr><th>Recorrido</th><td>Circular: Girona – Olot – Camprodon – Coll d'Ares – Prats de Molló – Céret – Le Boulou – La Jonquera – Peralada – L'Escala – Palamós – Sant Feliu de Guíxols – Girona</td></tr><tr><th>Distancia</th><td><strong>340 km</strong> según la web oficial</td></tr><tr><th>Subida total</th><td>Unos 2.440 m, medidos en la traza</td></tr><tr><th>Punto más alto</th><td>Coll d'Ares, a 1.510 m, en la frontera</td></tr><tr><th>Firme</th><td>Vías verdes, pistas forestales y carreteras secundarias. En la traza de OpenStreetMap, un 43 % es asfalto, un 26 % tierra y del resto no hay dato</td></tr><tr><th>Bici</th><td>Gravel, según el consorcio. También sirve una híbrida o de trekking</td></tr><tr><th>Días</th><td>2, 4 o 6 en los planes oficiales</td></tr><tr><th>Dificultad</th><td>Alta, según la web oficial</td></tr></tbody></table>"
       },
       {
         "type": "html",
-        "value": "<h2>Etapas Pirinexus</h2>"
+        "value": "<h2>Mapa de la Pirinexus</h2>"
       },
       {
         "type": "html",
-        "value": "<p>Para adaptarse a distintos niveles, la Pirinexus puede dividirse en <strong>6-8 etapas principales</strong>. Aquí te dejamos un desglose detallado:</p>"
+        "value": "<div class=\"bs-mapa-ruta\" data-mapa=\"etapas-pirinexus\"></div>"
       },
       {
         "type": "html",
-        "value": "<h3><strong>Etapa 1: Girona – Sant Feliu de Guíxols</strong></h3>"
+        "value": "<p>La línea y el perfil salen de OpenStreetMap. El consorcio tiene el track oficial de cada plan para descargar en GPX en la <a href=\"https://www.ecoviesdegirona.cat/pirinexus\" rel=\"noopener noreferrer\">web de la Pirinexus</a>, y también un planificador para hacer tus propias etapas. Según sus preguntas frecuentes, el track también está en Wikiloc, Google Maps e Instamaps.</p>"
       },
       {
         "type": "html",
-        "value": "<ul><li><strong>Distancia:</strong> 40 km.</li><li><strong>Desnivel acumulado:</strong> 150 m.</li><li><strong>Descripción:</strong> Una etapa fácil que sigue la <strong>Vía Verde del Carrilet</strong>. Ideal para calentar motores mientras disfrutas de los paisajes boscosos del Baix Empordà.</li><li><strong>Puntos destacados:</strong> Sant Feliu de Guíxols y su puerto.</li></ul>"
+        "value": "<h2>Etapas de la Pirinexus: los planes oficiales</h2>"
       },
       {
         "type": "html",
-        "value": "<h3><strong>Etapa 2: Sant Feliu de Guíxols – Torroella de Montgrí</strong></h3>"
+        "value": "<p>Los tres planes del consorcio salen de Girona y siguen el mismo sentido: primero el Carrilet hacia Olot y el Pirineo, y al final la costa. En las tablas, la columna «Km (traza)» está medida en el mapa entre los mismos pueblos. La última columna son los km que da la web oficial, que no siempre cuadran de un plan a otro.</p>"
       },
       {
         "type": "html",
-        "value": "<ul><li><strong>Distancia:</strong> 45 km.</li><li><strong>Desnivel acumulado:</strong> 200 m.</li><li><strong>Descripción:</strong> Pasarás por pueblos costeros como Palamós y Calonge, disfrutando de impresionantes vistas del Mediterráneo.</li><li><strong>Puntos destacados:</strong> Las playas de la Costa Brava.</li></ul>"
+        "value": "<h3>Pirinexus en 6 días: unos 50 km al día</h3>"
       },
       {
         "type": "html",
-        "value": "<h3><strong>Etapa 3: Torroella de Montgrí – La Jonquera</strong></h3>"
+        "value": "<p>Es el plan más tranquilo. Deja tiempo para ver los pueblos, Empúries o los volcanes de la Garrotxa.</p>"
       },
       {
         "type": "html",
-        "value": "<ul><li><strong>Distancia:</strong> 70 km.</li><li><strong>Desnivel acumulado:</strong> 450 m.</li><li><strong>Descripción:</strong> Esta etapa introduce más desnivel al adentrarse en los Pirineos. Ideal para ciclistas con experiencia.</li><li><strong>Puntos destacados:</strong> Parque Natural de Els Aiguamolls de l’Empordà.</li></ul>"
+        "value": "<table><thead><tr><th>Día</th><th>Etapa</th><th>Km (traza)</th><th>Subida</th><th>Km según la web oficial</th></tr></thead><tbody><tr><td>1</td><td>Girona – Olot</td><td>59,3</td><td>500 m</td><td>69</td></tr><tr><td>2</td><td>Olot – Molló</td><td>45</td><td>957 m</td><td>45,7</td></tr><tr><td>3</td><td>Molló – Céret</td><td>53,9</td><td>343 m</td><td>55</td></tr><tr><td>4</td><td>Céret – Peralada</td><td>52,9</td><td>362 m</td><td>52,1</td></tr><tr><td>5</td><td>Peralada – Palamós</td><td>77,1</td><td>87 m</td><td>76,6</td></tr><tr><td>6</td><td>Palamós – Girona</td><td>52</td><td>193 m</td><td>52,85</td></tr></tbody></table>"
       },
       {
         "type": "html",
-        "value": "<h3><strong>Etapa 4: La Jonquera – Céret (Francia)</strong></h3>"
+        "value": "<h3>Pirinexus en 4 días: unos 85 km al día</h3>"
       },
       {
         "type": "html",
-        "value": "<ul><li><strong>Distancia:</strong> 35 km.</li><li><strong>Desnivel acumulado:</strong> 500 m.</li><li><strong>Descripción:</strong> Cruzas la frontera hacia Francia por un terreno más técnico. Céret te espera con su encanto cultural.</li><li><strong>Puntos destacados:</strong> Las primeras vistas de los Pirineos.</li></ul>"
+        "value": "<p>El consorcio lo describe como exigente. El primer día sube unos 1.100 m hasta Sant Joan de les Abadesses y el segundo cruza el Coll d'Ares. El último es el más largo, pero casi llano.</p>"
       },
       {
         "type": "html",
-        "value": "<h3><strong>Etapa 5: Céret – Prats-de-Mollo-la-Preste</strong></h3>"
+        "value": "<table><thead><tr><th>Día</th><th>Etapa</th><th>Km (traza)</th><th>Subida</th><th>Km según la web oficial</th></tr></thead><tbody><tr><td>1</td><td>Girona – Sant Joan de les Abadesses</td><td>81,7</td><td>1.103 m</td><td>75,7</td></tr><tr><td>2</td><td>Sant Joan de les Abadesses – Le Boulou (el Voló)</td><td>86,3</td><td>698 m</td><td>86,6</td></tr><tr><td>3</td><td>Le Boulou – L'Escala</td><td>74,2</td><td>369 m</td><td>75,7</td></tr><tr><td>4</td><td>L'Escala – Girona</td><td>97,9</td><td>272 m</td><td>97,3</td></tr></tbody></table>"
       },
       {
         "type": "html",
-        "value": "<ul><li><strong>Distancia:</strong> 55 km.</li><li><strong>Desnivel acumulado:</strong> 700 m.</li><li><strong>Descripción:</strong> Un tramo exigente, con paisajes de montaña y carreteras tranquilas.</li><li><strong>Puntos destacados:</strong> Las vistas panorámicas desde Prats-de-Mollo.</li></ul>"
+        "value": "<h3>Pirinexus en 2 días: unos 170 km al día</h3>"
       },
       {
         "type": "html",
-        "value": "<h3><strong>Etapa 6: Prats-de-Mollo – Olot</strong></h3>"
+        "value": "<p>Es un reto deportivo. El consorcio pide buena forma física y planificación. El primer día lleva unos 1.800 m de subida, de los 2.440 m de toda la ruta.</p>"
       },
       {
         "type": "html",
-        "value": "<ul><li><strong>Distancia:</strong> 80 km.</li><li><strong>Desnivel acumulado:</strong> 800 m.</li><li><strong>Descripción:</strong> Vuelves a España atravesando los Pirineos. La llegada a Olot destaca por el contraste entre montañas y la zona volcánica de la Garrotxa.</li><li><strong>Puntos destacados:</strong> Parque Natural de la Zona Volcánica.</li></ul>"
+        "value": "<table><thead><tr><th>Día</th><th>Etapa</th><th>Km (traza)</th><th>Subida</th><th>Km según la web oficial</th></tr></thead><tbody><tr><td>1</td><td>Girona – Le Boulou (el Voló)</td><td>168</td><td>1.801 m</td><td>168,5</td></tr><tr><td>2</td><td>Le Boulou – Girona</td><td>172,1</td><td>641 m</td><td>171,5</td></tr></tbody></table>"
       },
       {
         "type": "html",
-        "value": "<h3><strong>Etapa 7: Olot – Girona</strong></h3>"
+        "value": "<h2>Otros planes: 3, 5 o 7 días</h2>"
       },
       {
         "type": "html",
-        "value": "<ul><li><strong>Distancia:</strong> 35 km.</li><li><strong>Desnivel acumulado:</strong> 100 m.</li><li><strong>Descripción:</strong> Ruta relajada para concluir, siguiendo de nuevo la Vía Verde del Carrilet.</li><li><strong>Puntos destacados:</strong> La belleza histórica de Girona.</li></ul>"
+        "value": "<p>La web oficial no tiene planes de 3, 5 o 7 días. Estos son propuestas nuestras, con etapas que terminan en pueblos de la ruta, medidas en la traza del mapa.</p>"
       },
       {
         "type": "html",
-        "value": "<h2>¿Cómo planificar la ruta Pirinexus?</h2>"
+        "value": "<h3>Pirinexus en 5 etapas</h3>"
       },
       {
         "type": "html",
-        "value": "<ul><li><strong>Descargar el track GPX:</strong> Plataformas como Wikiloc ofrecen recorridos detallados.</li><li><strong>Época recomendada:</strong> Primavera (temperaturas suaves) u otoño (menos concurrencia).</li><li><strong>Logística:</strong> Considera transporte de equipaje o alojamiento en puntos intermedios.</li></ul>"
+        "value": "<p>Etapas de 58 a 82 km. Los dos primeros días son los duros: la subida a Sant Joan de les Abadesses y el Coll d'Ares. Después el terreno baja y se allana hasta la costa.</p>"
       },
       {
         "type": "html",
-        "value": "<table>\n    <thead>\n      <tr>\n        <th>Modalidad</th>\n        <th>Días recomendados</th>\n      </tr>\n    </thead>\n    <tbody>\n      <tr>\n        <td>Gravel rápida</td>\n        <td>3-4 días</td>\n      </tr>\n      <tr>\n        <td>Cicloturismo</td>\n        <td>6-8 días</td>\n      </tr>\n      <tr>\n        <td>Relajada</td>\n        <td>8+ días</td>\n      </tr>\n    </tbody>\n  </table>"
+        "value": "<table><thead><tr><th>Día</th><th>Etapa</th><th>Km</th><th>Subida</th></tr></thead><tbody><tr><td>1</td><td>Girona – Sant Joan de les Abadesses</td><td>81,7</td><td>1.103 m</td></tr><tr><td>2</td><td>Sant Joan de les Abadesses – Céret</td><td>76,4</td><td>697 m</td></tr><tr><td>3</td><td>Céret – Castelló d'Empúries</td><td>62,7</td><td>362 m</td></tr><tr><td>4</td><td>Castelló d'Empúries – Palafrugell</td><td>57,9</td><td>87 m</td></tr><tr><td>5</td><td>Palafrugell – Girona</td><td>61,4</td><td>193 m</td></tr></tbody></table>"
       },
       {
         "type": "html",
-        "value": "<h2>Bikepacking Pirinexus</h2>"
+        "value": "<h3>Pirinexus en 3 días</h3>"
       },
       {
         "type": "html",
-        "value": "<p>La ruta <strong>Pirinexus</strong> es un paraíso para los amantes del <strong>bikepacking</strong>, una modalidad que combina aventura y autosuficiencia en bicicleta. <strong>Este enfoque permite recorrer los 360 km de la Pirinexus sin depender exclusivamente de alojamientos tradicionales, <a href=\"/equipo-cicloturismo/\">llevando todo lo necesario</a> en <a href=\"/mejores-alforjas-para-bicicleta/\">tus alforjas o bolsas</a> de <a href=\"/viajar/bikepacking/\">bikepacking</a></strong>. Aquí te dejamos toda la información relevante para planificar tu aventura en modo bikepacking.</p>"
+        "value": "<p>Unos 113 km al día. El primer día termina en Molló, al pie del Coll d'Ares, y el segundo cruza el puerto y baja hasta el Empordà. Es para gente que rueda a menudo distancias largas con carga.</p>"
       },
       {
         "type": "html",
-        "value": "<h3>¿Por qué elegir el bikepacking para la Pirinexus?</h3>"
+        "value": "<table><thead><tr><th>Día</th><th>Etapa</th><th>Km</th><th>Subida</th></tr></thead><tbody><tr><td>1</td><td>Girona – Molló</td><td>104,2</td><td>1.457 m</td></tr><tr><td>2</td><td>Molló – Castelló d'Empúries</td><td>116,6</td><td>705 m</td></tr><tr><td>3</td><td>Castelló d'Empúries – Girona</td><td>119,3</td><td>280 m</td></tr></tbody></table>"
       },
       {
         "type": "html",
-        "value": "<ul><li><strong>Flexibilidad:</strong> El bikepacking te permite detenerte donde quieras y adaptar las etapas según tus necesidades o el ritmo del día.</li><li><strong>Conexión con la naturaleza:</strong> Podrás acampar en lugares rodeados de paisajes espectaculares, desde las montañas de los Pirineos hasta las costas del Mediterráneo.</li><li><strong>Coste reducido:</strong> Ahorrarás en alojamientos al optar por campings o acampada libre (donde sea permitido).</li></ul>"
+        "value": "<h3>Pirinexus en 7 días</h3>"
       },
       {
         "type": "html",
-        "value": "<h3>Equipamiento esencial para bikepacking en la Pirinexus</h3>"
+        "value": "<p>Para ir sin prisa. La etapa de Camprodon a Céret, con el Coll d'Ares, es la única con mucha subida.</p>"
       },
       {
         "type": "html",
-        "value": "<p>El éxito de una ruta en modo bikepacking depende del equipo que lleves. Aquí te dejamos una lista básica:</p>"
+        "value": "<table><thead><tr><th>Día</th><th>Etapa</th><th>Km</th><th>Subida</th></tr></thead><tbody><tr><td>1</td><td>Girona – Olot</td><td>59,3</td><td>500 m</td></tr><tr><td>2</td><td>Olot – Camprodon</td><td>37,7</td><td>758 m</td></tr><tr><td>3</td><td>Camprodon – Céret</td><td>61,1</td><td>542 m</td></tr><tr><td>4</td><td>Céret – La Jonquera</td><td>32,2</td><td>281 m</td></tr><tr><td>5</td><td>La Jonquera – L'Escala</td><td>52</td><td>89 m</td></tr><tr><td>6</td><td>L'Escala – Palamós</td><td>45,9</td><td>79 m</td></tr><tr><td>7</td><td>Palamós – Girona</td><td>52</td><td>193 m</td></tr></tbody></table>"
       },
       {
         "type": "html",
-        "value": "<table>\n    <thead>\n      <tr>\n        <th>Categoría</th>\n        <th>Equipo recomendado</th>\n      </tr>\n    </thead>\n    <tbody>\n      <tr>\n        <td>Bolsas</td>\n        <td>Alforjas ligeras, bolsa de manillar, bolsa de cuadro.</td>\n      </tr>\n      <tr>\n        <td>Tienda de campaña</td>\n        <td>Ultraligera y compacta (opcional: tarp o bivvy).</td>\n      </tr>\n      <tr>\n        <td>Sistema de cocina</td>\n        <td>Hornillo pequeño, cazo plegable, utensilios.</td>\n      </tr>\n      <tr>\n        <td>Hidratación</td>\n        <td>Bolsa de agua (2-3 L) y filtro portátil.</td>\n      </tr>\n      <tr>\n        <td>Ropa</td>\n        <td>Equipación técnica, ropa de abrigo ligera, impermeable.</td>\n      </tr>\n      <tr>\n        <td>Herramientas</td>\n        <td>Kit básico: cámara, multiherramienta, parches.</td>\n      </tr>\n      <tr>\n        <td>Alimentación</td>\n        <td>Comida deshidratada, barritas energéticas, snacks.</td>\n      </tr>\n    </tbody>\n  </table>"
+        "value": "<h2>Los tramos de la ruta</h2>"
       },
       {
         "type": "html",
-        "value": "<h3>Consejos para hacer la Pirinexus en bikepacking</h3>"
+        "value": "<h3>De Girona a Olot por el Carrilet</h3>"
       },
       {
         "type": "html",
-        "value": "<ol><li><strong>Planifica las etapas según tu capacidad:</strong> Aunque la ruta puede dividirse en etapas predefinidas, en bikepacking puedes adaptarlas a tus preferencias, eligiendo pernoctar en lugares naturales o en campings.</li><li><strong>Carga solo lo esencial:</strong> Menos peso significa más agilidad en los tramos técnicos.</li><li><strong>Consulta normativas locales:</strong> Antes de acampar, asegúrate de que esté permitido en la zona. Lleva contigo una bolsa para recoger residuos y respeta el entorno.</li><li><strong>Aprovecha los puntos de agua:</strong> Lleva un filtro portátil para rellenar en fuentes naturales durante la ruta, especialmente en las zonas montañosas.</li><li><strong>Planifica bien la alimentación:</strong> Aunque pasarás por pueblos con tiendas y restaurantes, lleva siempre comida extra para emergencias.</li></ol>"
+        "value": "<p>El primer tramo es la vía verde del Carrilet, el antiguo tren de Olot a Girona. Sale por el parque de la Devesa y la Pilastra y sube poco a poco por Amer y les Planes d'Hostoles, con pozas en el río Brugent, hasta la zona volcánica de la Garrotxa. En la estación de Amer hay un punto de carga y autorreparación de bicis. Si solo quieres este tramo, mira la guía de la <a href=\"/rutas/ruta-del-carrilet/\">Ruta del Carrilet</a>.</p>"
       },
       {
         "type": "html",
-        "value": "<h2>Puntos de acampada <br>y campings en la Pirinexus</h2>"
+        "value": "<h3>De Olot a Molló: la subida a la montaña</h3>"
       },
       {
         "type": "html",
-        "value": "<p>En Cataluña, <strong><a href=\"/acampada-libre/\">la acampada libre</a></strong> está regulada y en general no está permitida, salvo en algunas zonas específicas. Sin embargo, puedes optar por alternativas como:</p>"
+        "value": "<p>De Olot la ruta sube hacia Sant Joan de les Abadesses, con su puente gótico sobre el Ter, y Camprodon, con el Pont Nou. Es el tramo con más subida acumulada de la ruta: unos 950 m en 45 km hasta Molló, a unos 1.150 m.</p>"
       },
       {
         "type": "html",
-        "value": "<ul><li><strong>Parques Naturales:</strong> Consulta las normativas de zonas como la Garrotxa, donde a veces se permite el vivac en áreas designadas.</li><li><strong>Espacios rurales:</strong> Pregunta a propietarios locales; muchos permiten acampar en sus terrenos privados por una tarifa simbólica.</li></ul>"
+        "value": "<h3>El Coll d'Ares y el Vallespir</h3>"
       },
       {
         "type": "html",
-        "value": "<h3>Campings Pirinexus recomendados</h3>"
+        "value": "<p>El Coll d'Ares, a 1.510 m, es el punto más alto de la Pirinexus y la frontera con Francia. La web oficial describe la subida desde Molló como larga y sostenida. Al otro lado hay una bajada larga por el valle del Tec hasta Prats de Molló, Arles-sur-Tech y Céret, a unos 150 m. El coll está ligado a los caminos del exilio de la Retirada.</p>"
       },
       {
         "type": "html",
-        "value": "<p>Si prefieres una opción más cómoda y segura, los campings son ideales. <strong>Estos son algunos de los campings mejor ubicados</strong> a lo largo de la ruta:</p>"
+        "value": "<h3>Del Coll de Panissars al Empordà</h3>"
       },
       {
         "type": "html",
-        "value": "<table>\n    <thead>\n      <tr>\n        <th>Etapa</th>\n        <th>Camping recomendado</th>\n      </tr>\n    </thead>\n    <tbody>\n      <tr>\n        <td>Girona - Sant Feliu de Guíxols</td>\n        <td>Camping Sant Pol: Cerca del mar, servicios completos.</td>\n      </tr>\n      <tr>\n        <td>Torroella de Montgrí</td>\n        <td>Camping Castell Montgrí: Instalaciones amplias y familiares.</td>\n      </tr>\n      <tr>\n        <td>La Jonquera</td>\n        <td>Camping Les Pedres: Ambiente tranquilo y cerca de la frontera.</td>\n      </tr>\n      <tr>\n        <td>Céret (Francia)</td>\n        <td>Camping Le Vallespir: Perfecto para descansar tras una etapa dura.</td>\n      </tr>\n      <tr>\n        <td>Olot</td>\n        <td>Camping Les Preses Natura: Próximo a la zona volcánica de la Garrotxa.</td>\n      </tr>\n    </tbody>\n  </table>"
+        "value": "<p>Después de Céret y Le Boulou (el Voló en catalán), la ruta vuelve a Cataluña por el Coll de Panissars, donde se juntaban las vías romanas Domitia y Augusta. La web oficial avisa de que la bajada hacia La Jonquera es técnica y bastante más difícil que el resto. Luego llegan Peralada, entre viñas, y el terreno llano del Empordà.</p>"
       },
       {
         "type": "html",
-        "value": "<h2>Preguntas frecuentes <br>sobre las etapas de la Pirinexus</h2>"
+        "value": "<h3>Aiguamolls, Empúries y la costa</h3>"
       },
       {
         "type": "html",
-        "value": "<div class=\"bs-faq\"><details><summary>¿Cuántas etapas tiene la ruta Pirinexus?</summary><div><p>Generalmente se divide en 6-8 etapas, pero puedes adaptarla a tus necesidades.</p></div></details><details><summary>¿Es posible hacer la Pirinexus en bicicleta gravel?</summary><div><p>¡Sí! Es una de las opciones más recomendadas por su versatilidad en terrenos mixtos.</p></div></details><details><summary>¿Dónde puedo descargar el track GPX de la ruta?</summary><div><p>Puedes <a href=\"https://ca.wikiloc.com/rutes-cicloturisme/la-pirinexus-en-bicicleta-track-completo-96620064\" rel=\"noopener noreferrer\">descargar el track desde aquí</a></p></div></details><details><summary>¿Cuál es la mejor época del año para hacer la Pirinexus?</summary><div><p>Primavera y otoño son ideales debido al clima agradable y la menor afluencia de turistas.</p></div></details><details><summary>¿Es necesario tener experiencia previa en cicloturismo?</summary><div><p>No es imprescindible, pero sí recomendable debido a la distancia y el desnivel.</p></div></details></div>"
+        "value": "<p>La ruta cruza el Parque Natural dels Aiguamolls de l'Empordà, llega al mar en L'Escala por el paseo de Empúries y sigue por Torroella de Montgrí, Pals, Palafrugell y Palamós. Es la parte más llana: de Peralada a Girona apenas hay 300 m de subida.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h3>De Sant Feliu de Guíxols a Girona por el Carrilet II</h3>"
+      },
+      {
+        "type": "html",
+        "value": "<p>El cierre es la vía verde del Carrilet II, el antiguo tren de Sant Feliu de Guíxols a Girona. Pasa por la Font Picant, la caseta de la guardesa de Panedes, Cassà de la Selva y Llambilles, con su monumento al Carrilet, y termina en la estación de Girona.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Qué bici llevar: gravel, BTT o de viaje</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p>El consorcio recomienda una bici de gravel, porque la ruta mezcla carretera y caminos de tierra. También sirve una híbrida o una de trekking. Con una bici de carretera tendrías que evitar los tramos de tierra. La web oficial la ve ideal para hacerla con <a href=\"/mejores-alforjas-para-bicicleta/\">alforjas</a>, a tu ritmo.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Si vas en <a href=\"/viajar/bikepacking/\">bikepacking</a>, ten en cuenta que el peso se nota en la subida de Olot a Molló y en el Coll d'Ares, y que la bajada de Panissars a La Jonquera es técnica.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Consejos antes de salir</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<ul><li><strong>El Coll d'Ares:</strong> está a 1.510 m. Fuera del verano puede hacer frío arriba aunque abajo no. Mira la previsión antes de cruzar.</li><li><strong>La bajada de Panissars:</strong> es técnica. Baja con calma si vas cargado.</li><li><strong>Cobertura:</strong> según el consorcio varía según la zona, pero hay buena cobertura para llamar al 112 en toda la red. Recomiendan llevar algún aparato con cobertura por satélite.</li><li><strong>Reparaciones:</strong> en las Ecovies de Girona hay 25 puntos gratuitos de carga y autorreparación de bicis. Funcionan con una moneda de 1 € que se recupera al terminar.</li><li><strong>Sentido:</strong> los planes oficiales van de Girona a Olot y vuelven por la costa. Se puede hacer al revés, pero el consorcio recomienda el sentido de sus fichas.</li></ul>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Dónde dormir</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p>La ruta pasa por muchos pueblos con hoteles, hostales y campings. La <a href=\"https://www.ecoviesdegirona.cat/pirinexus\" rel=\"noopener noreferrer\">web de la Pirinexus</a> tiene el listado de alojamientos, alquiler y reparación de bicis y restaurantes, también en el mapa. Antes de pensar en acampar, mira la guía de <a href=\"/acampada-libre/\">acampada libre</a>: en Cataluña y en Francia hay normas distintas.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Preguntas frecuentes sobre las etapas de la Pirinexus</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<div class=\"bs-faq\"><details><summary>¿Cuántos kilómetros tiene la Pirinexus?</summary><div><p>340 km según la web oficial del Consorci de les Vies Verdes de Girona. La traza del mapa mide 340,1 km. Algunas guías antiguas dan 353 km.</p></div></details><details><summary>¿Cuántas etapas tiene la Pirinexus?</summary><div><p>No tiene un número fijo. La web oficial la propone en 2, 4 o 6 días. Aquí tienes también planes de 3, 5 y 7 días.</p></div></details><details><summary>¿Se puede hacer la Pirinexus en 3 días?</summary><div><p>Sí, con etapas de unos 113 km: Girona–Molló, Molló–Castelló d'Empúries y Castelló d'Empúries–Girona. El primer día sube unos 1.450 m.</p></div></details><details><summary>¿Cuál es el punto más alto?</summary><div><p>El Coll d'Ares, a 1.510 m, en la frontera entre Molló y Prats de Molló.</p></div></details><details><summary>¿Qué bici hace falta para la Pirinexus?</summary><div><p>El consorcio recomienda una gravel, porque hay carretera y caminos de tierra. También sirve una híbrida o de trekking.</p></div></details><details><summary>¿Está señalizada?</summary><div><p>Sí. Según el consorcio, la Pirinexus está señalizada en todo el recorrido, y el track se puede descargar en su web.</p></div></details></div>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Otras rutas cerca de la Pirinexus</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p>El tramo de Olot a Girona y a Sant Feliu de Guíxols es la <a href=\"/rutas/ruta-del-carrilet/\">Ruta del Carrilet</a>. Si buscas algo más largo por el Pirineo, mira la <a href=\"/rutas/transpirenaica-en-bicicleta/\">Transpirenaica en bicicleta</a>. Tienes más ideas en las <a href=\"/rutas/mejores-rutas-en-espana-para-cicloturismo/\">rutas de cicloturismo en España</a>.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h2 id=\"bsv-fuentes\">Fuentes y última actualización</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p><strong>Última revisión:</strong> 28 de diciembre de 2026.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<ul><li>Consorci de les Vies Verdes de Girona (Ecovies de Girona): <a href=\"https://www.ecoviesdegirona.cat/pirinexus\" rel=\"noopener noreferrer\">la ruta Pirinexus</a> (340 km, firme y bici), los planes de <a href=\"https://www.ecoviesdegirona.cat/pirinexus/2-dies\" rel=\"noopener noreferrer\">2 días</a>, <a href=\"https://www.ecoviesdegirona.cat/pirinexus/4-dies\" rel=\"noopener noreferrer\">4 días</a> y <a href=\"https://www.ecoviesdegirona.cat/pirinexus/6-dies\" rel=\"noopener noreferrer\">6 días</a> (pueblos, km y puntos de interés) y las <a href=\"https://www.ecoviesdegirona.cat/preguntes-frequents\" rel=\"noopener noreferrer\">preguntas frecuentes</a> (bici, señalización, cobertura y puntos de autorreparación).</li><li>OpenStreetMap: traza de la ruta (relación 3570027), para el mapa, el perfil y los km y la subida de cada etapa.</li></ul>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Si has hecho la Pirinexus hace poco y algo ha cambiado, avísanos para actualizar la guía.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<p><strong>¿Preparando tu próxima ruta en bici?</strong></p>"
       }
     ]
   },
@@ -7719,7 +7791,7 @@
       },
       {
         "type": "html",
-        "value": "<table><thead><tr><th>Ruta</th><th>Distancia</th><th>Tipo</th><th>Plan de la guía</th></tr></thead><tbody><tr><td><a href=\"/rutas/donana-en-bicicleta/\">Doñana en bici</a></td><td>De 5,7 a 24,5 km</td><td>Carriles oficiales y playa</td><td>1 día por carril</td></tr><tr><td><a href=\"/rutas/senda-del-oso-en-bicicleta/\">Senda del Oso</a></td><td>Unos 34 km</td><td>Vía verde casi llana</td><td>1 día</td></tr><tr><td><a href=\"/rutas/via-verde-de-la-sierra/\">Vía Verde de la Sierra</a></td><td>36,5 km</td><td>Vía verde con túneles</td><td>1 día</td></tr><tr><td><a href=\"/rutas/via-verde-del-bidasoa/\">Vía Verde del Bidasoa</a></td><td>42 km</td><td>Vía verde junto al río</td><td>1 día</td></tr><tr><td><a href=\"/rutas/via-verde-del-tajuna/\">Vía Verde del Tajuña</a></td><td>66,67 km</td><td>Vía verde junto al río</td><td>1 o 2 días</td></tr><tr><td><a href=\"/rutas/via-verde-del-plazaola/\">Vía Verde del Plazaola</a></td><td>77 km</td><td>Vía verde con 53 túneles</td><td>1 o 2 días</td></tr><tr><td><a href=\"/rutas/ruta-del-carrilet/\">Ruta del Carrilet</a></td><td>93,7 km</td><td>Vía verde</td><td>En dos tramos</td></tr><tr><td><a href=\"/rutas/via-verde-ojos-negros/\">Vía Verde de Ojos Negros</a></td><td>221 km</td><td>Vía verde</td><td>3 etapas</td></tr><tr><td><a href=\"/rutas/camino-portugues-en-bicicleta/\">Camino Portugués</a></td><td>241,4 km desde Oporto</td><td>Camino de Santiago</td><td>3 a 5 días</td></tr><tr><td><a href=\"/rutas/camino-de-invierno-en-bicicleta/\">Camino de Invierno</a></td><td>266,1 km desde Ponferrada</td><td>Camino de Santiago por la Ribeira Sacra</td><td>4 o 5 días</td></tr><tr><td><a href=\"/rutas/camino-primitivo-en-bicicleta/\">Camino Primitivo</a></td><td>Unos 310 km desde Oviedo</td><td>Camino de Santiago de montaña</td><td>4 a 6 días</td></tr><tr><td><a href=\"/rutas/etapas-pirinexus/\">Pirinexus</a></td><td>360 km</td><td>Circular, terreno mixto</td><td>3 a 8 días</td></tr><tr><td><a href=\"/rutas/transnevada-en-bicicleta/\">Transnevada</a></td><td>429–453 km</td><td>Vuelta a Sierra Nevada</td><td>8 etapas</td></tr><tr><td><a href=\"/rutas/via-verde-santander-mediterraneo/\">Santander–Mediterráneo</a></td><td>535 km (unos 700 hasta el mar)</td><td>Camino Natural</td><td>10 días</td></tr><tr><td><a href=\"/rutas/ruta-montanas-vacias/\">Montañas Vacías</a></td><td>680 km</td><td>Bikepacking, circular</td><td>Varios días</td></tr><tr><td><a href=\"/rutas/camino-frances-en-bicicleta/\">Camino Francés</a></td><td>739,5 km desde Roncesvalles</td><td>Camino de Santiago</td><td>7 a 10 días</td></tr><tr><td><a href=\"/rutas/transpirenaica-en-bicicleta/\">Transpirenaica</a></td><td>720–1.125 km</td><td>Carretera, BTT o gravel</td><td>6 a 16 días</td></tr><tr><td><a href=\"/rutas/camino-del-norte-en-bicicleta/\">Camino del Norte</a></td><td>820,9 km desde Irún</td><td>Camino de Santiago por la costa</td><td>12 a 14 días</td></tr><tr><td><a href=\"/rutas/via-de-la-plata-en-bicicleta/\">Vía de la Plata</a></td><td>980 km</td><td>Camino histórico</td><td>15 días</td></tr><tr><td><a href=\"/rutas/camino-del-cid-en-bicicleta/\">Camino del Cid</a></td><td>1.485 km</td><td>Ruta señalizada</td><td>7 rutas, 25 etapas</td></tr><tr><td><a href=\"/rutas/transandalus-en-bicicleta/\">TransAndalus</a></td><td>2.188 km</td><td>BTT circular, sin señalizar</td><td>76 tramos</td></tr></tbody></table>"
+        "value": "<table><thead><tr><th>Ruta</th><th>Distancia</th><th>Tipo</th><th>Plan de la guía</th></tr></thead><tbody><tr><td><a href=\"/rutas/donana-en-bicicleta/\">Doñana en bici</a></td><td>De 5,7 a 24,5 km</td><td>Carriles oficiales y playa</td><td>1 día por carril</td></tr><tr><td><a href=\"/rutas/senda-del-oso-en-bicicleta/\">Senda del Oso</a></td><td>Unos 34 km</td><td>Vía verde casi llana</td><td>1 día</td></tr><tr><td><a href=\"/rutas/via-verde-de-la-sierra/\">Vía Verde de la Sierra</a></td><td>36,5 km</td><td>Vía verde con túneles</td><td>1 día</td></tr><tr><td><a href=\"/rutas/via-verde-del-bidasoa/\">Vía Verde del Bidasoa</a></td><td>42 km</td><td>Vía verde junto al río</td><td>1 día</td></tr><tr><td><a href=\"/rutas/via-verde-del-tajuna/\">Vía Verde del Tajuña</a></td><td>66,67 km</td><td>Vía verde junto al río</td><td>1 o 2 días</td></tr><tr><td><a href=\"/rutas/via-verde-del-plazaola/\">Vía Verde del Plazaola</a></td><td>77 km</td><td>Vía verde con 53 túneles</td><td>1 o 2 días</td></tr><tr><td><a href=\"/rutas/ruta-del-carrilet/\">Ruta del Carrilet</a></td><td>93,7 km</td><td>Vía verde</td><td>En dos tramos</td></tr><tr><td><a href=\"/rutas/via-verde-ojos-negros/\">Vía Verde de Ojos Negros</a></td><td>221 km</td><td>Vía verde</td><td>3 etapas</td></tr><tr><td><a href=\"/rutas/camino-portugues-en-bicicleta/\">Camino Portugués</a></td><td>241,4 km desde Oporto</td><td>Camino de Santiago</td><td>3 a 5 días</td></tr><tr><td><a href=\"/rutas/camino-de-invierno-en-bicicleta/\">Camino de Invierno</a></td><td>266,1 km desde Ponferrada</td><td>Camino de Santiago por la Ribeira Sacra</td><td>4 o 5 días</td></tr><tr><td><a href=\"/rutas/camino-primitivo-en-bicicleta/\">Camino Primitivo</a></td><td>Unos 310 km desde Oviedo</td><td>Camino de Santiago de montaña</td><td>4 a 6 días</td></tr><tr><td><a href=\"/rutas/etapas-pirinexus/\">Pirinexus</a></td><td>340 km</td><td>Circular, terreno mixto</td><td>2 a 7 días</td></tr><tr><td><a href=\"/rutas/transnevada-en-bicicleta/\">Transnevada</a></td><td>429–453 km</td><td>Vuelta a Sierra Nevada</td><td>8 etapas</td></tr><tr><td><a href=\"/rutas/via-verde-santander-mediterraneo/\">Santander–Mediterráneo</a></td><td>535 km (unos 700 hasta el mar)</td><td>Camino Natural</td><td>10 días</td></tr><tr><td><a href=\"/rutas/ruta-montanas-vacias/\">Montañas Vacías</a></td><td>680 km</td><td>Bikepacking, circular</td><td>Varios días</td></tr><tr><td><a href=\"/rutas/camino-frances-en-bicicleta/\">Camino Francés</a></td><td>739,5 km desde Roncesvalles</td><td>Camino de Santiago</td><td>7 a 10 días</td></tr><tr><td><a href=\"/rutas/transpirenaica-en-bicicleta/\">Transpirenaica</a></td><td>720–1.125 km</td><td>Carretera, BTT o gravel</td><td>6 a 16 días</td></tr><tr><td><a href=\"/rutas/camino-del-norte-en-bicicleta/\">Camino del Norte</a></td><td>820,9 km desde Irún</td><td>Camino de Santiago por la costa</td><td>12 a 14 días</td></tr><tr><td><a href=\"/rutas/via-de-la-plata-en-bicicleta/\">Vía de la Plata</a></td><td>980 km</td><td>Camino histórico</td><td>15 días</td></tr><tr><td><a href=\"/rutas/camino-del-cid-en-bicicleta/\">Camino del Cid</a></td><td>1.485 km</td><td>Ruta señalizada</td><td>7 rutas, 25 etapas</td></tr><tr><td><a href=\"/rutas/transandalus-en-bicicleta/\">TransAndalus</a></td><td>2.188 km</td><td>BTT circular, sin señalizar</td><td>76 tramos</td></tr></tbody></table>"
       },
       {
         "type": "html",
@@ -7811,7 +7883,7 @@
       },
       {
         "type": "html",
-        "value": "<h3><a href=\"/rutas/etapas-pirinexus/\">Pirinexus</a></h3><p>Circuito de 360 km entre Cataluña y Francia, con unos 3.600 m de desnivel. Mezcla vías verdes, caminos rurales y carreteras secundarias. <a href=\"/rutas/etapas-pirinexus/\">Ver la guía</a>.</p>"
+        "value": "<h3><a href=\"/rutas/etapas-pirinexus/\">Pirinexus</a></h3><p>Vuelta de 340 km entre Girona y el Vallespir por el Coll d'Ares (1.510 m). Mezcla vías verdes, pistas y carreteras secundarias, en 2 a 7 días. <a href=\"/rutas/etapas-pirinexus/\">Ver la guía</a>.</p>"
       },
       {
         "type": "html",

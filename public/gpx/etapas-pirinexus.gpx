@@ -1,11 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="Bikesunrise" xmlns="http://www.topografix.com/GPX/1/1">
   <metadata>
-    <name>Etapas Pirinexus</name>
+    <name>Etapas de la Pirinexus en bici: en 3, 4, 5 o 6 días y mapa</name>
     <desc>Traza de OpenStreetMap (© colaboradores de OpenStreetMap, ODbL). Altitudes: EU-DEM vía OpenTopoData. Bikesunrise.</desc>
     <copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
   </metadata>
-  <trk><name>Etapas Pirinexus</name><trkseg>
+  <trk><name>Etapas de la Pirinexus en bici: en 3, 4, 5 o 6 días y mapa</name><trkseg>
       <trkpt lat="41.79225" lon="3.0469"><ele>24</ele></trkpt>
       <trkpt lat="41.79009" lon="3.04467"><ele>26</ele></trkpt>
       <trkpt lat="41.79025" lon="3.04372"><ele>26</ele></trkpt>
