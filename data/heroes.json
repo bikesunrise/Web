@@ -237,7 +237,7 @@
   "src": "/images/heroes/rutas-via-verde-santander-mediterraneo.webp",
   "credito": "Thomas Holbach · CC BY-SA 4.0 · Wikimedia Commons",
   "enlace": "https://commons.wikimedia.org/wiki/File:EstacionDePenahorada.jpg",
-  "alt": "Antigua estación de Peñahorada y la Vía Verde Santander-Mediterráneo, al norte de Burgos"
+  "alt": "The former station building of Peñahorada station, located south of the village of the same name on the now-defunct Santander-Mediterráneo r"
  },
  "/seguros/codigo-descuento-heymondo": {
   "src": "/images/heroes/seguros-codigo-descuento-heymondo.webp",
@@ -436,5 +436,65 @@
   "credito": "Pablo Pereira González · CC BY-SA 4.0 · Wikimedia Commons",
   "enlace": "https://commons.wikimedia.org/wiki/File:Atardecer_en_Las_M%C3%A9dulas_2.jpg",
   "alt": "Atardecer en Las Médulas, en el comienzo del Camino de Invierno"
+ },
+ "/resenas/garmin-inreach-mini-2-opiniones": {
+  "src": "/images/heroes/resenas-garmin-inreach-mini-2-opiniones.webp",
+  "credito": "Diego Delso · CC BY-SA 4.0 · Wikimedia Commons",
+  "enlace": "https://commons.wikimedia.org/wiki/File:Bardenas_Reales,_Navarra,_Espa%C3%B1a,_2015-01-06,_DD_03.JPG",
+  "alt": "Bardenas Reales, Navarre, Spain"
+ },
+ "/resenas/garmin-edge-explore-2-opiniones": {
+  "src": "/images/heroes/resenas-garmin-edge-explore-2-opiniones.webp",
+  "credito": "Mongolo1984 · CC BY-SA 4.0 · Wikimedia Commons",
+  "enlace": "https://commons.wikimedia.org/wiki/File:Camino_de_San_Salvador,_Puerto_de_Pajares_02.jpg",
+  "alt": "Camino de San Salvador_tappa da Poladura de la Tercia a Pajares"
+ },
+ "/resenas/igpsport-bsc500-opiniones": {
+  "src": "/images/heroes/resenas-igpsport-bsc500-opiniones.webp",
+  "credito": "M. Martin Vicente · CC BY-SA 4.0 · Wikimedia Commons",
+  "enlace": "https://commons.wikimedia.org/wiki/File:Camino_rural_castellano.jpg",
+  "alt": "Tierras de Valladolid, camino rural, Castilla y León"
+ },
+ "/resenas/anker-power-bank-20000-87w-opiniones": {
+  "src": "/images/heroes/resenas-anker-power-bank-20000-87w-opiniones.webp",
+  "credito": "Paxson Woelber · CC BY-SA 4.0 · Wikimedia Commons",
+  "enlace": "https://commons.wikimedia.org/wiki/File:Camping_above_the_clouds_at_Rinjani.jpg",
+  "alt": "The Rinjani hike is a popular offering for tourists visiting Bali, with guided overnight hikes that lead to the crater rim and beyond."
+ },
+ "/resenas/sawyer-squeeze-opiniones": {
+  "src": "/images/heroes/resenas-sawyer-squeeze-opiniones.webp",
+  "credito": "Sotos · CC BY-SA 4.0 · Wikimedia Commons",
+  "enlace": "https://commons.wikimedia.org/wiki/File:Pont_de_Esterre_(Hautes-Pyr%C3%A9n%C3%A9es)_sur_le_Bastan_1.jpg",
+  "alt": "Pont d'Esterre (Hautes-Pyrénées) sur le Bastan"
+ },
+ "/resenas/msr-pocketrocket-2-opiniones": {
+  "src": "/images/heroes/resenas-msr-pocketrocket-2-opiniones.webp",
+  "credito": "Vyacheslav Argenberg · CC BY 4.0 · Wikimedia Commons",
+  "enlace": "https://commons.wikimedia.org/wiki/File:Ergaki,_Campsite,_camping_equipment,_outdoor_gear_in_the_wild,_Sayan_Mountains,_Siberia,_Russia.jpg",
+  "alt": "Campsite, camping equipment, outdoor gear in the wild. 7 kg of outdoor gear + 7 kg of dry food = 14 days in wild taiga + 300 kms covered. Er"
+ },
+ "/resenas/rockbros-multiherramienta-16-en-1-opiniones": {
+  "src": "/images/heroes/resenas-rockbros-multiherramienta-16-en-1-opiniones.webp",
+  "credito": "Ganesh Mohan T · CC BY-SA 4.0 · Wikimedia Commons",
+  "enlace": "https://commons.wikimedia.org/wiki/File:A_Bicycle_repair_man_in_Alappuzha.jpg",
+  "alt": "A bicycle repair man repairing bicycle in Alappuzha."
+ },
+ "/resenas/abus-bordo-6000k-opiniones": {
+  "src": "/images/heroes/resenas-abus-bordo-6000k-opiniones.webp",
+  "credito": "Luis Miguel Bugallo Sánchez · CC BY-SA 4.0 · Wikimedia Commons",
+  "enlace": "https://commons.wikimedia.org/wiki/File:2026._Aparcamento_para_bicicletas._R%C3%BAa_Clara_Campoamor._Santiago_de_Compostela.jpg",
+  "alt": "Bicycle parking, Clara Campoamor Street, Santiago de Compostela, Galicia (Spain). The wall at the back is Daniel Castelao Intermodal Station"
+ },
+ "/resenas/lamicall-soporte-movil-bicicleta-opiniones": {
+  "src": "/images/heroes/resenas-lamicall-soporte-movil-bicicleta-opiniones.webp",
+  "credito": "David Smith · CC BY-SA 2.0 · Wikimedia Commons",
+  "enlace": "https://commons.wikimedia.org/wiki/File:River,_railway_and_cycle_track,_Lympstone_-_geograph.org.uk_-_6816892.jpg",
+  "alt": "River, railway and cycle track, Lympstone"
+ },
+ "/resenas/glangeh-luces-bicicleta-opiniones": {
+  "src": "/images/heroes/resenas-glangeh-luces-bicicleta-opiniones.webp",
+  "credito": "Michael Dibb · CC BY-SA 2.0 · Wikimedia Commons",
+  "enlace": "https://commons.wikimedia.org/wiki/File:Two_Tunnels_Greenway_-_geograph.org.uk_-_5813500.jpg",
+  "alt": "Two Tunnels Greenway"
  }
 }
