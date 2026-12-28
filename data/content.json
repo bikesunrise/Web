@@ -19150,6 +19150,74 @@
       },
       {
         "type": "html",
+        "value": "<h2>Cómo funciona la suscripción</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p>El aparato solo habla con los satélites si tienes un plan activo. Garmin simplificó sus planes en 2024: ahora todos son mes a mes, con un compromiso mínimo de 30 días. La diferencia entre ellos es cuántos mensajes incluyen.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<table><thead><tr><th>Plan</th><th>Mensajes de texto al mes</th><th>SOS</th></tr></thead><tbody><tr><td>Essential</td><td>50</td><td>Ilimitado</td></tr><tr><td>Standard</td><td>150</td><td>Ilimitado</td></tr><tr><td>Premium</td><td>Ilimitados</td><td>Ilimitado</td></tr></tbody></table>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Datos del soporte de Garmin (<a href=\"https://support.garmin.com/es-ES/?faq=dIcJ5x23lc7ytUf8TlC0MA\" target=\"_blank\" rel=\"noopener\">mensajes incluidos</a> y <a href=\"https://support.garmin.com/es-ES/?faq=QK8DnECaKb0JVz1ep2zKI6\" target=\"_blank\" rel=\"noopener\">SOS en todos los planes</a>). Los mensajes que pasan de lo incluido en tu plan se cobran aparte.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<div class=\"bs-caja bs-caja--consejo\"><p class=\"bs-caja-t\"><i class=\"bs-i\" data-i=\"consejo\"></i>Paga solo los meses que viajas</p><p>Desde el 5 de junio de 2025 puedes <a href=\"https://support.garmin.com/es-ES/?faq=gZRPJT2F4l3kG6vrZEpM8A\" target=\"_blank\" rel=\"noopener\">suspender el servicio hasta 12 meses</a> sin pagar otra vez la activación. Actívalo unos días antes del viaje, pruébalo en casa y suspéndelo al volver.</p></div>"
+      },
+      {
+        "type": "html",
+        "value": "<h3>Qué plan elegir para un viaje en bici</h3>"
+      },
+      {
+        "type": "html",
+        "value": "<ul><li><strong>Essential</strong>: si solo quieres el SOS, el seguimiento y un par de mensajes al día para decir que estás bien.</li><li><strong>Standard</strong>: si viajas varias semanas y quieres escribir a diario a casa.</li><li><strong>Premium</strong>: si vas a pasar mucho tiempo sin cobertura móvil y lo usarás como tu única forma de comunicarte.</li></ul>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Qué pasa cuando pulsas SOS</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<ol><li>Levanta la tapa del botón SOS y mantenlo pulsado hasta que empiece la cuenta atrás.</li><li>El aparato envía tu posición a Garmin Response, que tiene personal las 24 horas.</li><li>Te escriben para saber qué ha pasado. Contesta con lo esencial: qué ocurre, cuántas personas sois y si hay heridos.</li><li>Garmin Response avisa a los servicios de emergencia de la zona y a tus contactos de emergencia.</li><li>Deja el aparato con vista al cielo y encendido hasta que llegue la ayuda.</li></ol>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Si lo pulsas sin querer, cancela el SOS desde el propio aparato y escribe al centro para explicar que fue un error.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Cómo llevarlo en la bici</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Para que vea los satélites necesita cielo abierto. Lo mejor es llevarlo arriba, nunca al fondo de una alforja:</p>"
+      },
+      {
+        "type": "html",
+        "value": "<ul><li>Enganchado con el mosquetón a una correa de la bolsa de manillar.</li><li>En el bolsillo exterior de la bolsa de cuadro o de tubo superior.</li><li>En la correa del hombro de la mochila, si llevas una.</li></ul>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Así, además, lo tienes a mano si te caes y no puedes llegar a la bici.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>inReach o el SOS por satélite del móvil</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Algunos móviles recientes ya pueden enviar un aviso de emergencia por satélite. Es útil, pero cambia mucho según el modelo y el país. Comprueba en la web del fabricante si tu móvil lo tiene y dónde funciona. El inReach va más allá: usa una red global, te deja escribir a quien quieras y comparte tu recorrido en tiempo real. Además, su batería dura días, mientras que el móvil la gastas navegando.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<div class=\"bs-caja bs-caja--consejo\"><p class=\"bs-caja-t\"><i class=\"bs-i\" data-i=\"ficha\"></i>Antes de comprar, comprueba</p><ul><li>¿Vas a pasar horas o días sin cobertura móvil? Si no, quizá no lo necesites.</li><li>¿Estás dispuesto a pagar una suscripción los meses que viajes?</li><li>¿Tu móvil ya tiene SOS por satélite en los países a los que vas? Compruébalo antes.</li><li>¿Viajas a un país que regula estos aparatos? Garmin avisa de que en algunos se limitan o se prohíben.</li><li>¿Quieres que tu familia vea tu recorrido? Entonces te interesa el seguimiento, incluido en todos los planes.</li></ul></div>"
+      },
+      {
+        "type": "html",
         "value": "<h2>Lo mejor y lo peor</h2>"
       },
       {
@@ -19182,11 +19250,11 @@
       },
       {
         "type": "html",
-        "value": "<div class=\"bs-faq\"><details><summary>¿El inReach Mini 2 funciona sin suscripción?</summary><div><p>No. Para usar los satélites Iridium necesitas una suscripción activa. Sin ella solo sirve como brújula y para TracBack.</p></div></details><details><summary>¿Cuánto dura la batería?</summary><div><p>Hasta 14 días con seguimiento cada 10 minutos y hasta 20 en modo ahorro, según Garmin.</p></div></details><details><summary>¿Sirve para navegar?</summary><div><p>Solo para volver por el mismo camino (TracBack) y orientarte con la brújula. Para seguir una ruta usa un GPS de bici o el móvil.</p></div></details><details><summary>¿Qué pasa al pulsar SOS?</summary><div><p>Garmin Response recibe tu posición y te escribe para saber qué pasa. Coordinan la ayuda con los servicios de emergencia.</p></div></details><details><summary>¿Lo necesito en España?</summary><div><p>En rutas con pueblos y cobertura, casi nunca. En bikepacking por zonas despobladas o en montaña, sí ayuda.</p></div></details></div>"
+        "value": "<div class=\"bs-faq\"><details><summary>¿El inReach Mini 2 funciona sin suscripción?</summary><div><p>No. Para usar los satélites Iridium necesitas una suscripción activa. Sin ella solo sirve como brújula y para TracBack.</p></div></details><details><summary>¿Cuánto dura la batería?</summary><div><p>Hasta 14 días con seguimiento cada 10 minutos y hasta 20 en modo ahorro, según Garmin.</p></div></details><details><summary>¿Sirve para navegar?</summary><div><p>Solo para volver por el mismo camino (TracBack) y orientarte con la brújula. Para seguir una ruta usa un GPS de bici o el móvil.</p></div></details><details><summary>¿Qué pasa al pulsar SOS?</summary><div><p>Garmin Response recibe tu posición y te escribe para saber qué pasa. Coordinan la ayuda con los servicios de emergencia.</p></div></details><details><summary>¿Lo necesito en España?</summary><div><p>En rutas con pueblos y cobertura, casi nunca. En bikepacking por zonas despobladas o en montaña, sí ayuda.</p></div></details><details><summary>¿Puedo pagar solo los meses que viajo?</summary><div><p>Sí. Desde junio de 2025 Garmin permite suspender el servicio hasta 12 meses sin volver a pagar la activación.</p></div></details><details><summary>¿Cuántos mensajes incluye cada plan?</summary><div><p>Essential, 50 mensajes de texto al mes; Standard, 150; Premium, ilimitados. El SOS es ilimitado en todos.</p></div></details><details><summary>¿Dónde lo llevo en la bici?</summary><div><p>Arriba y con cielo abierto: enganchado a la bolsa de manillar o en un bolsillo exterior. Al fondo de una alforja pierde señal.</p></div></details></div>"
       },
       {
         "type": "html",
-        "value": "<div class=\"bs-caja bs-caja--consejo\"><p class=\"bs-caja-t\"><i class=\"bs-i\" data-i=\"consejo\"></i>Fuentes</p><p><a href=\"https://www.garmin.com/es-ES/p/765374/\" target=\"_blank\" rel=\"noopener\">Garmin inReach Mini 2</a> y fichas de Amazon.es B09PSKG7C3, B09RQZLZ4S y B0G4RST8LV, consultadas el 28/12/2026. No ponemos precios porque cambian a menudo.</p></div>"
+        "value": "<div class=\"bs-caja bs-caja--consejo\"><p class=\"bs-caja-t\"><i class=\"bs-i\" data-i=\"consejo\"></i>Fuentes</p><p><a href=\"https://www.garmin.com/es-ES/p/765374/\" target=\"_blank\" rel=\"noopener\">Garmin inReach Mini 2</a> y fichas de Amazon.es B09PSKG7C3, B09RQZLZ4S y B0G4RST8LV, consultadas el 28/12/2026. Planes y SOS: <a href=\"https://support.garmin.com/es-ES/?faq=nVmBNWZg1v3zNcPXlBnlI8\" target=\"_blank\" rel=\"noopener\">soporte de Garmin</a>. No ponemos precios porque cambian a menudo.</p></div>"
       }
     ]
   },
@@ -19268,6 +19336,62 @@
       },
       {
         "type": "html",
+        "value": "<h2>Cómo cargar una ruta de la web, paso a paso</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<ol><li>Descarga el GPX de la guía que vas a hacer, por ejemplo la de la <a href=\"/rutas/via-de-la-plata-en-bicicleta/\">Vía de la Plata</a>.</li><li>Entra en Garmin Connect desde el ordenador y ve a Entrenamiento y planificación, Recorridos.</li><li>Pulsa Importar, elige el archivo y guarda el recorrido.</li><li>Envíalo al Edge. Se pasa por la app del móvil o por cable.</li><li>En el Edge, abre Navegación, Recorridos, elige el tuyo y pulsa para salir.</li></ol>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Si planificas en Komoot o Strava, puedes conectar esas cuentas con Garmin Connect y los recorridos llegan solos al GPS.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Pantallas de datos que sirven para viajar</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p>El Edge trae pantallas pensadas para entrenar. En un viaje te interesan otros datos. Estos campos están en el manual y conviene ponerlos juntos en una pantalla:</p>"
+      },
+      {
+        "type": "html",
+        "value": "<table><thead><tr><th>Campo</th><th>Para qué sirve en un viaje</th></tr></thead><tbody><tr><td>Distancia al destino</td><td>Saber cuánto falta para el pueblo donde duermes</td></tr><tr><td>Tiempo al destino</td><td>Calcular si llegas antes de que cierre la tienda o el albergue</td></tr><tr><td>Puesta de sol</td><td>Decidir si sigues o paras a buscar sitio para dormir</td></tr><tr><td>Ascenso al siguiente punto</td><td>Cuánto queda de subida hasta la próxima referencia</td></tr><tr><td>Pendiente</td><td>Dosificar en las rampas con la bici cargada</td></tr><tr><td>Nivel de batería</td><td>Saber si tendrás que cargar esta noche</td></tr><tr><td>Temperatura máxima y mínima de 24 h</td><td>Prever el frío de la noche</td></tr></tbody></table>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Lista de campos según el <a href=\"https://www8.garmin.com/manuals/webhelp/GUID-E67DE53E-5B08-4903-9767-F58973BC1829/EN-US/index.html\" target=\"_blank\" rel=\"noopener\">manual del Edge Explore 2</a>.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Cómo alargar la batería</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p>El manual explica un modo de ahorro con tres ajustes. Se activa en el menú, Ahorro de batería:</p>"
+      },
+      {
+        "type": "html",
+        "value": "<ul><li><strong>Reducir la retroiluminación</strong>: la pantalla gasta mucho; de día casi no hace falta.</li><li><strong>Ocultar el mapa</strong>: el GPS sigue avisando de cada giro aunque no veas el mapa.</li><li><strong>Sistemas de satélites</strong>: usar menos sistemas gasta menos, a cambio de algo de precisión.</li></ul>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Con el modo activado, la parte de arriba de la pantalla te dice cuántas horas de batería te quedan.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>La detección de incidentes depende del móvil</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Si el Edge detecta una caída, envía tu posición a tus contactos de emergencia. Para hacerlo usa el móvil emparejado y su cobertura. En una zona sin cobertura, el aviso no sale. Si ruedas a menudo por sitios así, la solución es un comunicador por satélite como el <a href=\"/resenas/garmin-inreach-mini-2-opiniones/\">inReach Mini 2</a>, que además se puede controlar desde el Edge.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<div class=\"bs-caja bs-caja--consejo\"><p class=\"bs-caja-t\"><i class=\"bs-i\" data-i=\"ficha\"></i>Antes de comprar, comprueba</p><ul><li>¿Cuántas horas pedaleas al día y cada cuánto podrás cargar? Con 16 horas de ficha, cargarás a menudo.</li><li>¿Ya usas Garmin Connect, un radar Varia o un inReach? Entonces el ecosistema suma.</li><li>¿Quieres datos de entrenamiento? Este modelo apenas los tiene; está pensado para navegar.</li><li>¿Planificas en Komoot o Strava? Funciona con los dos a través de Garmin Connect.</li><li>¿Montas en e-bike? Mira la versión con soporte de alimentación.</li></ul></div>"
+      },
+      {
+        "type": "html",
         "value": "<h2>Lo mejor y lo peor</h2>"
       },
       {
@@ -19300,11 +19424,11 @@
       },
       {
         "type": "html",
-        "value": "<div class=\"bs-faq\"><details><summary>¿Cuánto dura la batería del Edge Explore 2?</summary><div><p>Hasta 16 horas según la ficha técnica de Garmin, con modo de ahorro para alargarla.</p></div></details><details><summary>¿Trae mapas de España?</summary><div><p>Trae mapas TopoActive de ciclismo de la región donde lo compras. Puedes cambiar o añadir regiones desde la app de Garmin.</p></div></details><details><summary>¿Puedo cargar un GPX?</summary><div><p>Sí. Lo importas en Garmin Connect u otra app compatible y lo envías al GPS.</p></div></details><details><summary>¿Se puede cargar mientras pedaleas?</summary><div><p>Sí, con una batería externa por cable o con la versión con soporte de alimentación para e-bikes.</p></div></details><details><summary>¿Sirve para bikepacking?</summary><div><p>Sí, para navegar. Para días largos sin enchufe lleva una batería externa.</p></div></details></div>"
+        "value": "<div class=\"bs-faq\"><details><summary>¿Cuánto dura la batería del Edge Explore 2?</summary><div><p>Hasta 16 horas según la ficha técnica de Garmin, con modo de ahorro para alargarla.</p></div></details><details><summary>¿Trae mapas de España?</summary><div><p>Trae mapas TopoActive de ciclismo de la región donde lo compras. Puedes cambiar o añadir regiones desde la app de Garmin.</p></div></details><details><summary>¿Puedo cargar un GPX?</summary><div><p>Sí. Lo importas en Garmin Connect u otra app compatible y lo envías al GPS.</p></div></details><details><summary>¿Se puede cargar mientras pedaleas?</summary><div><p>Sí, con una batería externa por cable o con la versión con soporte de alimentación para e-bikes.</p></div></details><details><summary>¿Sirve para bikepacking?</summary><div><p>Sí, para navegar. Para días largos sin enchufe lleva una batería externa.</p></div></details><details><summary>¿Funciona la detección de incidentes sin cobertura?</summary><div><p>No. El Edge envía el aviso a través del móvil emparejado. Sin cobertura móvil no puede avisar a nadie.</p></div></details><details><summary>¿Qué datos pongo en pantalla para viajar?</summary><div><p>Distancia y tiempo al destino, puesta de sol, ascenso al siguiente punto, pendiente y nivel de batería.</p></div></details></div>"
       },
       {
         "type": "html",
-        "value": "<div class=\"bs-caja bs-caja--consejo\"><p class=\"bs-caja-t\"><i class=\"bs-i\" data-i=\"consejo\"></i>Fuentes</p><p><a href=\"https://www.garmin.com/es-ES/p/802162/\" target=\"_blank\" rel=\"noopener\">Garmin Edge Explore 2</a>, <a href=\"https://www.igpsport.com/product/bsc500\" target=\"_blank\" rel=\"noopener\">iGPSPORT BSC500</a> y ficha de Amazon.es B0B56Q5VCY, consultadas el 28/12/2026. No ponemos precios porque cambian a menudo.</p></div>"
+        "value": "<div class=\"bs-caja bs-caja--consejo\"><p class=\"bs-caja-t\"><i class=\"bs-i\" data-i=\"consejo\"></i>Fuentes</p><p><a href=\"https://www.garmin.com/es-ES/p/802162/\" target=\"_blank\" rel=\"noopener\">Garmin Edge Explore 2</a>, <a href=\"https://www.igpsport.com/product/bsc500\" target=\"_blank\" rel=\"noopener\">iGPSPORT BSC500</a> y ficha de Amazon.es B0B56Q5VCY, consultadas el 28/12/2026. Uso y batería: <a href=\"https://www8.garmin.com/manuals/webhelp/GUID-E67DE53E-5B08-4903-9767-F58973BC1829/EN-US/index.html\" target=\"_blank\" rel=\"noopener\">manual del Edge Explore 2</a>. No ponemos precios porque cambian a menudo.</p></div>"
       }
     ]
   },
@@ -19378,6 +19502,66 @@
       },
       {
         "type": "html",
+        "value": "<h2>Cómo pasar una ruta al BSC500</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Tienes tres caminos, según dónde planifiques:</p>"
+      },
+      {
+        "type": "html",
+        "value": "<ul><li><strong>App de iGPSPORT</strong>: planificas en el móvil y sincronizas con el GPS por Bluetooth.</li><li><strong>Komoot o Strava</strong>: vinculas la cuenta en la app de iGPSPORT y tus rutas pasan al GPS.</li><li><strong>Un archivo de ruta</strong>: importas el GPX, por ejemplo el de una de nuestras <a href=\"/rutas/\">guías de rutas</a>.</li></ul>"
+      },
+      {
+        "type": "html",
+        "value": "<ol><li>Empareja el BSC500 con la app de iGPSPORT la primera vez, en casa.</li><li>Importa el GPX o elige la ruta de Komoot.</li><li>Sincroniza y comprueba que la ruta aparece en el GPS antes de salir.</li><li>En ruta, si te desvías, recalcula el camino solo. Si paras, puedes continuar la misma actividad.</li></ol>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Qué significa «doble frecuencia L1+L5»</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Cada satélite emite en varias frecuencias. Los GPS normales escuchan una. El BSC500 escucha dos, L1 y L5, y usa los cinco grandes sistemas: GPS, BeiDou, GLONASS, Galileo y QZSS.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<p>En la práctica se nota donde la señal rebota o se corta: en desfiladeros, en bosques densos y entre edificios altos. El track sale más limpio y el aviso de giro llega en su sitio.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Con qué se conecta</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Según su ficha de Amazon, se conecta con:</p>"
+      },
+      {
+        "type": "html",
+        "value": "<ul><li>Bandas de pulso, sensores de cadencia y velocidad y medidores de potencia.</li><li>Luces traseras con radar y luces inteligentes.</li><li>Cambios electrónicos Di2 y bicis eléctricas.</li><li>Cámaras como DJI o Insta360, para controlarlas desde el GPS.</li></ul>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>La batería en días de viaje</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<table><thead><tr><th>Horas en ruta al día</th><th>Días con una carga (25 h)</th></tr></thead><tbody><tr><td>5 horas</td><td>Unos 5 días</td></tr><tr><td>7 horas</td><td>Unos 3 días</td></tr><tr><td>10 horas</td><td>Unos 2 días</td></tr></tbody></table>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Cálculo sobre las 25 horas de la ficha. El frío, el brillo de la pantalla y los sensores conectados la reducen, así que cuenta con algo menos.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<div class=\"bs-caja bs-caja--consejo\"><p class=\"bs-caja-t\"><i class=\"bs-i\" data-i=\"consejo\"></i>Guarda las juntas tóricas</p><p>La caja trae dos juntas tóricas para el soporte. Son las gomas que lo sujetan al manillar. Lleva la de repuesto en la bolsa de herramientas: si se rompe una en ruta, el GPS queda suelto.</p></div>"
+      },
+      {
+        "type": "html",
+        "value": "<div class=\"bs-caja bs-caja--consejo\"><p class=\"bs-caja-t\"><i class=\"bs-i\" data-i=\"ficha\"></i>Antes de comprar, comprueba</p><ul><li>¿La batería es tu prioridad? Con 25 horas, es de lo mejor en su gama.</li><li>¿Necesitas buscar gasolineras, fuentes o alojamientos desde el GPS? No tiene navegación a puntos de interés.</li><li>¿Planificas en Komoot o Strava? Se sincroniza con los dos.</li><li>¿Tienes ya sensores o radar? Comprueba que son compatibles con Bluetooth o ANT+.</li><li>¿Te importa que sea un modelo nuevo, con pocas opiniones todavía?</li></ul></div>"
+      },
+      {
+        "type": "html",
         "value": "<h2>Lo mejor y lo peor</h2>"
       },
       {
@@ -19410,7 +19594,7 @@
       },
       {
         "type": "html",
-        "value": "<div class=\"bs-faq\"><details><summary>¿Cuánto dura la batería del BSC500?</summary><div><p>Hasta 25 horas según iGPSPORT, y se carga en unas 2 horas por USB-C.</p></div></details><details><summary>¿Tiene mapas?</summary><div><p>Sí, con navegación giro a giro y avisos por voz. Si te sales, recalcula la ruta aunque no tengas conexión.</p></div></details><details><summary>¿Funciona con Komoot?</summary><div><p>Sí. Puedes sincronizar rutas de Komoot y subir tus actividades a Strava, Komoot y TrainingPeaks.</p></div></details><details><summary>¿Es resistente al agua?</summary><div><p>Tiene protección IPX7: aguanta lluvia y salpicaduras sin problema.</p></div></details><details><summary>¿Qué le falta frente a un Garmin?</summary><div><p>Navegación a puntos de interés, detección de incidentes y un ecosistema de accesorios tan amplio.</p></div></details></div>"
+        "value": "<div class=\"bs-faq\"><details><summary>¿Cuánto dura la batería del BSC500?</summary><div><p>Hasta 25 horas según iGPSPORT, y se carga en unas 2 horas por USB-C.</p></div></details><details><summary>¿Tiene mapas?</summary><div><p>Sí, con navegación giro a giro y avisos por voz. Si te sales, recalcula la ruta aunque no tengas conexión.</p></div></details><details><summary>¿Funciona con Komoot?</summary><div><p>Sí. Puedes sincronizar rutas de Komoot y subir tus actividades a Strava, Komoot y TrainingPeaks.</p></div></details><details><summary>¿Es resistente al agua?</summary><div><p>Tiene protección IPX7: aguanta lluvia y salpicaduras sin problema.</p></div></details><details><summary>¿Qué le falta frente a un Garmin?</summary><div><p>Navegación a puntos de interés, detección de incidentes y un ecosistema de accesorios tan amplio.</p></div></details><details><summary>¿Qué sistemas de satélites usa?</summary><div><p>GPS, BeiDou, GLONASS, Galileo y QZSS, con doble frecuencia L1+L5.</p></div></details><details><summary>¿Puedo seguir una ruta de Komoot?</summary><div><p>Sí. Vinculas Komoot en la app de iGPSPORT y la ruta se sincroniza con el GPS.</p></div></details></div>"
       },
       {
         "type": "html",
@@ -19488,6 +19672,58 @@
       },
       {
         "type": "html",
+        "value": "<h2>Cuánta energía lleva de verdad</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Los mAh engañan, porque dependen de la tensión. Lo que cuenta es la energía, en vatios hora (Wh). Para pasar de uno a otro se multiplica por la tensión de las celdas, que en las de litio es de 3,6 V:</p>"
+      },
+      {
+        "type": "html",
+        "value": "<p><strong>20.000 mAh × 3,6 V = 72 Wh.</strong></p>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Para saber cuántas veces carga tu móvil o tu GPS, divide esos 72 Wh entre la capacidad en Wh de su batería, que viene en su ficha técnica. Cuenta siempre con menos: parte de la energía se pierde en calor al cargar.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>En el avión: lo que cambia en 2027</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Con 72 Wh, esta batería está por debajo del límite de 100 Wh que fija la <a href=\"https://www.iata.org/en/youandiata/travelers/batteries/\" target=\"_blank\" rel=\"noopener\">IATA</a>. Estas son las reglas:</p>"
+      },
+      {
+        "type": "html",
+        "value": "<ul><li>Va siempre en la cabina. Nunca en la maleta facturada ni en la caja de la bici.</li><li>Desde el 1 de enero de 2027, cada pasajero puede llevar como máximo dos baterías externas.</li><li>No se pueden recargar durante el vuelo.</li><li>Las de más de 100 Wh quedan prohibidas desde esa fecha.</li><li>Cada aerolínea puede ser más estricta: míralo antes de volar.</li></ul>"
+      },
+      {
+        "type": "html",
+        "value": "<div class=\"bs-caja bs-caja--aviso\"><p class=\"bs-caja-t\"><i class=\"bs-i\" data-i=\"aviso\"></i>Si viajas con la bici en caja</p><p>Saca la batería de la bolsa de cuadro antes de embalar la bici. Dentro de la caja facturada no está permitida y te la pueden retirar.</p></div>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Cómo cargarlo todo en una noche con enchufe</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<ol><li>Carga primero la batería externa con un cargador de 65 W: es lo que más tarda, unas 1,5 horas.</li><li>Mientras, enchufa a la batería el móvil y el GPS. Reparte 87 W entre tres aparatos.</li><li>Deja las luces y el comunicador para el final: gastan poco y cargan rápido.</li><li>Por la mañana, sal con todo lleno y la batería como reserva para la etapa.</li></ol>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Dónde llevarla en la bici</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<ul><li>En la bolsa de cuadro: el peso va bajo y en el centro, y el cable llega al manillar.</li><li>Protegida del agua: no es una batería estanca.</li><li>Lejos del sol directo: las baterías de litio sufren con el calor.</li></ul>"
+      },
+      {
+        "type": "html",
+        "value": "<div class=\"bs-caja bs-caja--consejo\"><p class=\"bs-caja-t\"><i class=\"bs-i\" data-i=\"ficha\"></i>Antes de comprar, comprueba</p><ul><li>¿Cuántas noches seguidas pasarás sin enchufe? Con una o ninguna, una de 10.000 mAh basta.</li><li>¿Qué cargas? Suma los aparatos: móvil, GPS, luces, comunicador, cámara.</li><li>¿Tienes un cargador de 65 W? Sin él, recargar la batería tarda mucho más.</li><li>¿Vas a volar? Con 72 Wh puede ir en cabina; recuerda el máximo de dos por pasajero desde 2027.</li><li>¿Cuánto peso aceptas? Son 390 g, más que una de 10.000 mAh.</li></ul></div>"
+      },
+      {
+        "type": "html",
         "value": "<h2>Lo mejor y lo peor</h2>"
       },
       {
@@ -19516,11 +19752,11 @@
       },
       {
         "type": "html",
-        "value": "<div class=\"bs-faq\"><details><summary>¿Se puede llevar en el avión?</summary><div><p>Sí. Anker la da como apta para viajar en avión. Llévala en la cabina, nunca en la maleta facturada.</p></div></details><details><summary>¿Cuánto tarda en cargarse?</summary><div><p>Hora y media con un cargador de 65 W, según su ficha. Con un cargador más flojo tarda bastante más.</p></div></details><details><summary>¿Puede cargar un portátil?</summary><div><p>Sí. Da hasta 65 W a un solo aparato, suficiente para muchos portátiles con USB-C.</p></div></details><details><summary>¿Cuántas veces carga un móvil?</summary><div><p>Varias, según la batería de tu móvil. Siempre se pierde algo de energía en la carga.</p></div></details><details><summary>¿Vale la pena para bikepacking?</summary><div><p>Si pasas dos o más noches sin enchufe, sí. Si vas al gramo, valora una de 10.000 mAh.</p></div></details></div>"
+        "value": "<div class=\"bs-faq\"><details><summary>¿Se puede llevar en el avión?</summary><div><p>Sí. Anker la da como apta para viajar en avión. Llévala en la cabina, nunca en la maleta facturada.</p></div></details><details><summary>¿Cuánto tarda en cargarse?</summary><div><p>Hora y media con un cargador de 65 W, según su ficha. Con un cargador más flojo tarda bastante más.</p></div></details><details><summary>¿Puede cargar un portátil?</summary><div><p>Sí. Da hasta 65 W a un solo aparato, suficiente para muchos portátiles con USB-C.</p></div></details><details><summary>¿Cuántas veces carga un móvil?</summary><div><p>Varias, según la batería de tu móvil. Siempre se pierde algo de energía en la carga.</p></div></details><details><summary>¿Vale la pena para bikepacking?</summary><div><p>Si pasas dos o más noches sin enchufe, sí. Si vas al gramo, valora una de 10.000 mAh.</p></div></details><details><summary>¿Cuántos Wh tiene?</summary><div><p>Unos 72 Wh: 20.000 mAh por los 3,6 V de las celdas de litio. Está por debajo del límite de 100 Wh para volar.</p></div></details><details><summary>¿Puedo meterla en la caja de la bici facturada?</summary><div><p>No. Las baterías externas van siempre en la cabina. Desde 2027, dos por pasajero como máximo.</p></div></details></div>"
       },
       {
         "type": "html",
-        "value": "<div class=\"bs-caja bs-caja--consejo\"><p class=\"bs-caja-t\"><i class=\"bs-i\" data-i=\"consejo\"></i>Fuentes</p><p><a href=\"https://www.anker.com/products/a1383\" target=\"_blank\" rel=\"noopener\">Anker Power Bank (20K, 87W, Built-In USB-C Cable)</a> y ficha de Amazon.es B0CXDXP8VR, consultadas el 28/12/2026. No ponemos precios porque cambian a menudo.</p></div>"
+        "value": "<div class=\"bs-caja bs-caja--consejo\"><p class=\"bs-caja-t\"><i class=\"bs-i\" data-i=\"consejo\"></i>Fuentes</p><p><a href=\"https://www.anker.com/products/a1383\" target=\"_blank\" rel=\"noopener\">Anker Power Bank (20K, 87W, Built-In USB-C Cable)</a> y ficha de Amazon.es B0CXDXP8VR, consultadas el 28/12/2026. Reglas de vuelo: <a href=\"https://www.iata.org/en/youandiata/travelers/batteries/\" target=\"_blank\" rel=\"noopener\">IATA, viajar con baterías de litio</a>. No ponemos precios porque cambian a menudo.</p></div>"
       }
     ]
   },
@@ -19594,6 +19830,70 @@
       },
       {
         "type": "html",
+        "value": "<h2>Tres formas de usarlo</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<ul><li><strong>Apretando</strong>: llenas la bolsa en el río, enroscas el filtro y aprietas hacia tu botella limpia.</li><li><strong>Bebiendo directo</strong>: enroscas el filtro en la botella sucia y bebes por la boquilla.</li><li><strong>Por gravedad</strong>: con el acoplador de limpieza cuelgas la bolsa y el agua cae sola mientras montas la tienda.</li></ul>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Cómo limpiarlo para que no pierda caudal</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Con el uso, la tierra tapona las fibras y cuesta más apretar. Sawyer explica cómo devolverle el caudal con un contralavado:</p>"
+      },
+      {
+        "type": "html",
+        "value": "<ol><li>Quita el tapón del lado por el que se bebe.</li><li>Llena la jeringa de limpieza con agua limpia, nunca con agua sin filtrar.</li><li>Apóyala en ese lado y empuja el agua con fuerza, al revés del sentido normal.</li><li>Repite hasta que el agua salga clara y pase con facilidad.</li></ol>"
+      },
+      {
+        "type": "html",
+        "value": "<table><thead><tr><th>Situación</th><th>Qué dice Sawyer</th></tr></thead><tbody><tr><td>Agua clara</td><td>Puede bastar un lavado cada 1.000 galones</td></tr><tr><td>Agua muy turbia</td><td>Puede hacer falta cada 10 galones</td></tr><tr><td>Sigue sin pasar agua</td><td>Déjalo 2 horas en agua caliente, que no queme al tocarla, y vuelve a lavarlo</td></tr><tr><td>Agua con mucha cal</td><td>Déjalo 30 minutos en vinagre y lávalo con agua caliente</td></tr><tr><td>Antes de guardarlo</td><td>Lávalo con un tapón de lejía sin perfume por litro de agua</td></tr></tbody></table>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Datos de <a href=\"https://www.sawyer.com/blog/5-sawyer-squeeze-hacks-for-hikers\" target=\"_blank\" rel=\"noopener\">Sawyer</a>: un buen contralavado recupera hasta el 98 % del caudal original.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Frío, calor y golpes</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Según las <a href=\"https://www.sawyer.com/faqs\" target=\"_blank\" rel=\"noopener\">preguntas frecuentes de Sawyer</a>, el filtro aguanta entre 0 y 60 °C. Si se hiela con agua dentro, las fibras pueden romperse sin que lo notes. Por eso Sawyer recomienda cambiarlo si sospechas que:</p>"
+      },
+      {
+        "type": "html",
+        "value": "<ul><li>se ha helado,</li><li>se ha hervido,</li><li>se ha caído sobre algo duro,</li><li>se ha apretado de más,</li><li>o lo has comprado a un vendedor no autorizado.</li></ul>"
+      },
+      {
+        "type": "html",
+        "value": "<p>En otoño e invierno, llévalo en un bolsillo de la chaqueta y por la noche dentro del saco.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>¿Y los virus?</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p>El Squeeze no los quita. Sawyer aconseja combinarlo con un tratamiento químico de dióxido de cloro cuando haga falta. Si el agua puede estar contaminada por personas o animales, por ejemplo cerca de pueblos y granjas, o viajas fuera de Europa, suma ese segundo paso.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Cómo elegir el punto de agua</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<ul><li>Mejor agua que corre que agua parada.</li><li>Coge agua por encima de pueblos, granjas y zonas con ganado.</li><li>Si viene turbia, deja que se pose o pásala antes por un trapo: el filtro durará más entre lavados.</li><li>En las guías de la web marcamos las fuentes cuando las hay; en las demás zonas, carga agua de más.</li></ul>"
+      },
+      {
+        "type": "html",
+        "value": "<div class=\"bs-caja bs-caja--consejo\"><p class=\"bs-caja-t\"><i class=\"bs-i\" data-i=\"ficha\"></i>Antes de comprar, comprueba</p><ul><li>¿Tu ruta tiene ríos, arroyos o fuentes sin tratar? Ahí es donde un filtro rinde.</li><li>¿Viajarás con heladas? Tendrás que dormir con el filtro dentro del saco.</li><li>¿Puede haber virus en el agua? Necesitarás un segundo tratamiento.</li><li>¿Tus botellas tienen rosca de 28 mm? La mayoría de las del súper, sí.</li><li>¿Qué trae el pack que miras? Cambia según la versión: bolsas, jeringa, acoplador.</li></ul></div>"
+      },
+      {
+        "type": "html",
         "value": "<h2>Lo mejor y lo peor</h2>"
       },
       {
@@ -19626,11 +19926,11 @@
       },
       {
         "type": "html",
-        "value": "<div class=\"bs-faq\"><details><summary>¿El Sawyer Squeeze quita virus?</summary><div><p>No. Quita bacterias, protozoos y microplásticos. Para virus necesitas un purificador UV o pastillas.</p></div></details><details><summary>¿Cuánto dura el filtro?</summary><div><p>Sawyer habla de hasta 100.000 galones si lo limpias a contracorriente cuando baja el caudal.</p></div></details><details><summary>¿Se puede enroscar a cualquier botella?</summary><div><p>A las de rosca de 28 mm, que son las de la mayoría de botellas de agua del súper.</p></div></details><details><summary>¿Qué pasa si se congela?</summary><div><p>El agua helada dentro puede romper la membrana sin que se note. En invierno, guárdalo cerca del cuerpo o en el saco.</p></div></details><details><summary>¿Cuánto pesa?</summary><div><p>71 g según la ficha de Amazon. Sawyer da 3 onzas, unos 85 g. La diferencia puede venir de lo que se pesa con el filtro.</p></div></details></div>"
+        "value": "<div class=\"bs-faq\"><details><summary>¿El Sawyer Squeeze quita virus?</summary><div><p>No. Quita bacterias, protozoos y microplásticos. Para virus necesitas un purificador UV o pastillas.</p></div></details><details><summary>¿Cuánto dura el filtro?</summary><div><p>Sawyer habla de hasta 100.000 galones si lo limpias a contracorriente cuando baja el caudal.</p></div></details><details><summary>¿Se puede enroscar a cualquier botella?</summary><div><p>A las de rosca de 28 mm, que son las de la mayoría de botellas de agua del súper.</p></div></details><details><summary>¿Qué pasa si se congela?</summary><div><p>El agua helada dentro puede romper la membrana sin que se note. En invierno, guárdalo cerca del cuerpo o en el saco.</p></div></details><details><summary>¿Cuánto pesa?</summary><div><p>71 g según la ficha de Amazon. Sawyer da 3 onzas, unos 85 g. La diferencia puede venir de lo que se pesa con el filtro.</p></div></details><details><summary>¿Cada cuánto se limpia?</summary><div><p>Cuando baja el caudal. Con agua clara puede bastar cada 1.000 galones; con agua turbia, cada 10. Lávalo también antes de guardarlo.</p></div></details><details><summary>¿Cómo sé si se ha estropeado?</summary><div><p>No siempre se nota. Sawyer recomienda cambiarlo si pudo helarse, hervirse, caerse sobre algo duro o apretarse de más.</p></div></details></div>"
       },
       {
         "type": "html",
-        "value": "<div class=\"bs-caja bs-caja--consejo\"><p class=\"bs-caja-t\"><i class=\"bs-i\" data-i=\"consejo\"></i>Fuentes</p><p><a href=\"https://www.sawyer.com/product/squeeze-water-filter-system\" target=\"_blank\" rel=\"noopener\">Sawyer Squeeze</a>, <a href=\"https://www.sawyer.com/product/squeeze-water-filtration-system-cnoc-2-liter-blue\" target=\"_blank\" rel=\"noopener\">kit Sawyer y CNOC</a> y ficha de Amazon.es B00B1OSU4W, consultadas el 28/12/2026. Comparativa de tipos según nuestra guía de filtros. No ponemos precios porque cambian a menudo.</p></div>"
+        "value": "<div class=\"bs-caja bs-caja--consejo\"><p class=\"bs-caja-t\"><i class=\"bs-i\" data-i=\"consejo\"></i>Fuentes</p><p><a href=\"https://www.sawyer.com/product/squeeze-water-filter-system\" target=\"_blank\" rel=\"noopener\">Sawyer Squeeze</a>, <a href=\"https://www.sawyer.com/product/squeeze-water-filtration-system-cnoc-2-liter-blue\" target=\"_blank\" rel=\"noopener\">kit Sawyer y CNOC</a> y ficha de Amazon.es B00B1OSU4W, consultadas el 28/12/2026. Comparativa de tipos según nuestra guía de filtros. Uso y cuidados: <a href=\"https://www.sawyer.com/faqs\" target=\"_blank\" rel=\"noopener\">FAQ de Sawyer</a> y <a href=\"https://www.sawyer.com/blog/5-sawyer-squeeze-hacks-for-hikers\" target=\"_blank\" rel=\"noopener\">guía de contralavado de Sawyer</a>. No ponemos precios porque cambian a menudo.</p></div>"
       }
     ]
   },
@@ -19708,6 +20008,58 @@
       },
       {
         "type": "html",
+        "value": "<h2>Qué cartucho comprar en España</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Según <a href=\"https://cascadedesigns.com/blogs/msr-gear-guides/faq-can-i-use-another-brand-of-canister-fuel-with-my-msr-canister-stove\" target=\"_blank\" rel=\"noopener\">MSR</a>, el hornillo funciona con cualquier cartucho certificado EN 417 con mezcla de 80 % isobutano y 20 % propano. Ellos recomiendan el suyo, IsoPro, porque es con el que prueban sus hornillos.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<ul><li><strong>Sirven</strong>: los cartuchos de rosca EN 417, los que venden en tiendas de montaña y deporte.</li><li><strong>No sirven</strong>: los de perforar ni los de encaje a clic.</li></ul>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Antes de un viaje largo, mira en el mapa dónde hay tiendas de montaña o de deporte en tu ruta. Fuera de las ciudades no siempre hay cartuchos.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Si vuelas al inicio de la ruta</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Los cartuchos de gas inflamable no están entre lo que la <a href=\"https://www.iata.org/en/programs/cargo/dangerous-goods/dgr-guidance-passengers/\" target=\"_blank\" rel=\"noopener\">IATA</a> permite llevar al pasajero: no pueden ir ni en cabina ni facturados. El hornillo sí puede viajar, limpio y sin cartucho. Compra el gas al llegar y consulta antes a tu aerolínea.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Nunca dentro de la tienda</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Un hornillo encendido gasta oxígeno y puede producir monóxido de carbono, un gas que no se huele. El <a href=\"https://thebmc.co.uk/en/camping-stove-safety-how-to-avoid-carbon-monoxide-and-fire-risks\" target=\"_blank\" rel=\"noopener\">BMC</a> lo explica: en un espacio cerrado, como una tienda, puede ser mortal. A eso se suma el riesgo de quemar la tela.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<ul><li>Cocina fuera, al abrigo de la bici o de una piedra.</li><li>Si llueve, como mucho en el ábside abierto, con la puerta recogida y el hornillo lejos de la tela.</li><li>Pon el hornillo en suelo firme y plano: con la olla encima queda alto y vuelca con facilidad.</li></ul>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Qué se cocina bien con él</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<table><thead><tr><th>Comida</th><th>Cómo</th></tr></thead><tbody><tr><td>Café o té por la mañana</td><td>Llama fuerte: el agua hierve en minutos</td></tr><tr><td>Pasta, cuscús, puré</td><td>Hierve el agua y baja la llama</td></tr><tr><td>Comida liofilizada</td><td>Solo hace falta hervir agua</td></tr><tr><td>Arroz</td><td>A fuego lento y con tapa; remueve para que no se pegue</td></tr></tbody></table>"
+      },
+      {
+        "type": "html",
+        "value": "<div class=\"bs-caja bs-caja--consejo\"><p class=\"bs-caja-t\"><i class=\"bs-i\" data-i=\"consejo\"></i>Cuánto gas te queda</p><p>Pesa el cartucho nuevo y réstale el peso del gas, que viene impreso: así sabes cuánto pesa vacío. En ruta, vuelve a pesarlo y sabrás cuánto gas te queda. Otro truco: mételo en agua; cuanto más flota, más vacío está.</p></div>"
+      },
+      {
+        "type": "html",
+        "value": "<div class=\"bs-caja bs-caja--consejo\"><p class=\"bs-caja-t\"><i class=\"bs-i\" data-i=\"ficha\"></i>Antes de comprar, comprueba</p><ul><li>¿Vas a encontrar cartuchos de rosca en tu ruta? En Europa, en tiendas de montaña y deporte.</li><li>¿Cocinas para una o dos personas? Para un grupo se queda pequeño.</li><li>¿Viajarás con mucho frío? El gas rinde menos; mira también un multicombustible.</li><li>¿Vas a volar? El cartucho no puede ir en el avión; tendrás que comprarlo al llegar.</li><li>¿Tienes mechero? No lleva encendido automático.</li></ul></div>"
+      },
+      {
+        "type": "html",
         "value": "<h2>Lo mejor y lo peor</h2>"
       },
       {
@@ -19740,11 +20092,11 @@
       },
       {
         "type": "html",
-        "value": "<div class=\"bs-faq\"><details><summary>¿Qué cartucho usa el PocketRocket 2?</summary><div><p>Cartuchos de gas de rosca con mezcla de isobutano y propano. MSR recomienda los suyos, IsoPro.</p></div></details><details><summary>¿Tiene encendido automático?</summary><div><p>No. Necesitas mechero o cerillas.</p></div></details><details><summary>¿Cuánto tarda en hervir agua?</summary><div><p>Un litro en 3,5 minutos, según MSR.</p></div></details><details><summary>¿Funciona con frío?</summary><div><p>Sí, pero rinde menos. Guarda el cartucho caliente y protégelo del viento.</p></div></details><details><summary>¿Cabe en mi olla?</summary><div><p>Plegado cabe en una taza de 450 ml como la Titan Cup de MSR.</p></div></details></div>"
+        "value": "<div class=\"bs-faq\"><details><summary>¿Qué cartucho usa el PocketRocket 2?</summary><div><p>Cartuchos de gas de rosca con mezcla de isobutano y propano. MSR recomienda los suyos, IsoPro.</p></div></details><details><summary>¿Tiene encendido automático?</summary><div><p>No. Necesitas mechero o cerillas.</p></div></details><details><summary>¿Cuánto tarda en hervir agua?</summary><div><p>Un litro en 3,5 minutos, según MSR.</p></div></details><details><summary>¿Funciona con frío?</summary><div><p>Sí, pero rinde menos. Guarda el cartucho caliente y protégelo del viento.</p></div></details><details><summary>¿Cabe en mi olla?</summary><div><p>Plegado cabe en una taza de 450 ml como la Titan Cup de MSR.</p></div></details><details><summary>¿Puedo usar cartuchos de otras marcas?</summary><div><p>Sí, si son de rosca EN 417 con mezcla 80/20 de isobutano y propano. MSR recomienda los suyos, pero no son obligatorios.</p></div></details><details><summary>¿Puedo llevar el cartucho en el avión?</summary><div><p>No. Los cartuchos de gas inflamable no pueden volar. El hornillo sí, limpio y sin cartucho.</p></div></details><details><summary>¿Puedo cocinar dentro de la tienda?</summary><div><p>No es seguro: hay riesgo de monóxido de carbono y de fuego. Cocina fuera o, si llueve, en el ábside bien abierto.</p></div></details></div>"
       },
       {
         "type": "html",
-        "value": "<div class=\"bs-caja bs-caja--consejo\"><p class=\"bs-caja-t\"><i class=\"bs-i\" data-i=\"consejo\"></i>Fuentes</p><p><a href=\"https://cascadedesigns.com/en-eu/products/pocketrocket-2-stove\" target=\"_blank\" rel=\"noopener\">MSR PocketRocket 2</a> y ficha de Amazon.es B01N5O7551, consultadas el 28/12/2026. Datos del DragonFly de nuestra reseña. No ponemos precios porque cambian a menudo.</p></div>"
+        "value": "<div class=\"bs-caja bs-caja--consejo\"><p class=\"bs-caja-t\"><i class=\"bs-i\" data-i=\"consejo\"></i>Fuentes</p><p><a href=\"https://cascadedesigns.com/en-eu/products/pocketrocket-2-stove\" target=\"_blank\" rel=\"noopener\">MSR PocketRocket 2</a> y ficha de Amazon.es B01N5O7551, consultadas el 28/12/2026. Datos del DragonFly de nuestra reseña. Cartuchos: <a href=\"https://cascadedesigns.com/blogs/msr-gear-guides/faq-can-i-use-another-brand-of-canister-fuel-with-my-msr-canister-stove\" target=\"_blank\" rel=\"noopener\">MSR</a>; avión: <a href=\"https://www.iata.org/en/programs/cargo/dangerous-goods/dgr-guidance-passengers/\" target=\"_blank\" rel=\"noopener\">IATA</a>; seguridad: <a href=\"https://thebmc.co.uk/en/camping-stove-safety-how-to-avoid-carbon-monoxide-and-fire-risks\" target=\"_blank\" rel=\"noopener\">BMC</a>. No ponemos precios porque cambian a menudo.</p></div>"
       }
     ]
   },
@@ -19818,6 +20170,54 @@
       },
       {
         "type": "html",
+        "value": "<h2>Qué arreglas con cada llave en una bici de viaje</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<table><thead><tr><th>Herramienta</th><th>Dónde se usa a menudo</th></tr></thead><tbody><tr><td>Allen 4 y 5 mm</td><td>Potencia, tija, abrazadera del sillín, portabultos y portabidones</td></tr><tr><td>Allen 2, 2,5 y 3 mm</td><td>Tornillos pequeños: pinzas de freno, accesorios, algunos soportes</td></tr><tr><td>Allen 6 mm</td><td>Algunos ejes, bielas y tornillos grandes</td></tr><tr><td>Destornillador de estrella</td><td>Tornillos de tope del cambio y de algunos frenos</td></tr><tr><td>Vasos 8, 9 y 10 mm</td><td>Tuercas de portabultos, guardabarros y frenos antiguos</td></tr><tr><td>Llave de 15 mm</td><td>Tuercas de eje en bicis sin cierre rápido</td></tr></tbody></table>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Varía según la bici. La forma más fiable de saberlo es probar cada tornillo en casa con la herramienta que vas a llevar.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Antes de salir: la prueba en casa</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<ol><li>Recorre la bici tornillo a tornillo y anota qué medida usa cada uno.</li><li>Comprueba que la multiherramienta llega a todos, también a los que están en sitios estrechos.</li><li>Mira si hay tornillos Torx, por ejemplo en los discos de freno. Esta herramienta no los trae.</li><li>Practica con calma una vez: quitar la rueda, ajustar el sillín, apretar el portabultos.</li></ol>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Cómo apretar sin pasarte</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Muchas piezas llevan grabado el par máximo, en Nm. Con una herramienta corta es fácil quedarse corto, y también pasarse. Tres reglas:</p>"
+      },
+      {
+        "type": "html",
+        "value": "<ul><li>Aprieta hasta que el tornillo haga tope y da solo un poco más.</li><li>En piezas de carbono, usa una llave dinamométrica: un exceso las rompe.</li><li>Revisa los tornillos del portabultos cada pocos días: con el peso y los baches se aflojan.</li></ul>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Lo que más falla en un viaje</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<table><thead><tr><th>Avería</th><th>Qué necesitas</th></tr></thead><tbody><tr><td>Pinchazo</td><td>Desmontables, parches o cámara y bomba</td></tr><tr><td>Tornillo del portabultos suelto</td><td>Allen 4 o 5 mm y, si puedes, fijador de roscas</td></tr><tr><td>Cadena rota</td><td>Tronchacadenas y eslabón rápido</td></tr><tr><td>Radio roto</td><td>Llave de radios y radio de repuesto</td></tr><tr><td>Cambio desajustado</td><td>Destornillador de estrella para los topes</td></tr></tbody></table>"
+      },
+      {
+        "type": "html",
+        "value": "<p>La ROCKBROS cubre bien los tornillos. Para cadena y radios necesitas piezas aparte o una herramienta como la M19.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<div class=\"bs-caja bs-caja--consejo\"><p class=\"bs-caja-t\"><i class=\"bs-i\" data-i=\"ficha\"></i>Antes de comprar, comprueba</p><ul><li>¿Qué medidas usan los tornillos de tu bici? Pruébalos en casa.</li><li>¿Tienes tornillos Torx? Esta no los trae.</li><li>¿Llevas tronchacadenas y eslabón rápido aparte? Si no, mira la M19.</li><li>¿Tu bici tiene ejes con tuercas de 15 mm? Esta herramienta los cubre.</li><li>¿Te importan 30 g más que la Crankbrothers M19?</li></ul></div>"
+      },
+      {
+        "type": "html",
         "value": "<h2>Lo mejor y lo peor</h2>"
       },
       {
@@ -19854,7 +20254,7 @@
       },
       {
         "type": "html",
-        "value": "<div class=\"bs-faq\"><details><summary>¿Qué llaves trae la ROCKBROS 16 en 1?</summary><div><p>Allen de 2 a 6 mm, vasos de 8, 9 y 10 mm, llaves fijas de 8, 10 y 15 mm, destornillador plano y de estrella y un alargador.</p></div></details><details><summary>¿Tiene tronchacadenas?</summary><div><p>No aparece en su ficha. Si viajas, llévalo aparte o elige una multiherramienta que lo traiga.</p></div></details><details><summary>¿Cuánto pesa?</summary><div><p>Unos 205 g según la ficha de Amazon.</p></div></details><details><summary>¿Sirve para una bici de viaje?</summary><div><p>Para la mayoría de tornillos sí. Revisa antes si tu bici lleva tornillos Torx.</p></div></details><details><summary>¿Qué alternativa es mejor para viajar?</summary><div><p>La Crankbrothers M19: más funciones, menos peso y llave de radios.</p></div></details></div>"
+        "value": "<div class=\"bs-faq\"><details><summary>¿Qué llaves trae la ROCKBROS 16 en 1?</summary><div><p>Allen de 2 a 6 mm, vasos de 8, 9 y 10 mm, llaves fijas de 8, 10 y 15 mm, destornillador plano y de estrella y un alargador.</p></div></details><details><summary>¿Tiene tronchacadenas?</summary><div><p>No aparece en su ficha. Si viajas, llévalo aparte o elige una multiherramienta que lo traiga.</p></div></details><details><summary>¿Cuánto pesa?</summary><div><p>Unos 205 g según la ficha de Amazon.</p></div></details><details><summary>¿Sirve para una bici de viaje?</summary><div><p>Para la mayoría de tornillos sí. Revisa antes si tu bici lleva tornillos Torx.</p></div></details><details><summary>¿Qué alternativa es mejor para viajar?</summary><div><p>La Crankbrothers M19: más funciones, menos peso y llave de radios.</p></div></details><details><summary>¿Sirve para apretar los pedales?</summary><div><p>Trae llave fija de 15 mm, pero es corta para la fuerza que piden los pedales. Para eso se usa una llave de pedales larga.</p></div></details><details><summary>¿Cómo sé qué medidas usa mi bici?</summary><div><p>Prueba cada tornillo en casa con la herramienta. Es la única forma segura antes de un viaje.</p></div></details></div>"
       },
       {
         "type": "html",
@@ -19932,6 +20332,50 @@
       },
       {
         "type": "html",
+        "value": "<h2>Qué significa nivel 10</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p>ABUS puntúa sus candados en una escala propia del 1 al 15. Cuanto más alto, más tiempo y herramientas necesita un ladrón. Para situarte, dos ejemplos de la <a href=\"https://www.abus.com/usa/Products/Bicycle-locks/Folding-Locks/BORDO-GRANIT-6500K\" target=\"_blank\" rel=\"noopener\">web de ABUS</a>:</p>"
+      },
+      {
+        "type": "html",
+        "value": "<table><thead><tr><th>Candado ABUS</th><th>Nivel</th><th>Tipo</th></tr></thead><tbody><tr><td>Numerino 5412C</td><td>3 de 15</td><td>Cable con combinación</td></tr><tr><td>Bordo 6000K</td><td>10 de 15</td><td>Plegable de barras</td></tr><tr><td>Bordo Granit 6500K</td><td>15 de 15</td><td>Plegable, el más seguro de la marca</td></tr></tbody></table>"
+      },
+      {
+        "type": "html",
+        "value": "<p>El 10 es un punto medio razonable para viajar. Protege en paradas cortas y en patios de albergue sin cargar con el peso de un candado de máxima seguridad.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Cómo evitar que te roben la bici en un viaje</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<ul><li>Átala siempre a algo fijo y que no se pueda levantar.</li><li>Pasa el candado por el cuadro, no solo por una rueda.</li><li>Elige sitios a la vista: delante del bar, junto a la ventana del súper.</li><li>En albergues y hostales, pregunta si la bici puede dormir dentro o en un cuarto cerrado.</li><li>Llévate lo que se suelta en segundos: bolsa de manillar, GPS, luces y bomba.</li><li>Saca una foto de la bici y apunta el número de bastidor, que suele estar grabado bajo el pedalier.</li></ul>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Registra la bici antes de salir</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p><a href=\"https://www.biciregistro.es/\" target=\"_blank\" rel=\"noopener\">Biciregistro</a> es el registro nacional de bicicletas de la Red de Ciudades por la Bicicleta. Colaboran los ayuntamientos, sus policías locales y la DGT. Si te roban la bici y aparece, la policía puede identificarla y devolvértela. Hazlo en casa, antes del viaje: te pedirán el número de bastidor.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Candado y bikepacking</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p>En bikepacking cada gramo cuenta y la bici rara vez se queda sola mucho rato. Muchos viajeros llevan solo un cable fino para paradas de minutos. Si tu viaje pasa por ciudades o duermes en albergues, el Bordo compensa su kilo. Si vas por montaña y acampas, quizá no lo necesites.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<div class=\"bs-caja bs-caja--consejo\"><p class=\"bs-caja-t\"><i class=\"bs-i\" data-i=\"ficha\"></i>Antes de comprar, comprueba</p><ul><li>¿Dónde dejarás la bici? Paradas cortas y albergues, o noches en la calle.</li><li>¿Viajas solo o en pareja? Para atar dos bicis, la de 120 cm.</li><li>¿Hay sitio en tu cuadro para el soporte, junto a bidones y bolsa de cuadro?</li><li>¿Aceptas llevar 1,2 kg? En bikepacking ultraligero quizá no compense.</li><li>¿Has registrado la bici en Biciregistro? Hazlo antes del viaje.</li></ul></div>"
+      },
+      {
+        "type": "html",
         "value": "<h2>Lo mejor y lo peor</h2>"
       },
       {
@@ -19968,11 +20412,11 @@
       },
       {
         "type": "html",
-        "value": "<div class=\"bs-faq\"><details><summary>¿Qué nivel de seguridad tiene el Bordo 6000K?</summary><div><p>Nivel 10 en la escala de ABUS, que la marca describe como buena protección con riesgo medio de robo.</p></div></details><details><summary>¿Cuánto pesa?</summary><div><p>Unos 1.207 g la versión de 90 cm, según su ficha.</p></div></details><details><summary>¿Dónde se lleva?</summary><div><p>En el cuadro, con el soporte SH que viene incluido. Mira antes dónde cabe junto a los bidones y la bolsa de cuadro.</p></div></details><details><summary>¿90 o 120 cm?</summary><div><p>La de 90 cm para viajar solo. La de 120 cm si viajáis dos o quieres atarla a postes gruesos.</p></div></details><details><summary>¿Vale para dejar la bici toda la noche?</summary><div><p>En la calle de una ciudad grande, mejor no. En un patio o garaje de albergue, sí.</p></div></details></div>"
+        "value": "<div class=\"bs-faq\"><details><summary>¿Qué nivel de seguridad tiene el Bordo 6000K?</summary><div><p>Nivel 10 en la escala de ABUS, que la marca describe como buena protección con riesgo medio de robo.</p></div></details><details><summary>¿Cuánto pesa?</summary><div><p>Unos 1.207 g la versión de 90 cm, según su ficha.</p></div></details><details><summary>¿Dónde se lleva?</summary><div><p>En el cuadro, con el soporte SH que viene incluido. Mira antes dónde cabe junto a los bidones y la bolsa de cuadro.</p></div></details><details><summary>¿90 o 120 cm?</summary><div><p>La de 90 cm para viajar solo. La de 120 cm si viajáis dos o quieres atarla a postes gruesos.</p></div></details><details><summary>¿Vale para dejar la bici toda la noche?</summary><div><p>En la calle de una ciudad grande, mejor no. En un patio o garaje de albergue, sí.</p></div></details><details><summary>¿Qué es Biciregistro?</summary><div><p>El registro nacional de bicicletas en España, de la Red de Ciudades por la Bicicleta con la DGT. Ayuda a identificar y devolver bicis robadas.</p></div></details><details><summary>¿Qué nivel de candado necesito para viajar?</summary><div><p>En la escala de ABUS, un nivel medio como el 10 encaja con paradas cortas y albergues. Para dejarla toda la noche en la calle, más.</p></div></details></div>"
       },
       {
         "type": "html",
-        "value": "<div class=\"bs-caja bs-caja--consejo\"><p class=\"bs-caja-t\"><i class=\"bs-i\" data-i=\"consejo\"></i>Fuentes</p><p>Fichas de Amazon.es B099X7JWGN y B099X8J2X4 (datos de ABUS), consultadas el 28/12/2026. No ponemos precios porque cambian a menudo.</p></div>"
+        "value": "<div class=\"bs-caja bs-caja--consejo\"><p class=\"bs-caja-t\"><i class=\"bs-i\" data-i=\"consejo\"></i>Fuentes</p><p>Fichas de Amazon.es B099X7JWGN y B099X8J2X4 (datos de ABUS), consultadas el 28/12/2026. Escala de seguridad: <a href=\"https://www.abus.com/usa/Products/Bicycle-locks/Folding-Locks/BORDO-GRANIT-6500K\" target=\"_blank\" rel=\"noopener\">ABUS</a>; registro: <a href=\"https://www.biciregistro.es/\" target=\"_blank\" rel=\"noopener\">Biciregistro</a>. No ponemos precios porque cambian a menudo.</p></div>"
       }
     ]
   },
@@ -20046,6 +20490,46 @@
       },
       {
         "type": "html",
+        "value": "<h2>Montaje paso a paso</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<ol><li>Pulsa el botón de la abrazadera para abrirla.</li><li>Colócala en el manillar, en una zona de 15 a 40 mm de diámetro, cerca de la potencia.</li><li>Aprieta a mano el tornillo hasta que no gire.</li><li>Abre la garra, mete el móvil y cierra las cuatro esquinas.</li><li>Activa el seguro y orienta la rótula para ver la pantalla sin agachar la cabeza.</li><li>Mueve el manillar y da unos golpes suaves: si el soporte gira, aprieta más.</li></ol>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>¿Daña la cámara del móvil?</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p><a href=\"https://support.apple.com/es-es/102175\" target=\"_blank\" rel=\"noopener\">Apple avisa</a> de que las vibraciones de los motores de moto potentes pueden afectar a la cámara del iPhone. Por eso no recomienda montarlo en esas motos. Para motores pequeños aconseja un soporte con amortiguación.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Una bici no tiene motor, pero las pistas de tierra transmiten muchos golpes. Las almohadillas de silicona del Lamicall ayudan. Si ruedas muchas horas por pistas rotas, guarda el móvil y navega con avisos de voz.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Lluvia, sol y frío</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<ul><li><strong>Lluvia</strong>: mira el grado de protección de tu móvil. Si no es resistente al agua, guárdalo cuando empiece a llover.</li><li><strong>Sol</strong>: al sol directo y con la pantalla al máximo, el móvil se calienta y baja el brillo él solo.</li><li><strong>Frío</strong>: la batería se vacía antes. Llévalo al bolsillo en las paradas largas.</li></ul>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Las apps para navegar sin cobertura</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p>El soporte solo es la mitad. La otra es una app de mapas que funcione sin conexión. Las comparamos en <a href=\"/herramientas/mejores-apps-para-cicloturismo-y-bikepacking/\">las mejores apps para cicloturismo</a>. Antes de cada etapa, descarga la zona y el GPX con wifi.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<div class=\"bs-caja bs-caja--consejo\"><p class=\"bs-caja-t\"><i class=\"bs-i\" data-i=\"ficha\"></i>Antes de comprar, comprueba</p><ul><li>¿Tu móvil mide entre 4,7 y 6,8″ y menos de 15 mm con funda?</li><li>¿Tu manillar tiene de 15 a 40 mm en la zona donde lo vas a poner?</li><li>¿Hay sitio en el manillar con la bolsa delantera montada?</li><li>¿Es tu móvil resistente al agua? Si no, prevé dónde guardarlo cuando llueva.</li><li>¿Podrás cargar el móvil en marcha? Lleva una batería externa y un cable corto.</li></ul></div>"
+      },
+      {
+        "type": "html",
         "value": "<h2>Lo mejor y lo peor</h2>"
       },
       {
@@ -20078,11 +20562,11 @@
       },
       {
         "type": "html",
-        "value": "<div class=\"bs-faq\"><details><summary>¿El soporte Lamicall vale para mi manillar?</summary><div><p>Vale para manillares de 15 a 40 mm, que cubre casi todos los de bici.</p></div></details><details><summary>¿Qué móviles admite?</summary><div><p>De 4,7 a 6,8 pulgadas y menos de 15 mm de grosor, con funda incluida.</p></div></details><details><summary>¿Se cae el móvil con baches?</summary><div><p>Lo sujeta por las cuatro esquinas y tiene un seguro. Aun así, en pistas muy rotas revisa que esté bien cerrado.</p></div></details><details><summary>¿Necesita herramientas?</summary><div><p>No. La abrazadera se aprieta a mano con un solo tornillo.</p></div></details><details><summary>¿Puedo cargar el móvil mientras pedaleo?</summary><div><p>Sí. Deja hueco para el cable; lleva la batería externa en la bolsa de cuadro o de tubo.</p></div></details></div>"
+        "value": "<div class=\"bs-faq\"><details><summary>¿El soporte Lamicall vale para mi manillar?</summary><div><p>Vale para manillares de 15 a 40 mm, que cubre casi todos los de bici.</p></div></details><details><summary>¿Qué móviles admite?</summary><div><p>De 4,7 a 6,8 pulgadas y menos de 15 mm de grosor, con funda incluida.</p></div></details><details><summary>¿Se cae el móvil con baches?</summary><div><p>Lo sujeta por las cuatro esquinas y tiene un seguro. Aun así, en pistas muy rotas revisa que esté bien cerrado.</p></div></details><details><summary>¿Necesita herramientas?</summary><div><p>No. La abrazadera se aprieta a mano con un solo tornillo.</p></div></details><details><summary>¿Puedo cargar el móvil mientras pedaleo?</summary><div><p>Sí. Deja hueco para el cable; lleva la batería externa en la bolsa de cuadro o de tubo.</p></div></details><details><summary>¿El soporte puede estropear la cámara del iPhone?</summary><div><p>Apple avisa del riesgo con motores de moto potentes. En bici el riesgo es menor; en pistas muy rotas, mejor guardar el móvil.</p></div></details><details><summary>¿Sirve para moto?</summary><div><p>El fabricante dice que sí. Si tienes iPhone, Apple no recomienda montarlo en motos de motor potente.</p></div></details></div>"
       },
       {
         "type": "html",
-        "value": "<div class=\"bs-caja bs-caja--consejo\"><p class=\"bs-caja-t\"><i class=\"bs-i\" data-i=\"consejo\"></i>Fuentes</p><p>Ficha de Amazon.es B09MT4N4HW, consultada el 28/12/2026. Datos de los GPS de sus reseñas. No ponemos precios porque cambian a menudo.</p></div>"
+        "value": "<div class=\"bs-caja bs-caja--consejo\"><p class=\"bs-caja-t\"><i class=\"bs-i\" data-i=\"consejo\"></i>Fuentes</p><p>Ficha de Amazon.es B09MT4N4HW, consultada el 28/12/2026. Datos de los GPS de sus reseñas. Vibraciones: <a href=\"https://support.apple.com/es-es/102175\" target=\"_blank\" rel=\"noopener\">soporte de Apple</a>. No ponemos precios porque cambian a menudo.</p></div>"
       }
     ]
   },
@@ -20160,6 +20644,54 @@
       },
       {
         "type": "html",
+        "value": "<h2>Qué dice la norma en España</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Según la <a href=\"https://www.dgt.es/muevete-con-seguridad/viaja-seguro/en-bicicleta\" target=\"_blank\" rel=\"noopener\">DGT</a>, de noche, en pasos inferiores y en túneles la bici tiene que llevar:</p>"
+      },
+      {
+        "type": "html",
+        "value": "<ul><li>Delante, una luz de posición blanca.</li><li>Detrás, una luz de posición roja.</li><li>Detrás, un catadióptrico rojo que no sea triangular.</li><li>Y tú, una prenda reflectante si circulas por vías interurbanas.</li></ul>"
+      },
+      {
+        "type": "html",
+        "value": "<p>El pack de Glangeh cubre las dos luces. El catadióptrico y la prenda reflectante van aparte: muchas bicis ya traen el catadióptrico.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Cuánta luz necesitas</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<table><thead><tr><th>Situación</th><th>Qué te basta</th></tr></thead><tbody><tr><td>Que te vean de día y al atardecer</td><td>Estas luces en modo intermitente</td></tr><tr><td>Carril bici iluminado y túneles cortos</td><td>Estas luces en modo fijo</td></tr><tr><td>Túnel largo sin luz</td><td>Estas luces y un frontal en el casco</td></tr><tr><td>Pista sin luz de noche</td><td>Un faro de bastantes más lúmenes</td></tr></tbody></table>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Dónde montarlas en una bici cargada</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p>En bikepacking hay un problema muy común: la bolsa de sillín grande tapa la tija y la luz trasera deja de verse.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<ul><li>Pon la trasera en una correa de la bolsa de sillín o en el portabultos, mirando hacia atrás y sin nada delante.</li><li>Si llevas alforjas traseras, comprueba que no la tapan desde los lados.</li><li>Pon la delantera en el manillar, algo inclinada hacia el suelo para no deslumbrar.</li><li>Si la bolsa de manillar la tapa, móntala en la horquilla o en el casco.</li></ul>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Que no te quedes a oscuras</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<ul><li>Cárgalas cada noche con la misma <a href=\"/resenas/anker-power-bank-20000-87w-opiniones/\">batería externa</a> que el móvil: van por USB-C.</li><li>La trasera recuerda el último modo, así que al encenderla sale como la dejaste.</li><li>Lleva un frontal de reserva: sirve en el túnel, en la tienda y si una luz falla.</li></ul>"
+      },
+      {
+        "type": "html",
+        "value": "<div class=\"bs-caja bs-caja--consejo\"><p class=\"bs-caja-t\"><i class=\"bs-i\" data-i=\"ficha\"></i>Antes de comprar, comprueba</p><ul><li>¿Para qué las quieres: que te vean o ver tú? Estas son para que te vean.</li><li>¿Tu ruta tiene túneles largos sin luz? Suma un frontal.</li><li>¿Dónde irá la trasera con la bolsa de sillín puesta?</li><li>¿Tu bici tiene ya catadióptrico trasero? La DGT lo exige y no viene en el pack.</li><li>¿Las cargarás con una batería externa? Necesitas un puerto USB libre para el cable doble.</li></ul></div>"
+      },
+      {
+        "type": "html",
         "value": "<h2>Lo mejor y lo peor</h2>"
       },
       {
@@ -20192,11 +20724,11 @@
       },
       {
         "type": "html",
-        "value": "<div class=\"bs-faq\"><details><summary>¿Las luces Glangeh sirven para túneles?</summary><div><p>Para túneles cortos sí. En túneles largos sin iluminar, como el de 590 m de la Santander–Mediterráneo, añade un frontal.</p></div></details><details><summary>¿Cuánto dura la batería?</summary><div><p>Hasta 16 horas según su ficha. A máxima potencia dura menos.</p></div></details><details><summary>¿Cuánto tardan en cargar?</summary><div><p>De 1 a 1,5 horas por USB-C, las dos a la vez con el cable doble.</p></div></details><details><summary>¿Aguantan la lluvia?</summary><div><p>Tienen protección IP65: aguantan lluvia y salpicaduras.</p></div></details><details><summary>¿Qué trae el pack?</summary><div><p>Luz delantera, luz trasera, cable de carga doble y correas de goma para montarlas.</p></div></details></div>"
+        "value": "<div class=\"bs-faq\"><details><summary>¿Las luces Glangeh sirven para túneles?</summary><div><p>Para túneles cortos sí. En túneles largos sin iluminar, como el de 590 m de la Santander–Mediterráneo, añade un frontal.</p></div></details><details><summary>¿Cuánto dura la batería?</summary><div><p>Hasta 16 horas según su ficha. A máxima potencia dura menos.</p></div></details><details><summary>¿Cuánto tardan en cargar?</summary><div><p>De 1 a 1,5 horas por USB-C, las dos a la vez con el cable doble.</p></div></details><details><summary>¿Aguantan la lluvia?</summary><div><p>Tienen protección IP65: aguantan lluvia y salpicaduras.</p></div></details><details><summary>¿Qué trae el pack?</summary><div><p>Luz delantera, luz trasera, cable de carga doble y correas de goma para montarlas.</p></div></details><details><summary>¿Es obligatorio llevar luces en bici?</summary><div><p>Sí, de noche, en pasos inferiores y en túneles: blanca delante, roja detrás y catadióptrico rojo trasero, según la DGT.</p></div></details><details><summary>¿Dónde pongo la luz trasera si llevo bolsa de sillín?</summary><div><p>En una correa de la bolsa o en el portabultos, mirando hacia atrás y sin nada delante. En la tija suele quedar tapada.</p></div></details></div>"
       },
       {
         "type": "html",
-        "value": "<div class=\"bs-caja bs-caja--consejo\"><p class=\"bs-caja-t\"><i class=\"bs-i\" data-i=\"consejo\"></i>Fuentes</p><p>Ficha de Amazon.es B0BXRCKKYB, consultada el 28/12/2026. Datos de túneles de nuestras guías de rutas, con sus fuentes oficiales. Foto del túnel: NACLE, CC0, Wikimedia Commons. No ponemos precios porque cambian a menudo.</p></div>"
+        "value": "<div class=\"bs-caja bs-caja--consejo\"><p class=\"bs-caja-t\"><i class=\"bs-i\" data-i=\"consejo\"></i>Fuentes</p><p>Ficha de Amazon.es B0BXRCKKYB, consultada el 28/12/2026. Datos de túneles de nuestras guías de rutas, con sus fuentes oficiales. Foto del túnel: NACLE, CC0, Wikimedia Commons. Norma: <a href=\"https://www.dgt.es/muevete-con-seguridad/viaja-seguro/en-bicicleta\" target=\"_blank\" rel=\"noopener\">DGT, en bicicleta</a>. No ponemos precios porque cambian a menudo.</p></div>"
       }
     ]
   }
