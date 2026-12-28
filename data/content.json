@@ -7767,7 +7767,7 @@
   },
   {
     "path": "/rutas/mejores-rutas-en-espana-para-cicloturismo",
-    "title": "Rutas de cicloturismo en España: 21 guías con mapa y etapas",
+    "title": "Rutas de cicloturismo en España: 24 guías con mapa y etapas",
     "excerpt": "Las mejores rutas de cicloturismo en España con guía propia: vías verdes para empezar y rutas de varios días como el Camino de Santiago, la Vía de la Plata, el Camino del Cid, la Transpirenaica o Montañas Vacías.",
     "image": "/images/content/1f9890c8041b315b.jpg",
     "date": "2026-12-26",
@@ -7787,11 +7787,11 @@
       },
       {
         "type": "html",
-        "value": "<h2>Las 21 rutas de un vistazo</h2>"
+        "value": "<h2>Las 24 rutas de un vistazo</h2>"
       },
       {
         "type": "html",
-        "value": "<table><thead><tr><th>Ruta</th><th>Distancia</th><th>Tipo</th><th>Plan de la guía</th></tr></thead><tbody><tr><td><a href=\"/rutas/donana-en-bicicleta/\">Doñana en bici</a></td><td>De 5,7 a 24,5 km</td><td>Carriles oficiales y playa</td><td>1 día por carril</td></tr><tr><td><a href=\"/rutas/senda-del-oso-en-bicicleta/\">Senda del Oso</a></td><td>Unos 34 km</td><td>Vía verde casi llana</td><td>1 día</td></tr><tr><td><a href=\"/rutas/via-verde-de-la-sierra/\">Vía Verde de la Sierra</a></td><td>36,5 km</td><td>Vía verde con túneles</td><td>1 día</td></tr><tr><td><a href=\"/rutas/via-verde-del-bidasoa/\">Vía Verde del Bidasoa</a></td><td>42 km</td><td>Vía verde junto al río</td><td>1 día</td></tr><tr><td><a href=\"/rutas/via-verde-del-tajuna/\">Vía Verde del Tajuña</a></td><td>66,67 km</td><td>Vía verde junto al río</td><td>1 o 2 días</td></tr><tr><td><a href=\"/rutas/via-verde-del-plazaola/\">Vía Verde del Plazaola</a></td><td>77 km</td><td>Vía verde con 53 túneles</td><td>1 o 2 días</td></tr><tr><td><a href=\"/rutas/ruta-del-carrilet/\">Ruta del Carrilet</a></td><td>93,7 km</td><td>Vía verde</td><td>En dos tramos</td></tr><tr><td><a href=\"/rutas/via-verde-ojos-negros/\">Vía Verde de Ojos Negros</a></td><td>221 km</td><td>Vía verde</td><td>3 etapas</td></tr><tr><td><a href=\"/rutas/camino-portugues-en-bicicleta/\">Camino Portugués</a></td><td>241,4 km desde Oporto</td><td>Camino de Santiago</td><td>3 a 5 días</td></tr><tr><td><a href=\"/rutas/camino-de-invierno-en-bicicleta/\">Camino de Invierno</a></td><td>266,1 km desde Ponferrada</td><td>Camino de Santiago por la Ribeira Sacra</td><td>4 o 5 días</td></tr><tr><td><a href=\"/rutas/camino-primitivo-en-bicicleta/\">Camino Primitivo</a></td><td>Unos 310 km desde Oviedo</td><td>Camino de Santiago de montaña</td><td>4 a 6 días</td></tr><tr><td><a href=\"/rutas/etapas-pirinexus/\">Pirinexus</a></td><td>340 km</td><td>Circular, terreno mixto</td><td>2 a 7 días</td></tr><tr><td><a href=\"/rutas/transnevada-en-bicicleta/\">Transnevada</a></td><td>429–453 km</td><td>Vuelta a Sierra Nevada</td><td>8 etapas</td></tr><tr><td><a href=\"/rutas/via-verde-santander-mediterraneo/\">Santander–Mediterráneo</a></td><td>535 km (unos 700 hasta el mar)</td><td>Camino Natural</td><td>10 días</td></tr><tr><td><a href=\"/rutas/ruta-montanas-vacias/\">Montañas Vacías</a></td><td>680 km</td><td>Bikepacking, circular</td><td>Varios días</td></tr><tr><td><a href=\"/rutas/camino-frances-en-bicicleta/\">Camino Francés</a></td><td>739,5 km desde Roncesvalles</td><td>Camino de Santiago</td><td>7 a 10 días</td></tr><tr><td><a href=\"/rutas/transpirenaica-en-bicicleta/\">Transpirenaica</a></td><td>720–1.125 km</td><td>Carretera, BTT o gravel</td><td>6 a 16 días</td></tr><tr><td><a href=\"/rutas/camino-del-norte-en-bicicleta/\">Camino del Norte</a></td><td>820,9 km desde Irún</td><td>Camino de Santiago por la costa</td><td>12 a 14 días</td></tr><tr><td><a href=\"/rutas/via-de-la-plata-en-bicicleta/\">Vía de la Plata</a></td><td>980 km</td><td>Camino histórico</td><td>15 días</td></tr><tr><td><a href=\"/rutas/camino-del-cid-en-bicicleta/\">Camino del Cid</a></td><td>1.485 km</td><td>Ruta señalizada</td><td>7 rutas, 25 etapas</td></tr><tr><td><a href=\"/rutas/transandalus-en-bicicleta/\">TransAndalus</a></td><td>2.188 km</td><td>BTT circular, sin señalizar</td><td>76 tramos</td></tr></tbody></table>"
+        "value": "<table><thead><tr><th>Ruta</th><th>Distancia</th><th>Tipo</th><th>Plan de la guía</th></tr></thead><tbody><tr><td><a href=\"/rutas/donana-en-bicicleta/\">Doñana en bici</a></td><td>De 5,7 a 24,5 km</td><td>Carriles oficiales y playa</td><td>1 día por carril</td></tr><tr><td><a href=\"/rutas/senda-del-oso-en-bicicleta/\">Senda del Oso</a></td><td>Unos 34 km</td><td>Vía verde casi llana</td><td>1 día</td></tr><tr><td><a href=\"/rutas/via-verde-de-la-sierra/\">Vía Verde de la Sierra</a></td><td>36,5 km</td><td>Vía verde con túneles</td><td>1 día</td></tr><tr><td><a href=\"/rutas/via-verde-del-bidasoa/\">Vía Verde del Bidasoa</a></td><td>42 km</td><td>Vía verde junto al río</td><td>1 día</td></tr><tr><td><a href=\"/rutas/via-verde-del-tajuna/\">Vía Verde del Tajuña</a></td><td>66,67 km</td><td>Vía verde junto al río</td><td>1 o 2 días</td></tr><tr><td><a href=\"/rutas/via-verde-del-plazaola/\">Vía Verde del Plazaola</a></td><td>77 km</td><td>Vía verde con 53 túneles</td><td>1 o 2 días</td></tr><tr><td><a href=\"/rutas/ruta-del-carrilet/\">Ruta del Carrilet</a></td><td>93,7 km</td><td>Vía verde</td><td>En dos tramos</td></tr><tr><td><a href=\"/rutas/via-verde-val-de-zafan/\">Vía Verde de la Val de Zafán</a></td><td>112,28 km</td><td>Vía verde con 44 túneles</td><td>2 o 3 días</td></tr><tr><td><a href=\"/rutas/via-verde-del-aceite/\">Vía Verde del Aceite</a></td><td>127,38 km</td><td>Vía verde entre olivos</td><td>2 o 3 días</td></tr><tr><td><a href=\"/rutas/canal-de-castilla-en-bicicleta/\">Canal de Castilla</a></td><td>207 km en tres ramales</td><td>Camino de sirga junto al canal</td><td>3 o 4 días</td></tr><tr><td><a href=\"/rutas/via-verde-ojos-negros/\">Vía Verde de Ojos Negros</a></td><td>221 km</td><td>Vía verde</td><td>3 etapas</td></tr><tr><td><a href=\"/rutas/camino-portugues-en-bicicleta/\">Camino Portugués</a></td><td>241,4 km desde Oporto</td><td>Camino de Santiago</td><td>3 a 5 días</td></tr><tr><td><a href=\"/rutas/camino-de-invierno-en-bicicleta/\">Camino de Invierno</a></td><td>266,1 km desde Ponferrada</td><td>Camino de Santiago por la Ribeira Sacra</td><td>4 o 5 días</td></tr><tr><td><a href=\"/rutas/camino-primitivo-en-bicicleta/\">Camino Primitivo</a></td><td>Unos 310 km desde Oviedo</td><td>Camino de Santiago de montaña</td><td>4 a 6 días</td></tr><tr><td><a href=\"/rutas/etapas-pirinexus/\">Pirinexus</a></td><td>340 km</td><td>Circular, terreno mixto</td><td>2 a 7 días</td></tr><tr><td><a href=\"/rutas/transnevada-en-bicicleta/\">Transnevada</a></td><td>429–453 km</td><td>Vuelta a Sierra Nevada</td><td>8 etapas</td></tr><tr><td><a href=\"/rutas/via-verde-santander-mediterraneo/\">Santander–Mediterráneo</a></td><td>535 km (unos 700 hasta el mar)</td><td>Camino Natural</td><td>10 días</td></tr><tr><td><a href=\"/rutas/ruta-montanas-vacias/\">Montañas Vacías</a></td><td>680 km</td><td>Bikepacking, circular</td><td>Varios días</td></tr><tr><td><a href=\"/rutas/camino-frances-en-bicicleta/\">Camino Francés</a></td><td>739,5 km desde Roncesvalles</td><td>Camino de Santiago</td><td>7 a 10 días</td></tr><tr><td><a href=\"/rutas/transpirenaica-en-bicicleta/\">Transpirenaica</a></td><td>720–1.125 km</td><td>Carretera, BTT o gravel</td><td>6 a 16 días</td></tr><tr><td><a href=\"/rutas/camino-del-norte-en-bicicleta/\">Camino del Norte</a></td><td>820,9 km desde Irún</td><td>Camino de Santiago por la costa</td><td>12 a 14 días</td></tr><tr><td><a href=\"/rutas/via-de-la-plata-en-bicicleta/\">Vía de la Plata</a></td><td>980 km</td><td>Camino histórico</td><td>15 días</td></tr><tr><td><a href=\"/rutas/camino-del-cid-en-bicicleta/\">Camino del Cid</a></td><td>1.485 km</td><td>Ruta señalizada</td><td>7 rutas, 25 etapas</td></tr><tr><td><a href=\"/rutas/transandalus-en-bicicleta/\">TransAndalus</a></td><td>2.188 km</td><td>BTT circular, sin señalizar</td><td>76 tramos</td></tr></tbody></table>"
       },
       {
         "type": "html",
@@ -7832,6 +7832,18 @@
       {
         "type": "html",
         "value": "<figure><img src=\"/images/content/2b51d36841cb4e04.jpg\" loading=\"lazy\" alt=\"cicloturista en la Ruta del Carrilet\"></figure>"
+      },
+      {
+        "type": "html",
+        "value": "<h3><a href=\"/rutas/via-verde-val-de-zafan/\">Vía Verde de la Val de Zafán</a></h3><p>112,28 km de Valdealgorfa a La Ràpita, con 44 túneles, por el Matarraña, la Terra Alta y el Ebro. La guía explica el aviso del túnel del Equinoccio y los servicios de remonte. <a href=\"/rutas/via-verde-val-de-zafan/\">Ver la guía</a>.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h3><a href=\"/rutas/via-verde-del-aceite/\">Vía Verde del Aceite</a></h3><p>127,38 km de Jaén a Puente Genil entre olivos y 13 viaductos de hierro, con tren en los dos extremos. La guía la reparte en dos o tres días. <a href=\"/rutas/via-verde-del-aceite/\">Ver la guía</a>.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h3><a href=\"/rutas/canal-de-castilla-en-bicicleta/\">Canal de Castilla</a></h3><p>No es una vía verde, pero es casi llano: 207 km por los caminos de sirga del canal, en tres ramales y con 49 esclusas. La guía explica cómo combinarlos. <a href=\"/rutas/canal-de-castilla-en-bicicleta/\">Ver la guía</a>.</p>"
       },
       {
         "type": "html",
@@ -17271,7 +17283,7 @@
   {
     "path": "/rutas/vias-verdes-de-espana",
     "title": "Vías verdes de España en bici: las mejores, con mapa y datos",
-    "excerpt": "Vías verdes de España en bicicleta: qué son, cuántas hay (más de 3.600 km en 145 itinerarios) y las mejores con guía: Senda del Oso, Vía Verde de la Sierra, Bidasoa, Tajuña, Plazaola, Carrilet, Ojos Negros y Santander–Mediterráneo.",
+    "excerpt": "Vías verdes de España en bicicleta: qué son, cuántas hay (más de 3.600 km en 145 itinerarios) y las mejores con guía: Senda del Oso, Vía Verde de la Sierra, Bidasoa, Tajuña, Plazaola, Carrilet, Val de Zafán, Aceite, Ojos Negros y Santander–Mediterráneo.",
     "image": "/images/routes.jpg",
     "date": "2026-12-27",
     "kind": "article",
@@ -17294,7 +17306,7 @@
       },
       {
         "type": "html",
-        "value": "<table><thead><tr><th>Vía verde</th><th>Dónde</th><th>Distancia</th><th>Firme</th><th>Dificultad</th><th>Días</th></tr></thead><tbody><tr><td><a href=\"/rutas/senda-del-oso-en-bicicleta/\">Senda del Oso</a></td><td>Asturias</td><td>34,3 km (tronco y dos ramales)</td><td>Sin coches</td><td>4/10</td><td>1</td></tr><tr><td><a href=\"/rutas/via-verde-de-la-sierra/\">Vía Verde de la Sierra</a></td><td>Cádiz y Sevilla</td><td>36,5 km</td><td>Tierra, con 30 túneles</td><td>2/10</td><td>1</td></tr><tr><td><a href=\"/rutas/via-verde-del-bidasoa/\">Vía Verde del Bidasoa</a></td><td>Navarra y Gipuzkoa</td><td>42 km (más 15 desde Elizondo)</td><td>Asfalto, hormigón y tierra, 7 túneles</td><td>2/10</td><td>1</td></tr><tr><td><a href=\"/rutas/via-verde-del-tajuna/\">Vía Verde del Tajuña</a></td><td>Madrid y Guadalajara</td><td>66,67 km</td><td>Asfalto rojizo y tierra compactada</td><td>2/10</td><td>1 o 2</td></tr><tr><td><a href=\"/rutas/via-verde-del-plazaola/\">Vía Verde del Plazaola</a></td><td>Navarra y Gipuzkoa</td><td>77 km</td><td>Tierra compactada, 53 túneles</td><td>3/10</td><td>1 o 2</td></tr><tr><td><a href=\"/rutas/ruta-del-carrilet/\">Ruta del Carrilet</a></td><td>Girona</td><td>93,7 km</td><td>Tierra compactada y asfalto</td><td>3/10</td><td>1 o 2</td></tr><tr><td><a href=\"/rutas/via-verde-ojos-negros/\">Ojos Negros</a></td><td>Teruel, Castellón y Valencia</td><td>Unos 221 km</td><td>67 % tierra, 22 % asfalto</td><td>3/10</td><td>2 o 3</td></tr><tr><td><a href=\"/rutas/via-verde-santander-mediterraneo/\">Santander–Mediterráneo</a></td><td>De Burgos a Valencia</td><td>535 km de Camino Natural</td><td>Vía verde y enlaces</td><td>7/10</td><td>10</td></tr></tbody></table>"
+        "value": "<table><thead><tr><th>Vía verde</th><th>Dónde</th><th>Distancia</th><th>Firme</th><th>Dificultad</th><th>Días</th></tr></thead><tbody><tr><td><a href=\"/rutas/senda-del-oso-en-bicicleta/\">Senda del Oso</a></td><td>Asturias</td><td>34,3 km (tronco y dos ramales)</td><td>Sin coches</td><td>4/10</td><td>1</td></tr><tr><td><a href=\"/rutas/via-verde-de-la-sierra/\">Vía Verde de la Sierra</a></td><td>Cádiz y Sevilla</td><td>36,5 km</td><td>Tierra, con 30 túneles</td><td>2/10</td><td>1</td></tr><tr><td><a href=\"/rutas/via-verde-del-bidasoa/\">Vía Verde del Bidasoa</a></td><td>Navarra y Gipuzkoa</td><td>42 km (más 15 desde Elizondo)</td><td>Asfalto, hormigón y tierra, 7 túneles</td><td>2/10</td><td>1</td></tr><tr><td><a href=\"/rutas/via-verde-del-tajuna/\">Vía Verde del Tajuña</a></td><td>Madrid y Guadalajara</td><td>66,67 km</td><td>Asfalto rojizo y tierra compactada</td><td>2/10</td><td>1 o 2</td></tr><tr><td><a href=\"/rutas/via-verde-del-plazaola/\">Vía Verde del Plazaola</a></td><td>Navarra y Gipuzkoa</td><td>77 km</td><td>Tierra compactada, 53 túneles</td><td>3/10</td><td>1 o 2</td></tr><tr><td><a href=\"/rutas/ruta-del-carrilet/\">Ruta del Carrilet</a></td><td>Girona</td><td>93,7 km</td><td>Tierra compactada y asfalto</td><td>3/10</td><td>1 o 2</td></tr><tr><td><a href=\"/rutas/via-verde-val-de-zafan/\">Val de Zafán</a></td><td>Teruel y Tarragona</td><td>112,28 km</td><td>Tierra compactada, 44 túneles</td><td>3/10</td><td>2 o 3</td></tr><tr><td><a href=\"/rutas/via-verde-del-aceite/\">Vía Verde del Aceite</a></td><td>Jaén y Córdoba</td><td>127,38 km</td><td>Asfalto y tierra, 13 viaductos</td><td>3/10</td><td>2 o 3</td></tr><tr><td><a href=\"/rutas/via-verde-ojos-negros/\">Ojos Negros</a></td><td>Teruel, Castellón y Valencia</td><td>Unos 221 km</td><td>67 % tierra, 22 % asfalto</td><td>3/10</td><td>2 o 3</td></tr><tr><td><a href=\"/rutas/via-verde-santander-mediterraneo/\">Santander–Mediterráneo</a></td><td>De Burgos a Valencia</td><td>535 km de Camino Natural</td><td>Vía verde y enlaces</td><td>7/10</td><td>10</td></tr></tbody></table>"
       },
       {
         "type": "html",
@@ -17327,6 +17339,14 @@
       {
         "type": "html",
         "value": "<h3><a href=\"/rutas/ruta-del-carrilet/\">Ruta del Carrilet</a></h3><p>De Olot a Sant Feliu de Guíxols pasando por Girona, en dos tramos. La hice en mi viaje por Girona: el tramo de Olot a Girona es casi todo de bajada. <a href=\"/rutas/ruta-del-carrilet/\">Ver la guía</a>.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h3><a href=\"/rutas/via-verde-val-de-zafan/\">Vía Verde de la Val de Zafán</a></h3><p>De Valdealgorfa (Teruel) al mar en La Ràpita: 112,28 km con 44 túneles por el Matarraña, la Terra Alta y el Ebro. Antes de ir, mira en la guía el aviso del túnel del Equinoccio, cerrado por obras. <a href=\"/rutas/via-verde-val-de-zafan/\">Ver la guía</a>.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h3><a href=\"/rutas/via-verde-del-aceite/\">Vía Verde del Aceite</a></h3><p>De Jaén a Campo Real, junto a Puente Genil: 127,38 km entre olivos y 13 viaductos de hierro. Es la más larga de Andalucía y tiene tren en los dos extremos. <a href=\"/rutas/via-verde-del-aceite/\">Ver la guía</a>.</p>"
       },
       {
         "type": "html",
@@ -23349,6 +23369,616 @@
       {
         "type": "html",
         "value": "<div class=\"bs-caja bs-caja--consejo\"><p class=\"bs-caja-t\"><i class=\"bs-i\" data-i=\"consejo\"></i>Fuentes</p><p>Ficha de Amazon.es B07X6RCM9M. Datos de las rutas de nuestras guías de la Vía Verde de la Sierra y el Camino del Cid. Consultadas el 28/12/2026. No ponemos precios porque cambian a menudo.</p></div>"
+      }
+    ]
+  },
+  {
+    "path": "/rutas/via-verde-del-aceite",
+    "title": "Vía Verde del Aceite en bicicleta: tramos, etapas, mapa y alquiler de bicis",
+    "excerpt": "Vía Verde del Aceite en bici: 127 km de Jaén a Puente Genil entre olivos y 13 viaductos de hierro. Tramos, etapas en 2 o 3 días, alquiler de bicis, tren y servicios.",
+    "image": "/images/routes.jpg",
+    "date": "2026-12-28",
+    "kind": "article",
+    "blocks": [
+      {
+        "type": "html",
+        "value": "<p><strong>La Vía Verde del Aceite va de Jaén a Campo Real, junto a Puente Genil (Córdoba): 127,38 km según la ficha oficial. Es la vía verde más larga de Andalucía y cruza un mar de olivos por 13 viaductos metálicos.</strong> Tiene tren en los dos extremos, estaciones con restaurante por el camino y alquiler de bicis en varios pueblos.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Guía hecha con la ficha oficial de la Fundación de los Ferrocarriles Españoles (<a href=\"#bsv-fuentes\">ver fuentes</a>). Aquí tienes el recorrido por tramos, en qué sentido hacerla, cómo repartirla en dos o tres días, dónde alquilar la bici y qué llevar.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<div class=\"bs-ficha\"><div><i class=\"bs-i\" data-i=\"distancia\"></i><span>Distancia</span><strong>127 km</strong></div><div><i class=\"bs-i\" data-i=\"dias\"></i><span>Días</span><strong>2 o 3</strong></div></div>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Qué es la Vía Verde del Aceite</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Es un Camino Natural sobre el trazado del antiguo ferrocarril que unía Jaén con el río Genil, entre las provincias de Jaén y Córdoba. Pasa por Torredelcampo, Torredonjimeno, Martos y Alcaudete, en Jaén, y por Luque, Zuheros, Doña Mencía, Cabra, Lucena y Moriles, en Córdoba. Según la Fundación de los Ferrocarriles Españoles (FFE), es la vía verde más larga de Andalucía y la segunda de España.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Lo que la hace especial son los puentes de hierro sobre los olivares: la ficha oficial cuenta 13 viaductos metálicos, 4 túneles (uno de ellos falso) y 12 estaciones. Muchas estaciones tienen hoy restaurante, museo o un centro para ciclistas.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Vía Verde del Aceite: datos clave</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<table><tbody><tr><th>Recorrido</th><td>Jaén – Campo Real (Puente Genil, Córdoba)</td></tr><tr><th>Distancia</th><td><strong>127,38 km</strong> según la ficha oficial, más el ramal de Luque a Baena (7,9 km)</td></tr><tr><th>Firme</th><td>Asfalto y tierra compactada</td></tr><tr><th>Para quién</th><td>Senderistas y ciclistas. La FFE la da como apta para personas con movilidad reducida</td></tr><tr><th>Obras</th><td>12 estaciones, 4 túneles (uno falso), 13 viaductos metálicos y 7 pasarelas</td></tr><tr><th>Punto más alto</th><td>La estación de Martos (km 23). Desde ahí se baja casi sin parar hasta el río Guadajoz (km 54,5)</td></tr><tr><th>Tren</th><td>Hay conexión de tren en Jaén y en Puente Genil, según la FFE</td></tr></tbody></table>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Mapa de la Vía Verde del Aceite</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<div class=\"bs-mapa-ruta\" data-mapa=\"via-verde-del-aceite\"></div>"
+      },
+      {
+        "type": "html",
+        "value": "<p>La línea y el perfil salen de OpenStreetMap, de Jaén a Campo Real, sin el ramal de Baena. La fundación tiene también un <a href=\"https://viasverdes.com/itinerarios/aceite/mapa.asp\" rel=\"noopener noreferrer\">mapa oficial de la vía verde</a>.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Tramos de la Vía Verde del Aceite</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Estos son los puntos de referencia de la descripción oficial. Los kilómetros se cuentan desde Jaén.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<table><thead><tr><th>Lugar</th><th>Km</th><th>Qué hay</th></tr></thead><tbody><tr><td>Jaén</td><td>0</td><td>Inicio junto al polideportivo de Las Fuentezuelas, calle del Pino con avenida de los Aparejadores</td></tr><tr><td>Estación de Torredelcampo</td><td>11</td><td>Pasarela de 73 m sobre la A-316 y, después, túnel del Caballico (333 m, iluminado)</td></tr><tr><td>Puente de la Piedra del Águila</td><td>12,5</td><td>Primer viaducto metálico, de 104 m</td></tr><tr><td>Torredonjimeno</td><td>15,6</td><td>Antes, un túnel de 120 m y el paso sobre la A-316</td></tr><tr><td>Estación de Martos</td><td>23</td><td>Punto más alto de la vía. Desde aquí se baja casi sin parar hasta el Guadajoz</td></tr><tr><td>Viaducto del río Salado</td><td>34</td><td>208 m, uno de los más grandes</td></tr><tr><td>Estación de Vado-Jaén</td><td>37</td><td>Aislada: el pueblo más cercano está a más de 7 km</td></tr><tr><td>Viaducto del río Víboras</td><td>42</td><td>224 m, con un puente medieval al pie</td></tr><tr><td>Estación de Alcaudete</td><td>48,3</td><td>Última estación de Jaén. El pueblo está a unos 5 km, con una subida dura</td></tr><tr><td>Laguna Honda</td><td>50,5</td><td>Reserva natural junto a la vía</td></tr><tr><td>Viaducto del Guadajoz</td><td>54,5</td><td>200 m. Al otro lado empieza Córdoba y una subida suave de unos 3 km</td></tr><tr><td>Laguna del Conde o del Salobral</td><td>59</td><td>A unos 400 m de la vía, con paneles</td></tr><tr><td>Estación de Luque</td><td>65</td><td>Restaurante con un vagón de tren, tienda y Museo del Aceite. Sale el ramal a Baena (7,9 km)</td></tr><tr><td>Apeadero de Zuheros</td><td>72</td><td>Puente curvo de 104 m sobre el río Bailón</td></tr><tr><td>Estación de Doña Mencía</td><td>75</td><td>Restaurante y Centro Cicloturista Subbética: información, alquiler y reparación</td></tr><tr><td>Viaducto de la Sima</td><td>83</td><td>132 m. Antes, el túnel artificial del Plantío</td></tr><tr><td>Estación de Cabra</td><td>88</td><td>Locomotora de vapor de 1917, restaurante y zona de juegos</td></tr><tr><td>Estación de Lucena</td><td>99</td><td>Área recreativa, restaurante y museo de coches antiguos</td></tr><tr><td>Estación de Moriles-Horcajo</td><td>109</td><td>En Las Navas del Selpillar. Centro del vino</td></tr><tr><td>Campo Real (Puente Genil)</td><td>127,4</td><td>Final. Puente Genil queda a unos 6 km por un tramo señalizado</td></tr></tbody></table>"
+      },
+      {
+        "type": "html",
+        "value": "<h3>De Jaén a Martos: 23 km de subida suave</h3>"
+      },
+      {
+        "type": "html",
+        "value": "<p>El km 0 está en el noroeste de Jaén, junto al polideportivo de Las Fuentezuelas. Los primeros 1,5 km van junto a la vía del tren en servicio. Hacia el km 2 la ronda de Jaén cortó el trazado y hay que seguir un paso inferior y caminos rurales. Después llega la estación de Torredelcampo (km 11), con una pasarela de 73 m sobre la autovía, y el túnel del Caballico, de 333 m en curva y con luz. En el km 12,5 está el primer puente de hierro, el de la Piedra del Águila. La vía cruza tres veces la A-316 por pasarelas o pasos inferiores y sube despacio hasta Martos, el punto más alto de toda la ruta.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h3>De Martos a Alcaudete: 25 km entre olivos</h3>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Desde Martos empieza un descenso casi continuo. Es el tramo más solitario: curvas cerradas, trincheras y olivos hasta el horizonte. Aquí están dos de los viaductos más grandes, el del río Salado (km 34, 208 m) y el del Víboras (km 42, 224 m). La estación de Vado-Jaén (km 37) está lejos de cualquier pueblo. En la de Alcaudete (km 48,3) hay áreas de descanso, pero el pueblo queda a unos 5 km con una subida dura.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h3>De Alcaudete a Luque: 17 km con el viaducto del Guadajoz</h3>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Después de Alcaudete el olivar deja paso a monte mediterráneo y la vía pasa junto a la Laguna Honda. En el km 54,5 llega el viaducto del Guadajoz, una celosía de hierro de 200 m que la ficha oficial pide cruzar despacio para disfrutarlo. Al otro lado estás en Córdoba y toca subir unos 3 km hasta el collado de las Arcas. Luego se ve la laguna del Conde, a 400 m de la vía, y se llega a la estación de Luque (km 65), con restaurante, tienda y el Museo del Aceite.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h3>De Luque a Cabra: 23 km por la Subbética</h3>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Es la parte con más pueblos y más que ver. Zuheros, uno de los pueblos más bonitos de España, queda a la vista desde su puente curvo sobre el río Bailón (km 72). La estación de Doña Mencía (km 75) tiene restaurante y el Centro Cicloturista Subbética, con alquiler y reparación de bicis. Después vienen trincheras con muros de piedra, el túnel artificial del Plantío y el viaducto de la Sima (km 83, 132 m). En la estación de Cabra (km 88) hay una locomotora de vapor de 1917 y una zona de juegos para niños.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h3>De Cabra a Campo Real: 39 km hasta la campiña</h3>"
+      },
+      {
+        "type": "html",
+        "value": "<p>El terreno se suaviza. La vía pasa el viaducto del Alamedal, entra en las viñas de la D.O. Montilla-Moriles y llega a la estación de Lucena (km 99), con restaurante y área recreativa. Después baja con curvas muy abiertas hasta Moriles-Horcajo (km 109) y sigue entre viñedos, girasoles y cereal hasta Campo Real. Desde allí, un tramo señalizado de unos 6 km lleva a Puente Genil.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>En qué sentido hacerla y cómo repartir las etapas</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p>La ficha oficial la describe de Jaén a Puente Genil. Es el sentido más cómodo: subes 23 km suaves hasta Martos y luego bajas casi sin parar hasta el Guadajoz. Después del Guadajoz hay subidas suaves en la Subbética y una bajada final hacia la campiña. Mira el perfil del mapa para ver dónde sube.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Estas etapas son una propuesta nuestra a partir de los puntos kilométricos oficiales y de las estaciones con servicios. Confirma el alojamiento antes de salir.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<table><thead><tr><th>Plan</th><th>Etapa</th><th>Km</th><th>Dónde parar</th></tr></thead><tbody><tr><td>2 días</td><td>Jaén – estación de Luque</td><td>65</td><td>La estación de Luque tiene hostal y restaurante, según la ficha oficial</td></tr><tr><td>2 días</td><td>Luque – Campo Real (Puente Genil)</td><td>62</td><td>Puente Genil, a unos 6 km del final</td></tr><tr><td>3 días</td><td>Jaén – Alcaudete</td><td>48</td><td>El pueblo está a 5 km de la estación, con subida dura</td></tr><tr><td>3 días</td><td>Alcaudete – Cabra</td><td>40</td><td>Cabra, junto a la estación</td></tr><tr><td>3 días</td><td>Cabra – Campo Real (Puente Genil)</td><td>39</td><td>Puente Genil</td></tr></tbody></table>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Si solo tienes un día, el tramo de Luque a Cabra (23 km) junta los mejores puentes, Zuheros y Doña Mencía, y en Doña Mencía puedes alquilar la bici.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Avisos antes de salir</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<ul><li><strong>Calor:</strong> los olivares dan poca sombra. En verano sal muy temprano y lleva agua de sobra, sobre todo entre Martos y Alcaudete, el tramo más solitario.</li><li><strong>Agua:</strong> la estación de Vado-Jaén (km 37) está a más de 7 km del pueblo más cercano. Llena los bidones en Martos.</li><li><strong>Túneles:</strong> el del Caballico tiene luz. Aun así, lleva luces en la bici para los túneles y por si se hace de noche.</li><li><strong>Cruces:</strong> la vía cruza la A-316 varias veces por pasarelas y pasos inferiores. Cerca de Cabra cruza dos veces la carretera, una a nivel: cruza con cuidado.</li><li><strong>Subidas a los pueblos:</strong> Alcaudete, Luque y Zuheros están en alto. Cuenta con subidas fuertes si quieres dormir o comer en el pueblo.</li><li><strong>Estado de la vía:</strong> mira la <a href=\"https://viasverdes.com/itinerarios/aceite/\" rel=\"noopener noreferrer\">ficha oficial</a> por si hay avisos de obras o cortes.</li></ul>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Alquiler de bicis, traslados y servicios</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p>La ficha oficial da estos sitios de alquiler de bicis, guías y traslados:</p>"
+      },
+      {
+        "type": "html",
+        "value": "<ul><li><strong>Jaén:</strong> Sport Bike.</li><li><strong>Torredelcampo:</strong> Baldu Bike.</li><li><strong>Torredonjimeno:</strong> Bicicletas Ureña y Alcántara Bike.</li><li><strong>Martos:</strong> Vía Bike (alquiler, reparación y servicios al cicloturista) y Ciclos La Peña.</li><li><strong>Doña Mencía:</strong> Centro Cicloturista Subbética, en la estación: alquiler, traslados, apoyo logístico y viajes organizados.</li><li><strong>Subbética:</strong> Subbética Viva, con alojamientos rurales y visitas guiadas.</li></ul>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Para comer y dormir en la vía, la ficha cita el Hostal Restaurante Nicol's y el Centro de Interpretación del Aceite en la estación de Luque, el restaurante La Cantina en Doña Mencía, el restaurante El Tren en la estación de Cabra (con albergue de próxima apertura), el restaurante La Estación en Lucena y el Centro Enogastronómico Olivino en Moriles-Horcajo. Las estaciones de Martos y Alcaudete están en proyecto de rehabilitación.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Los teléfonos están en los <a href=\"https://viasverdes.com/itinerarios/aceite/datos-practicos.asp\" rel=\"noopener noreferrer\">datos prácticos de la ficha oficial</a>, junto con los sitios donde sellar el Pasaporte de Caminos Naturales y Vías Verdes. Si vas a hacerla con alforjas, mira nuestra guía de <a href=\"/equipo-cicloturismo/\">equipo de cicloturismo</a>.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Cómo llegar y cómo volver</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Jaén y Puente Genil tienen estación de tren, así que puedes empezar en un extremo y volver desde el otro. Si prefieres no depender del tren, el Centro Cicloturista Subbética ofrece traslados. Comprueba antes las condiciones para llevar la bici en el tren que vayas a usar.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Con niños: qué tramo elegir</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p>La estación de Cabra es la mejor parada con niños: locomotora de vapor, vagones y zona de juegos. Un buen plan es ir y volver desde Cabra o desde Doña Mencía, donde se alquilan bicis. Evita en verano el tramo de Martos a Alcaudete, largo, solitario y sin sombra.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Preguntas frecuentes sobre la Vía Verde del Aceite</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<div class=\"bs-faq\"><details><summary>¿Cuántos kilómetros tiene la Vía Verde del Aceite?</summary><div><p>127,38 km entre Jaén y Campo Real (Puente Genil), según la ficha oficial de la Fundación de los Ferrocarriles Españoles. Tiene además un ramal de 7,9 km entre Luque y Baena.</p></div></details><details><summary>¿Dónde empieza la Vía Verde del Aceite?</summary><div><p>En Jaén, junto al polideportivo de Las Fuentezuelas, en el cruce de la calle del Pino con la avenida de los Aparejadores.</p></div></details><details><summary>¿Es dura la Vía Verde del Aceite?</summary><div><p>Es fácil por pendiente, pero larga. Sube suave hasta Martos (km 23), baja hasta el Guadajoz (km 54,5) y vuelve a subir suave por la Subbética. Lo más duro son el calor y las subidas a los pueblos.</p></div></details><details><summary>¿Cuántos días se necesitan?</summary><div><p>Dos o tres días para hacerla entera. En dos días, una buena parada es la estación de Luque (km 65), que tiene hostal.</p></div></details><details><summary>¿Tiene túneles?</summary><div><p>Sí, 4 según la ficha oficial, uno de ellos falso. El del Caballico mide 333 m y tiene iluminación.</p></div></details><details><summary>¿Dónde se alquilan bicis?</summary><div><p>En Jaén, Torredelcampo, Torredonjimeno, Martos y en el Centro Cicloturista Subbética, en la estación de Doña Mencía, que también hace traslados.</p></div></details><details><summary>¿Se puede volver en tren?</summary><div><p>Sí. Según la FFE hay conexión de tren en Jaén y en Puente Genil, a unos 6 km del final por un tramo señalizado.</p></div></details></div>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Otras rutas en Andalucía</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Si te gusta, mira la <a href=\"/rutas/via-verde-de-la-sierra/\">Vía Verde de la Sierra</a>, entre Cádiz y Sevilla, o la <a href=\"/rutas/transandalus-en-bicicleta/\">TransAndalus</a> si buscas algo más largo. Tienes todas comparadas en <a href=\"/rutas/vias-verdes-de-espana/\">vías verdes de España</a>.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h2 id=\"bsv-fuentes\">Fuentes y última actualización</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p><strong>Última revisión:</strong> 28 de diciembre de 2026. La guía se actualiza cuando cambia el estado de la vía.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<ul><li>Fundación de los Ferrocarriles Españoles, Vías Verdes: <a href=\"https://viasverdes.com/itinerarios/aceite/\" rel=\"noopener noreferrer\">ficha técnica</a>, <a href=\"https://viasverdes.com/itinerarios/aceite/descripcion-de-la-ruta.asp\" rel=\"noopener noreferrer\">descripción de la ruta</a> (puntos kilométricos, viaductos, túneles y servicios) y <a href=\"https://viasverdes.com/itinerarios/aceite/datos-practicos.asp\" rel=\"noopener noreferrer\">datos prácticos</a> (estaciones con servicios y alquiler de bicis).</li><li>OpenStreetMap: traza de la vía verde, para el mapa y el perfil.</li></ul>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Si has hecho la vía hace poco y algo ha cambiado (obras, cortes, servicios), avísanos para actualizar la guía.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<p><strong>¿Preparando tu próxima ruta en bici?</strong></p>"
+      }
+    ]
+  },
+  {
+    "path": "/rutas/via-verde-val-de-zafan",
+    "title": "Vía Verde de la Val de Zafán en bicicleta: tramos, túneles, etapas y mapa",
+    "excerpt": "Vía Verde de la Val de Zafán en bici: 112 km de Valdealgorfa (Teruel) a La Ràpita por el Matarraña, la Terra Alta y el Ebro, con 44 túneles. Aviso del túnel del Equinoccio, etapas, remonte y alquiler.",
+    "image": "/images/routes.jpg",
+    "date": "2026-12-28",
+    "kind": "article",
+    "blocks": [
+      {
+        "type": "html",
+        "value": "<p><strong>La Vía Verde de la Val de Zafán baja de Valdealgorfa (Teruel) hasta el mar en La Ràpita (Tarragona): 112,28 km continuos según la ficha oficial, con 44 túneles y 8 viaductos.</strong> Pasa por el Matarraña, la Terra Alta y el Baix Ebre, y en mayo de 2026 se abrió el último tramo, de Roquetes al Delta del Ebro.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Guía hecha con la ficha oficial de la Fundación de los Ferrocarriles Españoles (<a href=\"#bsv-fuentes\">ver fuentes</a>). Aquí tienes el recorrido por tramos, el aviso del túnel del Equinoccio, etapas en dos o tres días, dónde alquilar la bici y cómo volver al coche.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<div class=\"bs-ficha\"><div><i class=\"bs-i\" data-i=\"distancia\"></i><span>Distancia</span><strong>112 km</strong></div><div><i class=\"bs-i\" data-i=\"dias\"></i><span>Días</span><strong>2 o 3</strong></div></div>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Aviso: túnel del Equinoccio cerrado</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p>La ficha oficial avisa, a 28 de diciembre de 2026, de que el <strong>túnel del Equinoccio, en Valdealgorfa, está cerrado por obras</strong>. Es el primer túnel de la vía, justo después de la estación, y mide más de 2.000 m. El aviso no explica cómo rodearlo. Antes de empezar en Valdealgorfa, pregunta a la Comarca del Matarraña o empieza más abajo, por ejemplo en Torre del Compte o en Cretas. Mira la <a href=\"https://viasverdes.com/itinerarios/val-de-zafan/\" rel=\"noopener noreferrer\">ficha oficial</a> antes de salir por si el aviso ha cambiado.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Qué es la Vía Verde de la Val de Zafán</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Es un Camino Natural sobre el ferrocarril de la Val de Zafán, que iba de La Puebla de Híjar a Tortosa. Hoy hay 112,28 km continuos entre Valdealgorfa y La Ràpita, y otros 18 km sueltos en la comarca Teruel Norte, entre La Puebla de Híjar y Puigmoreno. Entre Puigmoreno y Valdealgorfa, por Alcañiz, quedan 30,5 km sin acondicionar y con coches.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<p>La FFE la llama «una de las imprescindibles». Va casi siempre junto a ríos, el Matarraña, el Algars, el Canaletas y al final el Ebro, entre pinares, almendros y viñas, con estaciones convertidas en hotel, albergue o restaurante.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Val de Zafán: datos clave</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<table><tbody><tr><th>Recorrido</th><td>Valdealgorfa (Teruel) – La Ràpita (Tarragona), por Valjunquera, Torre del Compte, Cretas, Arnes-Lledó, Horta de Sant Joan, Bot, Prat de Comte, El Pinell de Brai, Benifallet, Xerta, Aldover, Roquetes, Tortosa y Amposta</td></tr><tr><th>Distancia</th><td><strong>112,28 km</strong> continuos según la ficha oficial, más 18 km entre La Puebla de Híjar y Puigmoreno</td></tr><tr><th>Firme</th><td>Tierra compactada, y carril bici en el tramo final de Amposta a La Ràpita</td></tr><tr><th>Para quién</th><td>Senderistas y ciclistas. La FFE la da como apta para personas con movilidad reducida</td></tr><tr><th>Obras</th><td>44 túneles, 8 viaductos y varios puentes</td></tr><tr><th>Enlaces</th><td>Camino Natural del Ebro en Tortosa, Vía Verde del Carrilet de la Cava y carril bici hasta el Delta del Ebro</td></tr><tr><th>Hitos</th><td>Los kilómetros se cuentan desde La Ràpita (km 0) hasta Valdealgorfa (km 112)</td></tr></tbody></table>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Mapa de la Vía Verde de la Val de Zafán</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<div class=\"bs-mapa-ruta\" data-mapa=\"via-verde-val-de-zafan\"></div>"
+      },
+      {
+        "type": "html",
+        "value": "<p>La línea y el perfil salen de OpenStreetMap, de Valdealgorfa a La Ràpita, con el tramo nuevo abierto en mayo de 2026. No incluyen los 18 km sueltos de La Puebla de Híjar a Puigmoreno. La fundación tiene también un <a href=\"https://viasverdes.com/itinerarios/val-de-zafan/mapa.asp\" rel=\"noopener noreferrer\">mapa oficial de la vía verde</a>.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Tramos de la Val de Zafán</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Estos son los puntos de referencia de la descripción oficial, en el sentido de Valdealgorfa al mar. Ojo: los hitos de la vía cuentan hacia atrás.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<table><thead><tr><th>Lugar</th><th>Km (hito)</th><th>Qué hay</th></tr></thead><tbody><tr><td>Estación de Valdealgorfa</td><td>112</td><td>Inicio. Justo después, el túnel del Equinoccio, de más de 2.000 m (cerrado por obras)</td></tr><tr><td>Estación de Valjunquera</td><td>106</td><td>Fin de la primera subida, en la divisoria entre el Guadalope y el Matarraña</td></tr><tr><td>Estación de Valdeltormo</td><td>101</td><td>El pueblo queda a 2 km por una carretera pequeña</td></tr><tr><td>Viaducto del Matarraña</td><td>96,5</td><td>Mirador sobre La Fresneda</td></tr><tr><td>Estación de Torre del Compte</td><td>96,2</td><td>Hoy es un hotel con restaurante</td></tr><tr><td>Estación de Val de Roures</td><td>87,7</td><td>Tras la subida por el barranco del Regall</td></tr><tr><td>Estación de Cretas</td><td>85,7</td><td>Albergue y centro BTT</td></tr><tr><td>Viaducto del río Algars</td><td>79</td><td>Entrada en Cataluña</td></tr><tr><td>Estación de Arnes-Lledó</td><td>78,7</td><td>Lledó queda a 1 km; Arnes, a unos 6 km</td></tr><tr><td>Estación de Horta</td><td>74</td><td>Horta de Sant Joan, el pueblo de Picasso, a 2 km de subida</td></tr><tr><td>Estación de Bot</td><td>65,1</td><td>Cafetería en un antiguo ferrobús. No hay fuentes hasta la Fontcalda</td></tr><tr><td>Estación de Prat de Comte</td><td>60,4</td><td>Antes, un túnel de 739 m en curva. El pueblo está a 4 km</td></tr><tr><td>La Fontcalda</td><td>59,7</td><td>Santuario y zona de baño</td></tr><tr><td>Estación de El Pinell de Brai</td><td>54,9</td><td>Restaurante. Antes, una pista rodea el túnel hundido</td></tr><tr><td>Estación de Benifallet</td><td>50,9</td><td>Alojamiento y restaurante</td></tr><tr><td>Estación de Xerta</td><td>42,6</td><td>Azud del Ebro, fuente y alquiler de bicis, también eléctricas</td></tr><tr><td>Estación de Aldover</td><td>37,9</td><td>Restaurante, alquiler de bicis y zona de descanso</td></tr><tr><td>Roquetes</td><td>31,9</td><td>Centro de información del Parque Natural dels Ports</td></tr><tr><td>Puente de hierro de Tortosa</td><td>29</td><td>224 m sobre el Ebro</td></tr><tr><td>Torre de la Carrova</td><td>16</td><td>Ya en el tramo nuevo, abierto en mayo de 2026</td></tr><tr><td>Amposta</td><td>12,7</td><td>Puente colgante. La vía deja el trazado del tren y sigue por carril bici</td></tr><tr><td>Ullals de Baltasar</td><td>6,2</td><td>Lagunas de agua dulce entre arrozales</td></tr><tr><td>La Ràpita</td><td>0</td><td>Final, en la bahía de los Alfacs</td></tr></tbody></table>"
+      },
+      {
+        "type": "html",
+        "value": "<h3>De Valdealgorfa a Torre del Compte: 16 km por el Matarraña</h3>"
+      },
+      {
+        "type": "html",
+        "value": "<p>La salida es la estación de Valdealgorfa, de estilo neomudéjar. El pueblo es de los pocos sitios con avituallamiento de todo el viaje: aprovéchalo. Después del túnel del Equinoccio (ahora cerrado) la vía sube suave entre pinares hasta Valjunquera (km 106). Hacia el km 109 se cruza el meridiano de Greenwich. Luego empieza una bajada larga y retorcida, con un túnel curvo y otro iluminado en el km 99, hasta el viaducto del Matarraña y la estación de Torre del Compte, hoy un hotel.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h3>De Torre del Compte a Arnes-Lledó: 17 km con dos viaductos</h3>"
+      },
+      {
+        "type": "html",
+        "value": "<p>La vía vuelve a subir por el barranco del Regall hasta un altiplano de viñas y almendros, la estación de Val de Roures (km 87,7). Desde aquí se ven los puertos de Beceite. Baja suave hasta Cretas (km 85,7), cuya estación es un albergue con centro BTT, y llega al viaducto del río Algars (km 79). Al otro lado está la estación de Arnes-Lledó: ya estás en Cataluña.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h3>De Arnes-Lledó a El Pinell de Brai: 24 km de túneles</h3>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Es el tramo más espectacular. La vía pasa junto a Horta de Sant Joan (km 74), donde pintó Picasso, y sigue el río Canaletas por un cañón con túneles, trincheras y viaductos que recuerdan acueductos romanos. En la estación de Bot (km 65,1) hay una cafetería en un antiguo ferrobús. Bot es el pueblo más cercano a la vía y la ficha avisa de que <strong>no hay fuentes hasta la Fontcalda </strong>. Antes de Prat de Comte hay un túnel de 739 m en curva. Cerca del Pinell, una pista rodea el túnel que se hundió y provocó el cierre del tren.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h3>De El Pinell de Brai a Tortosa: 26 km hasta el Ebro</h3>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Con la sensación de ir siempre cuesta abajo, la vía sigue el Canaletas por más túneles, uno de 500 m, y cruza el viaducto de Riberola. Después de Benifallet (km 50,9) se asoma por fin al Ebro y llega al azud y la estación de Xerta (km 42,6), donde se alquilan bicis. Pasa por Aldover entre naranjos y llega a Roquetes. Hay que cruzar alguna carretera con cuidado y seguir un carril bici antes de entrar en Tortosa por el puente de hierro rojo de 224 m.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h3>De Tortosa a La Ràpita: 29 km hasta el mar</h3>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Es el tramo abierto en mayo de 2026. Sale de Roquetes entre huertas, pasa la Torre de la Carrova (km 16) y un puente verde sobre la carretera (km 13,5) y cruza el Ebro en Amposta por el puente colgante. Desde Amposta deja el trazado del tren y sigue por un carril bici junto a la carretera, entre arrozales, hasta los Ullals de Baltasar y la bahía de los Alfacs, en La Ràpita.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>En qué sentido hacerla y cómo repartir las etapas</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p>La ficha oficial la describe de Valdealgorfa al mar. Es el sentido más agradecido: tiene dos subidas suaves al principio, hasta Valjunquera y hasta Val de Roures, y después baja casi siempre siguiendo los ríos. Mira el perfil del mapa para ver dónde sube.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Estas etapas son una propuesta nuestra a partir de los hitos oficiales y de los alojamientos que cita la ficha. Confirma el alojamiento antes de salir.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<table><thead><tr><th>Plan</th><th>Etapa</th><th>Km</th><th>Dónde parar</th></tr></thead><tbody><tr><td>2 días</td><td>Valdealgorfa – Bot</td><td>47</td><td>Bot: alojamientos rurales, hotel y el Càmping Terra Alta</td></tr><tr><td>2 días</td><td>Bot – La Ràpita</td><td>65</td><td>La Ràpita, junto al Delta del Ebro</td></tr><tr><td>3 días</td><td>Valdealgorfa – Cretas</td><td>26</td><td>Albergue en la estación de Cretas</td></tr><tr><td>3 días</td><td>Cretas – Benifallet</td><td>35</td><td>Alojamiento en la estación de Benifallet</td></tr><tr><td>3 días</td><td>Benifallet – La Ràpita</td><td>51</td><td>La Ràpita</td></tr></tbody></table>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Si solo tienes un día, el tramo de Arnes-Lledó a El Pinell de Brai (24 km) es el de los túneles y viaductos del Canaletas. Varias empresas de la zona hacen remonte: te suben con la bici y bajas por la vía.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Avisos antes de salir</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<ul><li><strong>Túnel del Equinoccio:</strong> cerrado por obras según la ficha oficial. Ver el aviso de arriba.</li><li><strong>Luces:</strong> hay 44 túneles. Los más largos tienen luz, pero la ficha recomienda llevar linterna, frontal o luces en la bici.</li><li><strong>Agua y comida:</strong> la vía pasa lejos de casi todos los pueblos. Valdealgorfa y Bot son los puntos de aprovisionamiento clave. Entre Bot y la Fontcalda no hay fuentes.</li><li><strong>Subidas a los pueblos:</strong> muchos pueblos quedan lejos y en alto: Horta a 2 km, Prat de Comte a 4 km, El Pinell a 6 km y Arnes a 6 km.</li><li><strong>Cruces:</strong> entre Roquetes y Tortosa hay cruces de carretera por pasos de peatones. Cruza con cuidado.</li></ul>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Alquiler de bicis, remonte y servicios</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p>La ficha oficial da estos sitios de alquiler de bicis, guías y traslados (remonte), de Teruel al Delta:</p>"
+      },
+      {
+        "type": "html",
+        "value": "<ul><li><strong>La Puebla de Híjar:</strong> Karálom.</li><li><strong>Matarraña:</strong> Matarraña Aventura (alquiler y remonte), Camping El Roble y Valde Vivo en Valderrobres, el centro BTT del albergue de Cretas y Taxi Tour Matarranya (taxi y remonte de bicis).</li><li><strong>Terra Alta:</strong> Bicisports Aubanell en Gandesa; Esgambi, Mont Sport y Via Verda Orta en Horta de Sant Joan; Natura Bike en El Pinell de Brai; el Càmping Terra Alta en Bot, con alquiler y traslado de bicis.</li><li><strong>Baix Ebre:</strong> Beniemocions en Benifallet, la estación de Xerta (también bicis eléctricas y transfer), Fabregues en Roquetes y Via Verda Esports, Ruta 10, L'Esplai Ciclista y Lo Sirgador en Tortosa.</li><li><strong>Delta:</strong> Drago Bikes, Bicis Delta Natura y Delta Ventur en Amposta, y Delthíbera en La Ràpita.</li></ul>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Para dormir en la vía, la ficha cita el hotel de la estación de Torre del Compte, el albergue de la estación de Cretas, la estación de Benifallet y muchos alojamientos rurales en Bot, Horta de Sant Joan y Arnes, además del Càmping Terra Alta.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Los teléfonos están en los <a href=\"https://viasverdes.com/itinerarios/val-de-zafan/datos-practicos.asp\" rel=\"noopener noreferrer\">datos prácticos de la ficha oficial</a>, junto con los sitios donde sellar el Pasaporte de Caminos Naturales y Vías Verdes. Si vas a hacerla con alforjas, mira nuestra guía de <a href=\"/equipo-cicloturismo/\">equipo de cicloturismo</a>.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Cómo llegar y cómo volver</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Es una ruta lineal y Valdealgorfa no tiene tren de viajeros. Lo más práctico es usar uno de los servicios de remonte o taxi para bicis de la lista anterior: dejas el coche abajo y te suben con la bici. Si vas en dos coches, deja uno en Tortosa o en La Ràpita.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Con niños: qué tramo elegir</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p>El tramo del Baix Ebre, entre Benifallet, Xerta y Aldover, es llano, va junto al Ebro y tiene estaciones con bar y alquiler de bicis. Evita con niños pequeños los túneles largos sin luz y el verano en las horas de calor.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Preguntas frecuentes sobre la Vía Verde de la Val de Zafán</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<div class=\"bs-faq\"><details><summary>¿Cuántos kilómetros tiene la Vía Verde de la Val de Zafán?</summary><div><p>112,28 km continuos entre Valdealgorfa (Teruel) y La Ràpita (Tarragona), según la ficha oficial de la Fundación de los Ferrocarriles Españoles. Hay otros 18 km entre La Puebla de Híjar y Puigmoreno.</p></div></details><details><summary>¿Dónde empieza?</summary><div><p>En la antigua estación de Valdealgorfa. Ojo: el túnel del Equinoccio, justo después, está cerrado por obras según la ficha oficial.</p></div></details><details><summary>¿Cuántos túneles tiene?</summary><div><p>44 túneles y 8 viaductos. Los más largos tienen luz, pero lleva frontal o luces en la bici.</p></div></details><details><summary>¿Es dura?</summary><div><p>No mucho. De Valdealgorfa al mar tiene dos subidas suaves al principio y después baja casi siempre. Lo más pesado son las subidas a los pueblos, que quedan lejos de la vía.</p></div></details><details><summary>¿En cuántos días se hace?</summary><div><p>En dos o tres días. En dos, una buena parada es Bot (km 47 desde Valdealgorfa), con varios alojamientos y camping.</p></div></details><details><summary>¿Hay servicio de remonte o transfer?</summary><div><p>Sí. Según la ficha oficial, Matarraña Aventura, Valde Vivo, Taxi Tour Matarranya, el Càmping Terra Alta y la estación de Xerta ofrecen remonte o traslado de bicis.</p></div></details><details><summary>¿Llega hasta el Delta del Ebro?</summary><div><p>Sí. Desde mayo de 2026 la vía llega a La Ràpita, en la bahía de los Alfacs, y enlaza con el Carrilet de la Cava y con el Camino Natural del Ebro en el Delta.</p></div></details></div>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Otras rutas cerca de la Val de Zafán</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Si te gusta, mira la <a href=\"/rutas/via-verde-ojos-negros/\">Vía Verde de Ojos Negros</a>, también en Teruel, o la <a href=\"/rutas/via-verde-santander-mediterraneo/\">Santander–Mediterráneo</a>. Tienes todas comparadas en <a href=\"/rutas/vias-verdes-de-espana/\">vías verdes de España</a>.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h2 id=\"bsv-fuentes\">Fuentes y última actualización</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p><strong>Última revisión:</strong> 28 de diciembre de 2026. La guía se actualiza cuando cambia el estado de la vía.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<ul><li>Fundación de los Ferrocarriles Españoles, Vías Verdes: <a href=\"https://viasverdes.com/itinerarios/val-de-zafan/\" rel=\"noopener noreferrer\">ficha técnica y avisos</a>, <a href=\"https://viasverdes.com/itinerarios/val-de-zafan/descripcion-de-la-ruta.asp\" rel=\"noopener noreferrer\">descripción de la ruta</a> (hitos kilométricos, túneles, viaductos y servicios) y <a href=\"https://viasverdes.com/itinerarios/val-de-zafan/datos-practicos.asp\" rel=\"noopener noreferrer\">datos prácticos</a> (alojamientos, alquiler de bicis y remonte).</li><li>OpenStreetMap: traza de la vía verde de Valdealgorfa a La Ràpita, para el mapa y el perfil.</li></ul>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Si has hecho la vía hace poco y algo ha cambiado (obras, cortes, servicios), avísanos para actualizar la guía.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<p><strong>¿Preparando tu próxima ruta en bici?</strong></p>"
+      }
+    ]
+  },
+  {
+    "path": "/rutas/canal-de-castilla-en-bicicleta",
+    "title": "Canal de Castilla en bicicleta: ramales, etapas, mapa y qué ver",
+    "excerpt": "Canal de Castilla en bici por el camino de sirga: 207 km en tres ramales entre Alar del Rey, Medina de Rioseco y Valladolid, con 49 esclusas. Etapas oficiales, cómo combinarlos y qué ver.",
+    "image": "/images/routes.jpg",
+    "date": "2026-12-28",
+    "kind": "article",
+    "blocks": [
+      {
+        "type": "html",
+        "value": "<p><strong>El Canal de Castilla se recorre en bici por sus caminos de sirga: 207 km en tres ramales con forma de Y invertida, entre Alar del Rey, Medina de Rioseco y Valladolid, con 49 esclusas.</strong> Es casi llano, pasa por Palencia y por los pueblos de Tierra de Campos, y se puede hacer por ramales o entero en tres o cuatro días.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Guía hecha con los datos de la Diputación de Palencia, Palencia Turismo y Turismo de Castilla y León (<a href=\"#bsv-fuentes\">ver fuentes</a>). Aquí tienes los tres ramales, las etapas oficiales, cómo combinarlos, qué ver y qué llevar.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<div class=\"bs-ficha\"><div><i class=\"bs-i\" data-i=\"distancia\"></i><span>Distancia</span><strong>207 km</strong></div><div><i class=\"bs-i\" data-i=\"dias\"></i><span>Días</span><strong>3 o 4</strong></div></div>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Qué es el Canal de Castilla</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Es la gran obra de ingeniería hidráulica de la España Ilustrada. Las obras empezaron en 1753 en Calahorra de Ribas y terminaron en 1849. Se hizo para llevar en barcazas el cereal de Castilla, y hoy sirve para regar y para dar agua a cerca de 400.000 personas, según Palencia Turismo. Es Bien de Interés Cultural desde 1991.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Para salvar 150 m de desnivel se construyeron 49 esclusas. Junto al agua van los caminos de sirga, por donde las mulas tiraban de las barcazas: hoy son el camino de los ciclistas. Por el camino hay dársenas, puentes, acueductos, molinos y fábricas de harina como la de San Antonio, en Medina de Rioseco, o la de Abarca.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Los tres ramales del canal</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<table><thead><tr><th>Ramal</th><th>Recorrido</th><th>Km</th><th>Esclusas</th></tr></thead><tbody><tr><td>Norte</td><td>Alar del Rey – Calahorra de Ribas (Ribas de Campos)</td><td>75</td><td>24</td></tr><tr><td>De Campos</td><td>Calahorra de Ribas – Medina de Rioseco (Valladolid)</td><td>78</td><td>7</td></tr><tr><td>Sur</td><td>El Serrón (Grijota) – Palencia – Valladolid</td><td>54</td><td>18</td></tr></tbody></table>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Datos de la Diputación de Palencia. El Ramal Norte es el que más baja y por eso tiene más esclusas. El de Campos es el más llano. El Ramal Sur sale del de Campos en El Serrón, cerca de Grijota, y pasa por Palencia hasta Valladolid. Turismo de Castilla y León da para su ruta ciclista unos 230 km, con 380 m de subida y 533 m de bajada acumuladas, entre 695 y 855 m de altitud.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Mapa del Canal de Castilla en bici</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<div class=\"bs-mapa-ruta\" data-mapa=\"canal-de-castilla-en-bicicleta\"></div>"
+      },
+      {
+        "type": "html",
+        "value": "<p>La línea principal y el perfil van de Alar del Rey a Valladolid por el Ramal Norte, el principio del de Campos y el Ramal Sur. El resto del Ramal de Campos, de El Serrón a Medina de Rioseco, aparece como tramo aparte. Salen del trazado del canal en OpenStreetMap. Turismo de Castilla y León tiene los <a href=\"https://www.turismocastillayleon.com/es/naturaleza/castilla-leon-bicicleta/ruta-canal-castilla\" rel=\"noopener noreferrer\">tracks oficiales de la ruta</a>.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Etapas oficiales</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Palencia Turismo divide el canal en 9 etapas. Las da como travesía homologada, de dificultad moderada, unas 20 horas en total y para todo el año.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<table><thead><tr><th>Etapa</th><th>Ramal</th><th>Recorrido</th><th>Km oficiales</th></tr></thead><tbody><tr><td>1</td><td>Norte</td><td>Alar del Rey – Herrera de Pisuerga</td><td>10</td></tr><tr><td>2</td><td>Norte</td><td>Herrera de Pisuerga – Osorno</td><td>26,35</td></tr><tr><td>3</td><td>Norte</td><td>Osorno – Frómista</td><td>21,2</td></tr><tr><td>4</td><td>Norte</td><td>Frómista – Calahorra de Ribas</td><td>17,3</td></tr><tr><td>5</td><td>Campos</td><td>Calahorra de Ribas – Sahagún el Real (Paredes de Nava)</td><td>—</td></tr><tr><td>6</td><td>Campos</td><td>Sahagún el Real – Castromocho</td><td>—</td></tr><tr><td>7</td><td>Campos</td><td>Castromocho – Medina de Rioseco</td><td>—</td></tr><tr><td>8</td><td>Sur</td><td>El Serrón – Dueñas</td><td>—</td></tr><tr><td>9</td><td>Sur</td><td>Dueñas – Valladolid</td><td>—</td></tr></tbody></table>"
+      },
+      {
+        "type": "html",
+        "value": "<p>La página oficial no da los kilómetros de las etapas 5 a 9. Tienes cada etapa, con su perfil, en <a href=\"https://www.palenciaturismo.es/que-hacer/rutas/canal-castilla\" rel=\"noopener noreferrer\">Palencia Turismo</a>.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>El recorrido, ramal a ramal</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<h3>Ramal Norte: de Alar del Rey a Calahorra de Ribas, 75 km</h3>"
+      },
+      {
+        "type": "html",
+        "value": "<p>El canal nace en Alar del Rey, donde toma el agua del río Pisuerga; allí está el hito del nacimiento. Es el ramal con más esclusas, 24, y con más vida: en Herrera de Pisuerga, junto a la sexta esclusa, sale el barco turístico Marqués de la Ensenada. Después vienen Osorno y Frómista, con su cuádruple esclusa, la imagen más conocida del canal. El ramal termina en Calahorra de Ribas, con su triple esclusa y el monumento al inicio de las obras.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h3>Ramal de Campos: de Calahorra de Ribas a Medina de Rioseco, 78 km</h3>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Es el más llano, con solo 7 esclusas, y el más solitario: va por la llanura de Tierra de Campos. Pasa cerca de Becerril de Campos, Paredes de Nava y Fuentes de Nava, que Turismo de Castilla y León destaca como conjuntos históricos, y llega a la dársena de Medina de Rioseco, donde está la fábrica de harinas de San Antonio. En El Serrón, cerca de Grijota, sale el Ramal Sur.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h3>Ramal Sur: de El Serrón a Valladolid, 54 km</h3>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Sale de El Serrón y entra en Palencia por su dársena. Sigue por Villamuriel de Cerrato y Dueñas, entre riberas y páramos, y después por las viñas de la Ruta del Vino Cigales hasta Valladolid. Tiene 18 esclusas. Es el ramal más urbano, con dos ciudades y tren en las dos.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Cómo combinar los ramales y cuántos días</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Por la forma de Y no hay una ruta única. Estas son las combinaciones más prácticas. Son una propuesta nuestra: los kilómetros entre pueblos salen de la traza de OpenStreetMap y pueden variar algo según por qué orilla vayas.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<table><thead><tr><th>Plan</th><th>Recorrido</th><th>Km</th><th>Días</th></tr></thead><tbody><tr><td>Línea principal</td><td>Alar del Rey – Frómista – El Serrón – Palencia – Valladolid</td><td>142</td><td>2 o 3</td></tr><tr><td>Ramal Norte</td><td>Alar del Rey – Calahorra de Ribas</td><td>75</td><td>1 o 2</td></tr><tr><td>Hacia Medina de Rioseco</td><td>Alar del Rey – El Serrón – Medina de Rioseco</td><td>153</td><td>2 o 3</td></tr><tr><td>Canal entero</td><td>Alar del Rey – Medina de Rioseco, vuelta a El Serrón y Ramal Sur hasta Valladolid</td><td>más de 250</td><td>4</td></tr></tbody></table>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Si haces el canal entero, tendrás que repetir el tramo de Campos entre Medina de Rioseco y El Serrón, o buscar un traslado. Si solo tienes un día, el tramo de Frómista a Calahorra de Ribas (17,3 km) junta la cuádruple y la triple esclusa.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Avisos antes de salir</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<ul><li><strong>Viento y sol:</strong> Tierra de Campos es llana y sin apenas sombra fuera de las riberas. Cuenta con viento de cara y calor en verano, y lleva agua de sobra.</li><li><strong>Firme:</strong> el camino de sirga no es una vía verde asfaltada. Palencia Turismo clasifica la ruta como de bicicleta de montaña (BTT): una bici de gravel o de trekking con ruedas anchas va mejor que una de carretera.</li><li><strong>Junto al agua:</strong> vas al borde de un canal con agua. Con niños, ve despacio y atento en las esclusas.</li><li><strong>Época:</strong> Palencia Turismo la da para todo el año y recomienda adecuar la ropa a la época.</li></ul>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Qué ver en el Canal de Castilla</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<ul><li><strong>Alar del Rey:</strong> el nacimiento del canal.</li><li><strong>Herrera de Pisuerga:</strong> la sexta esclusa y el barco Marqués de la Ensenada.</li><li><strong>Frómista:</strong> la cuádruple esclusa y su embarcadero.</li><li><strong>Calahorra de Ribas:</strong> la triple esclusa, donde empezaron las obras en 1753.</li><li><strong>Abarca de Campos:</strong> la fábrica de harinas del canal.</li><li><strong>Palencia:</strong> la dársena del canal.</li><li><strong>Medina de Rioseco:</strong> la dársena y la fábrica de harinas de San Antonio.</li><li><strong>Villamuriel de Cerrato:</strong> el soto de Albúrez.</li></ul>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Cómo llegar y cómo volver</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Palencia y Valladolid tienen tren, y el Ramal Sur las une. Para empezar en Alar del Rey o terminar en Medina de Rioseco, mira antes las conexiones de tren o autobús y si admiten bicis. Como la ruta es lineal, piensa cómo vas a volver al coche.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Si vas a hacer varios días con alforjas, mira nuestra guía de <a href=\"/equipo-cicloturismo/\">equipo de cicloturismo</a>.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Con niños</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p>El canal es casi llano, así que es buena idea para ir con niños en tramos cortos de ida y vuelta. Dos buenos sitios: Frómista, con la cuádruple esclusa y el barco, y Herrera de Pisuerga, con el barco Marqués de la Ensenada. Palencia Turismo incluye el canal entre sus rutas de turismo familiar.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Preguntas frecuentes sobre el Canal de Castilla en bici</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<div class=\"bs-faq\"><details><summary>¿Cuántos kilómetros tiene el Canal de Castilla?</summary><div><p>207 km en tres ramales, según la Diputación de Palencia: Norte (75 km), de Campos (78 km) y Sur (54 km). La ruta ciclista de Turismo de Castilla y León suma unos 230 km.</p></div></details><details><summary>¿Dónde empieza el Canal de Castilla?</summary><div><p>En Alar del Rey (Palencia), donde toma el agua del río Pisuerga. Termina en Medina de Rioseco (Ramal de Campos) y en Valladolid (Ramal Sur).</p></div></details><details><summary>¿Es dura la ruta del canal en bici?</summary><div><p>No por desnivel: es casi llana, con 380 m de subida acumulada en toda la ruta según Turismo de Castilla y León. Palencia Turismo la da como moderada por la distancia. Lo más duro suele ser el viento.</p></div></details><details><summary>¿Cuántas esclusas tiene?</summary><div><p>49: 24 en el Ramal Norte, 7 en el de Campos y 18 en el Sur.</p></div></details><details><summary>¿En cuántos días se hace?</summary><div><p>La línea principal, de Alar del Rey a Valladolid, en dos o tres días. El canal entero, con los tres ramales, en unos cuatro días.</p></div></details><details><summary>¿Qué bici llevar?</summary><div><p>Una de gravel, de trekking o de montaña. Palencia Turismo la clasifica como ruta de BTT: no es una vía asfaltada.</p></div></details><details><summary>¿Hay etapas oficiales?</summary><div><p>Sí. Palencia Turismo divide el canal en 9 etapas, cuatro en el Ramal Norte, tres en el de Campos y dos en el Sur.</p></div></details></div>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Otras rutas cerca del canal</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p>El Ramal Norte pasa por Frómista, en el <a href=\"/rutas/camino-frances-en-bicicleta/\">Camino Francés</a>. Si te gustan las rutas llanas y largas, mira la <a href=\"/rutas/via-verde-santander-mediterraneo/\">Santander–Mediterráneo</a> y todas las <a href=\"/rutas/mejores-rutas-en-espana-para-cicloturismo/\">rutas de cicloturismo en España</a>.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h2 id=\"bsv-fuentes\">Fuentes y última actualización</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p><strong>Última revisión:</strong> 28 de diciembre de 2026.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<ul><li>Diputación de Palencia: <a href=\"https://www.diputaciondepalencia.es/sitio/turismo/cicloturismo/canal-castilla\" rel=\"noopener noreferrer\">Canal de Castilla</a> (ramales, kilómetros y esclusas).</li><li>Palencia Turismo: <a href=\"https://www.palenciaturismo.es/que-hacer/rutas/canal-castilla\" rel=\"noopener noreferrer\">ruta del Canal de Castilla</a> (historia, 49 esclusas, 9 etapas, dificultad y lugares).</li><li>Turismo de Castilla y León: <a href=\"https://www.turismocastillayleon.com/es/naturaleza/castilla-leon-bicicleta/ruta-canal-castilla\" rel=\"noopener noreferrer\">ruta ciclista Canal de Castilla</a> (longitud, desnivel, altitudes y tracks).</li><li>OpenStreetMap: trazado del canal, para el mapa, el perfil y los kilómetros entre pueblos.</li></ul>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Si has hecho el canal hace poco y algo ha cambiado (obras, cortes, servicios), avísanos para actualizar la guía.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<p><strong>¿Preparando tu próxima ruta en bici?</strong></p>"
       }
     ]
   }

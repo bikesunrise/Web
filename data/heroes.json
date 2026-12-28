@@ -496,5 +496,23 @@
   "credito": "Michael Dibb · CC BY-SA 2.0 · Wikimedia Commons",
   "enlace": "https://commons.wikimedia.org/wiki/File:Two_Tunnels_Greenway_-_geograph.org.uk_-_5813500.jpg",
   "alt": "Two Tunnels Greenway"
+ },
+ "/rutas/via-verde-del-aceite": {
+  "src": "/images/heroes/rutas-via-verde-del-aceite.webp",
+  "credito": "Hugh Llewelyn · CC BY-SA 2.0 · Wikimedia Commons",
+  "enlace": "https://commons.wikimedia.org/wiki/File:Puente_r%C3%ADo_Bail%C3%B3n-V%C3%ADa_Verde_del_Aceite.jpg",
+  "alt": "El puente de hierro de la Vía Verde del Aceite sobre el río Bailón, junto a Zuheros, entre olivares"
+ },
+ "/rutas/via-verde-val-de-zafan": {
+  "src": "/images/heroes/rutas-via-verde-val-de-zafan.webp",
+  "credito": "joan ggk · CC BY 2.0 · Wikimedia Commons",
+  "enlace": "https://commons.wikimedia.org/wiki/File:Via_verda_Benifallet_Fontcalda_-_7080952475.jpg",
+  "alt": "Salida de un túnel de la Vía Verde de la Val de Zafán, con un viaducto y otro túnel al fondo, entre Benifallet y la Fontcalda"
+ },
+ "/rutas/canal-de-castilla-en-bicicleta": {
+  "src": "/images/heroes/rutas-canal-de-castilla-en-bicicleta.webp",
+  "credito": "Orlicatombe · CC BY-SA 4.0 · Wikimedia Commons",
+  "enlace": "https://commons.wikimedia.org/wiki/File:Canal_de_Castilla_y_caminos_de_sirga.JPG",
+  "alt": "El Canal de Castilla entre árboles, con el camino de sirga a cada lado"
  }
 }

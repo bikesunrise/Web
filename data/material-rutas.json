@@ -96,5 +96,20 @@
   ],
   "/mejores-alforjas-para-bicicleta": [
     ["/resenas/vaude-aqua-back-opiniones", "48 litros el par, 25 kg y enganche QMR 2.0."]
+  ],
+  "/rutas/via-verde-del-aceite": [
+    ["/resenas/camelbak-mule-12-opiniones", "Los olivares dan poca sombra y Vado-Jaén queda a más de 7 km del pueblo más cercano."],
+    ["/resenas/glangeh-luces-bicicleta-opiniones", "Hay 4 túneles: lleva luces en la bici."],
+    ["/resenas/vaude-aqua-back-opiniones", "Para hacerla en dos o tres días con alforjas."]
+  ],
+  "/rutas/via-verde-val-de-zafan": [
+    ["/resenas/glangeh-luces-bicicleta-opiniones", "44 túneles: la ficha oficial recomienda llevar luz."],
+    ["/resenas/blukar-linterna-frontal-opiniones", "Una frontal de apoyo para los túneles largos."],
+    ["/resenas/camelbak-mule-12-opiniones", "Entre Bot y la Fontcalda no hay fuentes."]
+  ],
+  "/rutas/canal-de-castilla-en-bicicleta": [
+    ["/resenas/continental-contact-plus-opiniones", "El camino de sirga es de tierra: mejor con ruedas anchas."],
+    ["/resenas/vaude-aqua-back-opiniones", "Para hacer los tres ramales en tres o cuatro días con alforjas."],
+    ["/resenas/amzoon-mini-bomba-opiniones", "El Ramal de Campos es el más solitario: lleva con qué arreglar un pinchazo."]
   ]
 }

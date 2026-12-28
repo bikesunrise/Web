@@ -14,6 +14,9 @@ import transandalusEnBicicleta from '@/data/guias/transandalus-en-bicicleta.json
 import viaVerdeDelPlazaola from '@/data/guias/via-verde-del-plazaola.json';
 import viaVerdeDelBidasoa from '@/data/guias/via-verde-del-bidasoa.json';
 import viaVerdeDelTajuna from '@/data/guias/via-verde-del-tajuna.json';
+import viaVerdeDelAceite from '@/data/guias/via-verde-del-aceite.json';
+import viaVerdeValDeZafan from '@/data/guias/via-verde-val-de-zafan.json';
+import canalDeCastillaEnBicicleta from '@/data/guias/canal-de-castilla-en-bicicleta.json';
 import caminoFrancesEnBicicleta from '@/data/guias/camino-frances-en-bicicleta.json';
 import caminoPortuguesEnBicicleta from '@/data/guias/camino-portugues-en-bicicleta.json';
 import caminoDelNorteEnBicicleta from '@/data/guias/camino-del-norte-en-bicicleta.json';
@@ -38,6 +41,9 @@ export const GUIAS: Record<string, Guia> = {
   '/rutas/via-verde-del-plazaola': viaVerdeDelPlazaola as unknown as Guia,
   '/rutas/via-verde-del-bidasoa': viaVerdeDelBidasoa as unknown as Guia,
   '/rutas/via-verde-del-tajuna': viaVerdeDelTajuna as unknown as Guia,
+  '/rutas/via-verde-del-aceite': viaVerdeDelAceite as unknown as Guia,
+  '/rutas/via-verde-val-de-zafan': viaVerdeValDeZafan as unknown as Guia,
+  '/rutas/canal-de-castilla-en-bicicleta': canalDeCastillaEnBicicleta as unknown as Guia,
   '/rutas/camino-frances-en-bicicleta': caminoFrancesEnBicicleta as unknown as Guia,
   '/rutas/camino-portugues-en-bicicleta': caminoPortuguesEnBicicleta as unknown as Guia,
   '/rutas/camino-del-norte-en-bicicleta': caminoDelNorteEnBicicleta as unknown as Guia,
