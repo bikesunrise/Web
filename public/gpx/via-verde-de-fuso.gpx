@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="Bikesunrise" xmlns="http://www.topografix.com/GPX/1/1">
+  <metadata>
+    <name>Vía Verde de Fuso (Oviedo – Fuso de la Reina) en bicicleta: datos y mapa</name>
+    <desc>Traza de OpenStreetMap (© colaboradores de OpenStreetMap, ODbL). Altitudes: EU-DEM vía OpenTopoData. Bikesunrise.</desc>
+    <copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+  </metadata>
+  <trk><name>Vía Verde de Fuso (Oviedo – Fuso de la Reina) en bicicleta: datos y mapa</name><trkseg>
+      <trkpt lat="43.35191" lon="-5.84672"><ele>220</ele></trkpt>
+      <trkpt lat="43.35117" lon="-5.8495"><ele>217</ele></trkpt>
+      <trkpt lat="43.35031" lon="-5.85279"><ele>216</ele></trkpt>
+      <trkpt lat="43.34933" lon="-5.85537"><ele>212</ele></trkpt>
+      <trkpt lat="43.34771" lon="-5.8569"><ele>209</ele></trkpt>
+      <trkpt lat="43.34566" lon="-5.85822"><ele>205</ele></trkpt>
+      <trkpt lat="43.34406" lon="-5.86088"><ele>203</ele></trkpt>
+      <trkpt lat="43.34252" lon="-5.86251"><ele>201</ele></trkpt>
+      <trkpt lat="43.34141" lon="-5.86526"><ele>199</ele></trkpt>
+      <trkpt lat="43.33976" lon="-5.86696"><ele>197</ele></trkpt>
+      <trkpt lat="43.33785" lon="-5.86788"><ele>195</ele></trkpt>
+      <trkpt lat="43.33562" lon="-5.86854"><ele>193</ele></trkpt>
+      <trkpt lat="43.33376" lon="-5.86837"><ele>193</ele></trkpt>
+      <trkpt lat="43.33191" lon="-5.86881"><ele>191</ele></trkpt>
+      <trkpt lat="43.33069" lon="-5.87165"><ele>187</ele></trkpt>
+      <trkpt lat="43.32951" lon="-5.87531"><ele>183</ele></trkpt>
+      <trkpt lat="43.32991" lon="-5.8822"><ele>180</ele></trkpt>
+      <trkpt lat="43.32992" lon="-5.88497"><ele>175</ele></trkpt>
+      <trkpt lat="43.32924" lon="-5.88787"><ele>171</ele></trkpt>
+      <trkpt lat="43.32738" lon="-5.89227"><ele>169</ele></trkpt>
+      <trkpt lat="43.32608" lon="-5.89558"><ele>166</ele></trkpt>
+      <trkpt lat="43.32587" lon="-5.89871"><ele>166</ele></trkpt>
+      <trkpt lat="43.32632" lon="-5.90109"><ele>163</ele></trkpt>
+      <trkpt lat="43.32628" lon="-5.90381"><ele>159</ele></trkpt>
+      <trkpt lat="43.3262" lon="-5.90653"><ele>155</ele></trkpt>
+      <trkpt lat="43.32605" lon="-5.90913"><ele>152</ele></trkpt>
+      <trkpt lat="43.32468" lon="-5.9133"><ele>149</ele></trkpt>
+      <trkpt lat="43.3244" lon="-5.91583"><ele>147</ele></trkpt>
+      <trkpt lat="43.32367" lon="-5.91855"><ele>141</ele></trkpt>
+      <trkpt lat="43.3198" lon="-5.92026"><ele>140</ele></trkpt>
+      <trkpt lat="43.31848" lon="-5.9222"><ele>137</ele></trkpt>
+  </trkseg></trk>
+</gpx>

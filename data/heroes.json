@@ -592,5 +592,41 @@
   "credito": "MdeVicente · Public domain · Wikimedia Commons",
   "enlace": "https://commons.wikimedia.org/wiki/File:HPIM0392.JPG",
   "alt": "Hornos de calcinación de las antiguas minas de Lucainena de las Torres"
+ },
+ "/rutas/via-verde-del-eo": {
+  "src": "/images/heroes/rutas-via-verde-del-eo.webp",
+  "credito": "JCNazza · CC BY 3.0 · Wikimedia Commons",
+  "enlace": "https://commons.wikimedia.org/wiki/File:San_Tirso_de_Abres_-_panoramio.jpg",
+  "alt": "El río Eo a su paso por San Tirso de Abres, donde empieza la vía verde"
+ },
+ "/rutas/via-verde-compostela-tambre": {
+  "src": "/images/heroes/rutas-via-verde-compostela-tambre.webp",
+  "credito": "Estevoaei · CC BY-SA 4.0 · Wikimedia Commons",
+  "enlace": "https://commons.wikimedia.org/wiki/File:Estaci%C3%B3n_de_Queixas-Londo%C3%B1o_05.jpg",
+  "alt": "La vía verde junto a la antigua estación de Queixas-Londoño"
+ },
+ "/rutas/via-verde-del-mar": {
+  "src": "/images/heroes/rutas-via-verde-del-mar.webp",
+  "credito": "Millars · CC BY-SA 4.0 · Wikimedia Commons",
+  "enlace": "https://commons.wikimedia.org/wiki/File:Costa_d%27Orpesa_i_Benic%C3%A0ssim_15.jpg",
+  "alt": "La Vía Verde del Mar junto a la Torre Colomera, entre Benicàssim y Oropesa del Mar"
+ },
+ "/rutas/via-verde-de-la-camocha": {
+  "src": "/images/heroes/rutas-via-verde-de-la-camocha.webp",
+  "credito": "Wilhelm-von-Trier · CC BY-SA 4.0 · Wikimedia Commons",
+  "enlace": "https://commons.wikimedia.org/wiki/File:6-mina-la-camocha.jpg",
+  "alt": "Castillete del pozo de la mina de La Camocha, en Gijón, al inicio de la vía verde"
+ },
+ "/rutas/via-verde-de-fuso": {
+  "src": "/images/heroes/rutas-via-verde-de-fuso.webp",
+  "credito": "Falk Oberdorf · CC BY-SA 3.0 · Wikimedia Commons",
+  "enlace": "https://commons.wikimedia.org/wiki/File:Falk_Oberdorf_Senda_Verde.JPG",
+  "alt": "Senda verde en el Parque de Invierno de Oviedo, donde empieza la Vía Verde de Fuso"
+ },
+ "/rutas/via-verde-de-denia": {
+  "src": "/images/heroes/rutas-via-verde-de-denia.webp",
+  "credito": "Vicenç Salvador Torres Guerola · CC BY-SA 3.0 · Wikimedia Commons",
+  "enlace": "https://commons.wikimedia.org/wiki/File:0.1._Castell_de_D%C3%A9nia_(Pa%C3%ADs_Valenci%C3%A0).jpg",
+  "alt": "El castillo de Dénia, a cuyos pies sale el carril bici hacia la vía verde"
  }
 }

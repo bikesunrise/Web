@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="Bikesunrise" xmlns="http://www.topografix.com/GPX/1/1">
+  <metadata>
+    <name>Vía Verde del Mar (Benicàssim–Oropesa) en bicicleta: datos y mapa</name>
+    <desc>Traza de OpenStreetMap (© colaboradores de OpenStreetMap, ODbL). Altitudes: EU-DEM vía OpenTopoData. Bikesunrise.</desc>
+    <copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+  </metadata>
+  <trk><name>Vía Verde del Mar (Benicàssim–Oropesa) en bicicleta: datos y mapa</name><trkseg>
+      <trkpt lat="40.05682" lon="0.08815"><ele>26</ele></trkpt>
+      <trkpt lat="40.05666" lon="0.09053"><ele>23</ele></trkpt>
+      <trkpt lat="40.05735" lon="0.09305"><ele>21</ele></trkpt>
+      <trkpt lat="40.05806" lon="0.0957"><ele>18</ele></trkpt>
+      <trkpt lat="40.05826" lon="0.09819"><ele>14</ele></trkpt>
+      <trkpt lat="40.058" lon="0.10091"><ele>11</ele></trkpt>
+      <trkpt lat="40.05754" lon="0.10321"><ele>13</ele></trkpt>
+      <trkpt lat="40.05732" lon="0.10572"><ele>14</ele></trkpt>
+      <trkpt lat="40.05796" lon="0.10823"><ele>14</ele></trkpt>
+      <trkpt lat="40.05954" lon="0.11029"><ele>14</ele></trkpt>
+      <trkpt lat="40.06096" lon="0.11229"><ele>15</ele></trkpt>
+      <trkpt lat="40.06316" lon="0.11748"><ele>15</ele></trkpt>
+      <trkpt lat="40.06501" lon="0.12208"><ele>16</ele></trkpt>
+      <trkpt lat="40.06608" lon="0.12404"><ele>19</ele></trkpt>
+      <trkpt lat="40.06745" lon="0.12567"><ele>25</ele></trkpt>
+      <trkpt lat="40.06922" lon="0.12707"><ele>26</ele></trkpt>
+      <trkpt lat="40.07511" lon="0.13131"><ele>26</ele></trkpt>
+      <trkpt lat="40.07728" lon="0.13288"><ele>26</ele></trkpt>
+      <trkpt lat="40.0797" lon="0.13465"><ele>23</ele></trkpt>
+      <trkpt lat="40.0814" lon="0.1359"><ele>18</ele></trkpt>
+      <trkpt lat="40.08326" lon="0.13713"><ele>19</ele></trkpt>
+  </trkseg></trk>
+</gpx>

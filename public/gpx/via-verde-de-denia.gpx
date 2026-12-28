@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="Bikesunrise" xmlns="http://www.topografix.com/GPX/1/1">
+  <metadata>
+    <name>Vía Verde de Dénia en bicicleta: inicio, tramos y enlace a Gandía</name>
+    <desc>Traza de OpenStreetMap (© colaboradores de OpenStreetMap, ODbL). Altitudes: EU-DEM vía OpenTopoData. Bikesunrise.</desc>
+    <copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+  </metadata>
+  <trk><name>Vía Verde de Dénia en bicicleta: inicio, tramos y enlace a Gandía</name><trkseg>
+      <trkpt lat="38.84024" lon="0.0968"><ele>8</ele></trkpt>
+      <trkpt lat="38.84116" lon="0.0942"><ele>7</ele></trkpt>
+      <trkpt lat="38.84196" lon="0.09147"><ele>7</ele></trkpt>
+      <trkpt lat="38.8427" lon="0.08853"><ele>7</ele></trkpt>
+      <trkpt lat="38.84327" lon="0.08604"><ele>7</ele></trkpt>
+      <trkpt lat="38.84394" lon="0.0831"><ele>7</ele></trkpt>
+      <trkpt lat="38.84455" lon="0.08064"><ele>8</ele></trkpt>
+      <trkpt lat="38.84553" lon="0.07639"><ele>8</ele></trkpt>
+      <trkpt lat="38.84626" lon="0.07328"><ele>9</ele></trkpt>
+      <trkpt lat="38.84734" lon="0.06857"><ele>9</ele></trkpt>
+      <trkpt lat="38.848" lon="0.06564"><ele>9</ele></trkpt>
+      <trkpt lat="38.84846" lon="0.06313"><ele>9</ele></trkpt>
+      <trkpt lat="38.84889" lon="0.05989"><ele>10</ele></trkpt>
+      <trkpt lat="38.84911" lon="0.05676"><ele>10</ele></trkpt>
+      <trkpt lat="38.84918" lon="0.05407"><ele>10</ele></trkpt>
+      <trkpt lat="38.84913" lon="0.05117"><ele>10</ele></trkpt>
+      <trkpt lat="38.84898" lon="0.04872"><ele>10</ele></trkpt>
+      <trkpt lat="38.84848" lon="0.04296"><ele>11</ele></trkpt>
+      <trkpt lat="38.84821" lon="0.03958"><ele>11</ele></trkpt>
+      <trkpt lat="38.84795" lon="0.0363"><ele>11</ele></trkpt>
+      <trkpt lat="38.84754" lon="0.03162"><ele>11</ele></trkpt>
+      <trkpt lat="38.84733" lon="0.02895"><ele>12</ele></trkpt>
+      <trkpt lat="38.8471" lon="0.02622"><ele>12</ele></trkpt>
+  </trkseg></trk>
+</gpx>

@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="Bikesunrise" xmlns="http://www.topografix.com/GPX/1/1">
+  <metadata>
+    <name>Vía Verde del Eo en bicicleta: tramos, túneles y mapa</name>
+    <desc>Traza de OpenStreetMap (© colaboradores de OpenStreetMap, ODbL). Altitudes: EU-DEM vía OpenTopoData. Bikesunrise.</desc>
+    <copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+  </metadata>
+  <trk><name>Vía Verde del Eo en bicicleta: tramos, túneles y mapa</name><trkseg>
+      <trkpt lat="43.41394" lon="-7.14724"><ele>48</ele></trkpt>
+      <trkpt lat="43.41191" lon="-7.14832"><ele>51</ele></trkpt>
+      <trkpt lat="43.41175" lon="-7.15109"><ele>53</ele></trkpt>
+      <trkpt lat="43.41234" lon="-7.15344"><ele>52</ele></trkpt>
+      <trkpt lat="43.4112" lon="-7.15667"><ele>53</ele></trkpt>
+      <trkpt lat="43.41088" lon="-7.15904"><ele>56</ele></trkpt>
+      <trkpt lat="43.41215" lon="-7.16113"><ele>58</ele></trkpt>
+      <trkpt lat="43.41212" lon="-7.16378"><ele>56</ele></trkpt>
+      <trkpt lat="43.41036" lon="-7.16584"><ele>61</ele></trkpt>
+      <trkpt lat="43.40963" lon="-7.16835"><ele>64</ele></trkpt>
+      <trkpt lat="43.40806" lon="-7.16965"><ele>61</ele></trkpt>
+      <trkpt lat="43.40594" lon="-7.16943"><ele>59</ele></trkpt>
+      <trkpt lat="43.40398" lon="-7.16963"><ele>63</ele></trkpt>
+      <trkpt lat="43.40222" lon="-7.1709"><ele>63</ele></trkpt>
+      <trkpt lat="43.4004" lon="-7.1723"><ele>65</ele></trkpt>
+      <trkpt lat="43.3988" lon="-7.1748"><ele>69</ele></trkpt>
+      <trkpt lat="43.39804" lon="-7.17697"><ele>72</ele></trkpt>
+      <trkpt lat="43.39726" lon="-7.17924"><ele>74</ele></trkpt>
+      <trkpt lat="43.39488" lon="-7.18063"><ele>74</ele></trkpt>
+      <trkpt lat="43.39314" lon="-7.17793"><ele>75</ele></trkpt>
+      <trkpt lat="43.39159" lon="-7.17674"><ele>75</ele></trkpt>
+      <trkpt lat="43.38967" lon="-7.17687"><ele>73</ele></trkpt>
+      <trkpt lat="43.38784" lon="-7.17644"><ele>72</ele></trkpt>
+      <trkpt lat="43.38652" lon="-7.17481"><ele>74</ele></trkpt>
+      <trkpt lat="43.38457" lon="-7.17516"><ele>76</ele></trkpt>
+      <trkpt lat="43.38378" lon="-7.17285"><ele>77</ele></trkpt>
+      <trkpt lat="43.3831" lon="-7.17055"><ele>81</ele></trkpt>
+      <trkpt lat="43.38067" lon="-7.17043"><ele>80</ele></trkpt>
+      <trkpt lat="43.37885" lon="-7.1712"><ele>77</ele></trkpt>
+      <trkpt lat="43.37845" lon="-7.17416"><ele>78</ele></trkpt>
+      <trkpt lat="43.37657" lon="-7.1756"><ele>82</ele></trkpt>
+      <trkpt lat="43.37501" lon="-7.17359"><ele>79</ele></trkpt>
+      <trkpt lat="43.37321" lon="-7.17303"><ele>82</ele></trkpt>
+      <trkpt lat="43.37259" lon="-7.1765"><ele>84</ele></trkpt>
+      <trkpt lat="43.37233" lon="-7.18025"><ele>83</ele></trkpt>
+      <trkpt lat="43.37231" lon="-7.1828"><ele>82</ele></trkpt>
+      <trkpt lat="43.37065" lon="-7.18395"><ele>85</ele></trkpt>
+      <trkpt lat="43.36816" lon="-7.18407"><ele>87</ele></trkpt>
+      <trkpt lat="43.36579" lon="-7.18442"><ele>91</ele></trkpt>
+      <trkpt lat="43.36382" lon="-7.18495"><ele>94</ele></trkpt>
+      <trkpt lat="43.36184" lon="-7.18619"><ele>91</ele></trkpt>
+      <trkpt lat="43.36012" lon="-7.18752"><ele>91</ele></trkpt>
+      <trkpt lat="43.35806" lon="-7.18633"><ele>88</ele></trkpt>
+      <trkpt lat="43.35638" lon="-7.18732"><ele>84</ele></trkpt>
+      <trkpt lat="43.35561" lon="-7.18955"><ele>82</ele></trkpt>
+      <trkpt lat="43.35391" lon="-7.19027"><ele>84</ele></trkpt>
+      <trkpt lat="43.35194" lon="-7.19014"><ele>83</ele></trkpt>
+  </trkseg></trk>
+</gpx>

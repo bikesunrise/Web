@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="Bikesunrise" xmlns="http://www.topografix.com/GPX/1/1">
+  <metadata>
+    <name>Vía Verde de La Camocha (Gijón) en bicicleta: inicio, final y mapa</name>
+    <desc>Traza de OpenStreetMap (© colaboradores de OpenStreetMap, ODbL). Altitudes: EU-DEM vía OpenTopoData. Bikesunrise.</desc>
+    <copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+  </metadata>
+  <trk><name>Vía Verde de La Camocha (Gijón) en bicicleta: inicio, final y mapa</name><trkseg>
+      <trkpt lat="43.48522" lon="-5.66897"><ele>75</ele></trkpt>
+      <trkpt lat="43.48536" lon="-5.67558"><ele>76</ele></trkpt>
+      <trkpt lat="43.48566" lon="-5.67859"><ele>74</ele></trkpt>
+      <trkpt lat="43.48723" lon="-5.68193"><ele>77</ele></trkpt>
+      <trkpt lat="43.48852" lon="-5.68366"><ele>78</ele></trkpt>
+      <trkpt lat="43.49023" lon="-5.68435"><ele>82</ele></trkpt>
+      <trkpt lat="43.49207" lon="-5.68532"><ele>85</ele></trkpt>
+      <trkpt lat="43.49321" lon="-5.68854"><ele>87</ele></trkpt>
+      <trkpt lat="43.49472" lon="-5.69287"><ele>88</ele></trkpt>
+      <trkpt lat="43.49605" lon="-5.69543"><ele>88</ele></trkpt>
+      <trkpt lat="43.4976" lon="-5.69719"><ele>85</ele></trkpt>
+      <trkpt lat="43.49969" lon="-5.69718"><ele>81</ele></trkpt>
+      <trkpt lat="43.50126" lon="-5.69539"><ele>78</ele></trkpt>
+      <trkpt lat="43.50273" lon="-5.69255"><ele>72</ele></trkpt>
+      <trkpt lat="43.50417" lon="-5.69022"><ele>65</ele></trkpt>
+      <trkpt lat="43.50624" lon="-5.68759"><ele>59</ele></trkpt>
+      <trkpt lat="43.5079" lon="-5.6861"><ele>55</ele></trkpt>
+      <trkpt lat="43.50981" lon="-5.68647"><ele>49</ele></trkpt>
+      <trkpt lat="43.51136" lon="-5.68792"><ele>46</ele></trkpt>
+      <trkpt lat="43.51319" lon="-5.69008"><ele>43</ele></trkpt>
+      <trkpt lat="43.5149" lon="-5.69148"><ele>38</ele></trkpt>
+      <trkpt lat="43.51656" lon="-5.69284"><ele>33</ele></trkpt>
+      <trkpt lat="43.51858" lon="-5.69288"><ele>30</ele></trkpt>
+      <trkpt lat="43.52092" lon="-5.69158"><ele>25</ele></trkpt>
+      <trkpt lat="43.52347" lon="-5.69229"><ele>21</ele></trkpt>
+      <trkpt lat="43.52539" lon="-5.69387"><ele>18</ele></trkpt>
+      <trkpt lat="43.52712" lon="-5.69627"><ele>17</ele></trkpt>
+      <trkpt lat="43.52858" lon="-5.69812"><ele>16</ele></trkpt>
+  </trkseg></trk>
+</gpx>
