@@ -7767,7 +7767,7 @@
   },
   {
     "path": "/rutas/mejores-rutas-en-espana-para-cicloturismo",
-    "title": "Rutas de cicloturismo en España: 24 guías con mapa y etapas",
+    "title": "Rutas de cicloturismo en España: 29 guías con mapa y etapas",
     "excerpt": "Las mejores rutas de cicloturismo en España con guía propia: vías verdes para empezar y rutas de varios días como el Camino de Santiago, la Vía de la Plata, el Camino del Cid, la Transpirenaica o Montañas Vacías.",
     "image": "/images/content/1f9890c8041b315b.jpg",
     "date": "2026-12-26",
@@ -7787,11 +7787,11 @@
       },
       {
         "type": "html",
-        "value": "<h2>Las 24 rutas de un vistazo</h2>"
+        "value": "<h2>Las 29 rutas de un vistazo</h2>"
       },
       {
         "type": "html",
-        "value": "<table><thead><tr><th>Ruta</th><th>Distancia</th><th>Tipo</th><th>Plan de la guía</th></tr></thead><tbody><tr><td><a href=\"/rutas/donana-en-bicicleta/\">Doñana en bici</a></td><td>De 5,7 a 24,5 km</td><td>Carriles oficiales y playa</td><td>1 día por carril</td></tr><tr><td><a href=\"/rutas/senda-del-oso-en-bicicleta/\">Senda del Oso</a></td><td>Unos 34 km</td><td>Vía verde casi llana</td><td>1 día</td></tr><tr><td><a href=\"/rutas/via-verde-de-la-sierra/\">Vía Verde de la Sierra</a></td><td>36,5 km</td><td>Vía verde con túneles</td><td>1 día</td></tr><tr><td><a href=\"/rutas/via-verde-del-bidasoa/\">Vía Verde del Bidasoa</a></td><td>42 km</td><td>Vía verde junto al río</td><td>1 día</td></tr><tr><td><a href=\"/rutas/via-verde-del-tajuna/\">Vía Verde del Tajuña</a></td><td>66,67 km</td><td>Vía verde junto al río</td><td>1 o 2 días</td></tr><tr><td><a href=\"/rutas/via-verde-del-plazaola/\">Vía Verde del Plazaola</a></td><td>77 km</td><td>Vía verde con 53 túneles</td><td>1 o 2 días</td></tr><tr><td><a href=\"/rutas/ruta-del-carrilet/\">Ruta del Carrilet</a></td><td>93,7 km</td><td>Vía verde</td><td>En dos tramos</td></tr><tr><td><a href=\"/rutas/via-verde-val-de-zafan/\">Vía Verde de la Val de Zafán</a></td><td>112,28 km</td><td>Vía verde con 44 túneles</td><td>2 o 3 días</td></tr><tr><td><a href=\"/rutas/via-verde-del-aceite/\">Vía Verde del Aceite</a></td><td>127,38 km</td><td>Vía verde entre olivos</td><td>2 o 3 días</td></tr><tr><td><a href=\"/rutas/canal-de-castilla-en-bicicleta/\">Canal de Castilla</a></td><td>207 km en tres ramales</td><td>Camino de sirga junto al canal</td><td>3 o 4 días</td></tr><tr><td><a href=\"/rutas/via-verde-ojos-negros/\">Vía Verde de Ojos Negros</a></td><td>221 km</td><td>Vía verde</td><td>3 etapas</td></tr><tr><td><a href=\"/rutas/camino-portugues-en-bicicleta/\">Camino Portugués</a></td><td>241,4 km desde Oporto</td><td>Camino de Santiago</td><td>3 a 5 días</td></tr><tr><td><a href=\"/rutas/camino-de-invierno-en-bicicleta/\">Camino de Invierno</a></td><td>266,1 km desde Ponferrada</td><td>Camino de Santiago por la Ribeira Sacra</td><td>4 o 5 días</td></tr><tr><td><a href=\"/rutas/camino-primitivo-en-bicicleta/\">Camino Primitivo</a></td><td>Unos 310 km desde Oviedo</td><td>Camino de Santiago de montaña</td><td>4 a 6 días</td></tr><tr><td><a href=\"/rutas/etapas-pirinexus/\">Pirinexus</a></td><td>340 km</td><td>Circular, terreno mixto</td><td>2 a 7 días</td></tr><tr><td><a href=\"/rutas/transnevada-en-bicicleta/\">Transnevada</a></td><td>429–453 km</td><td>Vuelta a Sierra Nevada</td><td>8 etapas</td></tr><tr><td><a href=\"/rutas/via-verde-santander-mediterraneo/\">Santander–Mediterráneo</a></td><td>535 km (unos 700 hasta el mar)</td><td>Camino Natural</td><td>10 días</td></tr><tr><td><a href=\"/rutas/ruta-montanas-vacias/\">Montañas Vacías</a></td><td>680 km</td><td>Bikepacking, circular</td><td>Varios días</td></tr><tr><td><a href=\"/rutas/camino-frances-en-bicicleta/\">Camino Francés</a></td><td>739,5 km desde Roncesvalles</td><td>Camino de Santiago</td><td>7 a 10 días</td></tr><tr><td><a href=\"/rutas/transpirenaica-en-bicicleta/\">Transpirenaica</a></td><td>720–1.125 km</td><td>Carretera, BTT o gravel</td><td>6 a 16 días</td></tr><tr><td><a href=\"/rutas/camino-del-norte-en-bicicleta/\">Camino del Norte</a></td><td>820,9 km desde Irún</td><td>Camino de Santiago por la costa</td><td>12 a 14 días</td></tr><tr><td><a href=\"/rutas/via-de-la-plata-en-bicicleta/\">Vía de la Plata</a></td><td>980 km</td><td>Camino histórico</td><td>15 días</td></tr><tr><td><a href=\"/rutas/camino-del-cid-en-bicicleta/\">Camino del Cid</a></td><td>1.485 km</td><td>Ruta señalizada</td><td>7 rutas, 25 etapas</td></tr><tr><td><a href=\"/rutas/transandalus-en-bicicleta/\">TransAndalus</a></td><td>2.188 km</td><td>BTT circular, sin señalizar</td><td>76 tramos</td></tr></tbody></table>"
+        "value": "<table><thead><tr><th>Ruta</th><th>Distancia</th><th>Tipo</th><th>Plan de la guía</th></tr></thead><tbody><tr><td><a href=\"/rutas/donana-en-bicicleta/\">Doñana en bici</a></td><td>De 5,7 a 24,5 km</td><td>Carriles oficiales y playa</td><td>1 día por carril</td></tr><tr><td><a href=\"/rutas/senda-del-oso-en-bicicleta/\">Senda del Oso</a></td><td>Unos 34 km</td><td>Vía verde casi llana</td><td>1 día</td></tr><tr><td><a href=\"/rutas/via-verde-de-la-sierra/\">Vía Verde de la Sierra</a></td><td>36,5 km</td><td>Vía verde con túneles</td><td>1 día</td></tr><tr><td><a href=\"/rutas/via-verde-del-bidasoa/\">Vía Verde del Bidasoa</a></td><td>42 km</td><td>Vía verde junto al río</td><td>1 día</td></tr><tr><td><a href=\"/rutas/via-verde-sierra-de-la-demanda/\">Vía Verde de la Sierra de la Demanda</a></td><td>54,41 km</td><td>Vía verde de montaña</td><td>1 o 2 días</td></tr><tr><td><a href=\"/rutas/via-verde-del-tajuna/\">Vía Verde del Tajuña</a></td><td>66,67 km</td><td>Vía verde junto al río</td><td>1 o 2 días</td></tr><tr><td><a href=\"/rutas/via-verde-del-eresma/\">Vía Verde del Eresma</a></td><td>73,05 km</td><td>Vía verde junto al río</td><td>1 o 2 días</td></tr><tr><td><a href=\"/rutas/via-verde-del-plazaola/\">Vía Verde del Plazaola</a></td><td>77 km</td><td>Vía verde con 53 túneles</td><td>1 o 2 días</td></tr><tr><td><a href=\"/rutas/via-verde-del-noroeste/\">Vía Verde del Noroeste</a></td><td>78,03 km</td><td>Vía verde con albergues</td><td>1 o 2 días</td></tr><tr><td><a href=\"/rutas/ruta-del-carrilet/\">Ruta del Carrilet</a></td><td>93,7 km</td><td>Vía verde</td><td>En dos tramos</td></tr><tr><td><a href=\"/rutas/via-verde-vasco-navarro/\">Vía Verde del Vasco-Navarro</a></td><td>96 km hasta Arlabán</td><td>Vía verde con 12 túneles</td><td>2 o 3 días</td></tr><tr><td><a href=\"/rutas/via-verde-val-de-zafan/\">Vía Verde de la Val de Zafán</a></td><td>112,28 km</td><td>Vía verde con 44 túneles</td><td>2 o 3 días</td></tr><tr><td><a href=\"/rutas/via-verde-del-aceite/\">Vía Verde del Aceite</a></td><td>127,38 km</td><td>Vía verde entre olivos</td><td>2 o 3 días</td></tr><tr><td><a href=\"/rutas/canal-de-castilla-en-bicicleta/\">Canal de Castilla</a></td><td>207 km en tres ramales</td><td>Camino de sirga junto al canal</td><td>3 o 4 días</td></tr><tr><td><a href=\"/rutas/via-verde-ojos-negros/\">Vía Verde de Ojos Negros</a></td><td>221 km</td><td>Vía verde</td><td>3 etapas</td></tr><tr><td><a href=\"/rutas/camino-portugues-en-bicicleta/\">Camino Portugués</a></td><td>241,4 km desde Oporto</td><td>Camino de Santiago</td><td>3 a 5 días</td></tr><tr><td><a href=\"/rutas/camino-de-invierno-en-bicicleta/\">Camino de Invierno</a></td><td>266,1 km desde Ponferrada</td><td>Camino de Santiago por la Ribeira Sacra</td><td>4 o 5 días</td></tr><tr><td><a href=\"/rutas/camino-primitivo-en-bicicleta/\">Camino Primitivo</a></td><td>Unos 310 km desde Oviedo</td><td>Camino de Santiago de montaña</td><td>4 a 6 días</td></tr><tr><td><a href=\"/rutas/etapas-pirinexus/\">Pirinexus</a></td><td>340 km</td><td>Circular, terreno mixto</td><td>2 a 7 días</td></tr><tr><td><a href=\"/rutas/transnevada-en-bicicleta/\">Transnevada</a></td><td>429–453 km</td><td>Vuelta a Sierra Nevada</td><td>8 etapas</td></tr><tr><td><a href=\"/rutas/via-verde-santander-mediterraneo/\">Santander–Mediterráneo</a></td><td>535 km (unos 700 hasta el mar)</td><td>Camino Natural</td><td>10 días</td></tr><tr><td><a href=\"/rutas/camino-de-la-lana-en-bicicleta/\">Camino de la Lana</a></td><td>676,94 km hasta Burgos</td><td>Camino de Santiago desde Alicante</td><td>10 días</td></tr><tr><td><a href=\"/rutas/ruta-montanas-vacias/\">Montañas Vacías</a></td><td>680 km</td><td>Bikepacking, circular</td><td>Varios días</td></tr><tr><td><a href=\"/rutas/camino-frances-en-bicicleta/\">Camino Francés</a></td><td>739,5 km desde Roncesvalles</td><td>Camino de Santiago</td><td>7 a 10 días</td></tr><tr><td><a href=\"/rutas/transpirenaica-en-bicicleta/\">Transpirenaica</a></td><td>720–1.125 km</td><td>Carretera, BTT o gravel</td><td>6 a 16 días</td></tr><tr><td><a href=\"/rutas/camino-del-norte-en-bicicleta/\">Camino del Norte</a></td><td>820,9 km desde Irún</td><td>Camino de Santiago por la costa</td><td>12 a 14 días</td></tr><tr><td><a href=\"/rutas/via-de-la-plata-en-bicicleta/\">Vía de la Plata</a></td><td>980 km</td><td>Camino histórico</td><td>15 días</td></tr><tr><td><a href=\"/rutas/camino-del-cid-en-bicicleta/\">Camino del Cid</a></td><td>1.485 km</td><td>Ruta señalizada</td><td>7 rutas, 25 etapas</td></tr><tr><td><a href=\"/rutas/transandalus-en-bicicleta/\">TransAndalus</a></td><td>2.188 km</td><td>BTT circular, sin señalizar</td><td>76 tramos</td></tr></tbody></table>"
       },
       {
         "type": "html",
@@ -7819,7 +7819,15 @@
       },
       {
         "type": "html",
+        "value": "<h3><a href=\"/rutas/via-verde-sierra-de-la-demanda/\">Vía Verde de la Sierra de la Demanda</a></h3><p>54,41 km de Arlanzón a Monterrubio de la Demanda (Burgos) por un antiguo tren minero, entre robledales y hayedos. Sube al puerto del Manquillo, a 1.400 m. <a href=\"/rutas/via-verde-sierra-de-la-demanda/\">Ver la guía</a>.</p>"
+      },
+      {
+        "type": "html",
         "value": "<h3><a href=\"/rutas/via-verde-del-tajuna/\">Vía Verde del Tajuña</a></h3><p>66,67 km de Arganda del Rey a Pozo de Almoguera, con inicio junto al metro. La guía explica los cruces, los badenes y dónde alquilar bicis. <a href=\"/rutas/via-verde-del-tajuna/\">Ver la guía</a>.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h3><a href=\"/rutas/via-verde-del-eresma/\">Vía Verde del Eresma</a></h3><p>73,05 km casi llanos de Segovia a Olmedo junto al río Eresma y entre pinares. La guía explica el aviso de mal estado entre Armuña y Olmedo. <a href=\"/rutas/via-verde-del-eresma/\">Ver la guía</a>.</p>"
       },
       {
         "type": "html",
@@ -7827,7 +7835,15 @@
       },
       {
         "type": "html",
+        "value": "<h3><a href=\"/rutas/via-verde-del-noroeste/\">Vía Verde del Noroeste</a></h3><p>78,03 km de Murcia a Caravaca de la Cruz con 6 túneles y 9 viaductos. Casi todas las estaciones son albergues, así que se puede hacer en dos días sin coche de apoyo. <a href=\"/rutas/via-verde-del-noroeste/\">Ver la guía</a>.</p>"
+      },
+      {
+        "type": "html",
         "value": "<h3><a href=\"/rutas/ruta-del-carrilet/\">Ruta del Carrilet</a></h3><p>93,7 km de Olot a Sant Feliu de Guíxols pasando por Girona, en dos tramos: el Carrilet I, de Olot a Girona, y el Carrilet II, de Girona al mar. <a href=\"/rutas/ruta-del-carrilet/\">Ver la guía</a>.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h3><a href=\"/rutas/via-verde-vasco-navarro/\">Vía Verde del Vasco-Navarro</a></h3><p>96 km de Estella-Lizarra a Vitoria-Gasteiz y el puerto de Arlabán por el antiguo «Trenico», con el túnel de Arquijas. La guía explica el desvío de Laminoria. <a href=\"/rutas/via-verde-vasco-navarro/\">Ver la guía</a>.</p>"
       },
       {
         "type": "html",
@@ -7888,6 +7904,10 @@
       {
         "type": "html",
         "value": "<h3><a href=\"/rutas/camino-de-invierno-en-bicicleta/\">Camino de Invierno</a></h3><p>266,1 km de Ponferrada a Santiago por Las Médulas, el Sil y la Ribeira Sacra, sin subir a O Cebreiro. Se hace en 4 o 5 días. <a href=\"/rutas/camino-de-invierno-en-bicicleta/\">Ver la guía</a>.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h3><a href=\"/rutas/camino-de-la-lana-en-bicicleta/\">Camino de la Lana</a></h3><p>676,94 km de Alicante a Burgos por La Mancha, Cuenca, Guadalajara y Soria, la vieja ruta de los esquiladores. En Burgos se une al Camino Francés. La guía lo reparte en 10 días. <a href=\"/rutas/camino-de-la-lana-en-bicicleta/\">Ver la guía</a>.</p>"
       },
       {
         "type": "html",
@@ -11989,7 +12009,7 @@
       },
       {
         "type": "html",
-        "value": "<table><thead><tr><th>Ruta</th><th>Salida</th><th>Distancia</th><th>Cómo es</th></tr></thead><tbody><tr><td><a href=\"/rutas/camino-frances-en-bicicleta/\">Camino Francés</a></td><td>Roncesvalles</td><td>739,5 km</td><td>El más señalizado y con más servicios; también el más concurrido</td></tr><tr><td><a href=\"/rutas/camino-frances-en-bicicleta/\">Camino Francés</a></td><td>Saint-Jean-Pied-de-Port</td><td>763,7 km</td><td>Empieza cruzando los Pirineos</td></tr><tr><td><a href=\"/rutas/camino-del-norte-en-bicicleta/\">Camino del Norte</a></td><td>Irún</td><td>820,9 km</td><td>Por la costa cantábrica, con muchas subidas y tramos urbanos</td></tr><tr><td><a href=\"/rutas/camino-primitivo-en-bicicleta/\">Camino Primitivo</a></td><td>Oviedo</td><td>Unos 310 km; se une al Francés en Melide</td><td>Por el interior de Asturias y Galicia; duro y con menos gente</td></tr><tr><td><a href=\"/rutas/camino-de-invierno-en-bicicleta/\">Camino de Invierno</a></td><td>Ponferrada</td><td>266,1 km; se une a la Vía de la Plata en Silleda</td><td>Por el Sil y la Ribeira Sacra, sin subir a O Cebreiro; con poca gente</td></tr><tr><td><a href=\"/rutas/camino-portugues-en-bicicleta/\">Camino Portugués</a></td><td>Lisboa / Oporto / Tui</td><td>608,1 / 241,4 / 115,8 km</td><td>Desde Oporto es una buena opción corta; desde Tui no llegas a los 200 km de la Compostela</td></tr><tr><td>Vía de la Plata</td><td>Sevilla</td><td>Tienes los datos en <a href=\"/rutas/via-de-la-plata-en-bicicleta/\">nuestra guía</a></td><td>La más larga y solitaria, con mucho calor en verano</td></tr></tbody></table>"
+        "value": "<table><thead><tr><th>Ruta</th><th>Salida</th><th>Distancia</th><th>Cómo es</th></tr></thead><tbody><tr><td><a href=\"/rutas/camino-frances-en-bicicleta/\">Camino Francés</a></td><td>Roncesvalles</td><td>739,5 km</td><td>El más señalizado y con más servicios; también el más concurrido</td></tr><tr><td><a href=\"/rutas/camino-frances-en-bicicleta/\">Camino Francés</a></td><td>Saint-Jean-Pied-de-Port</td><td>763,7 km</td><td>Empieza cruzando los Pirineos</td></tr><tr><td><a href=\"/rutas/camino-del-norte-en-bicicleta/\">Camino del Norte</a></td><td>Irún</td><td>820,9 km</td><td>Por la costa cantábrica, con muchas subidas y tramos urbanos</td></tr><tr><td><a href=\"/rutas/camino-primitivo-en-bicicleta/\">Camino Primitivo</a></td><td>Oviedo</td><td>Unos 310 km; se une al Francés en Melide</td><td>Por el interior de Asturias y Galicia; duro y con menos gente</td></tr><tr><td><a href=\"/rutas/camino-de-invierno-en-bicicleta/\">Camino de Invierno</a></td><td>Ponferrada</td><td>266,1 km; se une a la Vía de la Plata en Silleda</td><td>Por el Sil y la Ribeira Sacra, sin subir a O Cebreiro; con poca gente</td></tr><tr><td><a href=\"/rutas/camino-portugues-en-bicicleta/\">Camino Portugués</a></td><td>Lisboa / Oporto / Tui</td><td>608,1 / 241,4 / 115,8 km</td><td>Desde Oporto es una buena opción corta; desde Tui no llegas a los 200 km de la Compostela</td></tr><tr><td><a href=\"/rutas/camino-de-la-lana-en-bicicleta/\">Camino de la Lana</a></td><td>Alicante</td><td>676,94 km hasta Burgos; allí sigue por el Francés</td><td>Por La Mancha, Cuenca y Soria; muy pocos peregrinos y albergues</td></tr><tr><td>Vía de la Plata</td><td>Sevilla</td><td>Tienes los datos en <a href=\"/rutas/via-de-la-plata-en-bicicleta/\">nuestra guía</a></td><td>La más larga y solitaria, con mucho calor en verano</td></tr></tbody></table>"
       },
       {
         "type": "html",
@@ -17283,7 +17303,7 @@
   {
     "path": "/rutas/vias-verdes-de-espana",
     "title": "Vías verdes de España en bici: las mejores, con mapa y datos",
-    "excerpt": "Vías verdes de España en bicicleta: qué son, cuántas hay (más de 3.600 km en 145 itinerarios) y las mejores con guía: Senda del Oso, Vía Verde de la Sierra, Bidasoa, Tajuña, Plazaola, Carrilet, Val de Zafán, Aceite, Ojos Negros y Santander–Mediterráneo.",
+    "excerpt": "Vías verdes de España en bicicleta: qué son, cuántas hay (más de 3.600 km en 145 itinerarios) y las mejores con guía: Senda del Oso, Vía Verde de la Sierra, Bidasoa, Sierra de la Demanda, Tajuña, Eresma, Plazaola, Noroeste, Carrilet, Vasco-Navarro, Val de Zafán, Aceite, Ojos Negros y Santander–Mediterráneo.",
     "image": "/images/routes.jpg",
     "date": "2026-12-27",
     "kind": "article",
@@ -17306,7 +17326,7 @@
       },
       {
         "type": "html",
-        "value": "<table><thead><tr><th>Vía verde</th><th>Dónde</th><th>Distancia</th><th>Firme</th><th>Dificultad</th><th>Días</th></tr></thead><tbody><tr><td><a href=\"/rutas/senda-del-oso-en-bicicleta/\">Senda del Oso</a></td><td>Asturias</td><td>34,3 km (tronco y dos ramales)</td><td>Sin coches</td><td>4/10</td><td>1</td></tr><tr><td><a href=\"/rutas/via-verde-de-la-sierra/\">Vía Verde de la Sierra</a></td><td>Cádiz y Sevilla</td><td>36,5 km</td><td>Tierra, con 30 túneles</td><td>2/10</td><td>1</td></tr><tr><td><a href=\"/rutas/via-verde-del-bidasoa/\">Vía Verde del Bidasoa</a></td><td>Navarra y Gipuzkoa</td><td>42 km (más 15 desde Elizondo)</td><td>Asfalto, hormigón y tierra, 7 túneles</td><td>2/10</td><td>1</td></tr><tr><td><a href=\"/rutas/via-verde-del-tajuna/\">Vía Verde del Tajuña</a></td><td>Madrid y Guadalajara</td><td>66,67 km</td><td>Asfalto rojizo y tierra compactada</td><td>2/10</td><td>1 o 2</td></tr><tr><td><a href=\"/rutas/via-verde-del-plazaola/\">Vía Verde del Plazaola</a></td><td>Navarra y Gipuzkoa</td><td>77 km</td><td>Tierra compactada, 53 túneles</td><td>3/10</td><td>1 o 2</td></tr><tr><td><a href=\"/rutas/ruta-del-carrilet/\">Ruta del Carrilet</a></td><td>Girona</td><td>93,7 km</td><td>Tierra compactada y asfalto</td><td>3/10</td><td>1 o 2</td></tr><tr><td><a href=\"/rutas/via-verde-val-de-zafan/\">Val de Zafán</a></td><td>Teruel y Tarragona</td><td>112,28 km</td><td>Tierra compactada, 44 túneles</td><td>3/10</td><td>2 o 3</td></tr><tr><td><a href=\"/rutas/via-verde-del-aceite/\">Vía Verde del Aceite</a></td><td>Jaén y Córdoba</td><td>127,38 km</td><td>Asfalto y tierra, 13 viaductos</td><td>3/10</td><td>2 o 3</td></tr><tr><td><a href=\"/rutas/via-verde-ojos-negros/\">Ojos Negros</a></td><td>Teruel, Castellón y Valencia</td><td>Unos 221 km</td><td>67 % tierra, 22 % asfalto</td><td>3/10</td><td>2 o 3</td></tr><tr><td><a href=\"/rutas/via-verde-santander-mediterraneo/\">Santander–Mediterráneo</a></td><td>De Burgos a Valencia</td><td>535 km de Camino Natural</td><td>Vía verde y enlaces</td><td>7/10</td><td>10</td></tr></tbody></table>"
+        "value": "<table><thead><tr><th>Vía verde</th><th>Dónde</th><th>Distancia</th><th>Firme</th><th>Dificultad</th><th>Días</th></tr></thead><tbody><tr><td><a href=\"/rutas/senda-del-oso-en-bicicleta/\">Senda del Oso</a></td><td>Asturias</td><td>34,3 km (tronco y dos ramales)</td><td>Sin coches</td><td>4/10</td><td>1</td></tr><tr><td><a href=\"/rutas/via-verde-de-la-sierra/\">Vía Verde de la Sierra</a></td><td>Cádiz y Sevilla</td><td>36,5 km</td><td>Tierra, con 30 túneles</td><td>2/10</td><td>1</td></tr><tr><td><a href=\"/rutas/via-verde-del-bidasoa/\">Vía Verde del Bidasoa</a></td><td>Navarra y Gipuzkoa</td><td>42 km (más 15 desde Elizondo)</td><td>Asfalto, hormigón y tierra, 7 túneles</td><td>2/10</td><td>1</td></tr><tr><td><a href=\"/rutas/via-verde-sierra-de-la-demanda/\">Sierra de la Demanda</a></td><td>Burgos</td><td>54,41 km</td><td>Tierra y gravilla, sube a 1.400 m</td><td>3/10</td><td>1 o 2</td></tr><tr><td><a href=\"/rutas/via-verde-del-tajuna/\">Vía Verde del Tajuña</a></td><td>Madrid y Guadalajara</td><td>66,67 km</td><td>Asfalto rojizo y tierra compactada</td><td>2/10</td><td>1 o 2</td></tr><tr><td><a href=\"/rutas/via-verde-del-eresma/\">Valle del Eresma</a></td><td>Segovia y Valladolid</td><td>73,05 km</td><td>Tierra compactada, 2 túneles</td><td>2/10</td><td>1 o 2</td></tr><tr><td><a href=\"/rutas/via-verde-del-plazaola/\">Vía Verde del Plazaola</a></td><td>Navarra y Gipuzkoa</td><td>77 km</td><td>Tierra compactada, 53 túneles</td><td>3/10</td><td>1 o 2</td></tr><tr><td><a href=\"/rutas/via-verde-del-noroeste/\">Vía Verde del Noroeste</a></td><td>Región de Murcia</td><td>78,03 km</td><td>Tierra compactada, 6 túneles y 9 viaductos</td><td>3/10</td><td>1 o 2</td></tr><tr><td><a href=\"/rutas/ruta-del-carrilet/\">Ruta del Carrilet</a></td><td>Girona</td><td>93,7 km</td><td>Tierra compactada y asfalto</td><td>3/10</td><td>1 o 2</td></tr><tr><td><a href=\"/rutas/via-verde-vasco-navarro/\">Vasco-Navarro</a></td><td>Navarra, Álava y Gipuzkoa</td><td>96 km hasta Arlabán (124,8 en total)</td><td>Tierra y asfalto, 12 túneles</td><td>3/10</td><td>2 o 3</td></tr><tr><td><a href=\"/rutas/via-verde-val-de-zafan/\">Val de Zafán</a></td><td>Teruel y Tarragona</td><td>112,28 km</td><td>Tierra compactada, 44 túneles</td><td>3/10</td><td>2 o 3</td></tr><tr><td><a href=\"/rutas/via-verde-del-aceite/\">Vía Verde del Aceite</a></td><td>Jaén y Córdoba</td><td>127,38 km</td><td>Asfalto y tierra, 13 viaductos</td><td>3/10</td><td>2 o 3</td></tr><tr><td><a href=\"/rutas/via-verde-ojos-negros/\">Ojos Negros</a></td><td>Teruel, Castellón y Valencia</td><td>Unos 221 km</td><td>67 % tierra, 22 % asfalto</td><td>3/10</td><td>2 o 3</td></tr><tr><td><a href=\"/rutas/via-verde-santander-mediterraneo/\">Santander–Mediterráneo</a></td><td>De Burgos a Valencia</td><td>535 km de Camino Natural</td><td>Vía verde y enlaces</td><td>7/10</td><td>10</td></tr></tbody></table>"
       },
       {
         "type": "html",
@@ -17330,7 +17350,15 @@
       },
       {
         "type": "html",
+        "value": "<h3><a href=\"/rutas/via-verde-sierra-de-la-demanda/\">Vía Verde de la Sierra de la Demanda</a></h3><p>De Arlanzón, cerca de Burgos, a Monterrubio de la Demanda por un antiguo tren minero: 54,41 km entre robledales, hayedos y el embalse del Arlanzón. Es una vía verde de montaña: sube al puerto del Manquillo, a 1.400 m. <a href=\"/rutas/via-verde-sierra-de-la-demanda/\">Ver la guía</a>.</p>"
+      },
+      {
+        "type": "html",
         "value": "<h3><a href=\"/rutas/via-verde-del-tajuna/\">Vía Verde del Tajuña</a></h3><p>De Arganda del Rey a Pozo de Almoguera por el antiguo tren de Arganda: 66,67 km junto al río Tajuña y por la Alcarria. Empieza a 200 m del metro de Arganda, así que se llega desde Madrid sin coche. <a href=\"/rutas/via-verde-del-tajuna/\">Ver la guía</a>.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h3><a href=\"/rutas/via-verde-del-eresma/\">Vía Verde del Valle del Eresma</a></h3><p>De Segovia a Olmedo por el antiguo tren de Medina del Campo: 73,05 km casi llanos junto al río y entre pinares. Antes de ir, mira en la guía el aviso de mal estado entre Armuña y Olmedo. <a href=\"/rutas/via-verde-del-eresma/\">Ver la guía</a>.</p>"
       },
       {
         "type": "html",
@@ -17338,7 +17366,15 @@
       },
       {
         "type": "html",
+        "value": "<h3><a href=\"/rutas/via-verde-del-noroeste/\">Vía Verde del Noroeste</a></h3><p>De Murcia a Caravaca de la Cruz: 78,03 km con 6 túneles y 9 viaductos, por los «badlands» del río Mula y los pinares de Bullas. Casi todas sus estaciones son albergues. <a href=\"/rutas/via-verde-del-noroeste/\">Ver la guía</a>.</p>"
+      },
+      {
+        "type": "html",
         "value": "<h3><a href=\"/rutas/ruta-del-carrilet/\">Ruta del Carrilet</a></h3><p>De Olot a Sant Feliu de Guíxols pasando por Girona, en dos tramos. La hice en mi viaje por Girona: el tramo de Olot a Girona es casi todo de bajada. <a href=\"/rutas/ruta-del-carrilet/\">Ver la guía</a>.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h3><a href=\"/rutas/via-verde-vasco-navarro/\">Vía Verde del Vasco-Navarro</a></h3><p>De Estella-Lizarra a Vitoria-Gasteiz y el puerto de Arlabán por el antiguo «Trenico»: 96 km con el túnel de Arquijas, de 1.415 m. Antes de ir, mira en la guía el desvío del túnel de Laminoria, con rampas de hasta el 17 %. <a href=\"/rutas/via-verde-vasco-navarro/\">Ver la guía</a>.</p>"
       },
       {
         "type": "html",
@@ -31653,6 +31689,1000 @@
       {
         "type": "html",
         "value": "<div class=\"bs-caja bs-caja--consejo\"><p class=\"bs-caja-t\"><i class=\"bs-i\" data-i=\"consejo\"></i>Fuentes</p><p>Fichas oficiales de Topeak y Leatherman y fichas de Amazon.es de cada modelo, citadas en su reseña. Consultadas el 28/12/2026. No ponemos precios porque cambian a menudo.</p></div>"
+      }
+    ]
+  },
+  {
+    "path": "/rutas/via-verde-vasco-navarro",
+    "title": "Vía Verde del Vasco-Navarro en bicicleta: tramos, túneles, etapas y mapa",
+    "excerpt": "Vía Verde del Vasco-Navarro en bici: 96 km de Estella-Lizarra a Vitoria-Gasteiz y Arlabán por el antiguo «Trenico», con el túnel de Arquijas. Desvío de Laminoria, etapas, mapa y alquiler de bicis.",
+    "image": "/images/routes.jpg",
+    "date": "2026-12-28",
+    "kind": "article",
+    "blocks": [
+      {
+        "type": "html",
+        "value": "<p><strong>La Vía Verde del Vasco-Navarro sigue el antiguo «Trenico» de Estella-Lizarra (Navarra) a Vitoria-Gasteiz y el puerto de Arlabán: 96 km descritos por la ficha oficial, con el túnel de Arquijas de 1.415 m y viaductos sobre el Ega.</strong> En Gipuzkoa sigue por tramos sueltos hasta Bergara y Oñati: en total, 124,8 km de vía verde.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Guía hecha con la ficha oficial de la Fundación de los Ferrocarriles Españoles (<a href=\"#bsv-fuentes\">ver fuentes</a>). Tienes los tramos con sus kilómetros, el desvío del túnel de Laminoria, etapas en dos o tres días, alquiler de bicis y cómo volver.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<div class=\"bs-ficha\"><div><i class=\"bs-i\" data-i=\"distancia\"></i><span>Distancia</span><strong>96 km</strong></div><div><i class=\"bs-i\" data-i=\"dias\"></i><span>Días</span><strong>2 o 3</strong></div></div>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Aviso: dos tramos fuera de la vía verde</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p>La ficha oficial avisa de que hay dos pasos que <strong>no se hacen por la vía verde</strong>, porque varios túneles no se han podido recuperar:</p>"
+      },
+      {
+        "type": "html",
+        "value": "<ul><li><strong>Túnel de Laminoria (2.250 m):</strong> está cerrado por derrumbes e inundaciones. La alternativa es un camino de montaña de 9 km, bien señalizado, que sube al puerto de Gereñu con <strong>rampas de hasta el 17 %</strong>. Empieza en la ermita de Santo Toribio (km 48,2).</li><li><strong>Puerto de Arlabán a Eskoriatza:</strong> para seguir a Gipuzkoa hay que bajar 8,7 km por la carretera GI-627, con fuertes desniveles. Mucha gente termina la ruta en Arlabán.</li></ul>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Mira la <a href=\"https://viasverdes.com/itinerarios/fc-vasco-navarro/\" rel=\"noopener noreferrer\">ficha oficial</a> antes de salir por si hay cambios.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Qué es la Vía Verde del Vasco-Navarro</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Es un Camino Natural sobre el ferrocarril de vía estrecha que unía Estella-Lizarra con Bergara pasando por Vitoria-Gasteiz. La gente lo llamaba «El Trenico». Cruza Tierra Estella, la Montaña Alavesa, la Llanada Alavesa y el Alto Deba.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<p>El tramo navarro, entre Estella y Zúñiga, es un desfiladero de encinas y robles con el túnel y el viaducto de Arquijas. Está certificado como Sendero Starlight desde 2018 por su cielo nocturno y tiene paneles sobre las mariposas de la zona. Después la vía pasa junto al Parque Natural de Izki y baja a la Llanada entre campos de cereal.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Vasco-Navarro: datos clave</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<table><tbody><tr><th>Recorrido</th><td>Estella-Lizarra – Vitoria-Gasteiz – puerto de Arlabán, y en Gipuzkoa de Eskoriatza a Mekolalde (Bergara), con un ramal a Oñati</td></tr><tr><th>Distancia</th><td><strong>96 km</strong> de Estella a Arlabán según la descripción oficial. En total, 124,8 km de vía verde, más 8,9 km del puerto que no son vía verde</td></tr><tr><th>Firme</th><td>Tierra compactada, con tramos de asfalto en Álava y Gipuzkoa</td></tr><tr><th>Obras</th><td>12 túneles, 3 viaductos, 8 pasarelas y varios puentes</td></tr><tr><th>Dificultad</th><td>Fácil salvo dos puntos: rampas de hasta el 7 % entre Zubielqui y Murieta, y el desvío de Laminoria, con rampas de hasta el 17 %</td></tr><tr><th>Enlaces</th><td>Camino de Santiago en Estella, Ruta de la Llanada Alavesa en Estíbaliz, Anillo Verde en Vitoria y Vía Verde de los Ferrocarriles Vascongados en Bergara</td></tr><tr><th>Otras guías</th><td><a href=\"/rutas/via-verde-del-plazaola/\">Vía Verde del Plazaola</a>, <a href=\"/rutas/via-verde-del-bidasoa/\">Vía Verde del Bidasoa</a> y <a href=\"/rutas/vias-verdes-de-espana/\">todas las vías verdes</a></td></tr></tbody></table>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Mapa de la Vía Verde del Vasco-Navarro</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<div class=\"bs-mapa-ruta\" data-mapa=\"via-verde-vasco-navarro\"></div>"
+      },
+      {
+        "type": "html",
+        "value": "<p>La línea y el perfil salen de OpenStreetMap, de Estella-Lizarra al puerto de Arlabán. No incluyen los tramos de Gipuzkoa ni el desvío de Laminoria, que OpenStreetMap no tiene en la ruta: por eso el mapa mide menos que la ficha oficial. La fundación tiene también un <a href=\"https://viasverdes.com/itinerarios/fc-vasco-navarro/mapa.asp\" rel=\"noopener noreferrer\">mapa oficial de la vía verde</a>.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Tramos del Vasco-Navarro</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Estos son los puntos de referencia de la descripción oficial, de Estella-Lizarra hacia Arlabán.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<table><thead><tr><th>Lugar</th><th>Km</th><th>Qué hay</th></tr></thead><tbody><tr><td>Estación de Estella-Lizarra</td><td>0</td><td>Inicio. Hoy es la estación de autobuses, con bar y oficina de turismo</td></tr><tr><td>Zubielqui</td><td>4,5</td><td>Antes, un túnel de 150 m iluminado y en curva</td></tr><tr><td>Murieta</td><td>12,7</td><td>Estación. Entre Zubielqui y Murieta hay rampas de hasta el 7 %</td></tr><tr><td>Ancín</td><td>15,5</td><td>Edificios ferroviarios y torre del agua</td></tr><tr><td>Estación de Acedo</td><td>21,7</td><td>Camping en el pueblo</td></tr><tr><td>Túnel de Arquijas</td><td>–</td><td>1.415 m con luz, y el viaducto de Arquijas sobre el Ega</td></tr><tr><td>Zúñiga</td><td>26,8</td><td>Área de descanso. Límite entre Navarra y Álava</td></tr><tr><td>Santa Cruz de Campezo</td><td>33</td><td>Capital de la Montaña Alavesa: buen sitio para comprar comida</td></tr><tr><td>Estación de Antoñana</td><td>38,1</td><td>Centro de interpretación, cafetería y alquiler de bicis</td></tr><tr><td>Atauri</td><td>42,4</td><td>Viaducto de 105 m y la Mina Lucía, mina de asfalto visitable</td></tr><tr><td>Estación de Maeztu</td><td>45,5</td><td>Zona recreativa de Zumalde con piscina natural</td></tr><tr><td>Ermita de Santo Toribio</td><td>48,2</td><td>Desvío obligado: el túnel de Laminoria no se puede cruzar</td></tr><tr><td>Estación de Ullibarri-Jauregi</td><td>57,6</td><td>Ya en la bajada hacia la Llanada Alavesa</td></tr><tr><td>Andollu</td><td>66,2</td><td>Ramal de 1,5 km al santuario de Estíbaliz</td></tr><tr><td>Vitoria-Gasteiz (Puente Alto)</td><td>76,1</td><td>Entrada en la ciudad por carriles bici y el Anillo Verde</td></tr><tr><td>Estación de Durana</td><td>83,4</td><td>Hoy es un asador</td></tr><tr><td>Urbina</td><td>88,9</td><td>Desvío por el camino de Bagoeta hasta Legutiano</td></tr><tr><td>Estación de Landa</td><td>93,1</td><td>Junto al embalse de Ullibarri-Gamboa, con zonas de baño</td></tr><tr><td>Puerto de Arlabán</td><td>96</td><td>Restaurante en la antigua estación de Salinas de Léniz</td></tr></tbody></table>"
+      },
+      {
+        "type": "html",
+        "value": "<h3>De Estella-Lizarra a Zúñiga: 27 km por Tierra Estella</h3>"
+      },
+      {
+        "type": "html",
+        "value": "<p>La salida es la antigua estación de Estella, hoy estación de autobuses. Para salir de la ciudad hay que callejear un poco por el carril bici y cruzar dos carreteras. Entre Zubielqui y Murieta el trazado del tren no se pudo recuperar y la ruta va por caminos con rampas de hasta el 7 %. Desde Ancín la vía es una pista de tierra compartida con algún vehículo agrícola. Después de Acedo llega el túnel de Arquijas, de 1.415 m: tiene luz, pero la ficha recomienda llevar frontal o luces por si falla. Sigue el desfiladero de Arquijas y el viaducto de 9 arcos sobre el Ega antes de Zúñiga.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h3>De Zúñiga a Santo Toribio: 21 km por la Montaña Alavesa</h3>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Una recta larga con tres pasos a nivel lleva a Santa Cruz de Campezo, el mejor sitio para comprar comida. En la estación de Antoñana (km 38,1) hay un centro de interpretación en vagones de tren, una cafetería y alquiler de bicis. En Atauri está el viaducto curvo de 105 m y la Mina Lucía, una antigua mina de asfalto que se visita desde 2023. Después de Maeztu, el túnel de Cicujano tiene las paredes pintadas con la vegetación de la zona. En la ermita de Santo Toribio hay que dejar la vía.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h3>El desvío de Laminoria: 9 km de montaña</h3>"
+      },
+      {
+        "type": "html",
+        "value": "<p>El túnel de Laminoria mide 2.250 m y no se puede cruzar. El camino alternativo sube al puerto de Gereñu con rampas de hasta el 17 %. Está señalizado, pero no tiene nada que ver con la vía verde: con alforjas, cuenta con empujar la bici en algún tramo.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h3>De Laminoria a Vitoria-Gasteiz: unos 24 km de bajada</h3>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Al otro lado del túnel, un hayedo da paso a terraplenes y trincheras hasta la estación de Ullibarri-Jauregi (km 57,6). La vía entra en la Llanada Alavesa por Andollu, de donde sale el ramal de 1,5 km al santuario de Estíbaliz, y pasa la pasarela de Olarambe antes de llegar a Vitoria por Puente Alto (km 76,1). En la ciudad el tren desapareció: se cruza por carriles bici o por el Anillo Verde, que está señalizado.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h3>De Vitoria-Gasteiz al puerto de Arlabán: 20 km</h3>"
+      },
+      {
+        "type": "html",
+        "value": "<p>El último tramo sale del parque de Gamarra. Los primeros 4 km son de asfalto, junto al río Zadorra. Pasa Durana (km 83,4), cuya estación es un asador, y desde Amarita vuelve la tierra. Entre Urbina y Legutiano las obras del AVE cambiaron el trazado y la ruta va por el camino asfaltado de Bagoeta. Después de Landa la vía bordea el embalse de Ullibarri-Gamboa y sube por un bosque junto al arroyo Arlabán hasta el restaurante del puerto (km 96).</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h3>Gipuzkoa: de Eskoriatza a Bergara y Oñati</h3>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Tras los 8,7 km de carretera desde Arlabán, la vía verde sigue por el Alto Deba entre Eskoriatza y el barrio de Mekolalde, en Bergara, con un ramal de 7 km a Oñati. Es como un carril bici, con túneles iluminados, áreas de descanso y algunos tramos compartidos con coches, entre pueblos grandes y polígonos.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>En qué sentido hacerla y cómo repartir las etapas</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p>La ficha la describe de Estella a Arlabán. El tramo navarro es el más bonito y el más quebrado. Desde Vitoria hasta Arlabán se sube poco a poco. Mira el perfil del mapa para ver dónde están las rampas.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Estas etapas son una propuesta nuestra a partir de los kilómetros oficiales. Confirma el alojamiento antes de salir.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<table><thead><tr><th>Plan</th><th>Etapa</th><th>Km</th><th>Dónde parar</th></tr></thead><tbody><tr><td>2 días</td><td>Estella-Lizarra – Santa Cruz de Campezo</td><td>33</td><td>Santa Cruz de Campezo o el camping de Acedo (km 21,7)</td></tr><tr><td>2 días</td><td>Santa Cruz de Campezo – Vitoria-Gasteiz</td><td>43</td><td>Vitoria-Gasteiz. Incluye el desvío de Laminoria</td></tr><tr><td>3 días</td><td>Estella-Lizarra – Antoñana</td><td>38</td><td>Antoñana, pueblo medieval junto a la estación</td></tr><tr><td>3 días</td><td>Antoñana – Vitoria-Gasteiz</td><td>38</td><td>Vitoria-Gasteiz. Incluye el desvío de Laminoria</td></tr><tr><td>3 días</td><td>Vitoria-Gasteiz – puerto de Arlabán</td><td>20</td><td>Vuelta a Vitoria o bajada a Gipuzkoa por carretera</td></tr></tbody></table>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Los kilómetros salen de los hitos oficiales. El desvío de Laminoria (9 km) es más largo que el tramo de vía que sustituye, así que esas etapas salen algo más largas.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Si solo tienes un día, el tramo de Acedo a Antoñana pasa el túnel y el viaducto de Arquijas. Con niños, mejor la Llanada, de Vitoria a Landa: es llana y acaba en el embalse.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Avisos antes de salir</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<ul><li><strong>Laminoria y Arlabán:</strong> los dos tramos que no son vía verde. Ver el aviso de arriba.</li><li><strong>Luces:</strong> el túnel de Arquijas tiene 1.415 m. Hay luz, pero lleva frontal o luces en la bici.</li><li><strong>Cruces:</strong> hay pasos a nivel con carreteras en Estella, entre Zúñiga y Santa Cruz y en Aberasturi. Cruza con cuidado.</li><li><strong>Tramos compartidos:</strong> desde Ancín hay pistas con algún vehículo agrícola, y en Gipuzkoa hay tramos con coches.</li><li><strong>Noche:</strong> el tramo navarro es Sendero Starlight. Hay un mirador de estrellas llamado «El Trenico», con paneles para reconocer las constelaciones.</li></ul>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Alquiler de bicis y servicios</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p>La ficha oficial da estos sitios de alquiler de bicis, guías y traslados:</p>"
+      },
+      {
+        "type": "html",
+        "value": "<ul><li><strong>Navarra:</strong> el Consorcio Turístico de Tierra Estella (bicis eléctricas en Estella), BTT Tierra Estella y Urederra e-Bike, con rutas guiadas en bici eléctrica.</li><li><strong>Montaña Alavesa:</strong> el centro de interpretación de la estación de Antoñana alquila bicis. Cerca está el Centro BTT Izki.</li><li><strong>Vitoria-Gasteiz:</strong> Guiartu, Capital Bikes, Ebikevialki y Lokoloka (alquiler, venta y taller).</li><li><strong>Gipuzkoa:</strong> Lizarralde Kirolak en Arrasate y Oñati, y Gatzbike en Leintz Gatzaga, con bicis eléctricas.</li></ul>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Estaciones con servicios según la ficha: bar en la de Estella, cafetería en la de Antoñana, asador en la de Durana y restaurante en la de Salinas de Léniz, en el puerto de Arlabán.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Los teléfonos están en los <a href=\"https://viasverdes.com/itinerarios/fc-vasco-navarro/datos-practicos.asp\" rel=\"noopener noreferrer\">datos prácticos de la ficha oficial</a>. Si la vas a hacer con alforjas, mira nuestra guía de <a href=\"/equipo-cicloturismo/\">equipo de cicloturismo</a>.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Cómo llegar y cómo volver</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Es una ruta lineal. Vitoria-Gasteiz tiene estación de tren y Estella tiene estación de autobuses, la misma de la vía verde. Una opción es empezar en Vitoria y hacer los dos tramos por separado: hacia Estella y hacia Arlabán. Si vas en dos coches, deja uno en cada punta.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Preguntas frecuentes sobre la Vía Verde del Vasco-Navarro</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<div class=\"bs-faq\"><details><summary>¿Cuántos kilómetros tiene la Vía Verde del Vasco-Navarro?</summary><div><p>La descripción oficial cuenta 96 km de Estella-Lizarra al puerto de Arlabán. Con los tramos de Gipuzkoa, la ficha suma 124,8 km de vía verde, más 8,9 km del puerto que no son vía verde.</p></div></details><details><summary>¿Se puede cruzar el túnel de Laminoria?</summary><div><p>No. Está cerrado por derrumbes e inundaciones. Hay un camino alternativo de 9 km por el puerto de Gereñu, señalizado, con rampas de hasta el 17 %.</p></div></details><details><summary>¿Cuál es el tramo más bonito?</summary><div><p>El navarro, de Acedo a Zúñiga, con el túnel de Arquijas (1.415 m) y el viaducto de 9 arcos sobre el Ega.</p></div></details><details><summary>¿Es apta para niños?</summary><div><p>Por tramos. La Llanada Alavesa, de Vitoria a Landa, es llana. Evita con niños el desvío de Laminoria y las rampas entre Zubielqui y Murieta.</p></div></details><details><summary>¿En cuántos días se hace?</summary><div><p>De Estella a Vitoria, en dos días. Si sigues hasta Arlabán, en tres.</p></div></details><details><summary>¿Dónde se alquilan bicis?</summary><div><p>Según la ficha oficial, en Estella, en la estación de Antoñana y en varias tiendas de Vitoria-Gasteiz, Arrasate, Oñati y Leintz Gatzaga.</p></div></details><details><summary>¿Enlaza con el Camino de Santiago?</summary><div><p>Sí. En Estella-Lizarra la vía empieza junto al Camino Francés.</p></div></details></div>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Otras rutas cerca del Vasco-Navarro</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p>En el País Vasco y Navarra tienes también la <a href=\"/rutas/via-verde-del-plazaola/\">Vía Verde del Plazaola</a> y la <a href=\"/rutas/via-verde-del-bidasoa/\">Vía Verde del Bidasoa</a>. Tienes todas comparadas en <a href=\"/rutas/vias-verdes-de-espana/\">vías verdes de España</a>.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h2 id=\"bsv-fuentes\">Fuentes y última actualización</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p><strong>Última revisión:</strong> 28 de diciembre de 2026. La guía se actualiza cuando cambia el estado de la vía.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<ul><li>Fundación de los Ferrocarriles Españoles, Vías Verdes: <a href=\"https://viasverdes.com/itinerarios/fc-vasco-navarro/\" rel=\"noopener noreferrer\">ficha técnica y aviso</a>, <a href=\"https://viasverdes.com/itinerarios/fc-vasco-navarro/descripcion-de-la-ruta.asp\" rel=\"noopener noreferrer\">descripción de la ruta</a> (puntos kilométricos, túneles, desvíos y servicios) y <a href=\"https://viasverdes.com/itinerarios/fc-vasco-navarro/datos-practicos.asp\" rel=\"noopener noreferrer\">datos prácticos</a> (estaciones con servicios y alquiler de bicis).</li><li>OpenStreetMap: traza de la vía verde de Estella-Lizarra al puerto de Arlabán, para el mapa y el perfil.</li></ul>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Si has hecho la vía hace poco y algo ha cambiado (obras, cortes, servicios), avísanos para actualizar la guía.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<p><strong>¿Preparando tu próxima ruta en bici?</strong></p>"
+      }
+    ]
+  },
+  {
+    "path": "/rutas/via-verde-del-eresma",
+    "title": "Vía Verde del Eresma en bicicleta: de Segovia a Olmedo, etapas y mapa",
+    "excerpt": "Vía Verde del Valle del Eresma en bici: 73 km de Segovia a Olmedo, casi llanos, junto al río y entre pinares. Aviso de mal estado entre Armuña y Olmedo, puntos kilométricos, etapas y mapa.",
+    "image": "/images/routes.jpg",
+    "date": "2026-12-28",
+    "kind": "article",
+    "blocks": [
+      {
+        "type": "html",
+        "value": "<p><strong>La Vía Verde del Valle del Eresma va de Segovia a Olmedo (Valladolid) por el antiguo tren Segovia–Medina del Campo: 73 km de tierra compactada, casi llanos, entre el río Eresma, campos de cereal y pinares de resina.</strong> Es una de las vías verdes más fáciles de Castilla y León, aunque tiene un aviso oficial de mal estado entre Armuña y Olmedo.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Guía hecha con la ficha de la Fundación de los Ferrocarriles Españoles y las tres etapas del Ministerio de Agricultura (<a href=\"#bsv-fuentes\">ver fuentes</a>). Tienes los puntos kilométricos, el aviso, cómo hacerla en uno o dos días y cómo volver.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<div class=\"bs-ficha\"><div><i class=\"bs-i\" data-i=\"distancia\"></i><span>Distancia</span><strong>73 km</strong></div><div><i class=\"bs-i\" data-i=\"dias\"></i><span>Días</span><strong>1 o 2</strong></div></div>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Aviso: mal estado entre Armuña y Olmedo</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Las dos fuentes oficiales lo avisan. La Fundación de los Ferrocarriles Españoles publicó el 15/07/2025 que hay <strong>problemas de tránsito por falta de mantenimiento entre Armuña y Olmedo</strong>. El Ministerio de Agricultura dice que el itinerario no cumple los estándares de conservación y que puede haber dificultades en ese tramo. Ninguna de las dos explica qué problemas hay.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<p>De Armuña a Olmedo son unos 41 km, más de la mitad de la vía. Si vas con niños o con una bici de carretera, empieza en Segovia y date la vuelta en Yanguas o en Armuña. Mira la <a href=\"https://viasverdes.com/itinerarios/valle-del-eresma/\" rel=\"noopener noreferrer\">ficha oficial</a> antes de salir por si el aviso ha cambiado.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Qué es la Vía Verde del Valle del Eresma</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Es un Camino Natural sobre el ferrocarril Segovia–Medina del Campo, que funcionó de 1884 a 1993. Parte de su trazado lo usa hoy la línea de alta velocidad Madrid–Valladolid, por eso la vía verde va junto al AVE en dos tramos. El Ministerio la divide en tres etapas de longitud parecida y dice que es ideal para ir en bici con la familia.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<p>La primera mitad sigue el río Eresma y su bosque de ribera. La segunda cruza campos de cereal y grandes pinares de pino resinero, con los troncos marcados por la extracción de resina. Termina cerca de Coca y Olmedo, dos pueblos con mucho arte mudéjar.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Eresma: datos clave</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<table><tbody><tr><th>Recorrido</th><td>Segovia – Olmedo, por Valverde del Majano, Hontanares de Eresma, Carbonero el Mayor, Armuña, Miguel Ibáñez, Ortigosa de Pestaño, Nava de la Asunción, Coca y Ciruelos de Coca</td></tr><tr><th>Distancia</th><td><strong>73,05 km</strong> según la ficha de la FFE. El Ministerio cuenta unos 73 km en tres etapas</td></tr><tr><th>Firme</th><td>Tierra compactada</td></tr><tr><th>Para quién</th><td>Senderistas y ciclistas. La FFE la da como apta para personas con movilidad reducida</td></tr><tr><th>Obras</th><td>5 puentes y 2 túneles con luz: Perogordo (176 m) y Ahusín (118 m)</td></tr><tr><th>Enlaces</th><td>Camino Natural del Eresma en Hontanares y Camino de Santiago desde Madrid entre los km 16 y 18</td></tr><tr><th>Etapas oficiales</th><td>Segovia – Yanguas-Carbonero, Yanguas-Carbonero – Nava de la Asunción y Nava de la Asunción – Olmedo</td></tr><tr><th>Otras guías</th><td><a href=\"/rutas/canal-de-castilla-en-bicicleta/\">Canal de Castilla</a>, <a href=\"/rutas/via-verde-sierra-de-la-demanda/\">Vía Verde de la Sierra de la Demanda</a> y <a href=\"/rutas/vias-verdes-de-espana/\">todas las vías verdes</a></td></tr></tbody></table>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Mapa de la Vía Verde del Eresma</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<div class=\"bs-mapa-ruta\" data-mapa=\"via-verde-del-eresma\"></div>"
+      },
+      {
+        "type": "html",
+        "value": "<p>La línea y el perfil salen de OpenStreetMap, de Segovia a Olmedo. El Ministerio tiene la <a href=\"https://caminosnaturales.es/es/red-de-caminos-naturales/camino-detalle/sector-centro/valle-del-eresma\" rel=\"noopener noreferrer\">ficha del Camino Natural</a> con sus mapas y su perfil.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Puntos kilométricos del Eresma</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Estos son los puntos de referencia de las etapas del Ministerio, de Segovia hacia Olmedo.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<table><thead><tr><th>Lugar</th><th>Km</th><th>Qué hay</th></tr></thead><tbody><tr><td>Puente de Hierro (Segovia)</td><td>0</td><td>Inicio, bajo el puente de Tejadilla, con área de descanso</td></tr><tr><td>Túnel de Perogordo</td><td>1</td><td>176 m, pasado el km 1</td></tr><tr><td>Perogordo</td><td>3</td><td>Área de descanso junto a la iglesia</td></tr><tr><td>Tramo junto al AVE</td><td>3,5</td><td>4,8 km compartidos, hasta la pasarela de madera del km 8</td></tr><tr><td>Puente de Lobones</td><td>10</td><td>Sobre el Eresma, con bosque de ribera</td></tr><tr><td>Hontanares de Eresma</td><td>13</td><td>Dos áreas de descanso y la antigua estación</td></tr><tr><td>Apeadero de Ahusín</td><td>18</td><td>Área de descanso. Antes, 2 km del Camino de Santiago</td></tr><tr><td>Estación de Yanguas-Carbonero</td><td>25</td><td>Fin de la etapa 1, en Carbonero el Mayor</td></tr><tr><td>Apeadero de Armuña</td><td>30</td><td>Desde aquí, aviso de mal estado hasta Olmedo</td></tr><tr><td>Miguel Ibáñez</td><td>33</td><td>Área de descanso con agua potable</td></tr><tr><td>Estación de Ortigosa de Pestaño</td><td>36</td><td>Estación de Santa María la Real de Nieva</td></tr><tr><td>Ermita del Pozo Viejo</td><td>40</td><td>Área de descanso a la sombra de un pinar</td></tr><tr><td>Nava de la Asunción</td><td>48</td><td>Fin de la etapa 2. Museo de Gil de Biedma en la estación</td></tr><tr><td>Puente sobre el Voltoya</td><td>–</td><td>110 m, cerca de Coca</td></tr><tr><td>Estación de Coca</td><td>–</td><td>Área de descanso. Coca queda a poco más de 2 km</td></tr><tr><td>Ciruelos de Coca</td><td>59</td><td>Antigua estación e iglesia</td></tr><tr><td>Cruce de la VP-1106</td><td>67</td><td>Acceso a Fuente-Olmedo, ya en Valladolid</td></tr><tr><td>Olmedo</td><td>71</td><td>Final, a unos 600 m del pueblo</td></tr></tbody></table>"
+      },
+      {
+        "type": "html",
+        "value": "<h3>Etapa 1: de Segovia a Yanguas-Carbonero, 25 km junto al río</h3>"
+      },
+      {
+        "type": "html",
+        "value": "<p>La salida es el Puente de Hierro, a las afueras de Segovia. En los primeros kilómetros se ven el alcázar y la catedral, y pasado el km 1 está el túnel de Perogordo. Entre los km 3 y 8 la vía va junto a la línea del AVE: es un tramo compartido y hay que cruzar una carretera, así que ten cuidado. Desde el puente de Lobones (km 10) la vía va siempre junto al Eresma. En Hontanares se cruza con el Camino Natural del Eresma: sigue las señales de la vía verde. Después de Ahusín hay otro túnel corto, y en el km 25 se llega a la estación de Yanguas, en Carbonero el Mayor.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h3>Etapa 2: de Yanguas-Carbonero a Nava de la Asunción, 23 km</h3>"
+      },
+      {
+        "type": "html",
+        "value": "<p>La vía cruza el Eresma por un puente de 75 m y se despide del río en la ermita del Tormejón. Llega al apeadero de Armuña (km 30), donde empieza el tramo del aviso. En Miguel Ibáñez hay agua potable. Después de la estación de Ortigosa de Pestaño, desde el km 37, hay casi 3 km compartidos junto al AVE por un camino ancho de tierra. El resto es pinar de resina hasta Nava de la Asunción (km 48), cuya estación es hoy un museo del poeta Jaime Gil de Biedma.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h3>Etapa 3: de Nava de la Asunción a Olmedo, 23 km</h3>"
+      },
+      {
+        "type": "html",
+        "value": "<p>La vía entra en otro pinar grande, cruza bajo el AVE y pasa el puente de 110 m sobre el río Voltoya. Llega a la antigua estación de Coca: el pueblo, con su castillo mudéjar, queda a poco más de 2 km. Sigue entre cereal hasta Ciruelos de Coca (km 59) y pasa junto a la laguna de Caballo de Alba. El final es un panel a unos 600 m de Olmedo.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>En qué sentido hacerla y cómo repartir las etapas</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Las dos fuentes oficiales la describen de Segovia a Olmedo. El Ministerio dice que la pendiente es casi inapreciable en la mayor parte del camino. Mira el perfil del mapa para ver los repechos.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Estos planes son una propuesta nuestra a partir de los kilómetros oficiales.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<table><thead><tr><th>Plan</th><th>Etapa</th><th>Km</th><th>Dónde parar</th></tr></thead><tbody><tr><td>1 día</td><td>Segovia – Olmedo</td><td>71-73</td><td>Olmedo</td></tr><tr><td>2 días</td><td>Segovia – Nava de la Asunción</td><td>48</td><td>Nava de la Asunción</td></tr><tr><td>2 días</td><td>Nava de la Asunción – Olmedo</td><td>23-25</td><td>Olmedo, con tiempo para ver Coca</td></tr><tr><td>Ida y vuelta</td><td>Segovia – Yanguas-Carbonero – Segovia</td><td>50</td><td>Sin tocar el tramo del aviso</td></tr></tbody></table>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Avisos antes de salir</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<ul><li><strong>Mantenimiento:</strong> aviso oficial de dificultades entre Armuña y Olmedo. Ver el aviso de arriba.</li><li><strong>Tramos compartidos:</strong> dos tramos junto al AVE, de 4,8 km y de casi 3 km, y uno corto de 360 m. Hay cruces de carretera en Segovia, Hontanares, Armuña, Ortigosa y Nava.</li><li><strong>Agua:</strong> el Ministerio solo cita agua potable en el área de Miguel Ibáñez. Lleva agua para todo el día.</li><li><strong>Calor:</strong> muchos tramos van entre campos de cereal sin sombra. En verano, sal temprano.</li></ul>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Servicios en la vía</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p>La ficha de la FFE solo cita una estación con servicios: la de <strong>Nava de la Asunción</strong>, hoy Estación de Encuentro Jaime Gil de Biedma. No da sitios de alquiler de bicis. La vía la gestiona el Consorcio Vía Verde del Valle del Eresma, de la Diputación de Segovia. Para comer y dormir, los pueblos más grandes del camino son Segovia, Carbonero el Mayor, Nava de la Asunción, Coca y Olmedo.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Los contactos están en los <a href=\"https://viasverdes.com/itinerarios/valle-del-eresma/datos-practicos.asp\" rel=\"noopener noreferrer\">datos prácticos de la ficha</a>. Si la vas a hacer con alforjas, mira nuestra guía de <a href=\"/equipo-cicloturismo/\">equipo de cicloturismo</a>.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Cómo llegar y cómo volver</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Es una ruta lineal. Segovia tiene tren desde Madrid y Valladolid. Para volver desde Olmedo, consulta antes los horarios de tren o autobús y si admiten bicis. La otra opción es ir y volver por la vía desde Segovia, o ir en dos coches.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Con niños: qué tramo elegir</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p>La etapa 1, de Segovia a Yanguas, es la mejor: va junto al río, tiene áreas de descanso cada pocos kilómetros y queda fuera del tramo del aviso. Con niños pequeños, una ida y vuelta de Segovia a Hontanares (13 km cada sentido) es suficiente.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Preguntas frecuentes sobre la Vía Verde del Eresma</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<div class=\"bs-faq\"><details><summary>¿Cuántos kilómetros tiene la Vía Verde del Valle del Eresma?</summary><div><p>73,05 km de Segovia a Olmedo según la ficha de la Fundación de los Ferrocarriles Españoles. El Ministerio de Agricultura la divide en tres etapas de unos 25 km.</p></div></details><details><summary>¿Está en buen estado?</summary><div><p>Entre Segovia y Armuña, sí. Entre Armuña y Olmedo hay un aviso oficial de dificultades por falta de mantenimiento.</p></div></details><details><summary>¿Dónde empieza?</summary><div><p>En el Puente de Hierro (o de Tejadilla), a las afueras de Segovia.</p></div></details><details><summary>¿Tiene túneles?</summary><div><p>Dos, con luz: el de Perogordo, de 176 m, y el de Ahusín, de 118 m.</p></div></details><details><summary>¿Es dura?</summary><div><p>No. Es casi llana y de tierra compactada. Lo más pesado son los kilómetros sin sombra en verano.</p></div></details><details><summary>¿Se puede hacer en un día?</summary><div><p>Sí, son unos 73 km llanos. Si quieres ir más tranquilo, para a dormir en Nava de la Asunción.</p></div></details><details><summary>¿Hay alquiler de bicis?</summary><div><p>La ficha oficial no da ninguno en la vía. Lo más práctico es llevar tu propia bici.</p></div></details></div>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Otras rutas cerca del Eresma</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p>En Castilla y León tienes también el <a href=\"/rutas/canal-de-castilla-en-bicicleta/\">Canal de Castilla</a>. Tienes todas las vías verdes comparadas en <a href=\"/rutas/vias-verdes-de-espana/\">vías verdes de España</a>.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h2 id=\"bsv-fuentes\">Fuentes y última actualización</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p><strong>Última revisión:</strong> 28 de diciembre de 2026. La guía se actualiza cuando cambia el estado de la vía.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<ul><li>Fundación de los Ferrocarriles Españoles, Vías Verdes: <a href=\"https://viasverdes.com/itinerarios/valle-del-eresma/\" rel=\"noopener noreferrer\">ficha técnica y aviso del 15/07/2025</a> y <a href=\"https://viasverdes.com/itinerarios/valle-del-eresma/datos-practicos.asp\" rel=\"noopener noreferrer\">datos prácticos</a>.</li><li>Ministerio de Agricultura, Pesca y Alimentación, Red de Caminos Naturales: <a href=\"https://caminosnaturales.es/es/red-de-caminos-naturales/camino-detalle/sector-centro/valle-del-eresma\" rel=\"noopener noreferrer\">Camino Natural Vía Verde Valle del Eresma</a> y sus etapas <a href=\"https://caminosnaturales.es/es/red-de-caminos-naturales/camino-detalle/sector-centro/valle-del-eresma/etapa1\" rel=\"noopener noreferrer\">1</a>, <a href=\"https://caminosnaturales.es/es/red-de-caminos-naturales/camino-detalle/sector-centro/valle-del-eresma/etapa2\" rel=\"noopener noreferrer\">2</a> y <a href=\"https://caminosnaturales.es/es/red-de-caminos-naturales/camino-detalle/sector-centro/valle-del-eresma/etapa3\" rel=\"noopener noreferrer\">3</a> (puntos kilométricos, túneles, tramos compartidos y aviso).</li><li>OpenStreetMap: traza de la vía verde de Segovia a Olmedo, para el mapa y el perfil.</li></ul>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Si has hecho la vía hace poco y algo ha cambiado (obras, cortes, servicios), avísanos para actualizar la guía.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<p><strong>¿Preparando tu próxima ruta en bici?</strong></p>"
+      }
+    ]
+  },
+  {
+    "path": "/rutas/via-verde-sierra-de-la-demanda",
+    "title": "Vía Verde de la Sierra de la Demanda en bicicleta: recorrido, puerto del Manquillo y mapa",
+    "excerpt": "Vía Verde de la Sierra de la Demanda en bici: 54 km de Arlanzón (Burgos) a Monterrubio por un antiguo tren minero, entre robledales y hayedos. Pasos difíciles, puerto del Manquillo, planes y mapa.",
+    "image": "/images/routes.jpg",
+    "date": "2026-12-28",
+    "kind": "article",
+    "blocks": [
+      {
+        "type": "html",
+        "value": "<p><strong>La Vía Verde de la Sierra de la Demanda sigue un antiguo tren minero de Arlanzón, cerca de Burgos, a Monterrubio de la Demanda: 54,41 km de tierra entre robledales, hayedos y el embalse del Arlanzón.</strong> Es una vía verde de montaña: sube hasta el puerto del Manquillo, a 1.400 m, y tiene dos tramos con pendiente fuerte.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Guía hecha con la ficha de la Fundación de los Ferrocarriles Españoles y la del Ministerio de Agricultura (<a href=\"#bsv-fuentes\">ver fuentes</a>). Tienes el recorrido, los pasos difíciles, cómo hacerla en uno o dos días y qué ver cerca, como Atapuerca.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<div class=\"bs-ficha\"><div><i class=\"bs-i\" data-i=\"distancia\"></i><span>Distancia</span><strong>54 km</strong></div><div><i class=\"bs-i\" data-i=\"dias\"></i><span>Días</span><strong>1 o 2</strong></div></div>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Qué es la Vía Verde de la Sierra de la Demanda</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Es un Camino Natural sobre el trazado de un ferrocarril minero abandonado hace más de 70 años, que subía de las cercanías de Burgos a la sierra de la Demanda siguiendo el río Arlanzón. La FFE cuenta que las obras de este tren sacaron a la luz el yacimiento de Atapuerca.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<p>El Ministerio la describe como una ruta «por tierras de robles y lobos». La sierra es muy húmeda por su cercanía a la cordillera Cantábrica, así que casi todo el camino va por bosque: robles, hayas, pinos, abedules y acebos. En los valles vive el lobo ibérico.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Sierra de la Demanda: datos clave</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<table><tbody><tr><th>Recorrido</th><td>Arlanzón – Monterrubio de la Demanda, por Urrez, Villasur de Herreros, Pineda de la Sierra, Riocavado de la Sierra y Barbadillo de Herreros (Burgos)</td></tr><tr><th>Distancia</th><td><strong>54,41 km</strong> según la ficha de la FFE</td></tr><tr><th>Firme</th><td>Tierra compactada. El Ministerio habla de un camino de gravilla de unos 3 m de ancho</td></tr><tr><th>Para quién</th><td>Senderistas y ciclistas. La FFE avisa de que no es apta para personas con movilidad reducida en los pasos de los túneles de Urrez y del Manquillo</td></tr><tr><th>Obras</th><td>1 túnel recuperado, con luz, y varias pasarelas. Los túneles de Urrez y del Manquillo no se cruzan</td></tr><tr><th>Punto más alto</th><td>Puerto del Manquillo, 1.400 m, según el Ministerio</td></tr><tr><th>Cerca</th><td>Yacimientos de la Sierra de Atapuerca, Patrimonio de la Humanidad</td></tr><tr><th>Otras guías</th><td><a href=\"/rutas/camino-del-cid-en-bicicleta/\">Camino del Cid</a>, <a href=\"/rutas/camino-frances-en-bicicleta/\">Camino Francés</a> y <a href=\"/rutas/vias-verdes-de-espana/\">todas las vías verdes</a></td></tr></tbody></table>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Mapa de la Vía Verde de la Sierra de la Demanda</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<div class=\"bs-mapa-ruta\" data-mapa=\"via-verde-sierra-de-la-demanda\"></div>"
+      },
+      {
+        "type": "html",
+        "value": "<p>La línea y el perfil salen de OpenStreetMap, de Arlanzón a Monterrubio. El Ministerio tiene la <a href=\"https://caminosnaturales.es/es/red-de-caminos-naturales/camino-detalle/sector-noroeste/sierra-demanda\" rel=\"noopener noreferrer\">ficha del Camino Natural</a> con planos de detalle y un track para bicicleta.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Tramos de la Sierra de la Demanda</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Las fuentes oficiales no dan puntos kilométricos. Estos son los puntos de referencia de la descripción del Ministerio, en orden, de Arlanzón a Monterrubio. Las distancias entre ellos las ves en el mapa.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<table><thead><tr><th>Lugar</th><th>Qué hay</th></tr></thead><tbody><tr><td>Arlanzón</td><td>Inicio en el polideportivo. La antigua estación tiene bar y piscina municipal</td></tr><tr><td>Robledales y pinar</td><td>Robles centenarios, zonas adehesadas y una repoblación de pino albar</td></tr><tr><td>Carretera de Urrez</td><td>Después, dos lagunas entre robles y hayas</td></tr><tr><td>Subida fuera de la vía</td><td>El camino deja el trazado y sube una fuerte pendiente hasta un cruce</td></tr><tr><td>Embalse del Arlanzón</td><td>La ruta lo bordea a media ladera, con una pasarela</td></tr><tr><td>Pineda de la Sierra</td><td>Ermita y cruce de la BU-820. Al fondo, la estación de esquí</td></tr><tr><td>Puerto del Manquillo (1.400 m)</td><td>Fuerte subida: el túnel del tren no se puede cruzar</td></tr><tr><td>Barbadillo de Herreros y Riocavado</td><td>Túnel con luz y bosque de robles y hayas</td></tr><tr><td>Bezares</td><td>Pueblo pequeño entre prados</td></tr><tr><td>Bosque de Las Aceras</td><td>Hayas, robles, arces y acebos</td></tr><tr><td>Área recreativa de La Pradera</td><td>Final, cerca de Monterrubio de la Demanda, con fuente y mesas</td></tr></tbody></table>"
+      },
+      {
+        "type": "html",
+        "value": "<h3>De Arlanzón al embalse: robledales y lagunas</h3>"
+      },
+      {
+        "type": "html",
+        "value": "<p>La ruta sale del polideportivo de Arlanzón hacia el este por un camino de gravilla, cruza el río Arlanzón y llanea entre robles hasta una depuradora. Pasa robledales con ejemplares centenarios, cruza un cortafuegos y entra en un pinar. Tras la carretera de Urrez hay dos lagunas, una con nenúfares, y empiezan las hayas. Aquí llega el primer paso difícil: el camino deja el trazado del tren y sube una fuerte pendiente hasta un cruce. Hay que girar dos veces a la izquierda para volver a la vía.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h3>Del embalse del Arlanzón a Pineda de la Sierra</h3>"
+      },
+      {
+        "type": "html",
+        "value": "<p>La ruta bordea el embalse a media ladera, entre pinares y robledales, y cruza un riachuelo por un puente de hierro y madera. Desde la cola del embalse sube por el valle entre praderas, con vistas a los picos de la Demanda, hasta una ermita frente a Pineda de la Sierra. Después cruza la carretera BU-820.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h3>El puerto del Manquillo</h3>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Es el segundo paso difícil. La ruta sigue el río por un bosque de abedules y hayas, cruzándolo varias veces, y al final sube una fuerte pendiente: el túnel del tren queda a la izquierda y no se cruza. Arriba, en el puerto del Manquillo (1.400 m), hay una de las mejores vistas del valle. Después se baja con fuerte pendiente hasta la salida del túnel.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h3>De Barbadillo de Herreros a Monterrubio de la Demanda</h3>"
+      },
+      {
+        "type": "html",
+        "value": "<p>De nuevo en el trazado del tren, la ruta llanea por un robledal con hayas, ve Riocavado y Barbadillo de Herreros, pasa un túnel con luz y llega a Bezares entre praderas. Cruza el bosque de Las Aceras y, tras otra bajada fuerte, termina en el área recreativa de La Pradera, junto a Monterrubio de la Demanda, con fuente y mesas bajo robles centenarios.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>En qué sentido hacerla y cómo repartir las etapas</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Las dos fuentes la describen de Arlanzón a Monterrubio. En ese sentido se sube poco a poco por el valle del Arlanzón hasta el Manquillo y después se baja. Mira el perfil del mapa para ver dónde están las subidas.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Estos planes son una propuesta nuestra:</p>"
+      },
+      {
+        "type": "html",
+        "value": "<table><thead><tr><th>Plan</th><th>Recorrido</th><th>Para quién</th></tr></thead><tbody><tr><td>1 día</td><td>Arlanzón – Monterrubio de la Demanda (54 km)</td><td>Con buena forma o bici eléctrica, y alguien que te recoja al final</td></tr><tr><td>2 días</td><td>Ida a Monterrubio y vuelta por la vía</td><td>Si no tienes coche de apoyo</td></tr><tr><td>Medio día</td><td>Arlanzón – embalse del Arlanzón, ida y vuelta</td><td>Con niños, sin los pasos difíciles del Manquillo</td></tr></tbody></table>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Avisos antes de salir</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p>El Ministerio da estas recomendaciones de seguridad para la bici:</p>"
+      },
+      {
+        "type": "html",
+        "value": "<ul><li><strong>Pendientes:</strong> dos tramos cortos de subida y tres de bajada con pendiente elevada. Baja con cuidado.</li><li><strong>Pasos canadienses:</strong> hay doce. Crúzalos en línea recta para que la rueda no se meta entre las barras.</li><li><strong>Cruces:</strong> muchos cruces de caminos y algunos de carretera y de pistas asfaltadas.</li><li><strong>Pasarelas y túnel:</strong> una pasarela pequeña sobre el embalse, otra grande sobre el río Valdorcas y un túnel con luz artificial.</li></ul>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Además, es una sierra húmeda y alta: lleva ropa de abrigo y de lluvia también en verano. Las fuentes no dan avituallamiento en la vía, salvo el bar de la estación de Arlanzón: lleva agua y comida para todo el día.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Servicios y qué ver cerca</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p>La ficha de la FFE solo cita una estación con servicios: la de <strong>Arlanzón</strong>, con bar y piscina municipal. No da sitios de alquiler de bicis. La vía la gestiona la Mancomunidad de la Vía Verde de la Sierra de la Demanda, y la información turística la da Agalsa Sierra de la Demanda.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Muy cerca de Arlanzón están los yacimientos de la Sierra de Atapuerca, con su centro de acceso. El Ministerio cita también el embalse de Úzquiza, las antiguas minas de plata y de Cerracín, el molino de San Andrés y varias ermitas a lo largo de la ruta.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Más datos en los <a href=\"https://viasverdes.com/itinerarios/sierra-de-la-demanda/datos-practicos.asp\" rel=\"noopener noreferrer\">datos prácticos de la ficha</a>. Si la vas a hacer con alforjas, mira nuestra guía de <a href=\"/equipo-cicloturismo/\">equipo de cicloturismo</a>.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Cómo llegar y cómo volver</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Arlanzón está a unos 20 km en línea recta al este de Burgos. Es una ruta lineal y Monterrubio queda lejos de todo, así que lo más práctico es ir en dos coches o volver por la misma vía.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Preguntas frecuentes sobre la Vía Verde de la Sierra de la Demanda</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<div class=\"bs-faq\"><details><summary>¿Cuántos kilómetros tiene la Vía Verde de la Sierra de la Demanda?</summary><div><p>54,41 km de Arlanzón a Monterrubio de la Demanda, según la ficha de la Fundación de los Ferrocarriles Españoles.</p></div></details><details><summary>¿Es dura?</summary><div><p>Más que una vía verde normal. Sube hasta el puerto del Manquillo (1.400 m) y tiene dos tramos cortos de subida y tres de bajada con pendiente elevada, según el Ministerio.</p></div></details><details><summary>¿Se pueden cruzar los túneles?</summary><div><p>Solo uno, que está recuperado y tiene luz. Los túneles de Urrez y del Manquillo no se cruzan: la ruta los rodea por fuera.</p></div></details><details><summary>¿Dónde empieza?</summary><div><p>En el polideportivo de Arlanzón, a unos 20 km en línea recta de Burgos.</p></div></details><details><summary>¿Es apta para niños?</summary><div><p>El primer tramo, de Arlanzón al embalse, sí. El paso del Manquillo es duro para niños.</p></div></details><details><summary>¿Hay sitios para comer en la ruta?</summary><div><p>Las fuentes oficiales solo citan el bar de la estación de Arlanzón. Lleva agua y comida.</p></div></details><details><summary>¿Qué ver cerca?</summary><div><p>Los yacimientos de Atapuerca, el embalse del Arlanzón y los pueblos de Pineda de la Sierra y Barbadillo de Herreros.</p></div></details></div>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Otras rutas cerca de la Sierra de la Demanda</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Desde Burgos salen el <a href=\"/rutas/camino-frances-en-bicicleta/\">Camino Francés</a> y el <a href=\"/rutas/camino-del-cid-en-bicicleta/\">Camino del Cid</a>. Tienes todas las vías verdes comparadas en <a href=\"/rutas/vias-verdes-de-espana/\">vías verdes de España</a>.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h2 id=\"bsv-fuentes\">Fuentes y última actualización</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p><strong>Última revisión:</strong> 28 de diciembre de 2026. La guía se actualiza cuando cambia el estado de la vía.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<ul><li>Fundación de los Ferrocarriles Españoles, Vías Verdes: <a href=\"https://viasverdes.com/itinerarios/sierra-de-la-demanda/\" rel=\"noopener noreferrer\">ficha técnica</a> y <a href=\"https://viasverdes.com/itinerarios/sierra-de-la-demanda/datos-practicos.asp\" rel=\"noopener noreferrer\">datos prácticos</a>.</li><li>Ministerio de Agricultura, Pesca y Alimentación, Red de Caminos Naturales: <a href=\"https://caminosnaturales.es/es/red-de-caminos-naturales/camino-detalle/sector-noroeste/sierra-demanda\" rel=\"noopener noreferrer\">Camino Natural Vía Verde de la Sierra de la Demanda</a> (descripción, puntos de interés y ciclabilidad).</li><li>OpenStreetMap: traza de la vía verde de Arlanzón a Monterrubio de la Demanda, para el mapa y el perfil.</li></ul>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Si has hecho la vía hace poco y algo ha cambiado (obras, cortes, servicios), avísanos para actualizar la guía.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<p><strong>¿Preparando tu próxima ruta en bici?</strong></p>"
+      }
+    ]
+  },
+  {
+    "path": "/rutas/camino-de-la-lana-en-bicicleta",
+    "title": "Camino de la Lana en bicicleta: de Alicante a Burgos, etapas y albergues",
+    "excerpt": "Camino de la Lana en bici: 677 km de Alicante a Burgos por Albacete, Cuenca, Guadalajara y Soria, la vieja ruta de los esquiladores. Kilómetros pueblo a pueblo, etapas en 10 días, albergues y mapa.",
+    "image": "/images/routes.jpg",
+    "date": "2026-12-28",
+    "kind": "article",
+    "blocks": [
+      {
+        "type": "html",
+        "value": "<p><strong>El Camino de la Lana es el Camino de Santiago que sale de Alicante y llega a Burgos, donde se une al Camino Francés: 676,94 km por seis provincias, siguiendo la vieja ruta de los esquiladores y comerciantes de lana.</strong> En bici se hace en unos diez días, por La Mancha, la serranía de Cuenca, el Alto Tajo y la Ribera del Duero, con muy pocos peregrinos.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Guía hecha con la ficha de la Federación Española de Asociaciones de Amigos del Camino de Santiago (<a href=\"#bsv-fuentes\">ver fuentes</a>). Tienes los kilómetros de cada pueblo, un plan de etapas en bici, dónde dormir y cómo seguir hasta Santiago.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<div class=\"bs-ficha\"><div><i class=\"bs-i\" data-i=\"distancia\"></i><span>Distancia</span><strong>677 km</strong></div><div><i class=\"bs-i\" data-i=\"dias\"></i><span>Días</span><strong>9 a 11</strong></div></div>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Qué es el Camino de la Lana</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p>La Federación lo describe como la ruta ganadera de los esquiladores, ganaderos y comerciantes de lana, que unía La Mancha, gran productora de ovejas, con Burgos, la capital comercial de la lana en los siglos XVI y XVII. Como camino de peregrinos hay un viaje documentado en la primavera de 1624: Francisco Patiño, María Franchis y Sebastián de la Huerta salieron de Monteagudo de las Salinas, en Cuenca, hacia Santiago.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Empieza en la basílica de Santa María de Alicante y cruza las provincias de Alicante, Albacete, Cuenca, Guadalajara, Soria y Burgos. En tierras de Cuenca recoge otros caminos manchegos de esquiladores, y tiene un enlace con Guadalajara capital.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Camino de la Lana: datos clave</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<table><tbody><tr><th>Recorrido</th><td>Alicante – Villena – Almansa – Alcalá del Júcar – Cuenca – Trillo – Atienza – San Esteban de Gormaz – Santo Domingo de Silos – Burgos</td></tr><tr><th>Distancia</th><td><strong>676,94 km</strong> de camino principal según la Federación. Con las variantes, la ficha suma 770,94 km</td></tr><tr><th>Variantes</th><td>Por Elda y Novelda, en Alicante, y por Sigüenza, en Guadalajara</td></tr><tr><th>Etapas a pie</th><td>27 etapas en la ficha de la Federación</td></tr><tr><th>Firme</th><td>La Federación no lo da. El mapa muestra el firme que tiene OpenStreetMap: sobre todo caminos rurales y pistas</td></tr><tr><th>Final</th><td>Burgos, donde se une al Camino Francés. Desde allí quedan 482,4 km hasta Santiago</td></tr><tr><th>Avisos</th><td>La ficha de la Federación no tiene avisos activos a 28/12/2026</td></tr></tbody></table>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Mapa del Camino de la Lana</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<div class=\"bs-mapa-ruta\" data-mapa=\"camino-de-la-lana-en-bicicleta\"></div>"
+      },
+      {
+        "type": "html",
+        "value": "<p>La línea y el perfil salen de OpenStreetMap. Hasta la provincia de Cuenca es la traza del camino a pie. Desde allí, la variante para bicicleta de montaña que tiene OpenStreetMap hasta Burgos. Entre Almansa y Villamalea, por Alpera, Alcalá del Júcar y Casas Ibáñez, OpenStreetMap no tiene el camino: el mapa deja ese hueco de unos 90 km. Por eso la distancia del mapa es menor que la de la Federación.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Kilómetros del Camino de la Lana pueblo a pueblo</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Los kilómetros desde Alicante salen de las distancias a Santiago que da la Federación para cada pueblo. Son los pueblos más grandes o con alojamiento: hay muchos más en el camino.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<table><thead><tr><th>Pueblo</th><th>Km desde Alicante</th><th>Provincia</th></tr></thead><tbody><tr><td>Alicante (basílica de Santa María)</td><td>0</td><td>Alicante</td></tr><tr><td>Orito</td><td>23</td><td>Alicante</td></tr><tr><td>Petrer</td><td>43,5</td><td>Alicante</td></tr><tr><td>Villena</td><td>64,4</td><td>Alicante</td></tr><tr><td>Caudete</td><td>79,7</td><td>Albacete</td></tr><tr><td>Almansa</td><td>105,6</td><td>Albacete</td></tr><tr><td>Alpera</td><td>127,4</td><td>Albacete</td></tr><tr><td>Alatoz</td><td>153</td><td>Albacete</td></tr><tr><td>Alcalá del Júcar</td><td>170,4</td><td>Albacete</td></tr><tr><td>Casas Ibáñez</td><td>182,2</td><td>Albacete</td></tr><tr><td>Villamalea</td><td>197,2</td><td>Albacete</td></tr><tr><td>Campillo de Altobuey</td><td>238,5</td><td>Cuenca</td></tr><tr><td>Monteagudo de las Salinas</td><td>270</td><td>Cuenca</td></tr><tr><td>Cuenca</td><td>314,8</td><td>Cuenca</td></tr><tr><td>Villaconejos de Trabaque</td><td>365,3</td><td>Cuenca</td></tr><tr><td>Salmerón</td><td>393,6</td><td>Guadalajara</td></tr><tr><td>Trillo</td><td>422,5</td><td>Guadalajara</td></tr><tr><td>Cifuentes</td><td>435,5</td><td>Guadalajara</td></tr><tr><td>Mandayona</td><td>461,2</td><td>Guadalajara</td></tr><tr><td>Atienza</td><td>496,9</td><td>Guadalajara</td></tr><tr><td>Retortillo de Soria</td><td>518,9</td><td>Soria</td></tr><tr><td>San Esteban de Gormaz</td><td>562,4</td><td>Soria</td></tr><tr><td>Quintanarraya</td><td>593</td><td>Burgos</td></tr><tr><td>Santo Domingo de Silos</td><td>618,4</td><td>Burgos</td></tr><tr><td>Covarrubias</td><td>635,1</td><td>Burgos</td></tr><tr><td>Burgos</td><td>676,94</td><td>Burgos</td></tr></tbody></table>"
+      },
+      {
+        "type": "html",
+        "value": "<h3>Alicante y Albacete: del mar a La Mancha</h3>"
+      },
+      {
+        "type": "html",
+        "value": "<p>El camino sale de la basílica de Santa María de Alicante y sube hacia el interior por Orito, Petrer y Villena. Entra en Albacete por Caudete y Almansa, cruza los llanos de Alpera y baja a la hoz del Júcar en Alcalá del Júcar, uno de los pueblos más llamativos del recorrido. Son unos 200 km hasta Villamalea.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h3>Cuenca: la parte manchega y la ciudad</h3>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Por Campillo de Altobuey y Monteagudo de las Salinas, el pueblo de donde salieron los peregrinos de 1624, el camino llega a Cuenca en el km 314,8. Es la ciudad más grande antes de Burgos y un buen sitio para un día de descanso.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h3>Guadalajara: Alto Tajo y Atienza</h3>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Desde Cuenca sube hacia el norte por Villaconejos de Trabaque y entra en Guadalajara por Salmerón. Pasa por Trillo, Cifuentes y Mandayona y llega a Atienza (km 496,9), con su castillo en lo alto. Aquí empieza la variante por Sigüenza.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h3>Soria y Burgos: el Duero y Silos</h3>"
+      },
+      {
+        "type": "html",
+        "value": "<p>El camino cruza Soria por Retortillo y Fresno de Caracena hasta San Esteban de Gormaz, junto al Duero. Ya en Burgos pasa por Quintanarraya, Santo Domingo de Silos, con su monasterio, y Covarrubias, y termina en Burgos (km 676,94), donde se une al Camino Francés.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Etapas del Camino de la Lana en bicicleta</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p>La Federación divide el camino en 27 etapas a pie. En bici, este es un reparto nuestro en 10 días, con salida y llegada en los pueblos de la tabla de arriba. Sale una media de unos 68 km al día. Confirma dónde dormir antes de cada etapa, porque hay pocos alojamientos.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<table><thead><tr><th>Día</th><th>Etapa</th><th>Km</th></tr></thead><tbody><tr><td>1</td><td>Alicante – Villena</td><td>64,4</td></tr><tr><td>2</td><td>Villena – Alpera</td><td>63</td></tr><tr><td>3</td><td>Alpera – Casas Ibáñez</td><td>54,8</td></tr><tr><td>4</td><td>Casas Ibáñez – Campillo de Altobuey</td><td>56,3</td></tr><tr><td>5</td><td>Campillo de Altobuey – Cuenca</td><td>76,3</td></tr><tr><td>6</td><td>Cuenca – Salmerón</td><td>78,8</td></tr><tr><td>7</td><td>Salmerón – Mandayona</td><td>67,6</td></tr><tr><td>8</td><td>Mandayona – Retortillo de Soria</td><td>57,7</td></tr><tr><td>9</td><td>Retortillo de Soria – Quintanarraya</td><td>74,1</td></tr><tr><td>10</td><td>Quintanarraya – Burgos</td><td>83,9</td></tr></tbody></table>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Si vas cargado o quieres ver Cuenca, Atienza y Silos con calma, cuenta 11 días. Si haces más de 80 km al día, se puede hacer en 8 o 9.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Dónde dormir en el Camino de la Lana</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p>La Federación lista 89 alojamientos en el camino: albergues, acogidas municipales y parroquiales, hostales y casas rurales. De ellos, <strong>21 están marcados como cerrados</strong>, y varias acogidas son «no garantizadas». Es un camino con muy pocos peregrinos, así que llama antes de llegar.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Entre los albergues abiertos que cita la ficha están el Albergue Juvenil La Florida en Alicante, la Casa del Peregrino de Orito, el albergue de peregrinos de Caudete, el municipal de Alpera, el de Retortillo y el municipal de Quintanarraya. En Cuenca, Sigüenza, Atienza y Santo Domingo de Silos hay hostales y hoteles.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<p>La lista completa, con teléfonos, está en la <a href=\"https://www.caminosantiago.org/cpperegrino/caminos/caminover.asp?kCamino=ES13a&CaminoId=9\" rel=\"noopener noreferrer\">ficha de la Federación</a>. Mira también nuestra guía de <a href=\"/equipo-cicloturismo/\">equipo de cicloturismo</a> si vas con alforjas.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Credencial y Compostela</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Para dormir en albergues de peregrinos necesitas la credencial del peregrino. El Camino de la Lana acaba en Burgos, a 482,4 km de Santiago. Si quieres la Compostela, tienes que seguir por el Camino Francés: en bici hay que recorrer al menos los últimos 200 km con dos sellos al día. Lo tienes todo en nuestra guía del <a href=\"/rutas/camino-frances-en-bicicleta/\">Camino Francés en bicicleta</a>.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Cuándo hacerlo</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Primavera y otoño son las mejores épocas. En verano hace mucho calor en La Mancha y en los llanos de Albacete. En invierno, las tierras altas de Cuenca, Guadalajara y Soria pueden tener nieve y heladas.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Avisos antes de salir</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<ul><li><strong>Orientación:</strong> pasa poca gente. Lleva el track en el móvil o en el GPS.</li><li><strong>Alojamiento:</strong> 21 de los 89 alojamientos de la lista están cerrados. Llama antes.</li><li><strong>Agua y comida:</strong> en Cuenca, Guadalajara y Soria hay tramos largos entre pueblos pequeños. Lleva comida y al menos dos litros de agua.</li><li><strong>Firme:</strong> no hay datos oficiales del firme. Una bici de gravel o de montaña con alforjas es lo más práctico.</li></ul>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Cómo llegar y cómo volver</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Alicante tiene aeropuerto, tren y autobús. Burgos tiene tren y autobús a Madrid y otras ciudades. Antes de contar con el tren, consulta en Renfe cómo llevar la bici en el trayecto que vayas a hacer.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Preguntas frecuentes sobre el Camino de la Lana</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<div class=\"bs-faq\"><details><summary>¿Cuántos kilómetros tiene el Camino de la Lana?</summary><div><p>676,94 km de Alicante a Burgos según la Federación Española de Asociaciones de Amigos del Camino de Santiago. Con las variantes de Elda-Novelda y Sigüenza, la ficha suma 770,94 km.</p></div></details><details><summary>¿Dónde empieza y dónde acaba?</summary><div><p>Empieza en la basílica de Santa María de Alicante y acaba en Burgos, donde se une al Camino Francés.</p></div></details><details><summary>¿En cuántos días se hace en bici?</summary><div><p>En unos 10 días, a unos 68 km al día. Con más calma, 11. Rápido, 8 o 9.</p></div></details><details><summary>¿Por qué provincias pasa?</summary><div><p>Alicante, Albacete, Cuenca, Guadalajara, Soria y Burgos.</p></div></details><details><summary>¿Hay albergues?</summary><div><p>Sí, pero pocos. La Federación lista 89 alojamientos y marca 21 como cerrados. Llama antes de llegar.</p></div></details><details><summary>¿Da la Compostela?</summary><div><p>No por sí solo, porque acaba en Burgos. Tienes que seguir por el Camino Francés: en bici, al menos los últimos 200 km.</p></div></details><details><summary>¿Por qué se llama Camino de la Lana?</summary><div><p>Porque era la ruta de los esquiladores y comerciantes de lana entre La Mancha y Burgos en los siglos XVI y XVII.</p></div></details></div>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Otros caminos en bici</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Tienes también el <a href=\"/rutas/camino-del-cid-en-bicicleta/\">Camino del Cid</a>, que también cruza Burgos y Soria, y la <a href=\"/rutas/via-de-la-plata-en-bicicleta/\">Vía de la Plata</a>. Todos los caminos están en la guía del <a href=\"/viajar/camino-de-santiago-en-bicicleta/\">Camino de Santiago en bicicleta</a>.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h2 id=\"bsv-fuentes\">Fuentes y última actualización</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p><strong>Última revisión:</strong> 28 de diciembre de 2026. La guía se actualiza cuando cambian los datos de la Federación.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<ul><li>Federación Española de Asociaciones de Amigos del Camino de Santiago: <a href=\"https://www.caminosantiago.org/cpperegrino/caminos/caminover.asp?kCamino=ES13a&CaminoId=9\" rel=\"noopener noreferrer\">Camino de la Lana</a> (historia, distancias por pueblo, variantes y lista de albergues; ficha actualizada el 27/07/2025).</li><li>OpenStreetMap: traza del camino a pie y de la variante BTT, para el mapa y el perfil.</li></ul>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Si has hecho el camino hace poco y algo ha cambiado (albergues, señales, desvíos), avísanos para actualizar la guía.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<p><strong>¿Preparando tu próxima ruta en bici?</strong></p>"
+      }
+    ]
+  },
+  {
+    "path": "/rutas/via-verde-del-noroeste",
+    "title": "Vía Verde del Noroeste en bicicleta: de Murcia a Caravaca, albergues y mapa",
+    "excerpt": "Vía Verde del Noroeste en bici: 78 km de Murcia a Caravaca de la Cruz con 6 túneles y 9 viaductos, por la huerta, los «badlands» del Mula y los pinares de Bullas. Albergues, etapas, alquiler y mapa.",
+    "image": "/images/routes.jpg",
+    "date": "2026-12-28",
+    "kind": "article",
+    "blocks": [
+      {
+        "type": "html",
+        "value": "<p><strong>La Vía Verde del Noroeste va de Murcia a Caravaca de la Cruz por el antiguo tren del Noroeste: 78 km de tierra compactada con 6 túneles, 9 viaductos y un puente de hierro, y casi todas sus estaciones convertidas en albergue.</strong> Pasa por la huerta del Segura, por los paisajes lunares del río Mula y por pinares hasta Bullas, el punto más alto.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Guía hecha con la ficha oficial de la Fundación de los Ferrocarriles Españoles (<a href=\"#bsv-fuentes\">ver fuentes</a>). Tienes los puntos kilométricos, la red de albergues, etapas en uno o dos días, alquiler de bicis y avisos de calor.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<div class=\"bs-ficha\"><div><i class=\"bs-i\" data-i=\"distancia\"></i><span>Distancia</span><strong>78 km</strong></div><div><i class=\"bs-i\" data-i=\"dias\"></i><span>Días</span><strong>1 o 2</strong></div></div>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Qué es la Vía Verde del Noroeste</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Es un Camino Natural sobre el ferrocarril que unía Murcia con Caravaca de la Cruz, la capital del Noroeste murciano. La FFE la llama un camino «con alma peregrina»: termina en Caravaca, uno de los cinco lugares santos de la cristiandad, con año jubilar cada siete años.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Tiene tres paisajes muy distintos. Primero la huerta de Murcia y Molina de Segura. Después los «badlands» del río Mula, tierras blanquecinas y desnudas con cárcavas y ramblas que la vía cruza por viaductos altos. Y desde El Niño, pinares, almendros y frutales hasta Bullas, Cehegín y Caravaca.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Vía Verde del Noroeste: datos clave</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<table><tbody><tr><th>Recorrido</th><td>Campus de Espinardo (Murcia) – Caravaca de la Cruz, por Molina de Segura, Alguazas, Campos del Río, Albudeite, Mula, Bullas y Cehegín</td></tr><tr><th>Distancia</th><td><strong>78,03 km</strong> según la ficha oficial. La descripción llega a la estación de Caravaca en el km 76,8</td></tr><tr><th>Firme</th><td>Tierra compactada, con gravilla desde Molina de Segura</td></tr><tr><th>Para quién</th><td>Senderistas y ciclistas. La FFE la da como apta para personas con movilidad reducida</td></tr><tr><th>Obras</th><td>9 viaductos, 1 puente metálico y 6 túneles</td></tr><tr><th>Punto más alto</th><td>Bullas, 630 m, en el km 52</td></tr><tr><th>Enlaces</th><td>Itinerario ecoturístico de Caravaca de la Cruz a Totana, en la Vía Verde del Campo de Cartagena</td></tr><tr><th>Otras guías</th><td><a href=\"/rutas/via-verde-del-aceite/\">Vía Verde del Aceite</a>, <a href=\"/rutas/via-verde-de-la-sierra/\">Vía Verde de la Sierra</a> y <a href=\"/rutas/vias-verdes-de-espana/\">todas las vías verdes</a></td></tr></tbody></table>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Mapa de la Vía Verde del Noroeste</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<div class=\"bs-mapa-ruta\" data-mapa=\"via-verde-del-noroeste\"></div>"
+      },
+      {
+        "type": "html",
+        "value": "<p>La línea y el perfil salen de OpenStreetMap, de Murcia a Caravaca de la Cruz. La fundación tiene también un <a href=\"https://viasverdes.com/itinerarios/noroeste/mapa.asp\" rel=\"noopener noreferrer\">mapa oficial de la vía verde</a>.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Tramos de la Vía Verde del Noroeste</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Estos son los puntos de referencia de la descripción oficial, de Murcia hacia Caravaca.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<table><thead><tr><th>Lugar</th><th>Km</th><th>Qué hay</th></tr></thead><tbody><tr><td>Campus de Espinardo (Murcia)</td><td>0</td><td>Inicio, en la avenida Pío Baroja</td></tr><tr><td>Estación de La Ribera de Molina</td><td>3,9</td><td>A la salida del primer túnel (200 m). Bar en el almacén</td></tr><tr><td>Molina de Segura</td><td>7,1</td><td>Estación. Al salir, semáforo para cruzar la N-344</td></tr><tr><td>Puente metálico del Segura</td><td>9,1</td><td>Uno de los restos más llamativos del tren</td></tr><tr><td>Alguazas</td><td>9,7</td><td>Variante por calles hasta la estación, hoy albergue y cafetería</td></tr><tr><td>Estación de Los Rodeos</td><td>19,1</td><td>En plenos «badlands», tierras desnudas de cárcavas</td></tr><tr><td>Campos del Río</td><td>22,4</td><td>Albergue en la estación</td></tr><tr><td>Viaductos de Gracia y del Arco</td><td>24,6</td><td>Sobre ramblas de paredes de tierra</td></tr><tr><td>Albudeite</td><td>26</td><td>Albergue en la estación</td></tr><tr><td>Baños de Mula</td><td>29,3</td><td>Balneario a 1 km, cuesta abajo. Después, viaducto de 200 m</td></tr><tr><td>La Puebla de Mula</td><td>32</td><td>Estación y viaducto sobre el río Mula</td></tr><tr><td>Mula</td><td>34,5</td><td>Variante por el polígono industrial: cuidado con los cruces</td></tr><tr><td>Apeadero de El Niño</td><td>40,5</td><td>Empiezan los túneles, de 60 a 200 m</td></tr><tr><td>Apeadero de La Luz</td><td>45,2</td><td>Refugio. Después, viaducto de ocho arcos</td></tr><tr><td>Bullas</td><td>52</td><td>Punto más alto (630 m). Variante por el pueblo y albergue en el camping La Rafa</td></tr><tr><td>Viaducto del arroyo Burete</td><td>66</td><td>Entre pinares</td></tr><tr><td>Viaducto del río Quípar</td><td>68,7</td><td>Junto a las ruinas visigodas de Begastri</td></tr><tr><td>Cehegín</td><td>70,4</td><td>Albergue y restaurante en la estación</td></tr><tr><td>Último túnel y viaducto del Argos</td><td>72,9</td><td>Desde aquí ya se ve la basílica de Caravaca</td></tr><tr><td>Estación de Caravaca de la Cruz</td><td>76,8</td><td>Final. Albergue con cantina</td></tr></tbody></table>"
+      },
+      {
+        "type": "html",
+        "value": "<h3>De Murcia a Alguazas: 12 km por la huerta</h3>"
+      },
+      {
+        "type": "html",
+        "value": "<p>La vía sale del campus de Espinardo con una subida suave entre urbanizaciones y una bajada larga por trincheras hasta la Ribera de Molina, tras un túnel recto de 200 m con luz. Bordea Molina de Segura con varios cruces de calles. A la salida hay que cruzar la N-344 por un paso de cebra con semáforo de pulsador. Después cruza el Segura por un puente de hierro restaurado. En Alguazas no se puede seguir el trazado: unas placas granates llevan por las calles hasta la estación.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h3>De Alguazas a Mula: 22 km de «badlands»</h3>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Es el tramo más árido. Desde el km 17 el paisaje es de tierra desnuda, cárcavas y ramblas. En el km 20,4 una valla cierra el paso por una antigua casilla, hoy privada: hay que salir a la MU-531, cruzarla y volver a la vía por una rampa tras un puente. En Campos del Río el trazado desapareció y hay que salir por la carretera de Albudeite. Después llegan los viaductos sobre los barrancos, la estación de Albudeite, Baños de Mula, con su balneario, y el viaducto de 200 m sobre la rambla de Perea. Antes de La Puebla de Mula hay que cruzar la carretera C-415 con mucho cuidado.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h3>De Mula a Bullas: 18 km de subida</h3>"
+      },
+      {
+        "type": "html",
+        "value": "<p>En Mula la carretera ocupa el trazado y la vía va por una variante que cruza el polígono industrial. Desde el km 39 sube hacia el santuario de El Niño por pistas rurales con algún repecho. En El Niño (km 40,5) empiezan los túneles y cambia el paisaje: pinares, almendros y frutales. Pasa el refugio de La Luz y un viaducto de ocho arcos antes de llegar a Bullas (km 52), a 630 m, el punto más alto.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h3>De Bullas a Caravaca de la Cruz: 25 km de bajada</h3>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Bullas se cruza por una variante señalizada por la parte alta, con algunas rampas. En el km 60 la vía vuelve al trazado del tren y entra en el tramo más bonito, con laderas de pinares y los viaductos del arroyo Burete y del río Quípar, junto a las ruinas visigodas de Begastri, que se pueden visitar. Pasa por Cehegín (km 70,4), cruza el último túnel y el viaducto del Argos y entra en Caravaca entre árboles hasta la vieja estación. Un «anillo verde» señalizado lleva al casco histórico y a la subida a la basílica de la Vera Cruz.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>En qué sentido hacerla y cómo repartir las etapas</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p>La ficha la describe de Murcia a Caravaca, el sentido de los peregrinos. Así se sube poco a poco hasta Bullas (km 52) y después se baja. Al revés, la bajada de Bullas a Murcia es más larga. Mira el perfil del mapa.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Estas etapas son una propuesta nuestra a partir de los kilómetros oficiales y de los albergues que cita la ficha. Reserva antes de salir.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<table><thead><tr><th>Plan</th><th>Etapa</th><th>Km</th><th>Dónde parar</th></tr></thead><tbody><tr><td>1 día</td><td>Murcia – Caravaca de la Cruz</td><td>77</td><td>Albergue de la estación de Caravaca</td></tr><tr><td>2 días</td><td>Murcia – Mula</td><td>35</td><td>Albergue de la red Alverdes en Mula</td></tr><tr><td>2 días</td><td>Mula – Caravaca de la Cruz</td><td>42</td><td>Albergue de la estación de Caravaca</td></tr><tr><td>2 días (otra opción)</td><td>Murcia – Bullas</td><td>52</td><td>Albergue del camping La Rafa, en Bullas</td></tr><tr><td>2 días (otra opción)</td><td>Bullas – Caravaca de la Cruz</td><td>25</td><td>Caravaca, con tiempo para subir a la basílica</td></tr></tbody></table>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Si solo tienes un día corto, el tramo de Bullas a Caravaca (25 km, casi todo de bajada) tiene los mejores viaductos y los pinares.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Avisos antes de salir</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<ul><li><strong>Calor y agua:</strong> el tramo de los «badlands», entre Alguazas y Mula, es muy árido y apenas tiene sombra. En verano, sal muy temprano y lleva al menos dos litros de agua.</li><li><strong>Cruces:</strong> la N-344 en Molina (con semáforo), la MU-531 en el km 20,4 y la C-415 antes de La Puebla de Mula y en el km 70. Cruza con cuidado.</li><li><strong>Variantes:</strong> en Alguazas, Campos del Río, Mula y Bullas la vía deja el trazado y va por calles o pistas. Sigue las señales de Caminos Naturales.</li><li><strong>Luces:</strong> hay seis túneles, el más largo de unos 200 m. Lleva luces en la bici.</li></ul>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Albergues, alquiler de bicis y servicios</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Es la vía verde con más albergues en sus estaciones. La ficha cita la red <strong>Alverdes</strong>, con albergues junto a la vía en las estaciones de Alguazas, Campos del Río, Albudeite, Mula, Bullas, Cehegín y Caravaca de la Cruz. Algunos tienen comida. Además hay un bar en la estación de La Ribera de Molina, y el apeadero de La Luz está en proyecto de rehabilitación.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Para alquilar bicis, guías y traslados, la ficha cita:</p>"
+      },
+      {
+        "type": "html",
+        "value": "<ul><li><strong>Murcia:</strong> Entre Tierras, con rutas de senderismo y en bici.</li><li><strong>Mula:</strong> Bicymoto, y el Hotel Hospedería Rural El Molino de Felipe, con alquiler de bicis.</li><li><strong>Bullas:</strong> Rudibicicletas, Clásicas de Gea y la Casa Rural El Milano.</li><li><strong>Cehegín:</strong> Ciclos Conde.</li><li><strong>Caravaca de la Cruz:</strong> Bicicletas Guijarro.</li></ul>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Los teléfonos están en los <a href=\"https://viasverdes.com/itinerarios/noroeste/datos-practicos.asp\" rel=\"noopener noreferrer\">datos prácticos de la ficha oficial</a>. Si la vas a hacer con alforjas, mira nuestra guía de <a href=\"/equipo-cicloturismo/\">equipo de cicloturismo</a>.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Cómo llegar y cómo volver</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Es una ruta lineal. El inicio está en el campus de Espinardo, en el norte de Murcia. Para volver desde Caravaca, lo más fácil es ir en dos coches o preguntar a las empresas de la lista anterior por un traslado.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Preguntas frecuentes sobre la Vía Verde del Noroeste</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<div class=\"bs-faq\"><details><summary>¿Cuántos kilómetros tiene la Vía Verde del Noroeste?</summary><div><p>78,03 km según la ficha oficial de la Fundación de los Ferrocarriles Españoles. La descripción llega a la estación de Caravaca de la Cruz en el km 76,8.</p></div></details><details><summary>¿Dónde empieza?</summary><div><p>En el campus universitario de Espinardo, en Murcia, en la avenida Pío Baroja.</p></div></details><details><summary>¿Es dura?</summary><div><p>No mucho. De Murcia a Bullas sube poco a poco hasta 630 m, con algún repecho en las variantes de Mula y Bullas. Lo más duro es el calor en verano.</p></div></details><details><summary>¿Dónde dormir?</summary><div><p>En los albergues de las estaciones: Alguazas, Campos del Río, Albudeite, Mula, Bullas, Cehegín y Caravaca de la Cruz (red Alverdes).</p></div></details><details><summary>¿Cuántos túneles y viaductos tiene?</summary><div><p>6 túneles, 9 viaductos y 1 puente metálico sobre el río Segura.</p></div></details><details><summary>¿Se hace en un día?</summary><div><p>Sí, son unos 77 km. En dos días, una buena parada es Mula o Bullas.</p></div></details><details><summary>¿Es un camino de peregrinación?</summary><div><p>Sí. Termina en Caravaca de la Cruz, ciudad santa con año jubilar cada siete años.</p></div></details></div>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Otras rutas cerca del Noroeste</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Si te gusta, mira la <a href=\"/rutas/via-verde-del-aceite/\">Vía Verde del Aceite</a>, en Jaén y Córdoba, o la <a href=\"/rutas/via-verde-de-la-sierra/\">Vía Verde de la Sierra</a>. Tienes todas comparadas en <a href=\"/rutas/vias-verdes-de-espana/\">vías verdes de España</a>.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h2 id=\"bsv-fuentes\">Fuentes y última actualización</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p><strong>Última revisión:</strong> 28 de diciembre de 2026. La guía se actualiza cuando cambia el estado de la vía.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<ul><li>Fundación de los Ferrocarriles Españoles, Vías Verdes: <a href=\"https://viasverdes.com/itinerarios/noroeste/\" rel=\"noopener noreferrer\">ficha técnica</a>, <a href=\"https://viasverdes.com/itinerarios/noroeste/descripcion-de-la-ruta.asp\" rel=\"noopener noreferrer\">descripción de la ruta</a> (puntos kilométricos, túneles, viaductos y variantes) y <a href=\"https://viasverdes.com/itinerarios/noroeste/datos-practicos.asp\" rel=\"noopener noreferrer\">datos prácticos</a> (albergues y alquiler de bicis).</li><li>OpenStreetMap: traza de la vía verde de Murcia a Caravaca de la Cruz, para el mapa y el perfil.</li></ul>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Si has hecho la vía hace poco y algo ha cambiado (obras, cortes, servicios), avísanos para actualizar la guía.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<p><strong>¿Preparando tu próxima ruta en bici?</strong></p>"
       }
     ]
   }

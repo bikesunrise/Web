@@ -164,5 +164,28 @@
   "/rutas/via-verde-ojos-negros": [
     ["/resenas/naturehike-mongar-2-opiniones", "La guía dice que es muy fácil practicar la acampada libre."],
     ["/resenas/naturehike-saco-plumon-opiniones", "Para dormir fuera y abaratar el viaje."]
+  ],
+  "/rutas/via-verde-vasco-navarro": [
+    ["/resenas/mejores-luces-para-viajar-en-bici", "El túnel de Arquijas mide 1.415 m: la ficha oficial recomienda llevar luces aunque tenga iluminación."],
+    ["/resenas/blukar-linterna-frontal-opiniones", "Una frontal de apoyo para los túneles, como pide la ficha oficial."],
+    ["/resenas/mejor-gps-para-bicicleta-de-viaje", "El desvío de Laminoria va por caminos de montaña fuera de la vía verde."]
+  ],
+  "/rutas/via-verde-del-eresma": [
+    ["/resenas/camelbak-mule-12-opiniones", "Solo hay agua potable citada en Miguel Ibáñez y muchos tramos van sin sombra."],
+    ["/resenas/elite-fly-tex-bidon-opiniones", "Para llevar agua de sobra entre campos de cereal en verano."]
+  ],
+  "/rutas/via-verde-sierra-de-la-demanda": [
+    ["/resenas/mejores-luces-para-viajar-en-bici", "Tiene un túnel recuperado con luz artificial y tramos de bosque cerrado."],
+    ["/resenas/camelbak-mule-12-opiniones", "Las fuentes oficiales solo citan el bar de la estación de Arlanzón: lleva agua para todo el día."]
+  ],
+  "/rutas/via-verde-del-noroeste": [
+    ["/resenas/camelbak-mule-12-opiniones", "Entre Alguazas y Mula los «badlands» casi no tienen sombra: lleva al menos dos litros de agua."],
+    ["/resenas/mejores-luces-para-viajar-en-bici", "Seis túneles, el más largo de unos 200 m."],
+    ["/resenas/mejor-candado-para-viajar-en-bici", "Para dejar la bici en los albergues de las estaciones."]
+  ],
+  "/rutas/camino-de-la-lana-en-bicicleta": [
+    ["/mejores-alforjas-para-bicicleta", "Son 677 km y unos 10 días: hace falta llevar equipaje para varias etapas."],
+    ["/resenas/mejor-gps-para-bicicleta-de-viaje", "Pasa poca gente: lleva el track en el GPS o en el móvil."],
+    ["/resenas/mejor-candado-para-viajar-en-bici", "Para dejar la bici en albergues y hostales de pueblo."]
   ]
 }
