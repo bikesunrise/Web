@@ -8,7 +8,7 @@ import type { TarjetaRuta } from '@/lib/tarjetas-rutas';
 
 const NOMBRE_TIPO = Object.fromEntries(TIPOS.map(t => [t.id, t.nombre])) as Record<TipoRuta, string>;
 
-export default function RutasBrowser({ items, comparativas }: { items: TarjetaRuta[]; comparativas: { path: string; title: string }[] }) {
+export default function RutasBrowser({ items, comparativas, regiones = [] }: { items: TarjetaRuta[]; comparativas: { path: string; title: string }[]; regiones?: { path: string; title: string }[] }) {
   const [tipo, setTipo] = useState<string>('');
   const [dias, setDias] = useState<string>('');
 
@@ -90,5 +90,9 @@ export default function RutasBrowser({ items, comparativas }: { items: TarjetaRu
       <h2>Para comparar rutas</h2>
       <ul>{comparativas.map(c => <li key={c.path}><Link href={c.path + '/'}>{c.title}</Link></li>)}</ul>
     </nav>
+    {regiones.length > 0 && <nav className="rf-comparativas" aria-label="Rutas por regiones">
+      <h2>Rutas por regiones</h2>
+      <ul>{regiones.map(c => <li key={c.path}><Link href={c.path + '/'}>{c.title}</Link></li>)}</ul>
+    </nav>}
   </div>;
 }

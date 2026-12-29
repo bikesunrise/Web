@@ -3,6 +3,7 @@ import { byPath, imageFor } from './content';
 import { aMedida } from './imagenes';
 import { GUIAS } from './guias';
 import { RUTAS_FILTRO, COMPARATIVAS, type TipoRuta } from './rutas-filtro';
+import REGIONES from '@/data/regiones.json';
 
 export type TarjetaRuta = {
   path: string; title: string; img: string; tipo: TipoRuta; lugar?: string;
@@ -41,4 +42,9 @@ export function tarjetasRutas(): TarjetaRuta[] {
 
 export function comparativas() {
   return COMPARATIVAS.flatMap(p => { const e = byPath.get(p); return e ? [{ path: p, title: e.title }] : []; });
+}
+
+// Índices por región (contenido/hubs/regiones.py)
+export function regionesRutas() {
+  return REGIONES.flatMap(r => (byPath.get(r.path) ? [{ path: r.path, title: r.nombre }] : []));
 }

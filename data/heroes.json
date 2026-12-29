@@ -718,5 +718,41 @@
   "credito": "Jordi Tatay · Public domain · Wikimedia Commons",
   "enlace": "https://commons.wikimedia.org/wiki/File:V%C3%ADa_verde_de_la_Campi%C3%B1a.jpg",
   "alt": "Ciclista con alforjas por la Vía Verde de la Campiña, entre campos de cereal"
+ },
+ "/rutas/cicloturismo-en-andalucia": {
+  "src": "/images/heroes/rutas-via-verde-del-aceite.webp",
+  "credito": "Hugh Llewelyn · CC BY-SA 2.0 · Wikimedia Commons",
+  "enlace": "https://commons.wikimedia.org/wiki/File:Puente_r%C3%ADo_Bail%C3%B3n-V%C3%ADa_Verde_del_Aceite.jpg",
+  "alt": "El puente de hierro de la Vía Verde del Aceite sobre el río Bailón, junto a Zuheros, entre olivares"
+ },
+ "/rutas/rutas-en-bici-por-asturias": {
+  "src": "/images/heroes/rutas-senda-del-oso-en-bicicleta.webp",
+  "credito": "Sammy pompon · CC BY-SA 4.0 · Wikimedia Commons",
+  "enlace": "https://commons.wikimedia.org/wiki/File:Senda_del_Oso_Lago_de_Valdemurio.jpg",
+  "alt": "Pasarela de la Senda del Oso junto al lago de Valdemurio"
+ },
+ "/rutas/vias-verdes-de-girona": {
+  "src": "/images/heroes/rutas-ruta-del-carrilet.webp",
+  "credito": "Peremagria · CC BY-SA 3.0 · Wikimedia Commons",
+  "enlace": "https://commons.wikimedia.org/wiki/File:Via_verde_Girona-Olot.JPG",
+  "alt": "Ciclista cruzando una pasarela de la vía verde del Carrilet entre Girona y Olot"
+ },
+ "/rutas/vias-verdes-de-navarra-y-pais-vasco": {
+  "src": "/images/heroes/rutas-via-verde-del-plazaola.webp",
+  "credito": "Cherubino · CC BY-SA 3.0 · Wikimedia Commons",
+  "enlace": "https://commons.wikimedia.org/wiki/File:A_la_V%C3%ADa_Verde_del_Plazaola_05.JPG",
+  "alt": "Un ciclista pasa bajo un puente de piedra en la Vía Verde del Plazaola"
+ },
+ "/rutas/vias-verdes-de-galicia": {
+  "src": "/images/heroes/rutas-via-verde-do-salnes.webp",
+  "credito": "Lameiro · CC BY-SA 4.0 · Wikimedia Commons",
+  "enlace": "https://commons.wikimedia.org/wiki/File:V%C3%ADa_Verde_do_Saln%C3%A9s_02-04b,_comezo.jpg",
+  "alt": "Comienzo de la Vía Verde do Salnés, con su señal, entre árboles"
+ },
+ "/rutas/vias-verdes-de-murcia": {
+  "src": "/images/heroes/rutas-via-verde-del-noroeste.webp",
+  "credito": "Ximonic (Simo Räsänen) · CC BY-SA 4.0 · Wikimedia Commons",
+  "enlace": "https://commons.wikimedia.org/wiki/File:V%C3%ADa_Verde_del_Noroeste_or_Antigua_v%C3%ADa_Murcia-Caravaca_crosses_Rambla_de_Perea,_Los_Ba%C3%B1os_de_Mula,_R%C3%ADo_Mula,_Murcia,_Spain,_2025_February.jpg",
+  "alt": "The road Vía Verde del Noroeste or Antigua vía Murcia-Caravaca crosses the river canyon of Rambla de Perea via an old stone arch bridge in L"
  }
 }

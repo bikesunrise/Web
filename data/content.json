@@ -37,7 +37,7 @@
       },
       {
         "type": "html",
-        "value": "<p>Acampar es montar la tienda. Hacer vivac es dormir al aire libre una sola noche, con saco o funda de vivac, montando al atardecer y recogiendo al amanecer. Algunos parques nacionales de montaña permiten el vivac con condiciones: altura mínima, horarios y número de noches. Mira las normas en la web del parque antes de ir, porque cambian a menudo.</p>"
+        "value": "<p>Acampar es montar la tienda. Hacer vivac es dormir al aire libre una sola noche, con saco o funda de vivac, montando al atardecer y recogiendo al amanecer. Algunos parques nacionales de montaña permiten el vivac con condiciones: altura mínima, horarios y número de noches. Mira las normas en la web del parque antes de ir, porque cambian a menudo. Tienes las de Picos de Europa, Ordesa, Guadarrama y Sierra Nevada en la <a href=\"/vivac/\">guía del vivac</a>.</p>"
       },
       {
         "type": "html",
@@ -7799,6 +7799,14 @@
       },
       {
         "type": "html",
+        "value": "<h2>Rutas por comunidades</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Por comunidades: <a href=\"/rutas/cicloturismo-en-andalucia/\">Andalucía</a>, <a href=\"/rutas/rutas-en-bici-por-asturias/\">Asturias</a>, <a href=\"/rutas/vias-verdes-de-girona/\">Girona y Cataluña</a>, <a href=\"/rutas/vias-verdes-de-navarra-y-pais-vasco/\">Navarra y País Vasco</a>, <a href=\"/rutas/vias-verdes-de-galicia/\">Galicia</a> y <a href=\"/rutas/vias-verdes-de-murcia/\">Murcia</a>. Cada página tiene el mapa y la tabla de las rutas de la zona.</p>"
+      },
+      {
+        "type": "html",
         "value": "<h2>Vías verdes para empezar</h2>"
       },
       {
@@ -10955,12 +10963,77 @@
   },
   {
     "path": "/seguros",
-    "title": "Seguros de viaje",
-    "excerpt": "Guías y comparativas sobre seguros de viaje para recorrer el mundo en bicicleta.",
+    "title": "Seguros de viaje para viajar en bici: cuál elegir y descuentos",
+    "excerpt": "Qué seguro de viaje necesitas para viajar en bicicleta, qué debe cubrir y qué pasa con la bici. Con los descuentos de IATI y Heymondo y el código BIKESUNRISE de Holafly para la eSIM.",
     "image": "/images/journey.jpg",
-    "date": "",
+    "date": "2026-12-29",
     "kind": "archive",
-    "blocks": []
+    "blocks": [
+      {
+        "type": "html",
+        "value": "<h2>Qué seguro necesitas para viajar en bici</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<div class=\"bs-caja bs-caja--resumen\"><p class=\"bs-caja-t\"><i class=\"bs-i\" data-i=\"resumen\"></i>La respuesta corta</p><p>Para viajar en bici necesitas un seguro de viaje que tenga el <strong>cicloturismo en su lista de deportes</strong>, buena asistencia médica, repatriación y, si vas por zonas remotas, búsqueda y rescate. Yo viajo con IATI desde hace años. En la <a href=\"/mejores-seguros-de-viajes-para-viajar-en-bicicleta/\">guía del seguro para viajar en bicicleta</a> tienes las tres opciones comparadas y cuál elegir según tu viaje.</p></div>"
+      },
+      {
+        "type": "html",
+        "value": "<p>En esta sección tienes todo lo que tiene que ver con los seguros y con estar conectado en ruta: qué mirar antes de contratar, los descuentos de cada aseguradora y la eSIM que uso para tener datos en el móvil.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Qué página leer según lo que buscas</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<table><thead><tr><th>Lo que buscas</th><th>Dónde está</th></tr></thead><tbody><tr><td>Qué seguro elegir para un viaje en bici</td><td><a href=\"/mejores-seguros-de-viajes-para-viajar-en-bicicleta/\">Seguro de viaje para viajar en bicicleta</a></td></tr><tr><td>Descuento en IATI (el que uso yo)</td><td><a href=\"/seguros/descuento-iati-seguros/\">Descuento IATI: 5 % con el enlace</a></td></tr><tr><td>Descuento en Heymondo</td><td><a href=\"/seguros/codigo-descuento-heymondo/\">Código descuento Heymondo: 5 % con el enlace</a></td></tr><tr><td>Descuento en Intermundial</td><td><a href=\"/seguros/codigo-descuento-intermundial/\">Código descuento Intermundial</a></td></tr><tr><td>Datos en el móvil durante el viaje</td><td><a href=\"/herramientas/codigo-descuento-holafly/\">Código Holafly BIKESUNRISE: 5 % en la eSIM</a></td></tr><tr><td>Cómo me fue la eSIM en ruta</td><td><a href=\"/resenas/opiniones-sobre-la-esim-holafly/\">Opiniones sobre la eSIM Holafly, en bici por Canadá y Estados Unidos</a></td></tr></tbody></table>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Qué debe cubrir un seguro para viajar en bici</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<ul><li><strong>El cicloturismo en la lista de deportes.</strong> Si no aparece, un accidente en bici puede quedar fuera.</li><li><strong>Asistencia médica alta</strong>, sobre todo si vas a Estados Unidos, Canadá o Japón, donde un hospital es muy caro.</li><li><strong>Repatriación</strong>, para volver a casa si te lesionas o enfermas.</li><li><strong>Búsqueda y rescate</strong>, para rutas de montaña o zonas sin gente.</li><li><strong>Robo y daños al equipaje</strong>: alforjas, tienda y electrónica.</li><li><strong>Responsabilidad civil</strong>, por si causas daños a otra persona.</li><li><strong>Duración suficiente</strong>: que cubra todo el viaje o que se pueda renovar desde fuera.</li></ul>"
+      },
+      {
+        "type": "html",
+        "value": "<div class=\"bs-caja bs-caja--consejo\"><p class=\"bs-caja-t\"><i class=\"bs-i\" data-i=\"consejo\"></i>Antes de pagar</p><p>Busca en las condiciones la palabra <em>cicloturismo</em>, mira el límite de robo y en qué casos cubre (muchos solo cubren el robo con violencia y con denuncia) y si te exigen casco.</p></div>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>¿El seguro de viaje cubre la bici?</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Normalmente no como tal. Como mucho entra como equipaje, con su límite y sus condiciones de robo. Si tu bici vale mucho, mira si te la cubre el seguro de hogar fuera de casa o un seguro específico para bicis. Antes de salir, apunta el número de cuadro, haz fotos de la bici y guarda las facturas: sin denuncia y sin factura es muy difícil que te paguen un robo.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Datos en el móvil: la eSIM</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p>En un viaje en bici el móvil es el mapa, la previsión del tiempo y la forma de encontrar dónde dormir. Una eSIM de viaje te da datos desde que llegas, sin buscar una tienda. Yo usé la de Holafly en bici por Canadá y Estados Unidos: te lo cuento en <a href=\"/resenas/opiniones-sobre-la-esim-holafly/\">mis opiniones sobre Holafly</a>, y con el <a href=\"/herramientas/codigo-descuento-holafly/\">código BIKESUNRISE</a> tienes un 5 % de descuento.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Preguntas frecuentes sobre seguros para viajar en bici</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<div class=\"bs-faq\"><details><summary>¿Cuál es el mejor seguro para viajar en bicicleta?</summary><div><p>El que incluya el cicloturismo, tenga buena asistencia médica y cubra todo tu viaje. Yo uso IATI; para viajes muy largos, mira Heymondo o Intermundial.</p></div></details><details><summary>¿Necesito seguro de viaje para ir en bici por Europa?</summary><div><p>La tarjeta sanitaria europea cubre la sanidad pública, pero no la repatriación ni el robo. Un seguro de viaje lo completa.</p></div></details><details><summary>¿Qué descuento hay en IATI y en Heymondo?</summary><div><p>Un 5 % con los enlaces de esta web. En cada página tienes cómo aplicarlo paso a paso.</p></div></details><details><summary>¿Puedo contratar el seguro si ya estoy de viaje?</summary><div><p>Depende del seguro. IATI recomienda el IATI Estrella si ya estás fuera. Heymondo e Intermundial permiten renovar o ampliar desde el destino.</p></div></details><details><summary>¿Cuánto cuesta un seguro de viaje para cicloturismo?</summary><div><p>Depende del destino, los días y tu edad. Calcula el precio en la web de cada aseguradora: no ponemos precios porque cambian a menudo.</p></div></details></div>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Fuentes</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Coberturas: <a href=\"https://www.iatiseguros.com/seguros-viaje/21841/seguro-de-viaje-mochilero/\" target=\"_blank\" rel=\"noopener\">IATI Mochilero</a>, <a href=\"https://heymondo.es/seguro-de-viaje-larga-estancia/\" target=\"_blank\" rel=\"noopener\">Heymondo larga estancia</a> y <a href=\"https://www.intermundial.es/seguros-de-viaje/seguro-larga-estancia-grand-tour-365\" target=\"_blank\" rel=\"noopener\">Intermundial Grand Tour 365</a>, consultadas el 27/12/2026. Las coberturas cambian: revisa siempre las condiciones antes de contratar. Algunos enlaces de esta sección son de afiliado: si contratas a través de ellos, recibo una pequeña comisión sin coste extra para ti.</p>"
+      }
+    ]
   },
   {
     "path": "/seguros/codigo-descuento-heymondo",
@@ -17623,6 +17696,14 @@
       {
         "type": "html",
         "value": "<h3><a href=\"/rutas/via-verde-santander-mediterraneo/\">Vía Verde Santander–Mediterráneo</a></h3><p>El antiguo tren que nunca llegó a unir Santander con el Mediterráneo: 535 km de Camino Natural y unos 700 km hasta el mar. <a href=\"/rutas/via-verde-santander-mediterraneo/\">Ver la guía</a>.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Vías verdes por comunidades</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Por comunidades: <a href=\"/rutas/cicloturismo-en-andalucia/\">Andalucía</a>, <a href=\"/rutas/rutas-en-bici-por-asturias/\">Asturias</a>, <a href=\"/rutas/vias-verdes-de-girona/\">Girona y Cataluña</a>, <a href=\"/rutas/vias-verdes-de-navarra-y-pais-vasco/\">Navarra y País Vasco</a>, <a href=\"/rutas/vias-verdes-de-galicia/\">Galicia</a> y <a href=\"/rutas/vias-verdes-de-murcia/\">Murcia</a>. Cada página tiene el mapa y la tabla de las rutas de la zona.</p>"
       },
       {
         "type": "html",
@@ -37453,6 +37534,772 @@
       {
         "type": "html",
         "value": "<p><strong>¿Preparando tu próxima ruta en bici?</strong></p>"
+      }
+    ]
+  },
+  {
+    "path": "/rutas/cicloturismo-en-andalucia",
+    "title": "Cicloturismo en Andalucía: vías verdes y rutas en bici con mapa",
+    "excerpt": "Cicloturismo en Andalucía: 6 vías verdes, los carriles de Doñana, la TransAndalus y la Transnevada, comparadas con kilómetros, firme, días y mapa. Cuál elegir según el tiempo que tengas.",
+    "image": "/images/heroes/rutas-via-verde-del-aceite.webp",
+    "date": "2026-12-29",
+    "kind": "article",
+    "blocks": [
+      {
+        "type": "html",
+        "value": "<div class=\"bs-caja bs-caja--resumen\"><p class=\"bs-caja-t\"><i class=\"bs-i\" data-i=\"resumen\"></i>La respuesta corta</p><p>Para una salida de un día sin complicaciones, la <strong>Vía Verde de la Sierra</strong> (36 km entre Puerto Serrano y Olvera) o la de la <strong>Sierra Norte de Sevilla</strong> (18 km hasta el Cerro del Hierro). Para dos o tres días, la <strong>Vía Verde del Aceite</strong>: 127 km de Jaén a Puente Genil entre olivos. Y si buscas aventura de verdad, la <strong>Transnevada</strong> (8 etapas alrededor de Sierra Nevada) o la <strong>TransAndalus</strong>, 2.188 km por las ocho provincias.</p></div>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Andalucía tiene de todo para ir en bici: antiguas vías de tren casi llanas, carriles dentro de un parque nacional y dos de las rutas de bikepacking más duras de España. Aquí tienes las rutas andaluzas que tienen guía en la web, con los mismos datos para que puedas compararlas.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Las 9 rutas comparadas</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Las cifras salen de la ficha de cada guía. La dificultad es nuestra escala del 1 al 10, que suma lo físico, lo técnico y la logística (agua, pueblos y alojamientos).</p>"
+      },
+      {
+        "type": "html",
+        "value": "<table><thead><tr><th>Ruta</th><th>Distancia</th><th>Firme</th><th>Días</th><th>Dificultad</th></tr></thead><tbody><tr><td><a href=\"/rutas/via-verde-del-aceite/\">Vía Verde del Aceite</a></td><td>127 km</td><td>Mixto</td><td>2 o 3 días</td><td>3/10</td></tr><tr><td><a href=\"/rutas/via-verde-de-la-campina/\">Vía Verde de la Campiña</a></td><td>92 km</td><td>Tierra</td><td>1 o 2 días</td><td>4/10</td></tr><tr><td><a href=\"/rutas/via-verde-del-guadiato/\">Vía Verde del Guadiato</a></td><td>39 km</td><td>Tierra</td><td>1 día</td><td>3/10</td></tr><tr><td><a href=\"/rutas/via-verde-de-la-sierra/\">Vía Verde de la Sierra</a></td><td>36 km</td><td>Mixto</td><td>—</td><td>2/10</td></tr><tr><td><a href=\"/rutas/via-verde-sierra-norte-de-sevilla/\">Vía Verde de la Sierra Norte de Sevilla</a></td><td>18 km</td><td>Asfalto</td><td>1 día</td><td>3/10</td></tr><tr><td><a href=\"/rutas/via-verde-de-lucainena/\">Vía Verde de Lucainena</a></td><td>16 km</td><td>Tierra</td><td>1 día</td><td>2/10</td></tr><tr><td><a href=\"/rutas/donana-en-bicicleta/\">Doñana en bici</a></td><td>Varios carriles</td><td>—</td><td>—</td><td>—</td></tr><tr><td><a href=\"/rutas/transnevada-en-bicicleta/\">Transnevada</a></td><td>429–454 km</td><td>Mixto</td><td>8 etapas</td><td>8/10</td></tr><tr><td><a href=\"/rutas/transandalus-en-bicicleta/\">TransAndalus</a></td><td>2.188 km</td><td>Mixto</td><td>38 a 76 días</td><td>10/10</td></tr></tbody></table>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Mapa de las rutas en bici de Andalucía</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<figure><img src=\"/images/content/mapa-cicloturismo-en-andalucia.webp\" width=\"1800\" height=\"1174\" loading=\"lazy\" alt=\"Mapa de las rutas en bici de Andalucía con guía en Bikesunrise\"><figcaption>Trazados de cada guía (OpenStreetMap y fuentes oficiales) · Costas y fronteras: Natural Earth</figcaption></figure>"
+      },
+      {
+        "type": "html",
+        "value": "<div class=\"bs-leyenda\" role=\"list\" aria-label=\"Rutas del mapa\"><span class=\"bs-leyenda-i\" role=\"listitem\"><span class=\"bs-num\" style=\"background:#b5462e\">1</span><a href=\"/rutas/via-verde-del-aceite/\">Vía Verde del Aceite</a></span><span class=\"bs-leyenda-i\" role=\"listitem\"><span class=\"bs-num\" style=\"background:#2f6f8f\">2</span><a href=\"/rutas/via-verde-de-la-campina/\">Vía Verde de la Campiña</a></span><span class=\"bs-leyenda-i\" role=\"listitem\"><span class=\"bs-num\" style=\"background:#2e7d5b\">3</span><a href=\"/rutas/via-verde-del-guadiato/\">Vía Verde del Guadiato</a></span><span class=\"bs-leyenda-i\" role=\"listitem\"><span class=\"bs-num\" style=\"background:#8a5a2b\">4</span><a href=\"/rutas/via-verde-de-la-sierra/\">Vía Verde de la Sierra</a></span><span class=\"bs-leyenda-i\" role=\"listitem\"><span class=\"bs-num\" style=\"background:#6b4f8a\">5</span><a href=\"/rutas/via-verde-sierra-norte-de-sevilla/\">Vía Verde de la Sierra Norte de Sevilla</a></span><span class=\"bs-leyenda-i\" role=\"listitem\"><span class=\"bs-num\" style=\"background:#c0861b\">6</span><a href=\"/rutas/via-verde-de-lucainena/\">Vía Verde de Lucainena</a></span><span class=\"bs-leyenda-i\" role=\"listitem\"><span class=\"bs-num\" style=\"background:#3f7a7a\">7</span><a href=\"/rutas/donana-en-bicicleta/\">Doñana en bici</a></span><span class=\"bs-leyenda-i\" role=\"listitem\"><span class=\"bs-num\" style=\"background:#9c3d6b\">8</span><a href=\"/rutas/transnevada-en-bicicleta/\">Transnevada</a></span><span class=\"bs-leyenda-i\" role=\"listitem\"><span class=\"bs-num\" style=\"background:#5a6e2b\">9</span><a href=\"/rutas/transandalus-en-bicicleta/\">TransAndalus</a></span></div>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Vías verdes de Andalucía</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<h3><a href=\"/rutas/via-verde-del-aceite/\">Vía Verde del Aceite</a></h3><p>Un antiguo tren del aceite que une Jaén y Puente Genil entre olivos, con 13 viaductos de hierro. Es la más larga de la lista: se hace en 2 o 3 días, con tren y servicios por el camino. <a href=\"/rutas/via-verde-del-aceite/\">Ver la guía</a>.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h3><a href=\"/rutas/via-verde-de-la-campina/\">Vía Verde de la Campiña</a></h3><p>De Córdoba a Marchena por tierra, con un túnel y diez puentes del antiguo tren Marchenilla. En la guía tienes el aviso vigente, el agua y un plan en dos días. <a href=\"/rutas/via-verde-de-la-campina/\">Ver la guía</a>.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h3><a href=\"/rutas/via-verde-del-guadiato/\">Vía Verde del Guadiato</a></h3><p>De Fuente Obejuna a Villanueva del Duque por la cuenca minera de Peñarroya y Belmez. Mira los avisos de obras antes de ir. <a href=\"/rutas/via-verde-del-guadiato/\">Ver la guía</a>.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h3><a href=\"/rutas/via-verde-de-la-sierra/\">Vía Verde de la Sierra</a></h3><p>Entre Puerto Serrano y Olvera, por la sierra de Cádiz y Sevilla, con túneles y viaductos. La guía explica el estado de los túneles, el alquiler de bicis y cómo llegar. <a href=\"/rutas/via-verde-de-la-sierra/\">Ver la guía</a>.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h3><a href=\"/rutas/via-verde-sierra-norte-de-sevilla/\">Vía Verde de la Sierra Norte de Sevilla</a></h3><p>De la estación de Cazalla-Constantina al Cerro del Hierro, junto a la Rivera del Huesna y sus cascadas. Asfaltada desde el km 4. <a href=\"/rutas/via-verde-sierra-norte-de-sevilla/\">Ver la guía</a>.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h3><a href=\"/rutas/via-verde-de-lucainena/\">Vía Verde de Lucainena</a></h3><p>Por el antiguo tren minero de Almería, de Lucainena de las Torres a la Venta del Pobre (Níjar), con un túnel en la roca y arrecifes fósiles. <a href=\"/rutas/via-verde-de-lucainena/\">Ver la guía</a>.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Doñana y las rutas largas</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<h3><a href=\"/rutas/donana-en-bicicleta/\">Doñana en bici</a></h3><p>Los cuatro carriles cicloturistas oficiales de la Junta y la playa del Parque Nacional, de Matalascañas al Guadalquivir. La guía explica qué está permitido y qué no. <a href=\"/rutas/donana-en-bicicleta/\">Ver la guía</a>.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h3><a href=\"/rutas/transnevada-en-bicicleta/\">Transnevada</a></h3><p>La vuelta a Sierra Nevada en 8 etapas: 429 km en la versión de verano y 453 km en la de invierno, con etapas oficiales y normas del parque. <a href=\"/rutas/transnevada-en-bicicleta/\">Ver la guía</a>.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h3><a href=\"/rutas/transandalus-en-bicicleta/\">TransAndalus</a></h3><p>La vuelta a Andalucía en BTT: 2.188 km en 76 tramos oficiales por las ocho provincias. Es la ruta más larga y dura de la web. <a href=\"/rutas/transandalus-en-bicicleta/\">Ver la guía</a>.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Otras rutas que pasan por aquí</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p>La <a href=\"/rutas/via-de-la-plata-en-bicicleta/\">Vía de la Plata</a> sale de Sevilla hacia Santiago de Compostela: 980 km que se hacen en unos 15 días en bici.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Antes de ir</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<ul><li><strong>Mira los avisos de cada guía</strong>: obras, tramos cerrados o túneles cortados. Cada guía enlaza a su fuente oficial.</li><li><strong>Lleva luz</strong> si la ruta tiene túneles: no todos están iluminados.</li><li><strong>Agua y comida</strong>: entre pueblos puede haber muchos kilómetros sin bares.</li><li><strong>Piensa cómo volver</strong>: muchas son lineales. En cada guía explicamos si hay tren, bus o remonte.</li></ul>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Tienes todas las vías verdes con guía en <a href=\"/rutas/vias-verdes-de-espana/\">vías verdes de España</a>, las rutas de varios días en <a href=\"/rutas/rutas-de-bikepacking-en-espana/\">rutas de bikepacking en España</a> y el <a href=\"https://rutas.viasverdes.com/es/vias-verdes-de-espana\" target=\"_blank\" rel=\"noopener\">mapa oficial de la Fundación de los Ferrocarriles Españoles</a> con todas las vías verdes.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Preguntas frecuentes sobre las rutas en bici de Andalucía</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<div class=\"bs-faq\"><details><summary>¿Cuál es la vía verde más larga de Andalucía?</summary><div><p>De las que tienen guía en Bikesunrise, la Vía Verde del Aceite: 127 km de Jaén a Puente Genil. La sigue la de la Campiña, con 92 km.</p></div></details><details><summary>¿Qué vía verde de Andalucía es buena para un día?</summary><div><p>La de la Sierra (36 km), la de la Sierra Norte de Sevilla (18 km), la de Lucainena (16 km) o la del Guadiato (39 km). Todas se hacen en una jornada.</p></div></details><details><summary>¿Se puede ir en bici por Doñana?</summary><div><p>Sí, por los cuatro carriles cicloturistas oficiales y por la playa del Parque Nacional, con normas. En la guía de Doñana tienes qué está permitido.</p></div></details><details><summary>¿Qué ruta de bikepacking hay en Andalucía?</summary><div><p>La Transnevada, alrededor de Sierra Nevada en 8 etapas, y la TransAndalus, que da la vuelta a Andalucía en 2.188 km.</p></div></details></div>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Fuentes</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Las cifras y los avisos de cada ruta salen de su guía en Bikesunrise, que cita sus fuentes oficiales y la fecha en que se consultaron. Los trazados del mapa son los de cada guía (OpenStreetMap o tracks oficiales). Actualizado el 29 de diciembre de 2026.</p>"
+      }
+    ]
+  },
+  {
+    "path": "/rutas/rutas-en-bici-por-asturias",
+    "title": "Rutas en bici por Asturias: vías verdes y cicloturismo con mapa",
+    "excerpt": "Rutas en bici por Asturias: la Senda del Oso, las vías verdes de Fuso, La Camocha y el Eo, y los Caminos Primitivo y del Norte. Kilómetros, firme, días y mapa para elegir.",
+    "image": "/images/heroes/rutas-senda-del-oso-en-bicicleta.webp",
+    "date": "2026-12-29",
+    "kind": "article",
+    "blocks": [
+      {
+        "type": "html",
+        "value": "<div class=\"bs-caja bs-caja--resumen\"><p class=\"bs-caja-t\"><i class=\"bs-i\" data-i=\"resumen\"></i>La respuesta corta</p><p>La ruta en bici más famosa de Asturias es la <strong>Senda del Oso</strong>: una vía verde casi llana de unos 34 km, con alquiler de bicis y buena para ir en familia. Para un paseo corto cerca de la ciudad tienes la de <strong>Fuso</strong> en Oviedo (8 km) y la de <strong>La Camocha</strong> en Gijón (7 km). Si quieres viajar varios días, el <strong>Camino Primitivo</strong> sale de Oviedo y llega a Santiago en 4 a 6 días.</p></div>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Asturias es montaña y costa, pero en bici también tiene rutas tranquilas por antiguas vías de tren mineras. Aquí tienes las rutas asturianas que tienen guía en la web, con los mismos datos para que puedas compararlas.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Las 5 rutas comparadas</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Las cifras salen de la ficha de cada guía. La dificultad es nuestra escala del 1 al 10, que suma lo físico, lo técnico y la logística (agua, pueblos y alojamientos).</p>"
+      },
+      {
+        "type": "html",
+        "value": "<table><thead><tr><th>Ruta</th><th>Distancia</th><th>Firme</th><th>Días</th><th>Dificultad</th></tr></thead><tbody><tr><td><a href=\"/rutas/senda-del-oso-en-bicicleta/\">Senda del Oso</a></td><td>34,3 km</td><td>—</td><td>—</td><td>4/10</td></tr><tr><td><a href=\"/rutas/via-verde-de-fuso/\">Vía Verde de Fuso</a></td><td>8 km</td><td>Asfalto</td><td>1 día</td><td>2/10</td></tr><tr><td><a href=\"/rutas/via-verde-de-la-camocha/\">Vía Verde de La Camocha</a></td><td>7 km</td><td>Mixto</td><td>1 día</td><td>3/10</td></tr><tr><td><a href=\"/rutas/via-verde-del-eo/\">Vía Verde del Eo</a></td><td>11 km</td><td>Mixto</td><td>1 día</td><td>2/10</td></tr><tr><td><a href=\"/rutas/camino-primitivo-en-bicicleta/\">Camino Primitivo</a></td><td>310 km</td><td>Mixto</td><td>4 a 6 días</td><td>5/10</td></tr></tbody></table>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Mapa de las rutas en bici de Asturias</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<figure><img src=\"/images/content/mapa-rutas-en-bici-por-asturias.webp\" width=\"1800\" height=\"651\" loading=\"lazy\" alt=\"Mapa de las rutas en bici de Asturias con guía en Bikesunrise\"><figcaption>Trazados de cada guía (OpenStreetMap y fuentes oficiales) · Costas y fronteras: Natural Earth</figcaption></figure>"
+      },
+      {
+        "type": "html",
+        "value": "<div class=\"bs-leyenda\" role=\"list\" aria-label=\"Rutas del mapa\"><span class=\"bs-leyenda-i\" role=\"listitem\"><span class=\"bs-num\" style=\"background:#b5462e\">1</span><a href=\"/rutas/senda-del-oso-en-bicicleta/\">Senda del Oso</a></span><span class=\"bs-leyenda-i\" role=\"listitem\"><span class=\"bs-num\" style=\"background:#2f6f8f\">2</span><a href=\"/rutas/via-verde-de-fuso/\">Vía Verde de Fuso</a></span><span class=\"bs-leyenda-i\" role=\"listitem\"><span class=\"bs-num\" style=\"background:#2e7d5b\">3</span><a href=\"/rutas/via-verde-de-la-camocha/\">Vía Verde de La Camocha</a></span><span class=\"bs-leyenda-i\" role=\"listitem\"><span class=\"bs-num\" style=\"background:#8a5a2b\">4</span><a href=\"/rutas/via-verde-del-eo/\">Vía Verde del Eo</a></span><span class=\"bs-leyenda-i\" role=\"listitem\"><span class=\"bs-num\" style=\"background:#6b4f8a\">5</span><a href=\"/rutas/camino-primitivo-en-bicicleta/\">Camino Primitivo</a></span></div>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Vías verdes de Asturias</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<h3><a href=\"/rutas/senda-del-oso-en-bicicleta/\">Senda del Oso</a></h3><p>Una vía verde casi llana de unos 34 km, de Tuñón a Caranga, con dos ramales hacia Teverga y Quirós. Tiene alquiler de bicis y la guía explica cómo volver. <a href=\"/rutas/senda-del-oso-en-bicicleta/\">Ver la guía</a>.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h3><a href=\"/rutas/via-verde-de-fuso/\">Vía Verde de Fuso</a></h3><p>Ocho kilómetros de asfalto de Oviedo a Fuso de la Reina por el antiguo Vasco Asturiano, con cuatro túneles y un viaducto. Enlaza con la Senda del Oso. <a href=\"/rutas/via-verde-de-fuso/\">Ver la guía</a>.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h3><a href=\"/rutas/via-verde-de-la-camocha/\">Vía Verde de La Camocha</a></h3><p>Siete kilómetros en Gijón, de la mina de La Camocha a Los Campones, por el antiguo tren del carbón. <a href=\"/rutas/via-verde-de-la-camocha/\">Ver la guía</a>.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h3><a href=\"/rutas/via-verde-del-eo/\">Vía Verde del Eo</a></h3><p>Once kilómetros de San Tirso de Abres (Asturias) a A Pontenova (Lugo), con seis túneles iluminados y una pasarela sobre el río. <a href=\"/rutas/via-verde-del-eo/\">Ver la guía</a>.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Para viajar varios días</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<h3><a href=\"/rutas/camino-primitivo-en-bicicleta/\">Camino Primitivo</a></h3><p>El Camino de Santiago más antiguo sale de Oviedo: unos 310 km hasta Santiago, con planes de 4 a 6 días en bici. <a href=\"/rutas/camino-primitivo-en-bicicleta/\">Ver la guía</a>.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Otras rutas que pasan por aquí</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p>El <a href=\"/rutas/camino-del-norte-en-bicicleta/\">Camino del Norte</a> cruza toda la costa asturiana en su camino de Irún a Santiago.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Antes de ir</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<ul><li><strong>Mira los avisos de cada guía</strong>: obras, tramos cerrados o túneles cortados. Cada guía enlaza a su fuente oficial.</li><li><strong>Lleva luz</strong> si la ruta tiene túneles: no todos están iluminados.</li><li><strong>Agua y comida</strong>: entre pueblos puede haber muchos kilómetros sin bares.</li><li><strong>Piensa cómo volver</strong>: muchas son lineales. En cada guía explicamos si hay tren, bus o remonte.</li></ul>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Tienes todas las vías verdes con guía en <a href=\"/rutas/vias-verdes-de-espana/\">vías verdes de España</a>, las rutas de varios días en <a href=\"/rutas/rutas-de-bikepacking-en-espana/\">rutas de bikepacking en España</a> y el <a href=\"https://rutas.viasverdes.com/es/vias-verdes-de-espana\" target=\"_blank\" rel=\"noopener\">mapa oficial de la Fundación de los Ferrocarriles Españoles</a> con todas las vías verdes.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Preguntas frecuentes sobre las rutas en bici de Asturias</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<div class=\"bs-faq\"><details><summary>¿Cuál es la mejor ruta en bici de Asturias para ir con niños?</summary><div><p>La Senda del Oso: es casi llana, no tiene coches y tiene alquiler de bicis. La de Fuso y la de La Camocha también son cortas y tranquilas.</p></div></details><details><summary>¿Cuántos kilómetros tiene la Senda del Oso?</summary><div><p>Unos 34 km entre el tronco común y sus dos ramales. En la guía tienes cada tramo y cómo volver al punto de salida.</p></div></details><details><summary>¿Se puede hacer el Camino de Santiago en bici desde Asturias?</summary><div><p>Sí. El Camino Primitivo sale de Oviedo y llega a Santiago en unos 310 km, y el Camino del Norte recorre la costa.</p></div></details></div>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Fuentes</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Las cifras y los avisos de cada ruta salen de su guía en Bikesunrise, que cita sus fuentes oficiales y la fecha en que se consultaron. Los trazados del mapa son los de cada guía (OpenStreetMap o tracks oficiales). Actualizado el 29 de diciembre de 2026.</p>"
+      }
+    ]
+  },
+  {
+    "path": "/rutas/vias-verdes-de-girona",
+    "title": "Vías verdes de Girona y Cataluña: rutas en bici con mapa",
+    "excerpt": "Vías verdes de Girona y Cataluña: el Carrilet, la Ruta del Ferro i del Carbó, la Pirinexus y la Val de Zafán hasta el Ebro. Kilómetros, firme, días y mapa para elegir.",
+    "image": "/images/heroes/rutas-ruta-del-carrilet.webp",
+    "date": "2026-12-29",
+    "kind": "article",
+    "blocks": [
+      {
+        "type": "html",
+        "value": "<div class=\"bs-caja bs-caja--resumen\"><p class=\"bs-caja-t\"><i class=\"bs-i\" data-i=\"resumen\"></i>La respuesta corta</p><p>En Girona, la más conocida es la <strong>Ruta del Carrilet</strong>: unos 94 km de Olot a Sant Feliu de Guíxols, con el tramo de Olot a Girona de bajada. Para un paseo corto, la <strong>Ruta del Ferro i del Carbó</strong> (12 km desde Ripoll). Para un viaje de varios días, la <strong>Pirinexus</strong>, una vuelta de 340 km entre Girona y Francia. En el sur, la <strong>Vía Verde de la Val de Zafán</strong> baja por la Terra Alta hasta el delta del Ebro.</p></div>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Girona es la provincia de las vías verdes en Cataluña: antiguos trenes que unen el Pirineo con la Costa Brava, casi llanos y bien señalizados. Aquí tienes las rutas catalanas que tienen guía en la web, con los mismos datos para que puedas compararlas.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Las 4 rutas comparadas</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Las cifras salen de la ficha de cada guía. La dificultad es nuestra escala del 1 al 10, que suma lo físico, lo técnico y la logística (agua, pueblos y alojamientos).</p>"
+      },
+      {
+        "type": "html",
+        "value": "<table><thead><tr><th>Ruta</th><th>Distancia</th><th>Firme</th><th>Días</th><th>Dificultad</th></tr></thead><tbody><tr><td><a href=\"/rutas/ruta-del-carrilet/\">Ruta del Carrilet</a></td><td>93,7 km</td><td>Tierra</td><td>—</td><td>3/10</td></tr><tr><td><a href=\"/rutas/ruta-del-ferro-i-del-carbo/\">Ruta del Ferro i del Carbó</a></td><td>12 km</td><td>Tierra</td><td>1 día</td><td>2/10</td></tr><tr><td><a href=\"/rutas/etapas-pirinexus/\">Pirinexus</a></td><td>340 km, circular</td><td>Mixto</td><td>De 2 a 7 días</td><td>4/10</td></tr><tr><td><a href=\"/rutas/via-verde-val-de-zafan/\">Vía Verde de la Val de Zafán</a></td><td>112 km</td><td>Tierra</td><td>2 o 3 días</td><td>3/10</td></tr></tbody></table>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Mapa de las rutas en bici de Girona y Cataluña</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<figure><img src=\"/images/content/mapa-vias-verdes-de-girona.webp\" width=\"1800\" height=\"1500\" loading=\"lazy\" alt=\"Mapa de las rutas en bici de Girona y Cataluña con guía en Bikesunrise\"><figcaption>Trazados de cada guía (OpenStreetMap y fuentes oficiales) · Costas y fronteras: Natural Earth</figcaption></figure>"
+      },
+      {
+        "type": "html",
+        "value": "<div class=\"bs-leyenda\" role=\"list\" aria-label=\"Rutas del mapa\"><span class=\"bs-leyenda-i\" role=\"listitem\"><span class=\"bs-num\" style=\"background:#b5462e\">1</span><a href=\"/rutas/ruta-del-carrilet/\">Ruta del Carrilet</a></span><span class=\"bs-leyenda-i\" role=\"listitem\"><span class=\"bs-num\" style=\"background:#2f6f8f\">2</span><a href=\"/rutas/ruta-del-ferro-i-del-carbo/\">Ruta del Ferro i del Carbó</a></span><span class=\"bs-leyenda-i\" role=\"listitem\"><span class=\"bs-num\" style=\"background:#2e7d5b\">3</span><a href=\"/rutas/etapas-pirinexus/\">Pirinexus</a></span><span class=\"bs-leyenda-i\" role=\"listitem\"><span class=\"bs-num\" style=\"background:#8a5a2b\">4</span><a href=\"/rutas/via-verde-val-de-zafan/\">Vía Verde de la Val de Zafán</a></span></div>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Vías verdes de Girona</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<h3><a href=\"/rutas/ruta-del-carrilet/\">Ruta del Carrilet</a></h3><p>De Olot a Sant Feliu de Guíxols por Girona, sobre el antiguo tren del Carrilet. De Olot a Girona es de bajada, y es buena para ir en familia. <a href=\"/rutas/ruta-del-carrilet/\">Ver la guía</a>.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h3><a href=\"/rutas/ruta-del-ferro-i-del-carbo/\">Ruta del Ferro i del Carbó</a></h3><p>Doce kilómetros por el valle del Ter, de Ripoll a Sant Joan de les Abadesses y las minas de Ogassa. Enlaza con la Pirinexus. <a href=\"/rutas/ruta-del-ferro-i-del-carbo/\">Ver la guía</a>.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h3><a href=\"/rutas/etapas-pirinexus/\">Pirinexus</a></h3><p>Una vuelta de 340 km entre Girona y el Vallespir, en Francia, por vías verdes, caminos y carreteras tranquilas. La guía tiene los planes oficiales de 2, 4 y 6 días. <a href=\"/rutas/etapas-pirinexus/\">Ver la guía</a>.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Tarragona y el Ebro</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<h3><a href=\"/rutas/via-verde-val-de-zafan/\">Vía Verde de la Val de Zafán</a></h3><p>De Valdealgorfa (Teruel) a La Ràpita por el Matarraña, la Terra Alta y el Ebro, con 44 túneles. Mira el aviso del túnel del Equinoccio. <a href=\"/rutas/via-verde-val-de-zafan/\">Ver la guía</a>.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Otras rutas que pasan por aquí</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p>La <a href=\"/rutas/transpirenaica-en-bicicleta/\">Transpirenaica</a> sale de Camprodon, en el Pirineo de Girona, y cruza todo el Pirineo hasta Hondarribia.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Antes de ir</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<ul><li><strong>Mira los avisos de cada guía</strong>: obras, tramos cerrados o túneles cortados. Cada guía enlaza a su fuente oficial.</li><li><strong>Lleva luz</strong> si la ruta tiene túneles: no todos están iluminados.</li><li><strong>Agua y comida</strong>: entre pueblos puede haber muchos kilómetros sin bares.</li><li><strong>Piensa cómo volver</strong>: muchas son lineales. En cada guía explicamos si hay tren, bus o remonte.</li></ul>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Tienes todas las vías verdes con guía en <a href=\"/rutas/vias-verdes-de-espana/\">vías verdes de España</a>, las rutas de varios días en <a href=\"/rutas/rutas-de-bikepacking-en-espana/\">rutas de bikepacking en España</a> y el <a href=\"https://rutas.viasverdes.com/es/vias-verdes-de-espana\" target=\"_blank\" rel=\"noopener\">mapa oficial de la Fundación de los Ferrocarriles Españoles</a> con todas las vías verdes.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Preguntas frecuentes sobre las rutas en bici de Girona y Cataluña</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<div class=\"bs-faq\"><details><summary>¿Cuál es la vía verde más bonita de Girona?</summary><div><p>La más conocida es la Ruta del Carrilet, de Olot al mar por Girona. Si quieres algo más corto y de montaña, la del Ferro i del Carbó, desde Ripoll.</p></div></details><details><summary>¿Se puede hacer el Carrilet con niños?</summary><div><p>Sí, sobre todo el tramo de Olot a Girona, que es de bajada. Ten cuidado en los cruces con carreteras.</p></div></details><details><summary>¿Cuántos días se tarda en hacer la Pirinexus?</summary><div><p>Los planes oficiales son de 2, 4 y 6 días. En la guía tienes también propuestas en 3, 5 y 7 días.</p></div></details><details><summary>¿Hay vías verdes en Tarragona?</summary><div><p>Sí. La Vía Verde de la Val de Zafán cruza la Terra Alta y baja por el Ebro hasta La Ràpita.</p></div></details></div>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Fuentes</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Las cifras y los avisos de cada ruta salen de su guía en Bikesunrise, que cita sus fuentes oficiales y la fecha en que se consultaron. Los trazados del mapa son los de cada guía (OpenStreetMap o tracks oficiales). Actualizado el 29 de diciembre de 2026.</p>"
+      }
+    ]
+  },
+  {
+    "path": "/rutas/vias-verdes-de-navarra-y-pais-vasco",
+    "title": "Vías verdes de Navarra y País Vasco en bici: Plazaola, Bidasoa y más",
+    "excerpt": "Vías verdes de Navarra y el País Vasco: Plazaola, Bidasoa, Irati, Vasco-Navarro, Urola y Montes de Hierro. Kilómetros, túneles, firme, días y mapa para elegir.",
+    "image": "/images/heroes/rutas-via-verde-del-plazaola.webp",
+    "date": "2026-12-29",
+    "kind": "article",
+    "blocks": [
+      {
+        "type": "html",
+        "value": "<div class=\"bs-caja bs-caja--resumen\"><p class=\"bs-caja-t\"><i class=\"bs-i\" data-i=\"resumen\"></i>La respuesta corta</p><p>La más famosa es la <strong>Vía Verde del Plazaola</strong>: 77 km de Pamplona a Andoain con 53 túneles, uno de 2,7 km. Para ir junto a un río y sin cuestas, la del <strong>Bidasoa</strong> hasta Irun. Para dos o tres días, la del <strong>Vasco-Navarro</strong>, de Estella a Vitoria. Y para un paseo corto y espectacular, la del <strong>Irati</strong>, que entra en la foz de Lumbier.</p></div>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Navarra y el País Vasco tienen muchas vías verdes sobre antiguos trenes mineros y de montaña, con túneles, puentes y mucho verde. Aquí tienes las que tienen guía en la web, con los mismos datos para que puedas compararlas.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Las 6 rutas comparadas</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Las cifras salen de la ficha de cada guía. La dificultad es nuestra escala del 1 al 10, que suma lo físico, lo técnico y la logística (agua, pueblos y alojamientos).</p>"
+      },
+      {
+        "type": "html",
+        "value": "<table><thead><tr><th>Ruta</th><th>Distancia</th><th>Firme</th><th>Días</th><th>Dificultad</th></tr></thead><tbody><tr><td><a href=\"/rutas/via-verde-del-plazaola/\">Vía Verde del Plazaola</a></td><td>77 km</td><td>Tierra</td><td>1 o 2 días</td><td>3/10</td></tr><tr><td><a href=\"/rutas/via-verde-del-bidasoa/\">Vía Verde del Bidasoa</a></td><td>42 km</td><td>Mixto</td><td>1 día</td><td>2/10</td></tr><tr><td><a href=\"/rutas/via-verde-vasco-navarro/\">Vía Verde del Vasco-Navarro</a></td><td>96 km</td><td>Tierra</td><td>2 o 3 días</td><td>3/10</td></tr><tr><td><a href=\"/rutas/via-verde-del-irati/\">Vía Verde del Irati</a></td><td>6 km</td><td>Tierra</td><td>1 día</td><td>2/10</td></tr><tr><td><a href=\"/rutas/via-verde-del-urola/\">Vía Verde del Urola</a></td><td>40 km</td><td>Tierra</td><td>1 día</td><td>3/10</td></tr><tr><td><a href=\"/rutas/via-verde-montes-de-hierro/\">Vía Verde de los Montes de Hierro</a></td><td>39 km</td><td>Mixto</td><td>1 día</td><td>2/10</td></tr></tbody></table>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Mapa de las rutas en bici de Navarra y País Vasco</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<figure><img src=\"/images/content/mapa-vias-verdes-de-navarra-y-pais-vasco.webp\" width=\"1800\" height=\"1048\" loading=\"lazy\" alt=\"Mapa de las rutas en bici de Navarra y País Vasco con guía en Bikesunrise\"><figcaption>Trazados de cada guía (OpenStreetMap y fuentes oficiales) · Costas y fronteras: Natural Earth</figcaption></figure>"
+      },
+      {
+        "type": "html",
+        "value": "<div class=\"bs-leyenda\" role=\"list\" aria-label=\"Rutas del mapa\"><span class=\"bs-leyenda-i\" role=\"listitem\"><span class=\"bs-num\" style=\"background:#b5462e\">1</span><a href=\"/rutas/via-verde-del-plazaola/\">Vía Verde del Plazaola</a></span><span class=\"bs-leyenda-i\" role=\"listitem\"><span class=\"bs-num\" style=\"background:#2f6f8f\">2</span><a href=\"/rutas/via-verde-del-bidasoa/\">Vía Verde del Bidasoa</a></span><span class=\"bs-leyenda-i\" role=\"listitem\"><span class=\"bs-num\" style=\"background:#2e7d5b\">3</span><a href=\"/rutas/via-verde-vasco-navarro/\">Vía Verde del Vasco-Navarro</a></span><span class=\"bs-leyenda-i\" role=\"listitem\"><span class=\"bs-num\" style=\"background:#8a5a2b\">4</span><a href=\"/rutas/via-verde-del-irati/\">Vía Verde del Irati</a></span><span class=\"bs-leyenda-i\" role=\"listitem\"><span class=\"bs-num\" style=\"background:#6b4f8a\">5</span><a href=\"/rutas/via-verde-del-urola/\">Vía Verde del Urola</a></span><span class=\"bs-leyenda-i\" role=\"listitem\"><span class=\"bs-num\" style=\"background:#c0861b\">6</span><a href=\"/rutas/via-verde-montes-de-hierro/\">Vía Verde de los Montes de Hierro</a></span></div>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Vías verdes de Navarra</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<h3><a href=\"/rutas/via-verde-del-plazaola/\">Vía Verde del Plazaola</a></h3><p>De Pamplona a Andoain por el antiguo tren del Plazaola, con 53 túneles; el de Uitzi mide 2,7 km. La guía explica en qué sentido hacerla y cómo volver. <a href=\"/rutas/via-verde-del-plazaola/\">Ver la guía</a>.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h3><a href=\"/rutas/via-verde-del-bidasoa/\">Vía Verde del Bidasoa</a></h3><p>Junto al río, de Oieregi a Irun, y 15 km más desde Elizondo. Tiene un tramo cerrado: míralo en la guía antes de ir. <a href=\"/rutas/via-verde-del-bidasoa/\">Ver la guía</a>.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h3><a href=\"/rutas/via-verde-del-irati/\">Vía Verde del Irati</a></h3><p>Seis kilómetros de Lumbier a Liédena por dentro de la foz de Lumbier, con dos túneles del antiguo tren. <a href=\"/rutas/via-verde-del-irati/\">Ver la guía</a>.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h3><a href=\"/rutas/via-verde-vasco-navarro/\">Vía Verde del Vasco-Navarro</a></h3><p>De Estella-Lizarra a Vitoria-Gasteiz y Arlabán por el antiguo «Trenico», con el túnel de Arquijas. Se hace en 2 o 3 días. <a href=\"/rutas/via-verde-vasco-navarro/\">Ver la guía</a>.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Vías verdes del País Vasco</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<h3><a href=\"/rutas/via-verde-del-urola/\">Vía Verde del Urola</a></h3><p>Por el valle del Urola, de Zumaia a Legazpi, con túneles, puentes y el santuario de Loyola. Se puede volver en tren. <a href=\"/rutas/via-verde-del-urola/\">Ver la guía</a>.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h3><a href=\"/rutas/via-verde-montes-de-hierro/\">Vía Verde de los Montes de Hierro</a></h3><p>De Traslaviña al mar por los antiguos trenes mineros de Bizkaia. Tiene cortes por obras en 2026: míralos en la guía. <a href=\"/rutas/via-verde-montes-de-hierro/\">Ver la guía</a>.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Otras rutas que pasan por aquí</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Por aquí empiezan también dos Caminos de Santiago: el <a href=\"/rutas/camino-frances-en-bicicleta/\">Camino Francés</a>, que entra por Roncesvalles y pasa por Pamplona, y el <a href=\"/rutas/camino-del-norte-en-bicicleta/\">Camino del Norte</a>, que sale de Irún. La <a href=\"/rutas/transpirenaica-en-bicicleta/\">Transpirenaica</a> termina en Hondarribia.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Antes de ir</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<ul><li><strong>Mira los avisos de cada guía</strong>: obras, tramos cerrados o túneles cortados. Cada guía enlaza a su fuente oficial.</li><li><strong>Lleva luz</strong> si la ruta tiene túneles: no todos están iluminados.</li><li><strong>Agua y comida</strong>: entre pueblos puede haber muchos kilómetros sin bares.</li><li><strong>Piensa cómo volver</strong>: muchas son lineales. En cada guía explicamos si hay tren, bus o remonte.</li></ul>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Tienes todas las vías verdes con guía en <a href=\"/rutas/vias-verdes-de-espana/\">vías verdes de España</a>, las rutas de varios días en <a href=\"/rutas/rutas-de-bikepacking-en-espana/\">rutas de bikepacking en España</a> y el <a href=\"https://rutas.viasverdes.com/es/vias-verdes-de-espana\" target=\"_blank\" rel=\"noopener\">mapa oficial de la Fundación de los Ferrocarriles Españoles</a> con todas las vías verdes.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Preguntas frecuentes sobre las rutas en bici de Navarra y País Vasco</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<div class=\"bs-faq\"><details><summary>¿Cuál es la vía verde más larga de Navarra?</summary><div><p>De las que tienen guía en Bikesunrise, la del Vasco-Navarro, con 96 km entre Navarra y Álava. La del Plazaola tiene 77 km.</p></div></details><details><summary>¿Hace falta luz para la Vía Verde del Plazaola?</summary><div><p>Sí, conviene: tiene 53 túneles y el de Uitzi mide 2,7 km. Lleva una buena luz delantera.</p></div></details><details><summary>¿Se pueden unir el Plazaola y el Bidasoa?</summary><div><p>Sí. En la guía del Bidasoa explicamos cómo enlazar las dos vías verdes.</p></div></details></div>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Fuentes</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Las cifras y los avisos de cada ruta salen de su guía en Bikesunrise, que cita sus fuentes oficiales y la fecha en que se consultaron. Los trazados del mapa son los de cada guía (OpenStreetMap o tracks oficiales). Actualizado el 29 de diciembre de 2026.</p>"
+      }
+    ]
+  },
+  {
+    "path": "/rutas/vias-verdes-de-galicia",
+    "title": "Vías verdes de Galicia y rutas en bici hasta Santiago",
+    "excerpt": "Vías verdes de Galicia: Compostela-Tambre, Salnés y Eo, y los Caminos de Santiago que llegan en bici. Kilómetros, firme, días y mapa para elegir tu ruta.",
+    "image": "/images/heroes/rutas-via-verde-do-salnes.webp",
+    "date": "2026-12-29",
+    "kind": "article",
+    "blocks": [
+      {
+        "type": "html",
+        "value": "<div class=\"bs-caja bs-caja--resumen\"><p class=\"bs-caja-t\"><i class=\"bs-i\" data-i=\"resumen\"></i>La respuesta corta</p><p>En Galicia las vías verdes son cortas y tranquilas: la de <strong>Compostela-Tambre</strong> (31 km por el antiguo tren de Santiago a A Coruña), la de <strong>O Salnés</strong> (9 km de Vilagarcía a Portas) y la del <strong>Eo</strong> (11 km hasta A Pontenova). Para un viaje de varios días, lo que más se hace en Galicia en bici es el Camino de Santiago: el <strong>Portugués</strong> desde Oporto o el de <strong>Invierno</strong> desde Ponferrada.</p></div>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Galicia tiene pocas vías verdes largas, pero todos los Caminos de Santiago terminan aquí. Tienes las vías verdes con guía en la web y los Caminos que recorren Galicia, con los mismos datos para que puedas compararlos.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Las 5 rutas comparadas</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Las cifras salen de la ficha de cada guía. La dificultad es nuestra escala del 1 al 10, que suma lo físico, lo técnico y la logística (agua, pueblos y alojamientos).</p>"
+      },
+      {
+        "type": "html",
+        "value": "<table><thead><tr><th>Ruta</th><th>Distancia</th><th>Firme</th><th>Días</th><th>Dificultad</th></tr></thead><tbody><tr><td><a href=\"/rutas/via-verde-compostela-tambre/\">Vía Verde Compostela-Tambre</a></td><td>31 km</td><td>Mixto</td><td>1 día</td><td>3/10</td></tr><tr><td><a href=\"/rutas/via-verde-do-salnes/\">Vía Verde do Salnés</a></td><td>9 km</td><td>Tierra</td><td>1 día</td><td>2/10</td></tr><tr><td><a href=\"/rutas/via-verde-del-eo/\">Vía Verde del Eo</a></td><td>11 km</td><td>Mixto</td><td>1 día</td><td>2/10</td></tr><tr><td><a href=\"/rutas/camino-portugues-en-bicicleta/\">Camino Portugués</a></td><td>241,4 km</td><td>Mixto</td><td>3 a 5 días</td><td>4/10</td></tr><tr><td><a href=\"/rutas/camino-de-invierno-en-bicicleta/\">Camino de Invierno</a></td><td>266 km</td><td>Mixto</td><td>4 o 5 días</td><td>6/10</td></tr></tbody></table>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Mapa de las rutas en bici de Galicia</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<figure><img src=\"/images/content/mapa-vias-verdes-de-galicia.webp\" width=\"1800\" height=\"1787\" loading=\"lazy\" alt=\"Mapa de las rutas en bici de Galicia con guía en Bikesunrise\"><figcaption>Trazados de cada guía (OpenStreetMap y fuentes oficiales) · Costas y fronteras: Natural Earth</figcaption></figure>"
+      },
+      {
+        "type": "html",
+        "value": "<div class=\"bs-leyenda\" role=\"list\" aria-label=\"Rutas del mapa\"><span class=\"bs-leyenda-i\" role=\"listitem\"><span class=\"bs-num\" style=\"background:#b5462e\">1</span><a href=\"/rutas/via-verde-compostela-tambre/\">Vía Verde Compostela-Tambre</a></span><span class=\"bs-leyenda-i\" role=\"listitem\"><span class=\"bs-num\" style=\"background:#2f6f8f\">2</span><a href=\"/rutas/via-verde-do-salnes/\">Vía Verde do Salnés</a></span><span class=\"bs-leyenda-i\" role=\"listitem\"><span class=\"bs-num\" style=\"background:#2e7d5b\">3</span><a href=\"/rutas/via-verde-del-eo/\">Vía Verde del Eo</a></span><span class=\"bs-leyenda-i\" role=\"listitem\"><span class=\"bs-num\" style=\"background:#8a5a2b\">4</span><a href=\"/rutas/camino-portugues-en-bicicleta/\">Camino Portugués</a></span><span class=\"bs-leyenda-i\" role=\"listitem\"><span class=\"bs-num\" style=\"background:#6b4f8a\">5</span><a href=\"/rutas/camino-de-invierno-en-bicicleta/\">Camino de Invierno</a></span></div>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Vías verdes de Galicia</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<h3><a href=\"/rutas/via-verde-compostela-tambre/\">Vía Verde Compostela-Tambre</a></h3><p>Por el antiguo tren de Santiago a A Coruña, del viaducto del Tambre a la estación-albergue de Cerceda, por Ordes y Tordoia. <a href=\"/rutas/via-verde-compostela-tambre/\">Ver la guía</a>.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h3><a href=\"/rutas/via-verde-do-salnes/\">Vía Verde do Salnés</a></h3><p>Nueve kilómetros de tierra de Vilagarcía de Arousa a Portas, con el pazo de Rubiáns y un puente de hierro sobre el Umia. Enlaza con el Camino Portugués. <a href=\"/rutas/via-verde-do-salnes/\">Ver la guía</a>.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h3><a href=\"/rutas/via-verde-del-eo/\">Vía Verde del Eo</a></h3><p>De San Tirso de Abres (Asturias) a A Pontenova (Lugo) por un antiguo tren minero, con seis túneles iluminados. <a href=\"/rutas/via-verde-del-eo/\">Ver la guía</a>.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Caminos de Santiago en bici por Galicia</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<h3><a href=\"/rutas/camino-portugues-en-bicicleta/\">Camino Portugués</a></h3><p>De Oporto a Santiago en unos 241 km: entra en Galicia por Tui y se hace en 3 a 5 días en bici. <a href=\"/rutas/camino-portugues-en-bicicleta/\">Ver la guía</a>.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h3><a href=\"/rutas/camino-de-invierno-en-bicicleta/\">Camino de Invierno</a></h3><p>De Ponferrada a Santiago por el valle del Sil y la Ribeira Sacra: unos 266 km, con mucha menos gente que el Francés. <a href=\"/rutas/camino-de-invierno-en-bicicleta/\">Ver la guía</a>.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Otras rutas que pasan por aquí</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p>A Santiago llegan también el <a href=\"/rutas/camino-frances-en-bicicleta/\">Camino Francés</a>, el <a href=\"/rutas/camino-primitivo-en-bicicleta/\">Primitivo</a>, el <a href=\"/rutas/camino-del-norte-en-bicicleta/\">del Norte</a> y la <a href=\"/rutas/via-de-la-plata-en-bicicleta/\">Vía de la Plata</a>. Los tienes comparados en la <a href=\"/viajar/camino-de-santiago-en-bicicleta/\">guía del Camino de Santiago en bici</a>.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Antes de ir</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<ul><li><strong>Mira los avisos de cada guía</strong>: obras, tramos cerrados o túneles cortados. Cada guía enlaza a su fuente oficial.</li><li><strong>Lleva luz</strong> si la ruta tiene túneles: no todos están iluminados.</li><li><strong>Agua y comida</strong>: entre pueblos puede haber muchos kilómetros sin bares.</li><li><strong>Piensa cómo volver</strong>: muchas son lineales. En cada guía explicamos si hay tren, bus o remonte.</li></ul>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Tienes todas las vías verdes con guía en <a href=\"/rutas/vias-verdes-de-espana/\">vías verdes de España</a>, las rutas de varios días en <a href=\"/rutas/rutas-de-bikepacking-en-espana/\">rutas de bikepacking en España</a> y el <a href=\"https://rutas.viasverdes.com/es/vias-verdes-de-espana\" target=\"_blank\" rel=\"noopener\">mapa oficial de la Fundación de los Ferrocarriles Españoles</a> con todas las vías verdes.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Preguntas frecuentes sobre las rutas en bici de Galicia</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<div class=\"bs-faq\"><details><summary>¿Qué vías verdes hay en Galicia para ir en bici?</summary><div><p>Con guía en Bikesunrise: la de Compostela-Tambre (31 km), la de O Salnés (9 km) y la del Eo (11 km), entre Asturias y Lugo.</p></div></details><details><summary>¿Qué Camino de Santiago es mejor en bici dentro de Galicia?</summary><div><p>Depende de los días. El Portugués desde Oporto se hace en 3 a 5 días; el de Invierno, desde Ponferrada, en 4 o 5 y con menos gente.</p></div></details><details><summary>¿La Vía Verde do Salnés enlaza con el Camino?</summary><div><p>Sí, con el Camino Portugués. En la guía tienes dónde empieza y cómo enlazar.</p></div></details></div>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Fuentes</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Las cifras y los avisos de cada ruta salen de su guía en Bikesunrise, que cita sus fuentes oficiales y la fecha en que se consultaron. Los trazados del mapa son los de cada guía (OpenStreetMap o tracks oficiales). Actualizado el 29 de diciembre de 2026.</p>"
+      }
+    ]
+  },
+  {
+    "path": "/rutas/vias-verdes-de-murcia",
+    "title": "Vías verdes de Murcia en bici: Noroeste y Chicharra",
+    "excerpt": "Vías verdes de la Región de Murcia: la del Noroeste hasta Caravaca de la Cruz y los dos tramos del Chicharra, en Cieza y Yecla. Kilómetros, firme, días, albergues y mapa.",
+    "image": "/images/heroes/rutas-via-verde-del-noroeste.webp",
+    "date": "2026-12-29",
+    "kind": "article",
+    "blocks": [
+      {
+        "type": "html",
+        "value": "<div class=\"bs-caja bs-caja--resumen\"><p class=\"bs-caja-t\"><i class=\"bs-i\" data-i=\"resumen\"></i>La respuesta corta</p><p>La gran vía verde de Murcia es la del <strong>Noroeste</strong>: 78 km de Murcia a Caravaca de la Cruz, con 6 túneles, 9 viaductos y albergues por el camino, para hacer en uno o dos días. Para un paseo corto, el <strong>Chicharra</strong> tiene dos tramos: 14 km en Cieza, con la floración de febrero y marzo, y 9 km entre viñedos en Yecla.</p></div>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Murcia tiene vías verdes de tierra, con buen tiempo casi todo el año. Aquí tienes las que tienen guía en la web, con los mismos datos para que puedas compararlas.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Las 3 rutas comparadas</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Las cifras salen de la ficha de cada guía. La dificultad es nuestra escala del 1 al 10, que suma lo físico, lo técnico y la logística (agua, pueblos y alojamientos).</p>"
+      },
+      {
+        "type": "html",
+        "value": "<table><thead><tr><th>Ruta</th><th>Distancia</th><th>Firme</th><th>Días</th><th>Dificultad</th></tr></thead><tbody><tr><td><a href=\"/rutas/via-verde-del-noroeste/\">Vía Verde del Noroeste</a></td><td>78 km</td><td>Tierra</td><td>1 o 2 días</td><td>3/10</td></tr><tr><td><a href=\"/rutas/via-verde-del-chicharra-cieza/\">Vía Verde del Chicharra (Cieza)</a></td><td>14 km</td><td>Tierra</td><td>1 día</td><td>3/10</td></tr><tr><td><a href=\"/rutas/via-verde-del-chicharra-yecla/\">Vía Verde del Chicharra (Yecla)</a></td><td>9 km</td><td>Tierra</td><td>1 día</td><td>3/10</td></tr></tbody></table>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Mapa de las rutas en bici de Murcia</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<figure><img src=\"/images/content/mapa-vias-verdes-de-murcia.webp\" width=\"1800\" height=\"1710\" loading=\"lazy\" alt=\"Mapa de las rutas en bici de Murcia con guía en Bikesunrise\"><figcaption>Trazados de cada guía (OpenStreetMap y fuentes oficiales) · Costas y fronteras: Natural Earth</figcaption></figure>"
+      },
+      {
+        "type": "html",
+        "value": "<div class=\"bs-leyenda\" role=\"list\" aria-label=\"Rutas del mapa\"><span class=\"bs-leyenda-i\" role=\"listitem\"><span class=\"bs-num\" style=\"background:#b5462e\">1</span><a href=\"/rutas/via-verde-del-noroeste/\">Vía Verde del Noroeste</a></span><span class=\"bs-leyenda-i\" role=\"listitem\"><span class=\"bs-num\" style=\"background:#2f6f8f\">2</span><a href=\"/rutas/via-verde-del-chicharra-cieza/\">Vía Verde del Chicharra (Cieza)</a></span><span class=\"bs-leyenda-i\" role=\"listitem\"><span class=\"bs-num\" style=\"background:#2e7d5b\">3</span><a href=\"/rutas/via-verde-del-chicharra-yecla/\">Vía Verde del Chicharra (Yecla)</a></span></div>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Vías verdes de Murcia</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<h3><a href=\"/rutas/via-verde-del-noroeste/\">Vía Verde del Noroeste</a></h3><p>De Murcia a Caravaca de la Cruz por la huerta, los «badlands» del Mula y los pinares de Bullas, con 6 túneles y 9 viaductos. Tiene albergues para hacerla en dos días. <a href=\"/rutas/via-verde-del-noroeste/\">Ver la guía</a>.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h3><a href=\"/rutas/via-verde-del-chicharra-cieza/\">Vía Verde del Chicharra (Cieza)</a></h3><p>Catorce kilómetros de tierra en Cieza, del polígono de Los Prados a la Casa del Manchego, por el antiguo tren Cieza–Alcoy. En febrero y marzo, con los frutales en flor. <a href=\"/rutas/via-verde-del-chicharra-cieza/\">Ver la guía</a>.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h3><a href=\"/rutas/via-verde-del-chicharra-yecla/\">Vía Verde del Chicharra (Yecla)</a></h3><p>Nueve kilómetros de tierra entre viñedos, de la antigua estación de Yecla a El Patojo. La guía explica cómo seguir hasta Villena. <a href=\"/rutas/via-verde-del-chicharra-yecla/\">Ver la guía</a>.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Antes de ir</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<ul><li><strong>Mira los avisos de cada guía</strong>: obras, tramos cerrados o túneles cortados. Cada guía enlaza a su fuente oficial.</li><li><strong>Lleva luz</strong> si la ruta tiene túneles: no todos están iluminados.</li><li><strong>Agua y comida</strong>: entre pueblos puede haber muchos kilómetros sin bares.</li><li><strong>Piensa cómo volver</strong>: muchas son lineales. En cada guía explicamos si hay tren, bus o remonte.</li></ul>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Tienes todas las vías verdes con guía en <a href=\"/rutas/vias-verdes-de-espana/\">vías verdes de España</a>, las rutas de varios días en <a href=\"/rutas/rutas-de-bikepacking-en-espana/\">rutas de bikepacking en España</a> y el <a href=\"https://rutas.viasverdes.com/es/vias-verdes-de-espana\" target=\"_blank\" rel=\"noopener\">mapa oficial de la Fundación de los Ferrocarriles Españoles</a> con todas las vías verdes.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Preguntas frecuentes sobre las rutas en bici de Murcia</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<div class=\"bs-faq\"><details><summary>¿Cuál es la vía verde más larga de Murcia?</summary><div><p>La del Noroeste, con 78 km de Murcia a Caravaca de la Cruz.</p></div></details><details><summary>¿Cuándo es la floración de Cieza?</summary><div><p>En febrero y marzo. La Vía Verde del Chicharra de Cieza pasa entre los frutales.</p></div></details><details><summary>¿Dónde dormir en la Vía Verde del Noroeste?</summary><div><p>Tiene albergues por el camino. En la guía tienes dónde están y un plan en dos días.</p></div></details></div>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Fuentes</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Las cifras y los avisos de cada ruta salen de su guía en Bikesunrise, que cita sus fuentes oficiales y la fecha en que se consultaron. Los trazados del mapa son los de cada guía (OpenStreetMap o tracks oficiales). Actualizado el 29 de diciembre de 2026.</p>"
+      }
+    ]
+  },
+  {
+    "path": "/vivac",
+    "title": "Vivac: qué es, dónde está permitido en España y cómo hacerlo en bici",
+    "excerpt": "Qué es el vivac y en qué se diferencia de la acampada, dónde está permitido en España (Picos de Europa, Ordesa, Guadarrama, Sierra Nevada), el material que necesitas y cómo hacerlo en un viaje en bici.",
+    "image": "/images/content/987bacd168bdbdad.jpg",
+    "date": "2026-12-29",
+    "kind": "page",
+    "blocks": [
+      {
+        "type": "html",
+        "value": "<div class=\"bs-caja bs-caja--resumen\"><p class=\"bs-caja-t\"><i class=\"bs-i\" data-i=\"resumen\"></i>La respuesta corta</p><p>Hacer <strong>vivac</strong> es dormir al aire libre una sola noche, con saco o funda de vivac, montando al atardecer y recogiendo al amanecer. En España no hay una norma única: depende de la comunidad autónoma y de cada espacio natural. Algunos parques nacionales lo permiten con condiciones. En <strong>Picos de Europa</strong>, por encima de 1.600 m. En <strong>Ordesa</strong> está prohibido en todo el sector Ordesa, salvo en la zona de acampada de Góriz con reserva, y en los demás sectores solo por encima de una altura. En <strong>Guadarrama</strong>, solo en las zonas que marca su plan de gestión.</p></div>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Dormir fuera al final de un día de pedales es una de las mejores partes de un viaje en bici. El vivac es la forma más ligera de hacerlo: llegas, cenas, duermes y te vas sin dejar rastro. Aquí tienes qué es exactamente, dónde se puede hacer en España y cómo prepararlo.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<figure><img src=\"/images/content/987bacd168bdbdad.jpg\" loading=\"lazy\" alt=\"Bicicleta con alforjas y una tienda ligera montada al atardecer junto a un camino de tierra\"><figcaption>Al atardecer, junto a un camino de tierra: el momento de buscar sitio para dormir.</figcaption></figure>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Qué es el vivac</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p>El vivac es pasar la noche al raso de forma temporal: llegas al atardecer, duermes y recoges al amanecer, sin dejar nada montado durante el día. Lo clásico es dormir con saco y esterilla, o dentro de una funda de vivac que te protege del viento y la humedad. Algunos parques también llaman vivac a montar una tienda pequeña solo durante la noche, y lo regulan con horarios: en Picos de Europa y en Ordesa, la tienda se puede montar una hora antes de la puesta de sol y hay que recogerla una hora después de que salga.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<table><thead><tr><th></th><th>Vivac</th><th>Acampada</th></tr></thead><tbody><tr><td>Cuánto tiempo</td><td>Una noche</td><td>Una o varias noches</td></tr><tr><td>Qué montas</td><td>Saco y esterilla, funda de vivac o, donde se permite, una tienda pequeña solo de noche</td><td>Tienda, que puede quedarse montada de día</td></tr><tr><td>Cuándo</td><td>Del atardecer al amanecer</td><td>Sin horario</td></tr><tr><td>En España</td><td>Depende de cada comunidad y espacio natural</td><td>Prohibida con carácter general fuera de campings o sin autorización</td></tr></tbody></table>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Sobre la acampada, cada comunidad autónoma tiene su norma: las tienes resumidas en <a href=\"/acampada-libre/\">acampada libre en España y en Europa</a>.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>¿Dónde está permitido el vivac en España?</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p>No hay una ley nacional del vivac. Fuera de los espacios protegidos, lo que vale es la norma de acampada de cada comunidad y lo que diga el ayuntamiento, y en una finca privada hace falta el permiso del dueño. Dentro de los parques nacionales manda el plan de cada parque. Estos son los cuatro que hemos comprobado en su fuente oficial:</p>"
+      },
+      {
+        "type": "html",
+        "value": "<table><thead><tr><th>Parque</th><th>Qué dice</th><th>Fuente</th></tr></thead><tbody><tr><td>Picos de Europa</td><td>Acampada libre no permitida. Vivac por encima de 1.600 m; la tienda, de una hora antes de la puesta de sol a una hora después de la salida</td><td><a href=\"https://www.miteco.gob.es/es/parques-nacionales-oapn/red-parques-nacionales/parques-nacionales/picos-europa/guia-visitante/normas-recomendaciones.html\" target=\"_blank\" rel=\"noopener\">MITECO</a></td></tr><tr><td>Ordesa y Monte Perdido</td><td>Prohibido en todo el sector Ordesa, salvo la zona de acampada de Góriz (con reserva). En Añisclo, por encima de 1.650 m; en Escuaín, de 1.800 m; en Pineta, de 2.550 m. Máximo tres noches por sector</td><td><a href=\"https://www.aragon.es/documents/d/guest/pernocta_pnomp-pdf\" target=\"_blank\" rel=\"noopener\">Aragón</a></td></tr><tr><td>Sierra de Guadarrama</td><td>Solo con las condiciones de lugar y fecha del artículo 48 de su plan de gestión. Grupos de más de 10 personas, con autorización</td><td><a href=\"https://www.comunidad.madrid/medio-ambiente/parque-nacional-sierra-guadarrama\" target=\"_blank\" rel=\"noopener\">Madrid</a></td></tr><tr><td>Sierra Nevada</td><td>No se permite la acampada libre sin autorización ni pernoctar cerca de ríos, arroyos y barrancos</td><td><a href=\"https://www.miteco.gob.es/es/parques-nacionales-oapn/red-parques-nacionales/parques-nacionales/sierra-nevada/guia-visitante/normas-recomendaciones.html\" target=\"_blank\" rel=\"noopener\">MITECO</a></td></tr></tbody></table>"
+      },
+      {
+        "type": "html",
+        "value": "<div class=\"bs-caja bs-caja--aviso\"><p class=\"bs-caja-t\"><i class=\"bs-i\" data-i=\"aviso\"></i>Las normas cambian</p><p>Ordesa cambió sus normas de pernocta en 2022 y Guadarrama ha cerrado zonas de vivac por conservación. Antes de ir, mira la web del parque o llama a su oficina: una tabla como esta solo vale para el día en que se consultó (29 de diciembre de 2026).</p></div>"
+      },
+      {
+        "type": "html",
+        "value": "<h3>Ordesa y Monte Perdido</h3>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Desde el 9 de febrero de 2022, el vivac y la acampada nocturna están prohibidos en todo el sector Ordesa. Solo se permiten en la zona de acampada de Góriz, con aforo limitado y reserva previa en la web del refugio. En el resto del parque, solo por encima de estas alturas:</p>"
+      },
+      {
+        "type": "html",
+        "value": "<ul><li><strong>Añisclo</strong>: 1.650 m (Fuenblanca).</li><li><strong>Escuaín</strong>: 1.800 m (La Ralla).</li><li><strong>Pineta</strong>: 2.550 m, por encima del Balcón de Pineta.</li></ul>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Además, no puedes pasar más de tres noches en un mismo sector. Las tiendas no pueden medir más de 1,50 m de alto y solo pueden estar montadas de una hora antes del ocaso a una hora después del amanecer. Tampoco se permite cavar canalillos alrededor ni levantar muros de piedra cortavientos, ni dormir junto a fuentes o zonas encharcadas, donde bebe la fauna.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h3>Picos de Europa</h3>"
+      },
+      {
+        "type": "html",
+        "value": "<p>La acampada libre no está permitida en el parque nacional. El vivac sí, en zonas por encima de 1.600 m. Se puede montar la tienda una hora antes de la puesta de sol y hay que recogerla una hora después de que salga.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h3>Sierra de Guadarrama</h3>"
+      },
+      {
+        "type": "html",
+        "value": "<p>El vivac se regula en el artículo 48 del plan rector del parque, con restricciones de fecha y de lugar. Los grupos de más de 10 personas necesitan autorización, y en el macizo de Peñalara (vertiente madrileña) se autoriza un máximo de 15 personas por grupo y día. La zona de Los Llanos, en Peñalara, está suspendida para el vivac por motivos de conservación.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h3>Sierra Nevada</h3>"
+      },
+      {
+        "type": "html",
+        "value": "<p>En el parque nacional no se permite la acampada libre sin autorización, ni hacer fuego, ni pernoctar cerca de los cauces de ríos, arroyos y barrancos. Si vas a hacer la <a href=\"/rutas/transnevada-en-bicicleta/\">Transnevada</a>, en su guía tienes dónde dormir y las normas del parque.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Cómo hacer vivac en un viaje en bici</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<ul><li><strong>Busca sitio con luz.</strong> Empieza a mirar una o dos horas antes de que anochezca: con luz eliges mejor el terreno.</li><li><strong>Llega tarde y vete temprano.</strong> Es lo que piden los parques y lo que evita molestar a nadie.</li><li><strong>Lejos de ríos y fuentes.</strong> Por seguridad, si sube el agua con una tormenta, y por la fauna, que bebe ahí.</li><li><strong>Terreno plano y resguardado del viento</strong>, sin cavar ni mover piedras.</li><li><strong>La bici cerca de ti</strong> y, si puedes, atada a algo o a tu equipaje.</li><li><strong>La comida bien cerrada</strong> y lejos de donde duermes si hay animales en la zona.</li><li><strong>Sin fuego.</strong> Cocina con hornillo, y solo donde esté permitido.</li><li><strong>Sin rastro.</strong> Llévate toda la basura y deja el sitio como estaba.</li></ul>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Para encontrar sitio ayudan apps como iOverlander o Park4Night y mirar el terreno antes en el satélite. Lo tienes explicado en <a href=\"/acampada-libre/\">acampada libre</a> y en <a href=\"/herramientas/mejores-apps-para-cicloturismo-y-bikepacking/\">las apps para cicloturismo y bikepacking</a>.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>El material para hacer vivac</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<table><thead><tr><th>Qué</th><th>Para qué</th><th>Guía</th></tr></thead><tbody><tr><td>Funda de vivac o tienda ligera</td><td>Te protege del viento, la humedad y el rocío</td><td><a href=\"/tienda-de-campana-para-cicloturismo/\">Tiendas para cicloturismo</a></td></tr><tr><td>Saco de dormir</td><td>Para la temperatura más baja que vas a encontrar, no la media</td><td><a href=\"/saco-de-dormir-para-bikepacking/\">Saco de dormir para bikepacking</a></td></tr><tr><td>Esterilla aislante</td><td>El frío del suelo se nota más que el del aire</td><td><a href=\"/esterilla-de-bikepacking-y-cicloturismo/\">Esterillas para bikepacking</a></td></tr><tr><td>Hornillo</td><td>Cena y desayuno calientes sin hacer fuego</td><td><a href=\"/hornillos-de-cicloturismo/\">Hornillos para cicloturismo</a></td></tr><tr><td>Filtro de agua</td><td>Para no cargar con todos los litros desde el último pueblo</td><td><a href=\"/herramientas/filtro-de-agua-para-bikepacking/\">Filtro de agua para bikepacking</a></td></tr><tr><td>Frontal</td><td>Para montar y recoger de noche</td><td>—</td></tr></tbody></table>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Si es tu primera vez llevando todo en la bici, empieza por la guía de <a href=\"/viajar/bikepacking/\">qué es el bikepacking y cómo empezar</a>, y para elegir dónde ir, las <a href=\"/rutas/rutas-de-bikepacking-en-espana/\">rutas de bikepacking en España</a>.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Preguntas frecuentes sobre el vivac</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<div class=\"bs-faq\"><details><summary>¿Qué es hacer vivac?</summary><div><p>Dormir al aire libre una sola noche, con saco o funda de vivac, montando al atardecer y recogiendo al amanecer. Algunos parques también permiten una tienda pequeña solo de noche.</p></div></details><details><summary>¿Es legal hacer vivac en España?</summary><div><p>Depende de la comunidad autónoma y del espacio natural. No hay una ley nacional: mira la norma de la comunidad, la del ayuntamiento y, dentro de un parque, su plan de gestión.</p></div></details><details><summary>¿Se puede hacer vivac en Picos de Europa?</summary><div><p>Sí, por encima de 1.600 m. La tienda se puede montar una hora antes de la puesta de sol y hay que recogerla una hora después de la salida. La acampada libre no está permitida.</p></div></details><details><summary>¿Se puede hacer vivac en Ordesa?</summary><div><p>En el sector Ordesa no, salvo en la zona de acampada de Góriz con reserva previa. En Añisclo, Escuaín y Pineta, solo por encima de 1.650, 1.800 y 2.550 m.</p></div></details><details><summary>¿Qué diferencia hay entre vivac y acampada?</summary><div><p>El vivac es una sola noche, del atardecer al amanecer, sin dejar nada montado de día. La acampada puede durar varias noches y la tienda se queda montada.</p></div></details><details><summary>¿Qué necesito para hacer vivac?</summary><div><p>Saco de dormir para la temperatura más baja que esperes, esterilla aislante, funda de vivac o tienda ligera, frontal y, si vas a cocinar, hornillo.</p></div></details></div>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Fuentes</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p><a href=\"https://www.miteco.gob.es/es/parques-nacionales-oapn/red-parques-nacionales/parques-nacionales/picos-europa/guia-visitante/normas-recomendaciones.html\" target=\"_blank\" rel=\"noopener\">Normas de visita del Parque Nacional de Picos de Europa (MITECO)</a>, <a href=\"https://www.aragon.es/documents/d/guest/pernocta_pnomp-pdf\" target=\"_blank\" rel=\"noopener\">La pernocta en el Parque Nacional de Ordesa y Monte Perdido (Gobierno de Aragón)</a>, <a href=\"https://www.comunidad.madrid/medio-ambiente/parque-nacional-sierra-guadarrama\" target=\"_blank\" rel=\"noopener\">Parque Nacional de la Sierra de Guadarrama (Comunidad de Madrid)</a> y <a href=\"https://www.miteco.gob.es/es/parques-nacionales-oapn/red-parques-nacionales/parques-nacionales/sierra-nevada/guia-visitante/normas-recomendaciones.html\" target=\"_blank\" rel=\"noopener\">Normas de visita del Parque Nacional de Sierra Nevada (MITECO)</a>, consultadas el 29/12/2026. Las normas cambian: comprueba la del parque antes de cada viaje.</p>"
       }
     ]
   }

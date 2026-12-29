@@ -1,0 +1,70 @@
+[
+  {
+    "path": "/rutas/cicloturismo-en-andalucia",
+    "nombre": "Andalucía",
+    "guias": [
+      "/rutas/via-verde-del-aceite",
+      "/rutas/via-verde-de-la-campina",
+      "/rutas/via-verde-del-guadiato",
+      "/rutas/via-verde-de-la-sierra",
+      "/rutas/via-verde-sierra-norte-de-sevilla",
+      "/rutas/via-verde-de-lucainena",
+      "/rutas/donana-en-bicicleta",
+      "/rutas/transnevada-en-bicicleta",
+      "/rutas/transandalus-en-bicicleta"
+    ]
+  },
+  {
+    "path": "/rutas/rutas-en-bici-por-asturias",
+    "nombre": "Asturias",
+    "guias": [
+      "/rutas/senda-del-oso-en-bicicleta",
+      "/rutas/via-verde-de-fuso",
+      "/rutas/via-verde-de-la-camocha",
+      "/rutas/via-verde-del-eo",
+      "/rutas/camino-primitivo-en-bicicleta"
+    ]
+  },
+  {
+    "path": "/rutas/vias-verdes-de-girona",
+    "nombre": "Girona y Cataluña",
+    "guias": [
+      "/rutas/ruta-del-carrilet",
+      "/rutas/ruta-del-ferro-i-del-carbo",
+      "/rutas/etapas-pirinexus",
+      "/rutas/via-verde-val-de-zafan"
+    ]
+  },
+  {
+    "path": "/rutas/vias-verdes-de-navarra-y-pais-vasco",
+    "nombre": "Navarra y País Vasco",
+    "guias": [
+      "/rutas/via-verde-del-plazaola",
+      "/rutas/via-verde-del-bidasoa",
+      "/rutas/via-verde-vasco-navarro",
+      "/rutas/via-verde-del-irati",
+      "/rutas/via-verde-del-urola",
+      "/rutas/via-verde-montes-de-hierro"
+    ]
+  },
+  {
+    "path": "/rutas/vias-verdes-de-galicia",
+    "nombre": "Galicia",
+    "guias": [
+      "/rutas/via-verde-compostela-tambre",
+      "/rutas/via-verde-do-salnes",
+      "/rutas/via-verde-del-eo",
+      "/rutas/camino-portugues-en-bicicleta",
+      "/rutas/camino-de-invierno-en-bicicleta"
+    ]
+  },
+  {
+    "path": "/rutas/vias-verdes-de-murcia",
+    "nombre": "Murcia",
+    "guias": [
+      "/rutas/via-verde-del-noroeste",
+      "/rutas/via-verde-del-chicharra-cieza",
+      "/rutas/via-verde-del-chicharra-yecla"
+    ]
+  }
+]
