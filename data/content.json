@@ -1345,7 +1345,7 @@
       },
       {
         "type": "html",
-        "value": "<div class=\"bs-faq\"><details><summary>¿Qué equipo necesito para empezar en cicloturismo?</summary><div><p>La bici que tengas en buen estado, algo para llevar la carga, herramientas básicas, luces y ropa por capas. Si vas a acampar, tienda, saco y esterilla.</p></div></details><details><summary>¿Alforjas o bolsas de bikepacking?</summary><div><p>Alforjas si vas sobre todo por carretera y llevas mucha carga. Bolsas si vas por pistas y senderos o quieres ir más ligero.</p></div></details><details><summary>¿Cuánto debe pesar el equipo?</summary><div><p>Depende del viaje y de si acampas. Pesa todo antes de salir y quita lo que no usaste en tu salida de prueba.</p></div></details><details><summary>¿Hace falta una bici de cicloturismo?</summary><div><p>No para empezar. Sirve cualquier bici fuerte con buenos frenos; los anclajes para portabultos facilitan mucho llevar alforjas.</p></div></details><details><summary>¿Dónde veo los modelos que recomiendas?</summary><div><p>En material para bikepacking y en la guía de cada parte enlazada en esta página.</p></div></details></div>"
+        "value": "<div class=\"bs-faq\"><details><summary>¿Qué equipo necesito para empezar en cicloturismo?</summary><div><p>La bici que tengas en buen estado, algo para llevar la carga, herramientas básicas, luces y <a href=\"/ropa-para-cicloturismo/\">ropa por capas</a>. Si vas a acampar, tienda, saco y esterilla.</p></div></details><details><summary>¿Alforjas o bolsas de bikepacking?</summary><div><p>Alforjas si vas sobre todo por carretera y llevas mucha carga. Bolsas si vas por pistas y senderos o quieres ir más ligero.</p></div></details><details><summary>¿Cuánto debe pesar el equipo?</summary><div><p>Depende del viaje y de si acampas. Pesa todo antes de salir y quita lo que no usaste en tu salida de prueba.</p></div></details><details><summary>¿Hace falta una bici de cicloturismo?</summary><div><p>No para empezar. Sirve cualquier bici fuerte con buenos frenos; los anclajes para portabultos facilitan mucho llevar alforjas.</p></div></details><details><summary>¿Dónde veo los modelos que recomiendas?</summary><div><p>En material para bikepacking y en la guía de cada parte enlazada en esta página.</p></div></details></div>"
       },
       {
         "type": "html",
@@ -10957,7 +10957,7 @@
       },
       {
         "type": "html",
-        "value": "<ul><li>En casa, guárdalo suelto o colgado. Comprimido durante meses pierde volumen.</li><li>Después de cada noche, ábrelo y deja que se airee antes de guardarlo. La humedad del cuerpo se queda dentro.</li><li>Un saco sábana lo mantiene limpio por dentro y lo tendrás que lavar menos.</li><li>Lávalo poco y siguiendo la etiqueta: el plumón necesita un jabón especial y un secado lento.</li></ul>"
+        "value": "<ul><li>En casa, guárdalo suelto o colgado. Comprimido durante meses pierde volumen.</li><li>Después de cada noche, ábrelo y deja que se airee antes de guardarlo. La humedad del cuerpo se queda dentro.</li><li>Un <a href=\"/saco-sabana/\">saco sábana</a> lo mantiene limpio por dentro y lo tendrás que lavar menos.</li><li>Lávalo poco y siguiendo la etiqueta: el plumón necesita un jabón especial y un secado lento.</li></ul>"
       },
       {
         "type": "html",
@@ -12258,7 +12258,7 @@
       },
       {
         "type": "html",
-        "value": "<p>Hay albergues públicos y privados, hostales, hoteles y casas rurales. En los albergues públicos de Galicia las plazas se dan por orden de llegada, pero con prioridad: primero las personas con limitaciones físicas, después los peregrinos a pie, a caballo y, por último, en bici. Por eso en bici es mejor llegar tarde o reservar en un albergue privado. En temporada alta, reserva en las ciudades grandes.</p>"
+        "value": "<p>Hay <a href=\"/viajar/albergues-y-credencial-del-camino-de-santiago-en-bici/\">albergues públicos y privados</a>, hostales, hoteles y casas rurales. En los albergues públicos de Galicia las plazas se dan por orden de llegada, pero con prioridad: primero las personas con limitaciones físicas, después los peregrinos a pie, a caballo y, por último, en bici. Por eso en bici es mejor llegar tarde o reservar en un albergue privado. En temporada alta, reserva en las ciudades grandes.</p>"
       },
       {
         "type": "html",
@@ -20831,7 +20831,7 @@
       },
       {
         "type": "html",
-        "value": "<p>Llevar el mapa a la vista evita parar en cada cruce. Si ya navegas con el móvil, un soporte es lo más barato para hacerlo bien. Aquí tienes los datos de este y cuándo conviene un GPS.</p>"
+        "value": "<p>Llevar el mapa a la vista evita parar en cada cruce. Tienes los tipos de soporte comparados en la <a href=\"/soporte-movil-bicicleta/\">guía del soporte de móvil</a>. Si ya navegas con el móvil, un soporte es lo más barato para hacerlo bien. Aquí tienes los datos de este y cuándo conviene un GPS.</p>"
       },
       {
         "type": "html",
@@ -28257,7 +28257,7 @@
       },
       {
         "type": "html",
-        "value": "<div class=\"bs-caja bs-caja--aviso\"><p class=\"bs-caja-t\"><i class=\"bs-i\" data-i=\"aviso\"></i>La vibración y la cámara del móvil</p><p>Algunos fabricantes de móviles avisan de que las vibraciones fuertes pueden dañar el estabilizador de la cámara. Si ruedas mucho por pistas, Quad Lock vende un amortiguador de vibraciones. Consulta lo que dice el fabricante de tu móvil.</p></div>"
+        "value": "<div class=\"bs-caja bs-caja--aviso\"><p class=\"bs-caja-t\"><i class=\"bs-i\" data-i=\"aviso\"></i>La vibración y la cámara del móvil</p><p>Algunos fabricantes de móviles avisan de que las vibraciones fuertes pueden dañar el estabilizador de la cámara. Si ruedas mucho por pistas, Quad Lock vende un amortiguador de vibraciones. Consulta lo que dice el fabricante de tu móvil: tienes el aviso de Apple en la <a href=\"/soporte-movil-bicicleta/\">guía del soporte de móvil</a>.</p></div>"
       },
       {
         "type": "html",
@@ -30543,7 +30543,7 @@
       },
       {
         "type": "html",
-        "value": "<div class=\"bs-caja bs-caja--aviso\"><p class=\"bs-caja-t\"><i class=\"bs-i\" data-i=\"aviso\"></i>Lo que dice la norma en España</p><p>El artículo 98 del Reglamento General de Circulación pide a los ciclistas, cuando la circulación lo exija por poca luz, llevar luces y una prenda reflectante que se vea a 150 metros si circulan por vías interurbanas. Consulta la norma actual de la DGT antes de salir.</p></div>"
+        "value": "<div class=\"bs-caja bs-caja--aviso\"><p class=\"bs-caja-t\"><i class=\"bs-i\" data-i=\"aviso\"></i>Lo que dice la norma en España</p><p>El artículo 118.2 del Reglamento General de Circulación pide a los ciclistas que circulen de noche o con poca visibilidad por vías interurbanas llevar al menos un elemento luminoso o reflectante que se vea a 150 metros. Antes estaba en el artículo 98, que cambió el 1 de octubre de 2026. Tienes el resto de la ropa en la guía de <a href=\"/ropa-para-cicloturismo/\">ropa para cicloturismo</a>. Consulta la norma actual de la DGT antes de salir.</p></div>"
       },
       {
         "type": "html",
@@ -30607,7 +30607,7 @@
       },
       {
         "type": "html",
-        "value": "<div class=\"bs-caja bs-caja--consejo\"><p class=\"bs-caja-t\"><i class=\"bs-i\" data-i=\"consejo\"></i>Fuentes</p><p>Ficha de Amazon.es B08MT7TMB7 y <a href=\"https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514\" target=\"_blank\" rel=\"noopener\">Reglamento General de Circulación, artículo 98 (BOE)</a>. Consultadas el 28/12/2026. No ponemos precios porque cambian a menudo.</p></div>"
+        "value": "<div class=\"bs-caja bs-caja--consejo\"><p class=\"bs-caja-t\"><i class=\"bs-i\" data-i=\"consejo\"></i>Fuentes</p><p>Ficha de Amazon.es B08MT7TMB7 y <a href=\"https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514\" target=\"_blank\" rel=\"noopener\">Reglamento General de Circulación, artículo 118 (BOE)</a>. Consultadas el 28/12/2026. No ponemos precios porque cambian a menudo.</p></div>"
       }
     ]
   },
@@ -31839,7 +31839,7 @@
       },
       {
         "type": "html",
-        "value": "<ul><li><strong>No mirar la válvula.</strong> Comprueba que sirva para la tuya: Presta, Schrader o Dunlop.</li><li><strong>Comprar sin manómetro.</strong> En un viaje cambias de firme y de carga: saber la presión ayuda.</li><li><strong>Viajar solo con el compresor.</strong> Si se queda sin batería, no tienes con qué inflar.</li><li><strong>Elegir la más pequeña.</strong> Con cubiertas anchas, una mini bomba muy corta pide muchas emboladas.</li><li><strong>Probarla en el primer pinchazo.</strong> Úsala una vez en casa para saber cómo encaja en tu válvula.</li></ul>"
+        "value": "<ul><li><strong>No mirar la válvula.</strong> Comprueba que sirva para la tuya: Presta, Schrader o Dunlop.</li><li><strong>Comprar sin manómetro.</strong> En un viaje cambias de firme y de carga: saber la presión ayuda. Tienes cómo calcularla en la guía de la <a href=\"/presion-ruedas-bicicleta-con-carga/\">presión de las ruedas con carga</a>.</li><li><strong>Viajar solo con el compresor.</strong> Si se queda sin batería, no tienes con qué inflar.</li><li><strong>Elegir la más pequeña.</strong> Con cubiertas anchas, una mini bomba muy corta pide muchas emboladas.</li><li><strong>Probarla en el primer pinchazo.</strong> Úsala una vez en casa para saber cómo encaja en tu válvula.</li></ul>"
       },
       {
         "type": "html",
@@ -38726,6 +38726,558 @@
       {
         "type": "html",
         "value": "<p><a href=\"https://stans.com/pages/how-much-sealant\" target=\"_blank\" rel=\"noopener\">Stan's: cuánto líquido poner</a> y <a href=\"https://stans.com/pages/sealant-support\" target=\"_blank\" rel=\"noopener\">Stan's: preguntas sobre el líquido</a>, consultadas el 29/12/2026. Datos del Muc-Off y del Slime de sus fichas, citadas en sus reseñas. No hay enlaces de afiliado en esta guía.</p>"
+      }
+    ]
+  },
+  {
+    "path": "/portabicis-de-coche",
+    "title": "Portabicis de coche: de bola, de techo o de portón, y qué pide la DGT",
+    "excerpt": "Cómo elegir un portabicis de coche para llevar la bici de viaje: de bola, de techo o de portón, qué mirar antes de comprarlo, cuándo hace falta la señal V-20 y qué pasa si tapa las luces o la matrícula.",
+    "image": "/images/heroes/portabicis-de-coche.webp",
+    "date": "2026-12-29",
+    "kind": "page",
+    "blocks": [
+      {
+        "type": "html",
+        "value": "<div class=\"bs-caja bs-caja--resumen\"><p class=\"bs-caja-t\"><i class=\"bs-i\" data-i=\"resumen\"></i>La respuesta corta</p><p>Hay tres tipos: <strong>de bola</strong> (va en el enganche de remolque), <strong>de techo</strong> (va en las barras) y <strong>de portón</strong> (va con correas en la puerta trasera). Para una bici de viaje pesada o una eléctrica, el de bola es el más cómodo porque la bici va baja. Por ley, la carga no puede tapar las luces ni la matrícula, y si sobresale por detrás tiene que llevar la señal V-20.</p></div>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Llevar la bici en el coche es lo más práctico para empezar un viaje lejos de casa o volver al final. Aquí tienes cómo es cada tipo, qué mirar antes de comprar y lo que dice el Reglamento General de Circulación.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Los tres tipos de portabicis</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<table><thead><tr><th></th><th>De bola</th><th>De techo</th><th>De portón</th></tr></thead><tbody><tr><td>Dónde va</td><td>En la bola de remolque</td><td>En las barras del techo</td><td>Apoyado en la puerta trasera, con correas</td></tr><tr><td>Subir la bici</td><td>Fácil: va a la altura de la cintura</td><td>Hay que levantarla por encima del coche</td><td>A media altura</td></tr><tr><td>Bicis pesadas o eléctricas</td><td>El más indicado</td><td>Difícil de subir</td><td>Mira el peso máximo en la ficha</td></tr><tr><td>Luces y matrícula</td><td>Casi siempre las tapa: necesita placa con luces</td><td>No las tapa</td><td>Puede taparlas</td></tr><tr><td>Lo que necesitas</td><td>Bola de remolque</td><td>Barras de techo</td><td>Que tu coche lo admita</td></tr><tr><td>Pegas</td><td>Alarga el coche por detrás</td><td>Más ruido y cuidado con la altura en garajes</td><td>Apoya en la chapa y el cristal</td></tr></tbody></table>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Lo que dice la norma</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Son los artículos 14 y 15 del <a href=\"https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514\">Reglamento General de Circulación</a>. En resumen:</p>"
+      },
+      {
+        "type": "html",
+        "value": "<ul><li><strong>La carga no puede tapar</strong> las luces, la señalización luminosa ni las placas obligatorias (artículo 14.1.d). Las bicis y el portabicis cuentan como carga.</li><li><strong>Cuánto puede sobresalir.</strong> En un turismo, la carga puede salir por detrás hasta un 10 % de la longitud del coche, y un 15 % si es indivisible (artículo 15.3).</li><li><strong>La señal V-20.</strong> Si la carga sobresale por detrás, hay que poner la señal V-20 en el extremo de la carga, perpendicular al coche. Si sobresale por todo el ancho, van dos paneles, uno en cada extremo, formando una V invertida (artículo 15.6).</li><li><strong>De noche o con poca visibilidad</strong>, la carga que sobresale lleva además una luz roja (artículo 15.6).</li></ul>"
+      },
+      {
+        "type": "html",
+        "value": "<div class=\"bs-caja bs-caja--aviso\"><p class=\"bs-caja-t\"><i class=\"bs-i\" data-i=\"aviso\"></i>Si el portabicis tapa las luces o la matrícula</p><p>Como la carga no puede taparlas, necesitas una placa con las luces del coche y la matrícula repetida. Muchos portabicis de bola la llevan montada y se enchufan a la toma del enganche: mira en la ficha si trae luces y soporte para la matrícula antes de comprarlo.</p></div>"
+      },
+      {
+        "type": "html",
+        "value": "<p>La V-20 es un panel de franjas rojas y blancas reflectantes. Sus características están en el anexo XI del <a href=\"https://www.boe.es/buscar/act.php?id=BOE-A-1999-1826\">Reglamento General de Vehículos</a>.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Qué mirar antes de comprar</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<ul><li><strong>Carga vertical del enganche.</strong> Es el peso máximo que aguanta la bola. Está en la ficha técnica o el manual del coche. Súmale el portabicis y las bicis.</li><li><strong>Peso máximo por bici y en total.</strong> Una bici de viaje con portabultos o una eléctrica pesan más que una de carretera.</li><li><strong>Distancia entre ejes y ancho de rueda.</strong> Mira que quepan ruedas de 29\" o cubiertas anchas, y la bici con guardabarros.</li><li><strong>Que se incline.</strong> Así abres el maletero sin quitar las bicis.</li><li><strong>Antirrobo.</strong> Cierre del portabicis al enganche y de las bicis al portabicis.</li><li><strong>Plegable</strong>, si tienes poco sitio para guardarlo en casa.</li></ul>"
+      },
+      {
+        "type": "html",
+        "value": "<div class=\"bs-caja bs-caja--consejo\"><p class=\"bs-caja-t\"><i class=\"bs-i\" data-i=\"consejo\"></i>Antes de cargar la bici</p><p>Quita las alforjas, las bolsas, los bidones y el GPS. Pesan, se pueden soltar en marcha y añaden viento. Llévalos dentro del coche.</p></div>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Cómo cargar la bici</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<ol><li>Monta el portabicis y comprueba que no se mueve.</li><li>Pon la bici más pesada la primera, la más cercana al coche.</li><li>Sujeta el cuadro y las dos ruedas.</li><li>Comprueba que se ven las luces y la matrícula, y pon la V-20 si sobresale.</li><li>Para a los pocos kilómetros y revisa que todo sigue apretado.</li></ol>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Si vas a dejar la bici sola en el coche, lleva un buen candado: tienes varios en la <a href=\"/resenas/mejor-candado-para-viajar-en-bici/\">comparativa de candados</a>. Y si aún estás preparando el viaje, mira cómo <a href=\"/viajar-en-bicicleta/\">empezar a viajar en bicicleta</a>.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Preguntas frecuentes sobre portabicis</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<div class=\"bs-faq\"><details><summary>¿Qué portabicis es mejor para una bici eléctrica?</summary><div><p>Uno de bola: la bici va baja y no tienes que levantarla. Mira que el peso máximo por bici sea mayor que el de tu eléctrica.</p></div></details><details><summary>¿Hace falta la placa V-20 con el portabicis?</summary><div><p>Si la carga sobresale por detrás del coche, sí. Si sobresale por todo el ancho, hacen falta dos.</p></div></details><details><summary>¿Qué pasa si el portabicis tapa la matrícula?</summary><div><p>La carga no puede tapar las luces ni la matrícula. Hace falta una placa con luces y la matrícula repetida.</p></div></details><details><summary>¿Cuánto puede sobresalir la carga de un coche?</summary><div><p>Por detrás, hasta un 10 % de la longitud del coche, o un 15 % si la carga es indivisible.</p></div></details><details><summary>¿Puedo llevar la bici con las alforjas puestas?</summary><div><p>Mejor no. Quítalas y llévalas dentro: pesan, cogen viento y se pueden soltar.</p></div></details></div>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Fuentes</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p><a href=\"https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514\" target=\"_blank\" rel=\"noopener\">Reglamento General de Circulación, artículos 14 y 15 (BOE)</a> y <a href=\"https://www.boe.es/buscar/act.php?id=BOE-A-1999-1826\" target=\"_blank\" rel=\"noopener\">Reglamento General de Vehículos, anexo XI (BOE)</a>, texto consolidado consultado el 29/12/2026. No hay enlaces de afiliado en esta guía. Foto de portada: <a href=\"https://commons.wikimedia.org/wiki/File:GIG_Car_Share_car_carrying_a_bicycle.jpg\">Andrew Kvalheim</a>, CC BY-SA 4.0, Wikimedia Commons.</p>"
+      }
+    ]
+  },
+  {
+    "path": "/ropa-para-cicloturismo",
+    "title": "Ropa para cicloturismo: qué llevar en un viaje en bici, por capas y por clima",
+    "excerpt": "Qué ropa llevar en un viaje en bici: el sistema de tres capas, una lista de partida, culotte y badana, lluvia y frío, cómo lavarla en ruta y lo que pide la ley (casco y prenda reflectante).",
+    "image": "/images/content/ropa-para-cicloturismo.webp",
+    "date": "2026-12-29",
+    "kind": "page",
+    "blocks": [
+      {
+        "type": "html",
+        "value": "<div class=\"bs-caja bs-caja--resumen\"><p class=\"bs-caja-t\"><i class=\"bs-i\" data-i=\"resumen\"></i>La respuesta corta</p><p>Lleva poca ropa y que combine: una <strong>capa base</strong> que seque rápido, una <strong>capa de abrigo</strong> fina y una <strong>chaqueta impermeable</strong>. Dos culottes con badana, ropa para la tarde y lavar cada noche. En vías interurbanas, el casco es obligatorio y, de noche, también algo luminoso o reflectante que se vea a 150 metros.</p></div>"
+      },
+      {
+        "type": "html",
+        "value": "<p>En un viaje en bici la ropa va en las alforjas y cada prenda pesa. La idea es llevar pocas piezas que se pongan unas encima de otras según el tiempo, en vez de una prenda para cada situación.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>El sistema de tres capas</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<table><thead><tr><th>Capa</th><th>Para qué sirve</th><th>Qué buscar</th></tr></thead><tbody><tr><td>Base</td><td>Sacar el sudor de la piel</td><td>Camiseta técnica o de lana merina; nada de algodón para pedalear</td></tr><tr><td>Abrigo</td><td>Guardar el calor</td><td>Forro polar fino o chaqueta sintética que se comprima</td></tr><tr><td>Exterior</td><td>Parar el agua y el viento</td><td>Chaqueta impermeable y transpirable, con capucha que quepa bajo el casco</td></tr></tbody></table>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Con frío te pones las tres. Con sol, solo la base. En una bajada de puerto, la base y la chaqueta para cortar el viento.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Una lista de partida</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Es una base para un viaje de primavera a otoño. Quita o añade según el clima de tu ruta.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<ul><li><strong>2 culottes</strong> con badana, o un culotte y un pantalón corto con badana interior.</li><li><strong>2 camisetas técnicas</strong> de manga corta, y una de manga larga.</li><li><strong>1 capa de abrigo</strong> fina.</li><li><strong>1 chaqueta impermeable</strong> y, si hace frío, un pantalón impermeable.</li><li><strong>Manguitos y perneras</strong>: abrigan por la mañana y se guardan en un bolsillo.</li><li><strong>Guantes</strong> de verano y unos largos.</li><li><strong>Un tubular</strong>, como el <a href=\"/resenas/buff-original-ecostretch-opiniones/\">Buff Original</a>: cuello, gorro o cinta para el sudor.</li><li><strong>Ropa de tarde</strong>: un pantalón, una camiseta y calzado ligero.</li><li><strong>Ropa interior y calcetines</strong>: dos o tres pares que sequen rápido.</li><li><strong>Gafas</strong> para el sol, el viento y los insectos: mira las <a href=\"/resenas/uvex-sportstyle-802-v-opiniones/\">Uvex Sportstyle 802 V</a>.</li></ul>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Culotte y badana</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p>La badana es la almohadilla del culotte. Va sin ropa interior debajo, para que no haya costuras que rocen. En un viaje de muchos días, lávala cada noche y deja que se seque del todo.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Una crema para la badana ayuda a evitar rozaduras en las etapas largas: tienes una en la <a href=\"/resenas/chamois-buttr-crema-badana-opiniones/\">reseña de Chamois Butt'r</a>. Y si el sillín te molesta, mira la guía de <a href=\"/sillin-para-cicloturismo/\">sillines para cicloturismo</a>.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Lluvia, frío y calor</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<ul><li><strong>Lluvia.</strong> La chaqueta va siempre arriba de la alforja, a mano. Unos cubrezapatillas evitan llevar los pies mojados todo el día.</li><li><strong>Frío.</strong> Las manos y los pies son lo primero que se enfría. Para invierno, mira los <a href=\"/resenas/mejores-guantes-calefactables-para-bicicleta/\">guantes calefactables</a>.</li><li><strong>Calor.</strong> Manga corta clara, crema solar y algo que tape la nuca. Bebe antes de tener sed.</li><li><strong>Para dormir.</strong> Ropa seca solo para la noche, que no uses para pedalear.</li></ul>"
+      },
+      {
+        "type": "html",
+        "value": "<div class=\"bs-caja bs-caja--consejo\"><p class=\"bs-caja-t\"><i class=\"bs-i\" data-i=\"consejo\"></i>Lava cada tarde</p><p>Con dos juegos de ropa de pedalear basta: uno puesto y otro secándose. Lava en la ducha con un poco de jabón, escurre la ropa enrollada en la toalla y tiéndela. Si no se ha secado por la mañana, cuélgala de la alforja.</p></div>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Lo que pide la ley</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p>El artículo 118.2 del <a href=\"https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514\">Reglamento General de Circulación</a> dice dos cosas sobre lo que llevas puesto:</p>"
+      },
+      {
+        "type": "html",
+        "value": "<ul><li><strong>Casco</strong> homologado o certificado y bien abrochado en vías interurbanas. Los menores de 16 años, en todas las vías. Tienes uno en la <a href=\"/resenas/abus-macator-casco-opiniones/\">reseña del Abus Macator</a>.</li><li><strong>De noche o con poca visibilidad</strong>, en vía interurbana, al menos un elemento luminoso o reflectante que se vea a 150 metros, como un <a href=\"/resenas/uraqt-chaleco-reflectante-opiniones/\">chaleco reflectante</a>.</li></ul>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Y para el resto del equipo, tienes la lista completa de <a href=\"/equipo-cicloturismo/\">equipo para cicloturismo</a>.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Preguntas frecuentes sobre la ropa para cicloturismo</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<div class=\"bs-faq\"><details><summary>¿Cuánta ropa llevar en un viaje en bici?</summary><div><p>Dos juegos para pedalear, una capa de abrigo, una chaqueta impermeable y ropa para la tarde. Se lava cada noche.</p></div></details><details><summary>¿Hace falta culotte para cicloturismo?</summary><div><p>En viajes de varios días, sí: la badana evita rozaduras. Va sin ropa interior debajo.</p></div></details><details><summary>¿Algodón o ropa técnica?</summary><div><p>Para pedalear, técnica o lana merina: sacan el sudor y secan rápido. El algodón se queda mojado.</p></div></details><details><summary>¿Es obligatorio el casco en bici?</summary><div><p>En vías interurbanas, sí. Los menores de 16 años lo tienen que llevar en todas las vías.</p></div></details><details><summary>¿Es obligatorio el chaleco reflectante en bici?</summary><div><p>De noche o con poca visibilidad en vía interurbana hay que llevar algo luminoso o reflectante que se vea a 150 metros.</p></div></details></div>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Fuentes</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p><a href=\"https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514\" target=\"_blank\" rel=\"noopener\">Reglamento General de Circulación, artículo 118 (BOE)</a>, texto consolidado consultado el 29/12/2026. Los enlaces a productos van a nuestras reseñas.</p>"
+      }
+    ]
+  },
+  {
+    "path": "/soporte-movil-bicicleta",
+    "title": "Soporte de móvil para la bici: tipos, cuál aguanta en pistas y cómo cuidar la cámara",
+    "excerpt": "Cómo elegir un soporte de móvil para la bici de viaje: garra, encaje con funda o bolsa de manillar, cuál aguanta en pistas, qué dice Apple de las vibraciones y cómo hacer que la batería dure toda la etapa.",
+    "image": "/images/content/soporte-movil-bicicleta.webp",
+    "date": "2026-12-29",
+    "kind": "page",
+    "blocks": [
+      {
+        "type": "html",
+        "value": "<div class=\"bs-caja bs-caja--resumen\"><p class=\"bs-caja-t\"><i class=\"bs-i\" data-i=\"resumen\"></i>La respuesta corta</p><p>Para carretera y vías verdes vale un soporte de <strong>garra</strong>, que sujeta el móvil por las esquinas. Para pistas con baches, mejor uno de <strong>encaje con funda</strong>, que no suelta el móvil. Y si ruedas mucho por tierra, añade un amortiguador: las vibraciones fuertes pueden dañar el estabilizador de la cámara.</p></div>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Llevar el mapa a la vista evita parar en cada cruce. Un soporte es la forma más barata de navegar con el móvil, pero no todos aguantan igual un camino de piedras.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Tipos de soporte</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<table><thead><tr><th>Tipo</th><th>Cómo sujeta</th><th>Bien para</th><th>Pegas</th></tr></thead><tbody><tr><td>Garra</td><td>Cuatro esquinas, con seguro</td><td>Carretera, vías verdes, cambiar de bici</td><td>En baches fuertes puede soltar el móvil</td></tr><tr><td>Encaje con funda</td><td>Una pieza en la funda que encaja y gira</td><td>Pistas y uso diario</td><td>Necesitas su funda o un adaptador</td></tr><tr><td>Banda de silicona</td><td>Una goma alrededor del móvil</td><td>Salidas cortas</td><td>Sujeta poco y tapa la pantalla</td></tr><tr><td>Bolsa de manillar con ventana</td><td>El móvil va dentro de una bolsa</td><td>Lluvia</td><td>La pantalla se ve peor y se calienta al sol</td></tr></tbody></table>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Dos ejemplos que ya hemos reseñado</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<table><thead><tr><th></th><th>Lamicall</th><th>Quad Lock</th></tr></thead><tbody><tr><td>Tipo</td><td>Garra de cuatro esquinas</td><td>Encaje en dos pasos</td></tr><tr><td>Manillar</td><td>De 15 a 40 mm</td><td>Potencia o manillar de 25 a 40 mm</td></tr><tr><td>Móvil</td><td>De 4,7 a 6,8\" y menos de 15 mm de grosor</td><td>Con funda Quad Lock o adaptador universal</td></tr><tr><td>Mejor para</td><td>Carretera y cambiar de una bici a otra</td><td>Pistas con piedra y baches</td></tr></tbody></table>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Datos de sus fichas, recogidos en la <a href=\"/resenas/lamicall-soporte-movil-bicicleta-opiniones/\">reseña del Lamicall</a> y la <a href=\"/resenas/quad-lock-soporte-bici-opiniones/\">reseña del Quad Lock</a>.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Las vibraciones y la cámara del móvil</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Apple tiene un <a href=\"https://support.apple.com/es-es/102175\">aviso de soporte</a> sobre esto. Dice que las vibraciones de gran amplitud en ciertas frecuencias pueden estropear con el tiempo la estabilización óptica y el autoenfoque de la cámara del iPhone. Su aviso habla de <strong>motos de gran cilindrada</strong>; para motores pequeños o eléctricos, como ciclomotores y patinetes, recomienda un soporte con amortiguación.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Apple no habla de bicicletas, y una bici vibra mucho menos que una moto. Aun así, si vas a pasar semanas por pistas de tierra, un amortiguador entre el soporte y el móvil es una protección barata. Si tu móvil no es un iPhone, mira lo que dice su fabricante.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Que la batería dure toda la etapa</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<ul><li>Descarga los mapas con wifi antes de salir.</li><li>Baja el brillo y apaga la pantalla entre cruces: muchas apps avisan por voz.</li><li>Lleva una batería externa con el cable en la bolsa de cuadro, como la <a href=\"/resenas/anker-power-bank-20000-87w-opiniones/\">Anker de 20.000 mAh</a>.</li><li>Lleva el GPX también descargado: sin cobertura no podrás cargarlo.</li></ul>"
+      },
+      {
+        "type": "html",
+        "value": "<div class=\"bs-caja bs-caja--consejo\"><p class=\"bs-caja-t\"><i class=\"bs-i\" data-i=\"consejo\"></i>Móvil o GPS</p><p>Si haces etapas largas sin enchufe o vas muchos días por pistas, un GPS de bici aguanta mejor la batería y los golpes. Tienes las opciones en la <a href=\"/resenas/mejor-gps-para-bicicleta-de-viaje/\">comparativa de GPS para viajar</a>.</p></div>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Preguntas frecuentes sobre el soporte de móvil</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<div class=\"bs-faq\"><details><summary>¿Qué soporte de móvil es mejor para la bici?</summary><div><p>Para carretera, uno de garra. Para pistas, uno de encaje con funda, que no suelta el móvil en los baches.</p></div></details><details><summary>¿Las vibraciones de la bici dañan la cámara del móvil?</summary><div><p>Apple avisa de que las vibraciones fuertes pueden dañar la estabilización de la cámara, sobre todo en motos. En bici vibra menos, pero en pistas un amortiguador protege.</p></div></details><details><summary>¿Dónde se pone el soporte, en la potencia o en el manillar?</summary><div><p>Depende del modelo. En la potencia el móvil queda en el centro y deja sitio en el manillar para la bolsa delantera.</p></div></details><details><summary>¿Cómo hago que el móvil aguante todo el día?</summary><div><p>Mapas descargados, brillo bajo, pantalla apagada entre cruces y una batería externa en la bolsa de cuadro.</p></div></details></div>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Fuentes</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p><a href=\"https://support.apple.com/es-es/102175\" target=\"_blank\" rel=\"noopener\">Apple: vibraciones y cámaras del iPhone</a>, consultado el 29/12/2026. Datos de los soportes de sus fichas, citadas en sus reseñas.</p>"
+      }
+    ]
+  },
+  {
+    "path": "/saco-sabana",
+    "title": "Saco sábana: para qué sirve, de seda, algodón o térmico, y cuándo llevarlo en un viaje en bici",
+    "excerpt": "Qué es un saco sábana, para qué sirve en albergues y en la tienda, qué material elegir (seda, algodón, sintético o térmico), forma de momia o rectangular, cuánto pesa y cómo cuidarlo.",
+    "image": "/images/content/saco-sabana.webp",
+    "date": "2026-12-29",
+    "kind": "page",
+    "blocks": [
+      {
+        "type": "html",
+        "value": "<div class=\"bs-caja bs-caja--resumen\"><p class=\"bs-caja-t\"><i class=\"bs-i\" data-i=\"resumen\"></i>La respuesta corta</p><p>Un saco sábana es una funda fina que va dentro del saco de dormir o sobre la cama. Sirve para <strong>dormir limpio</strong> en albergues y hostales, para que el saco no se ensucie y para sumar <strong>algo de abrigo</strong>. Los de seda pesan muy poco; los térmicos abrigan más y pesan el doble o más.</p></div>"
+      },
+      {
+        "type": "html",
+        "value": "<p>En un viaje en bici es de lo más útil que puedes llevar por el poco sitio que ocupa. Aquí tienes los tipos, cuánto pesan y cuándo compensa cada uno.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Para qué sirve</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<ul><li><strong>Higiene</strong>: en albergues, hostales y casas donde no sabes cómo está la cama.</li><li><strong>Cuidar el saco</strong>: el sudor y la suciedad se quedan en la sábana, que se lava fácil. El saco se lava mucho menos.</li><li><strong>Un poco más de abrigo</strong> dentro del saco.</li><li><strong>Saco único</strong> en noches de mucho calor.</li></ul>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Qué material elegir</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<table><thead><tr><th>Material</th><th>Ventajas</th><th>Pegas</th><th>Para</th></tr></thead><tbody><tr><td>Seda o mezcla con seda</td><td>Muy ligera y pequeña</td><td>Abriga poco</td><td>Albergues y viajes donde cada gramo cuenta</td></tr><tr><td>Algodón</td><td>Agradable y resistente</td><td>Pesa más y tarda en secar</td><td>Viajes con alojamiento, sin prisa por secar</td></tr><tr><td>Sintético</td><td>Seca rápido</td><td>Menos agradable al tacto</td><td>Lavar a menudo en ruta</td></tr><tr><td>Térmico (Thermolite o forro polar)</td><td>Suma abrigo de verdad</td><td>Más peso y volumen</td><td>Estirar un saco de verano a primavera y otoño</td></tr></tbody></table>"
+      },
+      {
+        "type": "html",
+        "value": "<h3>Cuánto pesan: dos ejemplos</h3>"
+      },
+      {
+        "type": "html",
+        "value": "<table><thead><tr><th>Modelo</th><th>Tipo</th><th>Peso</th><th>Medidas</th></tr></thead><tbody><tr><td>Sea to Summit Silk Blend, momia</td><td>Mezcla de poliéster y seda</td><td>140 g</td><td>206 × 80 cm</td></tr><tr><td>Sea to Summit Silk Blend, rectangular con funda de almohada</td><td>Mezcla de poliéster y seda</td><td>160 g</td><td>225 × 80 cm</td></tr><tr><td>Sea to Summit Reactor Extreme</td><td>Térmico, Thermolite</td><td>304 g</td><td>216 × 80 cm</td></tr></tbody></table>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Datos de la <a href=\"https://seatosummit.eu/products/silk-blend-sleeping-bag-liner\">web de Sea to Summit</a>, consultada el 29/12/2026, y de la <a href=\"/resenas/sea-to-summit-reactor-extreme-opiniones/\">reseña del Reactor Extreme</a>. La marca no da una cifra de grados para el abrigo extra: depende del saco, la esterilla y cada persona.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Momia o rectangular</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<ul><li><strong>Momia</strong>: estrecha en los pies, como un saco de dormir. Pesa menos y encaja dentro del saco sin hacer pliegues.</li><li><strong>Rectangular</strong>: más cómoda para moverte y para usarla sola sobre una cama. Algunas traen funda para la almohada.</li></ul>"
+      },
+      {
+        "type": "html",
+        "value": "<div class=\"bs-caja bs-caja--consejo\"><p class=\"bs-caja-t\"><i class=\"bs-i\" data-i=\"consejo\"></i>En el Camino de Santiago</p><p>Los albergues públicos de la Xunta dan ropa de cama desechable. En otros albergues no siempre la hay, así que una sábana ligera resuelve la duda. Tienes las normas de los albergues en la guía de <a href=\"/viajar/albergues-y-credencial-del-camino-de-santiago-en-bici/\">albergues y credencial del Camino en bici</a>.</p></div>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Cómo cuidarlo</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<ul><li>Lávalo cuando lo necesite, como diga su etiqueta.</li><li>Sécalo al aire, a la sombra.</li><li>Por la mañana, sácalo del saco y ventílalo un rato antes de guardarlo.</li></ul>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Si vas a dormir en tienda, empieza por el saco y la esterilla: mira cómo elegir un <a href=\"/saco-de-dormir-para-bikepacking/\">saco de dormir para bikepacking</a> y la <a href=\"/esterilla-de-bikepacking-y-cicloturismo/\">esterilla</a>. Si una noche duermes al raso, tienes la guía del <a href=\"/vivac/\">vivac</a>.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Preguntas frecuentes sobre el saco sábana</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<div class=\"bs-faq\"><details><summary>¿Para qué sirve un saco sábana?</summary><div><p>Para dormir limpio en albergues y hostales, para que el saco no se ensucie y para sumar algo de abrigo.</p></div></details><details><summary>¿Saco sábana de seda o de algodón?</summary><div><p>La seda pesa mucho menos y ocupa poco. El algodón es más resistente, pero pesa más y tarda en secar.</p></div></details><details><summary>¿Cuánto abriga un saco sábana?</summary><div><p>Uno de seda, poco. Uno térmico suma más. Las marcas no dan una cifra exacta: depende del saco, la esterilla y la persona.</p></div></details><details><summary>¿Hace falta saco sábana en el Camino de Santiago?</summary><div><p>En los albergues públicos de la Xunta dan ropa de cama desechable. En otros no siempre, así que es útil llevarlo.</p></div></details><details><summary>¿Cuánto pesa un saco sábana?</summary><div><p>Un Silk Blend de Sea to Summit pesa 140 g en forma de momia. Uno térmico como el Reactor Extreme, 304 g.</p></div></details></div>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Fuentes</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p><a href=\"https://seatosummit.eu/products/silk-blend-sleeping-bag-liner\" target=\"_blank\" rel=\"noopener\">Sea to Summit: Silk Blend Sleeping Bag Liner</a> y <a href=\"https://www.caminodesantiago.gal/en/discover/the-way-at-the-present/1.4.2.-the-network-of-public-hostels\" target=\"_blank\" rel=\"noopener\">Xunta: red pública de albergues</a>, consultadas el 29/12/2026. No hay enlaces de afiliado en esta guía.</p>"
+      }
+    ]
+  },
+  {
+    "path": "/presion-ruedas-bicicleta-con-carga",
+    "title": "Presión de las ruedas de la bici con carga: cómo calcularla en un viaje",
+    "excerpt": "Cómo saber qué presión poner a las ruedas de la bici cuando viajas con alforjas: de qué depende, cómo calcularla paso a paso, cuándo subir o bajar y cada cuánto revisarla.",
+    "image": "/images/content/presion-ruedas-bicicleta-con-carga.webp",
+    "date": "2026-12-29",
+    "kind": "page",
+    "blocks": [
+      {
+        "type": "html",
+        "value": "<div class=\"bs-caja bs-caja--resumen\"><p class=\"bs-caja-t\"><i class=\"bs-i\" data-i=\"resumen\"></i>La respuesta corta</p><p>La presión depende sobre todo del <strong>peso que lleva cada rueda</strong>: el tuyo y el del equipaje. Cuanto más peso y más estrecha la cubierta, más presión. Con alforjas detrás, la rueda trasera necesita más que la delantera. Nunca salgas del rango que pone el flanco de la cubierta, y revísala con manómetro: el dedo no sirve.</p></div>"
+      },
+      {
+        "type": "html",
+        "value": "<p>No hay una cifra que valga para todos. Lo que sí hay es un método para encontrar la tuya, y las señales que te dicen si te has quedado corto o te has pasado.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>De qué depende la presión</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Según <a href=\"https://www.schwalbe.com/en/technology-faq/tire-pressure/\">Schwalbe</a>, la presión correcta depende sobre todo de la carga sobre la rueda, que es el peso del ciclista y del equipaje. El peso de la bici influye poco. Además:</p>"
+      },
+      {
+        "type": "html",
+        "value": "<ul><li><strong>Cubierta más estrecha y más carga</strong>: más presión.</li><li><strong>Cubierta más ancha</strong>: menos presión para el mismo confort.</li><li><strong>Asfalto liso</strong>: con más presión rueda mejor y pincha menos.</li><li><strong>Pista y piedra</strong>: con menos presión absorbe mejor los golpes y agarra más.</li><li><strong>Tubeless</strong>: suele ir con algo menos de presión que con cámara.</li></ul>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Cómo calcular tu presión, paso a paso</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<ol><li>Pésate con la ropa de pedalear. Pesa también la bici con todas las bolsas cargadas, por ejemplo con una báscula de baño.</li><li>Mira el rango de presión que pone el flanco de la cubierta: es el mínimo y el máximo que no debes pasar.</li><li>Usa una calculadora como la de <a href=\"https://axs.sram.com/guides/tire/pressure\">SRAM</a>: pide tu peso, el de la bici, el ancho de la cubierta y el tipo de llanta, y da una presión delante y otra detrás. Mete en el peso de la bici también el equipaje.</li><li>Haz una salida con la bici cargada y ajusta unas décimas de bar.</li></ol>"
+      },
+      {
+        "type": "html",
+        "value": "<div class=\"bs-caja bs-caja--aviso\"><p class=\"bs-caja-t\"><i class=\"bs-i\" data-i=\"aviso\"></i>Llantas sin gancho (hookless)</p><p>Si tus llantas son hookless, tienen una presión máxima más baja que las normales. Mira la de tu llanta y tu cubierta. <a href=\"https://www.giant-bicycles.com/es/tire-pressure\">Giant</a> recuerda además que la presión máxima de la cubierta no es la recomendada: es un límite.</p></div>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Señales de que la presión no es la buena</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<table><thead><tr><th>Lo que notas</th><th>Qué pasa</th><th>Qué hacer</th></tr></thead><tbody><tr><td>Notas la llanta contra el suelo en un bache</td><td>Presión muy baja</td><td>Sube presión enseguida: puedes pinchar o dañar la llanta</td></tr><tr><td>La cubierta se aplasta mucho con tu peso</td><td>Presión baja</td><td>Sube unas décimas</td></tr><tr><td>La bici rebota y resbala en pista</td><td>Presión alta para ese terreno</td><td>Baja unas décimas, sin pasar del mínimo</td></tr><tr><td>Grietas en los flancos</td><td>Muchos kilómetros con poca presión</td><td>Revisa la cubierta y cámbiala si están hondas</td></tr></tbody></table>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Cada cuánto revisarla</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Schwalbe aconseja revisarla <strong>al menos una vez al mes</strong>, y considera normal perder <strong>1 bar al mes</strong>. Con cámaras de látex, antes de cada salida. En un viaje cargado, mejor cada pocos días.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Usa un manómetro: según Schwalbe, a partir de unos 2 bar todas las cubiertas parecen duras al apretarlas con el dedo.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Una bomba con manómetro te lo pone fácil. Tienes las opciones en la <a href=\"/resenas/mejor-bomba-para-viajar-en-bici/\">comparativa de bombas para viajar</a>, y si vas tubeless, mira también la guía del <a href=\"/tubeless-para-viajar-en-bici/\">tubeless para viajar</a>.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Preguntas frecuentes sobre la presión con carga</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<div class=\"bs-faq\"><details><summary>¿Qué presión llevar en la bici con alforjas?</summary><div><p>Depende de tu peso, el del equipaje y el ancho de la cubierta. Calcúlala con tu peso total y ajústala en una salida, sin salir del rango del flanco.</p></div></details><details><summary>¿La rueda trasera lleva más presión que la delantera?</summary><div><p>Si llevas el peso detrás, sí: la trasera carga más. Las calculadoras dan una presión para cada rueda.</p></div></details><details><summary>¿Cada cuánto hay que revisar la presión?</summary><div><p>Schwalbe aconseja al menos una vez al mes. En un viaje cargado, mejor cada pocos días.</p></div></details><details><summary>¿Se puede inflar al máximo para pinchar menos?</summary><div><p>No es lo mejor: la máxima es un límite, no la presión recomendada. En pista, demasiada presión hace que la bici rebote y agarre menos.</p></div></details></div>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Fuentes</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p><a href=\"https://www.schwalbe.com/en/technology-faq/tire-pressure/\" target=\"_blank\" rel=\"noopener\">Schwalbe: presión de inflado</a>, <a href=\"https://axs.sram.com/guides/tire/pressure\" target=\"_blank\" rel=\"noopener\">SRAM: calculadora de presión</a> y <a href=\"https://www.giant-bicycles.com/es/tire-pressure\" target=\"_blank\" rel=\"noopener\">Giant: recomendaciones de presión</a>, consultadas el 29/12/2026. No hay enlaces de afiliado en esta guía.</p>"
+      }
+    ]
+  },
+  {
+    "path": "/viajar/albergues-y-credencial-del-camino-de-santiago-en-bici",
+    "title": "Albergues, campings y credencial del Camino de Santiago en bici: normas para ciclistas",
+    "excerpt": "Qué necesitas saber para dormir en el Camino de Santiago en bici: dónde conseguir la credencial, cómo sellarla para la Compostela, las normas de los albergues públicos para ciclistas, los albergues privados y los campings.",
+    "image": "/images/heroes/viajar-albergues-y-credencial-del-camino-de-santiago-en-bici.webp",
+    "date": "2026-12-29",
+    "kind": "article",
+    "blocks": [
+      {
+        "type": "html",
+        "value": "<div class=\"bs-caja bs-caja--resumen\"><p class=\"bs-caja-t\"><i class=\"bs-i\" data-i=\"resumen\"></i>La respuesta corta</p><p>Necesitas la <strong>credencial del peregrino</strong> para dormir en los albergues y para pedir la Compostela. En bici hay que hacer al menos los <strong>últimos 200 km</strong> con <strong>dos sellos al día</strong>. En los albergues públicos de Galicia, quienes van en bici entran después de quienes van a pie y a caballo, y no se puede reservar.</p></div>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Hice el <a href=\"/rutas/camino-frances-en-bicicleta/\">Camino Francés</a> en mi primer viaje en bici, en 2017, desde Pamplona y durmiendo en albergues. Aquí tienes las normas que afectan a quien va en bici, con lo que dicen la Oficina del Peregrino y la Xunta.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>La credencial del peregrino</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Es el documento donde vas poniendo los sellos. Tiene dos usos, según la <a href=\"https://oficinadelperegrino.com/en/pilgrimage/the-credencial/\">Oficina del Peregrino</a>: dormir en los albergues del Camino y pedir la Compostela al llegar a Santiago.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h3>Dónde conseguirla</h3>"
+      },
+      {
+        "type": "html",
+        "value": "<ul><li>En persona, en la Oficina del Peregrino de Santiago.</li><li>En parroquias, asociaciones de Amigos del Camino, cofradías y algunos albergues autorizados por la Catedral.</li><li>Fuera de España, en asociaciones autorizadas: la Oficina tiene un mapa con los puntos.</li></ul>"
+      },
+      {
+        "type": "html",
+        "value": "<p>La Oficina solo acepta su credencial oficial o la de una entidad autorizada. Tiene también una app para Android e iOS, y los puntos de sellado pueden pasar su sello a esa app.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<div class=\"bs-caja bs-caja--aviso\"><p class=\"bs-caja-t\"><i class=\"bs-i\" data-i=\"aviso\"></i>Grupos en bici</p><p>Las instrucciones de la propia credencial piden a los grupos organizados con coche de apoyo o en bici que busquen otro alojamiento y dejen los albergues de peregrinos a quien va solo. Si vais varios en grupo, mira albergues privados, hostales o campings.</p></div>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>La Compostela en bici: 200 km y dos sellos al día</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Según la <a href=\"https://oficinadelperegrino.com/en/pilgrimage/the-compostela/\">Oficina del Peregrino</a>, en bici hay que recorrer al menos los <strong>últimos 200 km</strong>, con las mismas condiciones que a pie:</p>"
+      },
+      {
+        "type": "html",
+        "value": "<ul><li>Kilómetros seguidos por la misma ruta reconocida, terminando en la Catedral de Santiago.</li><li><strong>Al menos dos sellos al día</strong> en esos 200 km, según sus <a href=\"https://oficinadelperegrino.com/en/faqs/\">preguntas frecuentes</a>. Te los ponen en albergues, iglesias, bares, hoteles y ayuntamientos.</li><li>Puedes hacerlo por etapas, en orden. Si solo haces los 200 km justos, sella al empezar y al terminar cada etapa, con la fecha.</li><li>La Compostela se da a quien hace el Camino por motivos religiosos o espirituales. Si no, la Oficina tiene un certificado de distancia.</li></ul>"
+      },
+      {
+        "type": "html",
+        "value": "<h3>Desde dónde salir para tener 200 km</h3>"
+      },
+      {
+        "type": "html",
+        "value": "<table><thead><tr><th>Camino</th><th>Ciudad de etapa</th><th>Distancia a Santiago</th></tr></thead><tbody><tr><td><a href=\"/rutas/camino-frances-en-bicicleta/\">Francés</a></td><td>Ponferrada</td><td>203,6 km</td></tr><tr><td><a href=\"/rutas/camino-portugues-en-bicicleta/\">Portugués por el interior</a></td><td>Vilarinho</td><td>214,9 km</td></tr><tr><td><a href=\"/rutas/camino-del-norte-en-bicicleta/\">Del Norte</a></td><td>La Caridad</td><td>214,2 km</td></tr></tbody></table>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Distancias de nuestras guías, sumando etapas a pie. Tienes también el <a href=\"/rutas/camino-primitivo-en-bicicleta/\">Primitivo</a>, el <a href=\"/rutas/camino-de-invierno-en-bicicleta/\">de Invierno</a> y todos los caminos en la guía del <a href=\"/viajar/camino-de-santiago-en-bicicleta/\">Camino de Santiago en bicicleta</a>.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Los albergues públicos de Galicia</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p>La Xunta tiene una <a href=\"https://www.caminodesantiago.gal/en/discover/the-way-at-the-present/1.4.2.-the-network-of-public-hostels\">red pública</a> de 76 albergues con más de 3.000 plazas. Sus normas:</p>"
+      },
+      {
+        "type": "html",
+        "value": "<table><thead><tr><th>Norma</th><th>Qué dice</th></tr></thead><tbody><tr><td>Orden de prioridad</td><td>1. Peregrinos con limitaciones físicas. 2. A pie. 3. A caballo. 4. En bici. 5. Con coche de apoyo</td></tr><tr><td>Reservas</td><td>No se admiten: las plazas se dan al llegar</td></tr><tr><td>Estancia</td><td>Una noche, salvo enfermedad o fuerza mayor</td></tr><tr><td>Horario</td><td>Abren a las 13:00 y cierran a las 22:00. Luces apagadas a las 22:30</td></tr><tr><td>Salida</td><td>Antes de las 8:00, dejando el sitio limpio</td></tr><tr><td>Servicios</td><td>Literas con ropa de cama desechable, cocina (sin menaje asegurado) y ducha caliente</td></tr><tr><td>Pertenencias</td><td>El albergue no se hace responsable de lo que dejes dentro ni fuera</td></tr></tbody></table>"
+      },
+      {
+        "type": "html",
+        "value": "<div class=\"bs-caja bs-caja--consejo\"><p class=\"bs-caja-t\"><i class=\"bs-i\" data-i=\"consejo\"></i>Si vas en bici</p><p>Como entras después de quienes van a pie, llega por la tarde o ten pensado otro sitio. Y lleva un candado para la bici, porque el albergue no responde de ella: tienes opciones en la <a href=\"/resenas/mejor-candado-para-viajar-en-bici/\">comparativa de candados</a>.</p></div>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Albergues privados y municipales</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Fuera de la red de la Xunta, cada albergue pone sus normas. Algunos admiten reservas, que es lo más cómodo si vas en bici. Al llegar, pregunta:</p>"
+      },
+      {
+        "type": "html",
+        "value": "<ul><li>Dónde se guarda la bici y si el sitio se cierra por la noche.</li><li>Si hay un sitio para lavarla o una manguera.</li><li>A qué hora cierra la puerta y a qué hora hay que salir.</li><li>Si dan sábanas o tienes que llevar las tuyas.</li></ul>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Para esto último, un <a href=\"/saco-sabana/\">saco sábana</a> pesa muy poco y te sirve en cualquier albergue.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Campings y acampada</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p>En el Camino también hay campings, y en bici es fácil llegar a ellos aunque estén fuera del pueblo. La acampada libre depende de cada comunidad y cada municipio: mira la guía de <a href=\"/acampada-libre/\">acampada libre</a> y la del <a href=\"/vivac/\">vivac</a> antes de dormir fuera de un camping.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Preguntas frecuentes sobre albergues y credencial en bici</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<div class=\"bs-faq\"><details><summary>¿Se puede dormir en los albergues del Camino yendo en bici?</summary><div><p>Sí. En los públicos de Galicia entras después de quienes van a pie y a caballo, y no se puede reservar.</p></div></details><details><summary>¿Dónde se consigue la credencial del peregrino?</summary><div><p>En la Oficina del Peregrino de Santiago, en parroquias, asociaciones de Amigos del Camino y albergues autorizados.</p></div></details><details><summary>¿Cuántos kilómetros hay que hacer en bici para la Compostela?</summary><div><p>Los últimos 200 km, con al menos dos sellos al día en la credencial.</p></div></details><details><summary>¿Se pueden reservar los albergues públicos de la Xunta?</summary><div><p>No. Las plazas se dan al llegar, por orden de prioridad.</p></div></details><details><summary>¿Cuántas noches se puede estar en un albergue público?</summary><div><p>Una noche, salvo enfermedad o fuerza mayor.</p></div></details><details><summary>¿Pueden dormir en albergues los grupos en bici?</summary><div><p>La credencial pide a los grupos organizados en bici o con coche de apoyo que busquen otro alojamiento.</p></div></details></div>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Fuentes</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p><a href=\"https://oficinadelperegrino.com/en/pilgrimage/the-compostela/\" target=\"_blank\" rel=\"noopener\">Oficina del Peregrino: la Compostela</a>, <a href=\"https://oficinadelperegrino.com/en/pilgrimage/the-credencial/\" target=\"_blank\" rel=\"noopener\">la Credencial</a> y <a href=\"https://oficinadelperegrino.com/en/faqs/\" target=\"_blank\" rel=\"noopener\">preguntas frecuentes</a>; <a href=\"https://www.caminodesantiago.gal/en/discover/the-way-at-the-present/1.4.2.-the-network-of-public-hostels\" target=\"_blank\" rel=\"noopener\">Xunta: red pública de albergues</a>. Consultadas el 29/12/2026. Las normas pueden cambiar: confírmalas antes de salir. Foto de portada: <a href=\"https://commons.wikimedia.org/wiki/File:Albergue_do_Cebreiro,_Pedrafita_do_Cebreiro.jpg\">amaianos</a>, CC BY 2.0, Wikimedia Commons.</p>"
       }
     ]
   }
