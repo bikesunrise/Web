@@ -205,9 +205,9 @@
  },
  "/rutas/senda-del-oso-en-bicicleta": {
   "src": "/images/heroes/rutas-senda-del-oso-en-bicicleta.webp",
-  "credito": "Carmenmoran · CC BY 4.0 · Wikimedia Commons",
-  "enlace": "https://commons.wikimedia.org/wiki/File:Proaza_(Proaza,_Asturias).jpg",
-  "alt": "Proaza (Proaza, Asturias)"
+  "credito": "Sammy pompon · CC BY-SA 4.0 · Wikimedia Commons",
+  "enlace": "https://commons.wikimedia.org/wiki/File:Senda_del_Oso_Lago_de_Valdemurio.jpg",
+  "alt": "Pasarela de la Senda del Oso junto al lago de Valdemurio"
  },
  "/rutas/transpirenaica-en-bicicleta": {
   "src": "/images/heroes/rutas-transpirenaica-en-bicicleta.webp",
@@ -229,9 +229,9 @@
  },
  "/rutas/via-verde-ojos-negros": {
   "src": "/images/heroes/rutas-via-verde-ojos-negros.webp",
-  "credito": "Joanbanjo · CC BY-SA 4.0 · Wikimedia Commons",
-  "enlace": "https://commons.wikimedia.org/wiki/File:Vista_de_la_cascada_del_Brazal,_salt_de_la_Novia.JPG",
-  "alt": "Vista de la cascada del Brazal, salt de la Novia."
+  "credito": "Pacopac · CC BY-SA 4.0 · Wikimedia Commons",
+  "enlace": "https://commons.wikimedia.org/wiki/File:2020-08-09_Via_Verda_d%27Ojos_Negros_10.jpg",
+  "alt": "Ciclistas con alforjas por la Vía Verde de Ojos Negros"
  },
  "/rutas/via-verde-santander-mediterraneo": {
   "src": "/images/heroes/rutas-via-verde-santander-mediterraneo.webp",
@@ -325,9 +325,9 @@
  },
  "/rutas/ruta-del-carrilet": {
   "src": "/images/heroes/rutas-ruta-del-carrilet.webp",
-  "credito": "Alberto-g-rovi · CC BY 3.0 · Wikimedia Commons",
-  "enlace": "https://commons.wikimedia.org/wiki/File:Globos_aerostaticos-la_garrotxa-2011_(6).JPG",
-  "alt": "la garrotxa-cataluña"
+  "credito": "Peremagria · CC BY-SA 3.0 · Wikimedia Commons",
+  "enlace": "https://commons.wikimedia.org/wiki/File:Via_verde_Girona-Olot.JPG",
+  "alt": "Ciclista cruzando una pasarela de la vía verde del Carrilet entre Girona y Olot"
  },
  "/seguros/mejor-seguro-de-viaje-para-europa": {
   "src": "/images/heroes/seguros-mejor-seguro-de-viaje-para-europa.webp",
@@ -547,15 +547,15 @@
  },
  "/rutas/via-verde-montes-de-hierro": {
   "src": "/images/heroes/rutas-via-verde-montes-de-hierro.webp",
-  "credito": "Etxaburu (Etxaburu (talk)) · CC BY 3.0 · Wikimedia Commons",
-  "enlace": "https://commons.wikimedia.org/wiki/File:Itsaslur_Kobaron_Muskiz_01.jpeg",
-  "alt": "Área de descanso de la vía verde de Itsaslur en Kobaron (Muskiz), final de la Vía Verde de los Montes de Hierro"
+  "credito": "DivulgacionCCNN · CC BY-SA 4.0 · Wikimedia Commons",
+  "enlace": "https://commons.wikimedia.org/wiki/File:Camino_natural_v%C3%ADa_verde_Montes_de_Hierro_27_006.jpg",
+  "alt": "Túnel de la Vía Verde de los Montes de Hierro entre árboles"
  },
  "/rutas/via-verde-del-maigmo": {
   "src": "/images/heroes/rutas-via-verde-del-maigmo.webp",
-  "credito": "Jesús Alenda · CC BY 2.0 · Wikimedia Commons",
-  "enlace": "https://commons.wikimedia.org/wiki/File:El_Maigm%C3%B3_(26112093673).jpg",
-  "alt": "La sierra del Maigmó, en el interior de Alicante"
+  "credito": "RayRMC · CC BY-SA 4.0 · Wikimedia Commons",
+  "enlace": "https://commons.wikimedia.org/wiki/File:Maigmo_viaducto.jpg",
+  "alt": "Viaducto de la Vía Verde del Maigmó, en Alicante"
  },
  "/rutas/via-verde-sierra-norte-de-sevilla": {
   "src": "/images/heroes/rutas-via-verde-sierra-norte-de-sevilla.webp",
@@ -682,5 +682,41 @@
   "credito": "19Tarrestnom65 · CC BY-SA 4.0 · Wikimedia Commons",
   "enlace": "https://commons.wikimedia.org/wiki/File:S%C3%A8quia_Comuna_Gandia-Oliva_02.jpg",
   "alt": "Acequia Comuna de Gandia y Oliva junto a un camino entre naranjos"
+ },
+ "/rutas/via-xurra": {
+  "src": "/images/heroes/rutas-via-xurra.webp",
+  "credito": "Pacopac · CC BY-SA 4.0 · Wikimedia Commons",
+  "enlace": "https://commons.wikimedia.org/wiki/File:2020-02-07_Ciclistes_per_la_Via_Xurra_a_Alm%C3%A0ssera.jpg",
+  "alt": "Ciclistas por el carril rojo de la Vía Xurra entre campos de huerta, en Almàssera"
+ },
+ "/rutas/via-verde-manacor-arta": {
+  "src": "/images/heroes/rutas-via-verde-manacor-arta.webp",
+  "credito": "Steffen Mokosch · CC BY-SA 4.0 · Wikimedia Commons",
+  "enlace": "https://commons.wikimedia.org/wiki/File:Via_Verde_Manacor-Arta_tunnel_Son_Servera_to_Son_Carrio.jpg",
+  "alt": "Túnel de la Vía Verde Manacor–Artà entre Son Servera y Son Carrió, en Mallorca"
+ },
+ "/rutas/via-verde-do-salnes": {
+  "src": "/images/heroes/rutas-via-verde-do-salnes.webp",
+  "credito": "Lameiro · CC BY-SA 4.0 · Wikimedia Commons",
+  "enlace": "https://commons.wikimedia.org/wiki/File:V%C3%ADa_Verde_do_Saln%C3%A9s_02-04b,_comezo.jpg",
+  "alt": "Comienzo de la Vía Verde do Salnés, con su señal, entre árboles"
+ },
+ "/rutas/ruta-del-ferro-i-del-carbo": {
+  "src": "/images/heroes/rutas-ruta-del-ferro-i-del-carbo.webp",
+  "credito": "Joandrés · CC BY-SA 4.0 · Wikimedia Commons",
+  "enlace": "https://commons.wikimedia.org/wiki/File:Pont_de_Rodonella_sobre_la_Ruta_del_Ferro_i_del_Carb%C3%B3,_Sant_Joan_de_les_Abadesses.jpg",
+  "alt": "Puente de Rodonella sobre la Ruta del Ferro i del Carbó, en Sant Joan de les Abadesses"
+ },
+ "/rutas/via-verde-del-guadiato": {
+  "src": "/images/heroes/rutas-via-verde-del-guadiato.webp",
+  "credito": "ZaiPodenca · CC BY-SA 4.0 · Wikimedia Commons",
+  "enlace": "https://commons.wikimedia.org/wiki/File:Area_descanso_CN_Guadiato.jpg",
+  "alt": "Área de descanso del Camino Natural del Guadiato, junto a la vía verde de tierra"
+ },
+ "/rutas/via-verde-de-la-campina": {
+  "src": "/images/heroes/rutas-via-verde-de-la-campina.webp",
+  "credito": "Jordi Tatay · Public domain · Wikimedia Commons",
+  "enlace": "https://commons.wikimedia.org/wiki/File:V%C3%ADa_verde_de_la_Campi%C3%B1a.jpg",
+  "alt": "Ciclista con alforjas por la Vía Verde de la Campiña, entre campos de cereal"
  }
 }

@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="Bikesunrise" xmlns="http://www.topografix.com/GPX/1/1">
+  <metadata>
+    <name>Vía Verde do Salnés en bicicleta: de Vilagarcía a Portas por el río Umia</name>
+    <desc>Traza de OpenStreetMap (© colaboradores de OpenStreetMap, ODbL). Altitudes: EU-DEM vía OpenTopoData. Bikesunrise.</desc>
+    <copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+  </metadata>
+  <trk><name>Vía Verde do Salnés en bicicleta: de Vilagarcía a Portas por el río Umia</name><trkseg>
+      <trkpt lat="42.58496" lon="-8.73602"><ele>64</ele></trkpt>
+      <trkpt lat="42.58307" lon="-8.73613"><ele>64</ele></trkpt>
+      <trkpt lat="42.58122" lon="-8.7369"><ele>65</ele></trkpt>
+      <trkpt lat="42.57914" lon="-8.73675"><ele>69</ele></trkpt>
+      <trkpt lat="42.57788" lon="-8.73506"><ele>72</ele></trkpt>
+      <trkpt lat="42.57703" lon="-8.73274"><ele>77</ele></trkpt>
+      <trkpt lat="42.5762" lon="-8.73037"><ele>84</ele></trkpt>
+      <trkpt lat="42.57608" lon="-8.72748"><ele>90</ele></trkpt>
+      <trkpt lat="42.57643" lon="-8.72469"><ele>91</ele></trkpt>
+      <trkpt lat="42.57687" lon="-8.72206"><ele>89</ele></trkpt>
+      <trkpt lat="42.57794" lon="-8.7199"><ele>85</ele></trkpt>
+      <trkpt lat="42.57888" lon="-8.71775"><ele>78</ele></trkpt>
+      <trkpt lat="42.57866" lon="-8.71458"><ele>73</ele></trkpt>
+      <trkpt lat="42.57878" lon="-8.71174"><ele>69</ele></trkpt>
+      <trkpt lat="42.57965" lon="-8.70884"><ele>67</ele></trkpt>
+      <trkpt lat="42.58039" lon="-8.70644"><ele>62</ele></trkpt>
+      <trkpt lat="42.58174" lon="-8.70441"><ele>58</ele></trkpt>
+      <trkpt lat="42.58372" lon="-8.70167"><ele>53</ele></trkpt>
+      <trkpt lat="42.58518" lon="-8.70006"><ele>47</ele></trkpt>
+      <trkpt lat="42.58632" lon="-8.69796"><ele>41</ele></trkpt>
+      <trkpt lat="42.5866" lon="-8.69551"><ele>37</ele></trkpt>
+      <trkpt lat="42.58739" lon="-8.69304"><ele>32</ele></trkpt>
+      <trkpt lat="42.58849" lon="-8.69086"><ele>29</ele></trkpt>
+      <trkpt lat="42.58878" lon="-8.68819"><ele>29</ele></trkpt>
+      <trkpt lat="42.58754" lon="-8.68582"><ele>32</ele></trkpt>
+      <trkpt lat="42.58623" lon="-8.68403"><ele>35</ele></trkpt>
+      <trkpt lat="42.5859" lon="-8.68143"><ele>39</ele></trkpt>
+      <trkpt lat="42.58604" lon="-8.6788"><ele>41</ele></trkpt>
+      <trkpt lat="42.58741" lon="-8.67689"><ele>41</ele></trkpt>
+      <trkpt lat="42.58934" lon="-8.67576"><ele>37</ele></trkpt>
+      <trkpt lat="42.59157" lon="-8.67271"><ele>36</ele></trkpt>
+      <trkpt lat="42.59265" lon="-8.66999"><ele>38</ele></trkpt>
+      <trkpt lat="42.59276" lon="-8.66747"><ele>42</ele></trkpt>
+      <trkpt lat="42.59286" lon="-8.66482"><ele>44</ele></trkpt>
+      <trkpt lat="42.59322" lon="-8.66192"><ele>42</ele></trkpt>
+      <trkpt lat="42.59312" lon="-8.65947"><ele>40</ele></trkpt>
+      <trkpt lat="42.59324" lon="-8.65687"><ele>35</ele></trkpt>
+      <trkpt lat="42.59231" lon="-8.65467"><ele>28</ele></trkpt>
+      <trkpt lat="42.59075" lon="-8.65496"><ele>24</ele></trkpt>
+      <trkpt lat="42.58755" lon="-8.65683"><ele>24</ele></trkpt>
+  </trkseg></trk>
+</gpx>

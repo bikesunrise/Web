@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="Bikesunrise" xmlns="http://www.topografix.com/GPX/1/1">
+  <metadata>
+    <name>Ruta del Ferro i del Carbó en bicicleta: de Ripoll a Sant Joan de les Abadesses</name>
+    <desc>Traza de OpenStreetMap (© colaboradores de OpenStreetMap, ODbL). Altitudes: EU-DEM vía OpenTopoData. Bikesunrise.</desc>
+    <copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+  </metadata>
+  <trk><name>Ruta del Ferro i del Carbó en bicicleta: de Ripoll a Sant Joan de les Abadesses</name><trkseg>
+      <trkpt lat="42.20159" lon="2.19301"><ele>692</ele></trkpt>
+      <trkpt lat="42.20318" lon="2.19429"><ele>694</ele></trkpt>
+      <trkpt lat="42.20402" lon="2.1964"><ele>695</ele></trkpt>
+      <trkpt lat="42.20532" lon="2.19815"><ele>697</ele></trkpt>
+      <trkpt lat="42.20663" lon="2.20056"><ele>700</ele></trkpt>
+      <trkpt lat="42.20766" lon="2.20213"><ele>702</ele></trkpt>
+      <trkpt lat="42.20875" lon="2.20409"><ele>706</ele></trkpt>
+      <trkpt lat="42.20996" lon="2.20564"><ele>709</ele></trkpt>
+      <trkpt lat="42.21207" lon="2.20726"><ele>711</ele></trkpt>
+      <trkpt lat="42.21414" lon="2.20866"><ele>711</ele></trkpt>
+      <trkpt lat="42.21591" lon="2.2105"><ele>712</ele></trkpt>
+      <trkpt lat="42.21679" lon="2.21268"><ele>711</ele></trkpt>
+      <trkpt lat="42.21762" lon="2.21501"><ele>713</ele></trkpt>
+      <trkpt lat="42.21828" lon="2.21747"><ele>715</ele></trkpt>
+      <trkpt lat="42.21813" lon="2.2201"><ele>719</ele></trkpt>
+      <trkpt lat="42.21685" lon="2.22346"><ele>721</ele></trkpt>
+      <trkpt lat="42.21591" lon="2.22592"><ele>724</ele></trkpt>
+      <trkpt lat="42.21558" lon="2.22831"><ele>725</ele></trkpt>
+      <trkpt lat="42.21579" lon="2.23157"><ele>727</ele></trkpt>
+      <trkpt lat="42.21682" lon="2.23383"><ele>727</ele></trkpt>
+      <trkpt lat="42.21816" lon="2.23697"><ele>729</ele></trkpt>
+      <trkpt lat="42.21948" lon="2.23882"><ele>732</ele></trkpt>
+      <trkpt lat="42.22122" lon="2.24025"><ele>737</ele></trkpt>
+      <trkpt lat="42.22262" lon="2.24205"><ele>741</ele></trkpt>
+      <trkpt lat="42.22366" lon="2.24455"><ele>746</ele></trkpt>
+      <trkpt lat="42.22489" lon="2.24763"><ele>751</ele></trkpt>
+      <trkpt lat="42.22638" lon="2.25131"><ele>757</ele></trkpt>
+      <trkpt lat="42.22725" lon="2.25509"><ele>758</ele></trkpt>
+      <trkpt lat="42.22788" lon="2.25885"><ele>763</ele></trkpt>
+      <trkpt lat="42.22828" lon="2.2618"><ele>766</ele></trkpt>
+      <trkpt lat="42.22865" lon="2.2652"><ele>770</ele></trkpt>
+      <trkpt lat="42.22903" lon="2.26803"><ele>772</ele></trkpt>
+      <trkpt lat="42.2306" lon="2.27122"><ele>779</ele></trkpt>
+      <trkpt lat="42.23209" lon="2.27396"><ele>782</ele></trkpt>
+      <trkpt lat="42.23332" lon="2.27625"><ele>788</ele></trkpt>
+      <trkpt lat="42.23452" lon="2.27849"><ele>792</ele></trkpt>
+      <trkpt lat="42.23566" lon="2.2805"><ele>798</ele></trkpt>
+      <trkpt lat="42.23694" lon="2.28268"><ele>802</ele></trkpt>
+      <trkpt lat="42.23816" lon="2.28473"><ele>804</ele></trkpt>
+      <trkpt lat="42.23936" lon="2.28674"><ele>809</ele></trkpt>
+      <trkpt lat="42.24101" lon="2.28795"><ele>815</ele></trkpt>
+      <trkpt lat="42.24347" lon="2.28819"><ele>821</ele></trkpt>
+      <trkpt lat="42.2459" lon="2.28914"><ele>827</ele></trkpt>
+      <trkpt lat="42.2478" lon="2.28977"><ele>838</ele></trkpt>
+      <trkpt lat="42.25053" lon="2.28936"><ele>848</ele></trkpt>
+      <trkpt lat="42.25221" lon="2.28859"><ele>853</ele></trkpt>
+      <trkpt lat="42.25404" lon="2.28811"><ele>858</ele></trkpt>
+  </trkseg></trk>
+</gpx>

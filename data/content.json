@@ -7767,7 +7767,7 @@
   },
   {
     "path": "/rutas/mejores-rutas-en-espana-para-cicloturismo",
-    "title": "Rutas de cicloturismo en España: 52 guías con mapa y etapas",
+    "title": "Rutas de cicloturismo en España: 58 guías con mapa y etapas",
     "excerpt": "Las mejores rutas de cicloturismo en España con guía propia: vías verdes para empezar y rutas de varios días como el Camino de Santiago, la Vía de la Plata, el Camino del Cid, la Transpirenaica o Montañas Vacías.",
     "image": "/images/content/1f9890c8041b315b.jpg",
     "date": "2026-12-26",
@@ -7787,11 +7787,11 @@
       },
       {
         "type": "html",
-        "value": "<h2>Las 52 rutas de un vistazo</h2>"
+        "value": "<h2>Las 58 rutas de un vistazo</h2>"
       },
       {
         "type": "html",
-        "value": "<table><thead><tr><th>Ruta</th><th>Distancia</th><th>Tipo</th><th>Plan de la guía</th></tr></thead><tbody><tr><td><a href=\"/rutas/donana-en-bicicleta/\">Doñana en bici</a></td><td>De 5,7 a 24,5 km</td><td>Carriles oficiales y playa</td><td>1 día por carril</td></tr><tr><td><a href=\"/rutas/via-verde-del-mar/\">Vía Verde del Mar</a></td><td>5,74 km</td><td>Vía verde junto al mar</td><td>1 día</td></tr><tr><td><a href=\"/rutas/via-verde-de-denia/\">Vía Verde de Dénia</a></td><td>5,9 km</td><td>Vía verde entre naranjos</td><td>1 día</td></tr><tr><td><a href=\"/rutas/via-verde-de-la-safor/\">Vía Verde de La Safor</a></td><td>6,2 km</td><td>Vía verde entre naranjos</td><td>1 día</td></tr><tr><td><a href=\"/rutas/via-verde-del-irati/\">Vía Verde del Irati</a></td><td>6,4 km</td><td>Vía verde por la foz de Lumbier</td><td>1 día</td></tr><tr><td><a href=\"/rutas/via-verde-de-torrevieja/\">Vía Verde de Torrevieja</a></td><td>6,61 km</td><td>Vía verde junto a la laguna rosa</td><td>1 día</td></tr><tr><td><a href=\"/rutas/via-verde-de-la-camocha/\">Vía Verde de La Camocha</a></td><td>6,97 km</td><td>Vía verde minera en Gijón</td><td>1 día</td></tr><tr><td><a href=\"/rutas/via-verde-de-fuso/\">Vía Verde de Fuso</a></td><td>8,46 km</td><td>Vía verde desde Oviedo</td><td>1 día</td></tr><tr><td><a href=\"/rutas/via-verde-del-chicharra-yecla/\">Vía Verde del Chicharra en Yecla</a></td><td>8,91 km</td><td>Vía verde entre viñedos</td><td>1 día</td></tr><tr><td><a href=\"/rutas/via-verde-del-eo/\">Vía Verde del Eo</a></td><td>11,42 km</td><td>Vía verde con túneles junto al río</td><td>1 día</td></tr><tr><td><a href=\"/rutas/via-verde-del-chicharra-cieza/\">Vía Verde del Chicharra en Cieza</a></td><td>13,7 km</td><td>Vía verde entre frutales</td><td>1 día</td></tr><tr><td><a href=\"/rutas/via-verde-de-lucainena/\">Vía Verde de Lucainena de las Torres</a></td><td>15,54 km</td><td>Vía verde minera en el desierto</td><td>1 día</td></tr><tr><td><a href=\"/rutas/via-verde-del-xixarra/\">Vía Verde del Xixarra</a></td><td>15,87 km</td><td>Vía verde entre viñas</td><td>1 día</td></tr><tr><td><a href=\"/rutas/via-verde-sierra-norte-de-sevilla/\">Vía Verde de la Sierra Norte de Sevilla</a></td><td>18,27 km</td><td>Vía verde junto al río</td><td>1 día</td></tr><tr><td><a href=\"/rutas/via-verde-del-maigmo/\">Vía Verde del Maigmó</a></td><td>21,14 km</td><td>Vía verde con túneles</td><td>1 día</td></tr><tr><td><a href=\"/rutas/via-verde-de-alcoi/\">Vía Verde de Alcoi</a></td><td>21,77 km</td><td>Vía verde con túneles y viaductos</td><td>1 día</td></tr><tr><td><a href=\"/rutas/via-verde-compostela-tambre/\">Vía Verde Compostela-Tambre-Lengüelle</a></td><td>31,43 km</td><td>Vía verde por bosque atlántico</td><td>1 día</td></tr><tr><td><a href=\"/rutas/via-verde-del-cidacos/\">Vía Verde del Cidacos</a></td><td>33,71 km</td><td>Vía verde hasta las termas</td><td>1 día</td></tr><tr><td><a href=\"/rutas/senda-del-oso-en-bicicleta/\">Senda del Oso</a></td><td>Unos 34 km</td><td>Vía verde casi llana</td><td>1 día</td></tr><tr><td><a href=\"/rutas/via-verde-del-pas/\">Vía Verde del Pas</a></td><td>34,82 km</td><td>Vía verde en bajada hasta el mar</td><td>1 día</td></tr><tr><td><a href=\"/rutas/via-verde-de-la-sierra/\">Vía Verde de la Sierra</a></td><td>36,5 km</td><td>Vía verde con túneles</td><td>1 día</td></tr><tr><td><a href=\"/rutas/via-verde-del-rio-oja/\">Vía Verde del Río Oja</a></td><td>39,55 km (vía verde y Ruta Verde)</td><td>Vía verde de la sierra al Ebro</td><td>1 día</td></tr><tr><td><a href=\"/rutas/via-verde-del-urola/\">Vía Verde del Urola</a></td><td>40,19 km</td><td>Vía verde con túneles por el valle</td><td>1 día</td></tr><tr><td><a href=\"/rutas/via-verde-del-bidasoa/\">Vía Verde del Bidasoa</a></td><td>42 km</td><td>Vía verde junto al río</td><td>1 día</td></tr><tr><td><a href=\"/rutas/via-verde-montes-de-hierro/\">Vía Verde de los Montes de Hierro</a></td><td>39,07 km</td><td>Vía verde minera hasta el mar</td><td>1 día</td></tr><tr><td><a href=\"/rutas/via-verde-sierra-de-la-demanda/\">Vía Verde de la Sierra de la Demanda</a></td><td>54,41 km</td><td>Vía verde de montaña</td><td>1 o 2 días</td></tr><tr><td><a href=\"/rutas/via-verde-vegas-del-guadiana/\">Vía Verde de las Vegas del Guadiana</a></td><td>57,69 km</td><td>Vía verde llana entre arrozales</td><td>1 o 2 días</td></tr><tr><td><a href=\"/rutas/via-verde-del-tajuna/\">Vía Verde del Tajuña</a></td><td>66,67 km</td><td>Vía verde junto al río</td><td>1 o 2 días</td></tr><tr><td><a href=\"/rutas/via-verde-del-eresma/\">Vía Verde del Eresma</a></td><td>73,05 km</td><td>Vía verde junto al río</td><td>1 o 2 días</td></tr><tr><td><a href=\"/rutas/via-verde-del-plazaola/\">Vía Verde del Plazaola</a></td><td>77 km</td><td>Vía verde con 53 túneles</td><td>1 o 2 días</td></tr><tr><td><a href=\"/rutas/via-verde-sierra-de-alcaraz/\">Vía Verde de la Sierra de Alcaraz</a></td><td>77,37 km</td><td>Vía verde con 19 túneles</td><td>1 o 2 días</td></tr><tr><td><a href=\"/rutas/via-verde-del-noroeste/\">Vía Verde del Noroeste</a></td><td>78,03 km</td><td>Vía verde con albergues</td><td>1 o 2 días</td></tr><tr><td><a href=\"/rutas/ruta-del-carrilet/\">Ruta del Carrilet</a></td><td>93,7 km</td><td>Vía verde</td><td>En dos tramos</td></tr><tr><td><a href=\"/rutas/via-verde-vasco-navarro/\">Vía Verde del Vasco-Navarro</a></td><td>96 km hasta Arlabán</td><td>Vía verde con 12 túneles</td><td>2 o 3 días</td></tr><tr><td><a href=\"/rutas/via-verde-val-de-zafan/\">Vía Verde de la Val de Zafán</a></td><td>112,28 km</td><td>Vía verde con 44 túneles</td><td>2 o 3 días</td></tr><tr><td><a href=\"/rutas/via-verde-del-aceite/\">Vía Verde del Aceite</a></td><td>127,38 km</td><td>Vía verde entre olivos</td><td>2 o 3 días</td></tr><tr><td><a href=\"/rutas/canal-de-castilla-en-bicicleta/\">Canal de Castilla</a></td><td>207 km en tres ramales</td><td>Camino de sirga junto al canal</td><td>3 o 4 días</td></tr><tr><td><a href=\"/rutas/via-verde-ojos-negros/\">Vía Verde de Ojos Negros</a></td><td>221 km</td><td>Vía verde</td><td>3 etapas</td></tr><tr><td><a href=\"/rutas/camino-portugues-en-bicicleta/\">Camino Portugués</a></td><td>241,4 km desde Oporto</td><td>Camino de Santiago</td><td>3 a 5 días</td></tr><tr><td><a href=\"/rutas/camino-de-invierno-en-bicicleta/\">Camino de Invierno</a></td><td>266,1 km desde Ponferrada</td><td>Camino de Santiago por la Ribeira Sacra</td><td>4 o 5 días</td></tr><tr><td><a href=\"/rutas/camino-primitivo-en-bicicleta/\">Camino Primitivo</a></td><td>Unos 310 km desde Oviedo</td><td>Camino de Santiago de montaña</td><td>4 a 6 días</td></tr><tr><td><a href=\"/rutas/etapas-pirinexus/\">Pirinexus</a></td><td>340 km</td><td>Circular, terreno mixto</td><td>2 a 7 días</td></tr><tr><td><a href=\"/rutas/transnevada-en-bicicleta/\">Transnevada</a></td><td>429–453 km</td><td>Vuelta a Sierra Nevada</td><td>8 etapas</td></tr><tr><td><a href=\"/rutas/via-verde-santander-mediterraneo/\">Santander–Mediterráneo</a></td><td>535 km (unos 700 hasta el mar)</td><td>Camino Natural</td><td>10 días</td></tr><tr><td><a href=\"/rutas/camino-de-la-lana-en-bicicleta/\">Camino de la Lana</a></td><td>676,94 km hasta Burgos</td><td>Camino de Santiago desde Alicante</td><td>10 días</td></tr><tr><td><a href=\"/rutas/ruta-montanas-vacias/\">Montañas Vacías</a></td><td>680 km</td><td>Bikepacking, circular</td><td>Varios días</td></tr><tr><td><a href=\"/rutas/camino-frances-en-bicicleta/\">Camino Francés</a></td><td>739,5 km desde Roncesvalles</td><td>Camino de Santiago</td><td>7 a 10 días</td></tr><tr><td><a href=\"/rutas/transpirenaica-en-bicicleta/\">Transpirenaica</a></td><td>720–1.125 km</td><td>Carretera, BTT o gravel</td><td>6 a 16 días</td></tr><tr><td><a href=\"/rutas/camino-del-norte-en-bicicleta/\">Camino del Norte</a></td><td>820,9 km desde Irún</td><td>Camino de Santiago por la costa</td><td>12 a 14 días</td></tr><tr><td><a href=\"/rutas/via-de-la-plata-en-bicicleta/\">Vía de la Plata</a></td><td>980 km</td><td>Camino histórico</td><td>15 días</td></tr><tr><td><a href=\"/rutas/camino-del-cid-en-bicicleta/\">Camino del Cid</a></td><td>1.485 km</td><td>Ruta señalizada</td><td>7 rutas, 25 etapas</td></tr><tr><td><a href=\"/rutas/transandalus-en-bicicleta/\">TransAndalus</a></td><td>2.188 km</td><td>BTT circular, sin señalizar</td><td>76 tramos</td></tr></tbody></table>"
+        "value": "<table><thead><tr><th>Ruta</th><th>Distancia</th><th>Tipo</th><th>Plan de la guía</th></tr></thead><tbody><tr><td><a href=\"/rutas/donana-en-bicicleta/\">Doñana en bici</a></td><td>De 5,7 a 24,5 km</td><td>Carriles oficiales y playa</td><td>1 día por carril</td></tr><tr><td><a href=\"/rutas/via-verde-del-mar/\">Vía Verde del Mar</a></td><td>5,74 km</td><td>Vía verde junto al mar</td><td>1 día</td></tr><tr><td><a href=\"/rutas/via-verde-de-denia/\">Vía Verde de Dénia</a></td><td>5,9 km</td><td>Vía verde entre naranjos</td><td>1 día</td></tr><tr><td><a href=\"/rutas/via-verde-de-la-safor/\">Vía Verde de La Safor</a></td><td>6,2 km</td><td>Vía verde entre naranjos</td><td>1 día</td></tr><tr><td><a href=\"/rutas/via-verde-del-irati/\">Vía Verde del Irati</a></td><td>6,4 km</td><td>Vía verde por la foz de Lumbier</td><td>1 día</td></tr><tr><td><a href=\"/rutas/via-verde-de-torrevieja/\">Vía Verde de Torrevieja</a></td><td>6,61 km</td><td>Vía verde junto a la laguna rosa</td><td>1 día</td></tr><tr><td><a href=\"/rutas/via-verde-de-la-camocha/\">Vía Verde de La Camocha</a></td><td>6,97 km</td><td>Vía verde minera en Gijón</td><td>1 día</td></tr><tr><td><a href=\"/rutas/via-verde-de-fuso/\">Vía Verde de Fuso</a></td><td>8,46 km</td><td>Vía verde desde Oviedo</td><td>1 día</td></tr><tr><td><a href=\"/rutas/via-verde-del-chicharra-yecla/\">Vía Verde del Chicharra en Yecla</a></td><td>8,91 km</td><td>Vía verde entre viñedos</td><td>1 día</td></tr><tr><td><a href=\"/rutas/via-verde-do-salnes/\">Vía Verde do Salnés</a></td><td>9,19 km</td><td>Vía verde entre viñedos</td><td>1 día</td></tr><tr><td><a href=\"/rutas/via-verde-del-eo/\">Vía Verde del Eo</a></td><td>11,42 km</td><td>Vía verde con túneles junto al río</td><td>1 día</td></tr><tr><td><a href=\"/rutas/ruta-del-ferro-i-del-carbo/\">Ruta del Ferro i del Carbó</a></td><td>12,16 km</td><td>Vía verde minera junto al Ter</td><td>1 día</td></tr><tr><td><a href=\"/rutas/via-verde-del-chicharra-cieza/\">Vía Verde del Chicharra en Cieza</a></td><td>13,7 km</td><td>Vía verde entre frutales</td><td>1 día</td></tr><tr><td><a href=\"/rutas/via-verde-de-lucainena/\">Vía Verde de Lucainena de las Torres</a></td><td>15,54 km</td><td>Vía verde minera en el desierto</td><td>1 día</td></tr><tr><td><a href=\"/rutas/via-verde-del-xixarra/\">Vía Verde del Xixarra</a></td><td>15,87 km</td><td>Vía verde entre viñas</td><td>1 día</td></tr><tr><td><a href=\"/rutas/via-xurra/\">Vía Xurra</a></td><td>16,18 km</td><td>Vía verde por la huerta</td><td>1 día</td></tr><tr><td><a href=\"/rutas/via-verde-sierra-norte-de-sevilla/\">Vía Verde de la Sierra Norte de Sevilla</a></td><td>18,27 km</td><td>Vía verde junto al río</td><td>1 día</td></tr><tr><td><a href=\"/rutas/via-verde-del-maigmo/\">Vía Verde del Maigmó</a></td><td>21,14 km</td><td>Vía verde con túneles</td><td>1 día</td></tr><tr><td><a href=\"/rutas/via-verde-de-alcoi/\">Vía Verde de Alcoi</a></td><td>21,77 km</td><td>Vía verde con túneles y viaductos</td><td>1 día</td></tr><tr><td><a href=\"/rutas/via-verde-manacor-arta/\">Vía Verde Manacor–Artà</a></td><td>28,88 km</td><td>Vía verde por el levante de Mallorca</td><td>1 día</td></tr><tr><td><a href=\"/rutas/via-verde-compostela-tambre/\">Vía Verde Compostela-Tambre-Lengüelle</a></td><td>31,43 km</td><td>Vía verde por bosque atlántico</td><td>1 día</td></tr><tr><td><a href=\"/rutas/via-verde-del-cidacos/\">Vía Verde del Cidacos</a></td><td>33,71 km</td><td>Vía verde hasta las termas</td><td>1 día</td></tr><tr><td><a href=\"/rutas/senda-del-oso-en-bicicleta/\">Senda del Oso</a></td><td>Unos 34 km</td><td>Vía verde casi llana</td><td>1 día</td></tr><tr><td><a href=\"/rutas/via-verde-del-pas/\">Vía Verde del Pas</a></td><td>34,82 km</td><td>Vía verde en bajada hasta el mar</td><td>1 día</td></tr><tr><td><a href=\"/rutas/via-verde-de-la-sierra/\">Vía Verde de la Sierra</a></td><td>36,5 km</td><td>Vía verde con túneles</td><td>1 día</td></tr><tr><td><a href=\"/rutas/via-verde-del-guadiato/\">Vía Verde del Guadiato y Los Pedroches</a></td><td>38,93 km</td><td>Vía verde minera</td><td>1 día</td></tr><tr><td><a href=\"/rutas/via-verde-del-rio-oja/\">Vía Verde del Río Oja</a></td><td>39,55 km (vía verde y Ruta Verde)</td><td>Vía verde de la sierra al Ebro</td><td>1 día</td></tr><tr><td><a href=\"/rutas/via-verde-del-urola/\">Vía Verde del Urola</a></td><td>40,19 km</td><td>Vía verde con túneles por el valle</td><td>1 día</td></tr><tr><td><a href=\"/rutas/via-verde-del-bidasoa/\">Vía Verde del Bidasoa</a></td><td>42 km</td><td>Vía verde junto al río</td><td>1 día</td></tr><tr><td><a href=\"/rutas/via-verde-montes-de-hierro/\">Vía Verde de los Montes de Hierro</a></td><td>39,07 km</td><td>Vía verde minera hasta el mar</td><td>1 día</td></tr><tr><td><a href=\"/rutas/via-verde-sierra-de-la-demanda/\">Vía Verde de la Sierra de la Demanda</a></td><td>54,41 km</td><td>Vía verde de montaña</td><td>1 o 2 días</td></tr><tr><td><a href=\"/rutas/via-verde-vegas-del-guadiana/\">Vía Verde de las Vegas del Guadiana</a></td><td>57,69 km</td><td>Vía verde llana entre arrozales</td><td>1 o 2 días</td></tr><tr><td><a href=\"/rutas/via-verde-del-tajuna/\">Vía Verde del Tajuña</a></td><td>66,67 km</td><td>Vía verde junto al río</td><td>1 o 2 días</td></tr><tr><td><a href=\"/rutas/via-verde-del-eresma/\">Vía Verde del Eresma</a></td><td>73,05 km</td><td>Vía verde junto al río</td><td>1 o 2 días</td></tr><tr><td><a href=\"/rutas/via-verde-del-plazaola/\">Vía Verde del Plazaola</a></td><td>77 km</td><td>Vía verde con 53 túneles</td><td>1 o 2 días</td></tr><tr><td><a href=\"/rutas/via-verde-sierra-de-alcaraz/\">Vía Verde de la Sierra de Alcaraz</a></td><td>77,37 km</td><td>Vía verde con 19 túneles</td><td>1 o 2 días</td></tr><tr><td><a href=\"/rutas/via-verde-del-noroeste/\">Vía Verde del Noroeste</a></td><td>78,03 km</td><td>Vía verde con albergues</td><td>1 o 2 días</td></tr><tr><td><a href=\"/rutas/via-verde-de-la-campina/\">Vía Verde de la Campiña</a></td><td>91,92 km</td><td>Vía verde entre campos de cereal</td><td>1 o 2 días</td></tr><tr><td><a href=\"/rutas/ruta-del-carrilet/\">Ruta del Carrilet</a></td><td>93,7 km</td><td>Vía verde</td><td>En dos tramos</td></tr><tr><td><a href=\"/rutas/via-verde-vasco-navarro/\">Vía Verde del Vasco-Navarro</a></td><td>96 km hasta Arlabán</td><td>Vía verde con 12 túneles</td><td>2 o 3 días</td></tr><tr><td><a href=\"/rutas/via-verde-val-de-zafan/\">Vía Verde de la Val de Zafán</a></td><td>112,28 km</td><td>Vía verde con 44 túneles</td><td>2 o 3 días</td></tr><tr><td><a href=\"/rutas/via-verde-del-aceite/\">Vía Verde del Aceite</a></td><td>127,38 km</td><td>Vía verde entre olivos</td><td>2 o 3 días</td></tr><tr><td><a href=\"/rutas/canal-de-castilla-en-bicicleta/\">Canal de Castilla</a></td><td>207 km en tres ramales</td><td>Camino de sirga junto al canal</td><td>3 o 4 días</td></tr><tr><td><a href=\"/rutas/via-verde-ojos-negros/\">Vía Verde de Ojos Negros</a></td><td>221 km</td><td>Vía verde</td><td>3 etapas</td></tr><tr><td><a href=\"/rutas/camino-portugues-en-bicicleta/\">Camino Portugués</a></td><td>241,4 km desde Oporto</td><td>Camino de Santiago</td><td>3 a 5 días</td></tr><tr><td><a href=\"/rutas/camino-de-invierno-en-bicicleta/\">Camino de Invierno</a></td><td>266,1 km desde Ponferrada</td><td>Camino de Santiago por la Ribeira Sacra</td><td>4 o 5 días</td></tr><tr><td><a href=\"/rutas/camino-primitivo-en-bicicleta/\">Camino Primitivo</a></td><td>Unos 310 km desde Oviedo</td><td>Camino de Santiago de montaña</td><td>4 a 6 días</td></tr><tr><td><a href=\"/rutas/etapas-pirinexus/\">Pirinexus</a></td><td>340 km</td><td>Circular, terreno mixto</td><td>2 a 7 días</td></tr><tr><td><a href=\"/rutas/transnevada-en-bicicleta/\">Transnevada</a></td><td>429–453 km</td><td>Vuelta a Sierra Nevada</td><td>8 etapas</td></tr><tr><td><a href=\"/rutas/via-verde-santander-mediterraneo/\">Santander–Mediterráneo</a></td><td>535 km (unos 700 hasta el mar)</td><td>Camino Natural</td><td>10 días</td></tr><tr><td><a href=\"/rutas/camino-de-la-lana-en-bicicleta/\">Camino de la Lana</a></td><td>676,94 km hasta Burgos</td><td>Camino de Santiago desde Alicante</td><td>10 días</td></tr><tr><td><a href=\"/rutas/ruta-montanas-vacias/\">Montañas Vacías</a></td><td>680 km</td><td>Bikepacking, circular</td><td>Varios días</td></tr><tr><td><a href=\"/rutas/camino-frances-en-bicicleta/\">Camino Francés</a></td><td>739,5 km desde Roncesvalles</td><td>Camino de Santiago</td><td>7 a 10 días</td></tr><tr><td><a href=\"/rutas/transpirenaica-en-bicicleta/\">Transpirenaica</a></td><td>720–1.125 km</td><td>Carretera, BTT o gravel</td><td>6 a 16 días</td></tr><tr><td><a href=\"/rutas/camino-del-norte-en-bicicleta/\">Camino del Norte</a></td><td>820,9 km desde Irún</td><td>Camino de Santiago por la costa</td><td>12 a 14 días</td></tr><tr><td><a href=\"/rutas/via-de-la-plata-en-bicicleta/\">Vía de la Plata</a></td><td>980 km</td><td>Camino histórico</td><td>15 días</td></tr><tr><td><a href=\"/rutas/camino-del-cid-en-bicicleta/\">Camino del Cid</a></td><td>1.485 km</td><td>Ruta señalizada</td><td>7 rutas, 25 etapas</td></tr><tr><td><a href=\"/rutas/transandalus-en-bicicleta/\">TransAndalus</a></td><td>2.188 km</td><td>BTT circular, sin señalizar</td><td>76 tramos</td></tr></tbody></table>"
       },
       {
         "type": "html",
@@ -7820,6 +7820,30 @@
       {
         "type": "html",
         "value": "<h3><a href=\"/rutas/via-verde-de-denia/\">Vía Verde de Dénia</a></h3><p>5,9 km entre naranjos de Dénia a Els Poblets. La guía explica cómo llegar al inicio y cómo seguir hasta Gandía. <a href=\"/rutas/via-verde-de-denia/\">Ver la guía</a>.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h3><a href=\"/rutas/via-verde-do-salnes/\">Vía Verde do Salnés</a></h3><p>9,19 km de Vilagarcía de Arousa a Portas. La guía explica el pazo de Rubiáns, el puente del Umia y el enlace con el Camino Portugués. <a href=\"/rutas/via-verde-do-salnes/\">Ver la guía</a>.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h3><a href=\"/rutas/ruta-del-ferro-i-del-carbo/\">Ruta del Ferro i del Carbó</a></h3><p>12,16 km de Ripoll a Sant Joan de les Abadesses y Ogassa. La guía explica cómo salir de Ripoll, el tramo duro y el enlace con el Pirinexus. <a href=\"/rutas/ruta-del-ferro-i-del-carbo/\">Ver la guía</a>.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h3><a href=\"/rutas/via-xurra/\">Vía Xurra</a></h3><p>16,18 km de Valencia a Puçol por la huerta. La guía explica el recorrido, el firme y el enlace previsto con Ojos Negros. <a href=\"/rutas/via-xurra/\">Ver la guía</a>.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h3><a href=\"/rutas/via-verde-manacor-arta/\">Vía Verde Manacor–Artà</a></h3><p>28,88 km de Manacor a Artà, en Mallorca. La guía explica los túneles, cómo bajar a Cala Millor y dónde alquilar bicis. <a href=\"/rutas/via-verde-manacor-arta/\">Ver la guía</a>.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h3><a href=\"/rutas/via-verde-del-guadiato/\">Vía Verde del Guadiato y Los Pedroches</a></h3><p>38,93 km por la cuenca minera de Peñarroya y Belmez. La guía explica los avisos de obras, los tramos señalizados y qué ver. <a href=\"/rutas/via-verde-del-guadiato/\">Ver la guía</a>.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h3><a href=\"/rutas/via-verde-de-la-campina/\">Vía Verde de la Campiña</a></h3><p>91,92 km de Córdoba a Marchena. La guía explica el aviso vigente, dónde hay agua y un plan en dos días durmiendo en Écija. <a href=\"/rutas/via-verde-de-la-campina/\">Ver la guía</a>.</p>"
       },
       {
         "type": "html",
@@ -17395,7 +17419,7 @@
   {
     "path": "/rutas/vias-verdes-de-espana",
     "title": "Vías verdes de España en bici: las mejores, con mapa y datos",
-    "excerpt": "Vías verdes de España en bicicleta: qué son, cuántas hay (más de 3.600 km en 145 itinerarios) y las mejores con guía: Senda del Oso, Vía Verde de la Sierra, Urola, Pas, Cidacos, Río Oja, Irati, Torrevieja, Chicharra, La Safor, Dénia, Mar, Eo, Fuso, La Camocha, Compostela-Tambre, Lucainena, Xixarra, Sierra Norte de Sevilla, Maigmó, Alcoi, Vegas del Guadiana, Sierra de Alcaraz, Bidasoa, Montes de Hierro, Sierra de la Demanda, Tajuña, Eresma, Plazaola, Noroeste, Carrilet, Vasco-Navarro, Val de Zafán, Aceite, Ojos Negros y Santander–Mediterráneo.",
+    "excerpt": "Vías verdes de España en bicicleta: qué son, cuántas hay (más de 3.600 km en 145 itinerarios) y las mejores con guía: Senda del Oso, Vía Verde de la Sierra, Urola, Pas, Cidacos, Río Oja, Irati, Torrevieja, Chicharra, La Safor, Manacor–Artà, Salnés, Xurra, Ferro i del Carbó, Guadiato, Campiña, Dénia, Mar, Eo, Fuso, La Camocha, Compostela-Tambre, Lucainena, Xixarra, Sierra Norte de Sevilla, Maigmó, Alcoi, Vegas del Guadiana, Sierra de Alcaraz, Bidasoa, Montes de Hierro, Sierra de la Demanda, Tajuña, Eresma, Plazaola, Noroeste, Carrilet, Vasco-Navarro, Val de Zafán, Aceite, Ojos Negros y Santander–Mediterráneo.",
     "image": "/images/routes.jpg",
     "date": "2026-12-27",
     "kind": "article",
@@ -17418,7 +17442,7 @@
       },
       {
         "type": "html",
-        "value": "<table><thead><tr><th>Vía verde</th><th>Dónde</th><th>Distancia</th><th>Firme</th><th>Dificultad</th><th>Días</th></tr></thead><tbody><tr><td><a href=\"/rutas/via-verde-del-mar/\">Vía Verde del Mar</a></td><td>Castellón</td><td>5,74 km</td><td>Asfalto y tierra, 1 túnel iluminado</td><td>2/10</td><td>1</td></tr><tr><td><a href=\"/rutas/via-verde-de-denia/\">Vía Verde de Dénia</a></td><td>Alicante</td><td>5,9 km</td><td>Asfalto y tierra, 4 pasarelas</td><td>2/10</td><td>1</td></tr><tr><td><a href=\"/rutas/via-verde-de-la-safor/\">Vía Verde de La Safor</a></td><td>Valencia</td><td>6,2 km</td><td>Asfalto, llana</td><td>2/10</td><td>1</td></tr><tr><td><a href=\"/rutas/via-verde-del-irati/\">Vía Verde del Irati</a></td><td>Navarra</td><td>6,4 km</td><td>Tierra compactada, 2 túneles</td><td>2/10</td><td>1</td></tr><tr><td><a href=\"/rutas/via-verde-de-torrevieja/\">Vía Verde de Torrevieja</a></td><td>Alicante</td><td>6,61 km</td><td>Asfalto y tierra, 6 cruces</td><td>2/10</td><td>1</td></tr><tr><td><a href=\"/rutas/via-verde-de-la-camocha/\">La Camocha</a></td><td>Asturias (Gijón)</td><td>6,97 km</td><td>Asfalto y tierra, 1 túnel</td><td>3/10</td><td>1</td></tr><tr><td><a href=\"/rutas/via-verde-de-fuso/\">Vía Verde de Fuso</a></td><td>Asturias (Oviedo)</td><td>8,46 km</td><td>Asfalto, 4 túneles</td><td>2/10</td><td>1</td></tr><tr><td><a href=\"/rutas/via-verde-del-chicharra-yecla/\">Chicharra (Yecla)</a></td><td>Región de Murcia</td><td>8,91 km</td><td>Tierra compactada, entre viñedos</td><td>3/10</td><td>1</td></tr><tr><td><a href=\"/rutas/via-verde-del-eo/\">Vía Verde del Eo</a></td><td>Asturias y Lugo</td><td>11,42 km</td><td>Tierra y asfalto, 6 túneles iluminados</td><td>2/10</td><td>1</td></tr><tr><td><a href=\"/rutas/via-verde-del-chicharra-cieza/\">Chicharra (Cieza)</a></td><td>Región de Murcia</td><td>13,7 km</td><td>Tierra compactada, 1 pasarela</td><td>3/10</td><td>1</td></tr><tr><td><a href=\"/rutas/via-verde-de-lucainena/\">Lucainena de las Torres</a></td><td>Almería</td><td>15,54 km</td><td>Tierra compactada, 1 túnel</td><td>1/10</td><td>1</td></tr><tr><td><a href=\"/rutas/via-verde-del-xixarra/\">Vía Verde del Xixarra</a></td><td>Alicante</td><td>15,87 km</td><td>Tierra compactada, calles en Villena</td><td>1/10</td><td>1</td></tr><tr><td><a href=\"/rutas/via-verde-sierra-norte-de-sevilla/\">Sierra Norte de Sevilla</a></td><td>Sevilla</td><td>18,27 km</td><td>Asfalto desde el km 4, 1 túnel</td><td>1/10</td><td>1</td></tr><tr><td><a href=\"/rutas/via-verde-del-maigmo/\">Vía Verde del Maigmó</a></td><td>Alicante</td><td>21,14 km</td><td>Tierra compactada, 7 túneles sin luz</td><td>2/10</td><td>1</td></tr><tr><td><a href=\"/rutas/via-verde-de-alcoi/\">Vía Verde de Alcoi</a></td><td>Alicante</td><td>21,77 km</td><td>Asfalto y tierra, 10 túneles</td><td>2/10</td><td>1</td></tr><tr><td><a href=\"/rutas/via-verde-compostela-tambre/\">Compostela-Tambre-Lengüelle</a></td><td>A Coruña</td><td>31,43 km</td><td>Asfalto y tierra, 1 túnel</td><td>3/10</td><td>1</td></tr><tr><td><a href=\"/rutas/via-verde-del-cidacos/\">Vía Verde del Cidacos</a></td><td>La Rioja</td><td>33,71 km</td><td>Asfalto, 3 túneles</td><td>2/10</td><td>1</td></tr><tr><td><a href=\"/rutas/senda-del-oso-en-bicicleta/\">Senda del Oso</a></td><td>Asturias</td><td>34,3 km (tronco y dos ramales)</td><td>Sin coches</td><td>4/10</td><td>1</td></tr><tr><td><a href=\"/rutas/via-verde-del-pas/\">Vía Verde del Pas</a></td><td>Cantabria</td><td>34,82 km</td><td>Asfalto y tierra, 1 túnel</td><td>2/10</td><td>1</td></tr><tr><td><a href=\"/rutas/via-verde-de-la-sierra/\">Vía Verde de la Sierra</a></td><td>Cádiz y Sevilla</td><td>36,5 km</td><td>Tierra, con 30 túneles</td><td>2/10</td><td>1</td></tr><tr><td><a href=\"/rutas/via-verde-del-rio-oja/\">Vía Verde del Río Oja</a></td><td>La Rioja</td><td>39,55 km (vía verde y Ruta Verde)</td><td>Asfalto y tierra, 3 puentes</td><td>2/10</td><td>1</td></tr><tr><td><a href=\"/rutas/via-verde-del-urola/\">Vía Verde del Urola</a></td><td>Gipuzkoa</td><td>40,19 km</td><td>Tierra compactada, 29 túneles</td><td>3/10</td><td>1</td></tr><tr><td><a href=\"/rutas/via-verde-del-bidasoa/\">Vía Verde del Bidasoa</a></td><td>Navarra y Gipuzkoa</td><td>42 km (más 15 desde Elizondo)</td><td>Asfalto, hormigón y tierra, 7 túneles</td><td>2/10</td><td>1</td></tr><tr><td><a href=\"/rutas/via-verde-montes-de-hierro/\">Montes de Hierro</a></td><td>Bizkaia</td><td>39,07 km</td><td>Asfalto y tierra, 7 túneles</td><td>2/10</td><td>1</td></tr><tr><td><a href=\"/rutas/via-verde-sierra-de-la-demanda/\">Sierra de la Demanda</a></td><td>Burgos</td><td>54,41 km</td><td>Tierra y gravilla, sube a 1.400 m</td><td>3/10</td><td>1 o 2</td></tr><tr><td><a href=\"/rutas/via-verde-vegas-del-guadiana/\">Vegas del Guadiana</a></td><td>Badajoz y Cáceres</td><td>57,69 km</td><td>Tierra compactada, 3 viaductos</td><td>2/10</td><td>1 o 2</td></tr><tr><td><a href=\"/rutas/via-verde-del-tajuna/\">Vía Verde del Tajuña</a></td><td>Madrid y Guadalajara</td><td>66,67 km</td><td>Asfalto rojizo y tierra compactada</td><td>2/10</td><td>1 o 2</td></tr><tr><td><a href=\"/rutas/via-verde-del-eresma/\">Valle del Eresma</a></td><td>Segovia y Valladolid</td><td>73,05 km</td><td>Tierra compactada, 2 túneles</td><td>2/10</td><td>1 o 2</td></tr><tr><td><a href=\"/rutas/via-verde-del-plazaola/\">Vía Verde del Plazaola</a></td><td>Navarra y Gipuzkoa</td><td>77 km</td><td>Tierra compactada, 53 túneles</td><td>3/10</td><td>1 o 2</td></tr><tr><td><a href=\"/rutas/via-verde-sierra-de-alcaraz/\">Sierra de Alcaraz</a></td><td>Albacete</td><td>77,37 km</td><td>Tierra compactada, 19 túneles</td><td>4/10</td><td>1 o 2</td></tr><tr><td><a href=\"/rutas/via-verde-del-noroeste/\">Vía Verde del Noroeste</a></td><td>Región de Murcia</td><td>78,03 km</td><td>Tierra compactada, 6 túneles y 9 viaductos</td><td>3/10</td><td>1 o 2</td></tr><tr><td><a href=\"/rutas/ruta-del-carrilet/\">Ruta del Carrilet</a></td><td>Girona</td><td>93,7 km</td><td>Tierra compactada y asfalto</td><td>3/10</td><td>1 o 2</td></tr><tr><td><a href=\"/rutas/via-verde-vasco-navarro/\">Vasco-Navarro</a></td><td>Navarra, Álava y Gipuzkoa</td><td>96 km hasta Arlabán (124,8 en total)</td><td>Tierra y asfalto, 12 túneles</td><td>3/10</td><td>2 o 3</td></tr><tr><td><a href=\"/rutas/via-verde-val-de-zafan/\">Val de Zafán</a></td><td>Teruel y Tarragona</td><td>112,28 km</td><td>Tierra compactada, 44 túneles</td><td>3/10</td><td>2 o 3</td></tr><tr><td><a href=\"/rutas/via-verde-del-aceite/\">Vía Verde del Aceite</a></td><td>Jaén y Córdoba</td><td>127,38 km</td><td>Asfalto y tierra, 13 viaductos</td><td>3/10</td><td>2 o 3</td></tr><tr><td><a href=\"/rutas/via-verde-ojos-negros/\">Ojos Negros</a></td><td>Teruel, Castellón y Valencia</td><td>Unos 221 km</td><td>67 % tierra, 22 % asfalto</td><td>3/10</td><td>2 o 3</td></tr><tr><td><a href=\"/rutas/via-verde-santander-mediterraneo/\">Santander–Mediterráneo</a></td><td>De Burgos a Valencia</td><td>535 km de Camino Natural</td><td>Vía verde y enlaces</td><td>7/10</td><td>10</td></tr></tbody></table>"
+        "value": "<table><thead><tr><th>Vía verde</th><th>Dónde</th><th>Distancia</th><th>Firme</th><th>Dificultad</th><th>Días</th></tr></thead><tbody><tr><td><a href=\"/rutas/via-verde-del-mar/\">Vía Verde del Mar</a></td><td>Castellón</td><td>5,74 km</td><td>Asfalto y tierra, 1 túnel iluminado</td><td>2/10</td><td>1</td></tr><tr><td><a href=\"/rutas/via-verde-de-denia/\">Vía Verde de Dénia</a></td><td>Alicante</td><td>5,9 km</td><td>Asfalto y tierra, 4 pasarelas</td><td>2/10</td><td>1</td></tr><tr><td><a href=\"/rutas/via-verde-de-la-safor/\">Vía Verde de La Safor</a></td><td>Valencia</td><td>6,2 km</td><td>Asfalto, llana</td><td>2/10</td><td>1</td></tr><tr><td><a href=\"/rutas/via-verde-del-irati/\">Vía Verde del Irati</a></td><td>Navarra</td><td>6,4 km</td><td>Tierra compactada, 2 túneles</td><td>2/10</td><td>1</td></tr><tr><td><a href=\"/rutas/via-verde-de-torrevieja/\">Vía Verde de Torrevieja</a></td><td>Alicante</td><td>6,61 km</td><td>Asfalto y tierra, 6 cruces</td><td>2/10</td><td>1</td></tr><tr><td><a href=\"/rutas/via-verde-de-la-camocha/\">La Camocha</a></td><td>Asturias (Gijón)</td><td>6,97 km</td><td>Asfalto y tierra, 1 túnel</td><td>3/10</td><td>1</td></tr><tr><td><a href=\"/rutas/via-verde-de-fuso/\">Vía Verde de Fuso</a></td><td>Asturias (Oviedo)</td><td>8,46 km</td><td>Asfalto, 4 túneles</td><td>2/10</td><td>1</td></tr><tr><td><a href=\"/rutas/via-verde-del-chicharra-yecla/\">Chicharra (Yecla)</a></td><td>Región de Murcia</td><td>8,91 km</td><td>Tierra compactada, entre viñedos</td><td>3/10</td><td>1</td></tr><tr><td><a href=\"/rutas/via-verde-do-salnes/\">Vía Verde do Salnés</a></td><td>Pontevedra</td><td>9,19 km</td><td>Tierra compactada, 1 puente de hierro</td><td>2/10</td><td>1</td></tr><tr><td><a href=\"/rutas/via-verde-del-eo/\">Vía Verde del Eo</a></td><td>Asturias y Lugo</td><td>11,42 km</td><td>Tierra y asfalto, 6 túneles iluminados</td><td>2/10</td><td>1</td></tr><tr><td><a href=\"/rutas/ruta-del-ferro-i-del-carbo/\">Ferro i del Carbó</a></td><td>Girona</td><td>12,16 km</td><td>Tierra y asfalto, 1 falso túnel</td><td>2/10</td><td>1</td></tr><tr><td><a href=\"/rutas/via-verde-del-chicharra-cieza/\">Chicharra (Cieza)</a></td><td>Región de Murcia</td><td>13,7 km</td><td>Tierra compactada, 1 pasarela</td><td>3/10</td><td>1</td></tr><tr><td><a href=\"/rutas/via-verde-de-lucainena/\">Lucainena de las Torres</a></td><td>Almería</td><td>15,54 km</td><td>Tierra compactada, 1 túnel</td><td>1/10</td><td>1</td></tr><tr><td><a href=\"/rutas/via-verde-del-xixarra/\">Vía Verde del Xixarra</a></td><td>Alicante</td><td>15,87 km</td><td>Tierra compactada, calles en Villena</td><td>1/10</td><td>1</td></tr><tr><td><a href=\"/rutas/via-xurra/\">Vía Xurra</a></td><td>Valencia</td><td>16,18 km</td><td>Asfalto y tierra compactada</td><td>2/10</td><td>1</td></tr><tr><td><a href=\"/rutas/via-verde-sierra-norte-de-sevilla/\">Sierra Norte de Sevilla</a></td><td>Sevilla</td><td>18,27 km</td><td>Asfalto desde el km 4, 1 túnel</td><td>1/10</td><td>1</td></tr><tr><td><a href=\"/rutas/via-verde-del-maigmo/\">Vía Verde del Maigmó</a></td><td>Alicante</td><td>21,14 km</td><td>Tierra compactada, 7 túneles sin luz</td><td>2/10</td><td>1</td></tr><tr><td><a href=\"/rutas/via-verde-de-alcoi/\">Vía Verde de Alcoi</a></td><td>Alicante</td><td>21,77 km</td><td>Asfalto y tierra, 10 túneles</td><td>2/10</td><td>1</td></tr><tr><td><a href=\"/rutas/via-verde-manacor-arta/\">Manacor–Artà</a></td><td>Mallorca</td><td>28,88 km</td><td>Tierra compactada, 3 túneles</td><td>2/10</td><td>1</td></tr><tr><td><a href=\"/rutas/via-verde-compostela-tambre/\">Compostela-Tambre-Lengüelle</a></td><td>A Coruña</td><td>31,43 km</td><td>Asfalto y tierra, 1 túnel</td><td>3/10</td><td>1</td></tr><tr><td><a href=\"/rutas/via-verde-del-cidacos/\">Vía Verde del Cidacos</a></td><td>La Rioja</td><td>33,71 km</td><td>Asfalto, 3 túneles</td><td>2/10</td><td>1</td></tr><tr><td><a href=\"/rutas/senda-del-oso-en-bicicleta/\">Senda del Oso</a></td><td>Asturias</td><td>34,3 km (tronco y dos ramales)</td><td>Sin coches</td><td>4/10</td><td>1</td></tr><tr><td><a href=\"/rutas/via-verde-del-pas/\">Vía Verde del Pas</a></td><td>Cantabria</td><td>34,82 km</td><td>Asfalto y tierra, 1 túnel</td><td>2/10</td><td>1</td></tr><tr><td><a href=\"/rutas/via-verde-de-la-sierra/\">Vía Verde de la Sierra</a></td><td>Cádiz y Sevilla</td><td>36,5 km</td><td>Tierra, con 30 túneles</td><td>2/10</td><td>1</td></tr><tr><td><a href=\"/rutas/via-verde-del-guadiato/\">Guadiato y Los Pedroches</a></td><td>Córdoba</td><td>38,93 km</td><td>Tierra, con tramos sin acondicionar</td><td>4/10</td><td>1</td></tr><tr><td><a href=\"/rutas/via-verde-del-rio-oja/\">Vía Verde del Río Oja</a></td><td>La Rioja</td><td>39,55 km (vía verde y Ruta Verde)</td><td>Asfalto y tierra, 3 puentes</td><td>2/10</td><td>1</td></tr><tr><td><a href=\"/rutas/via-verde-del-urola/\">Vía Verde del Urola</a></td><td>Gipuzkoa</td><td>40,19 km</td><td>Tierra compactada, 29 túneles</td><td>3/10</td><td>1</td></tr><tr><td><a href=\"/rutas/via-verde-del-bidasoa/\">Vía Verde del Bidasoa</a></td><td>Navarra y Gipuzkoa</td><td>42 km (más 15 desde Elizondo)</td><td>Asfalto, hormigón y tierra, 7 túneles</td><td>2/10</td><td>1</td></tr><tr><td><a href=\"/rutas/via-verde-montes-de-hierro/\">Montes de Hierro</a></td><td>Bizkaia</td><td>39,07 km</td><td>Asfalto y tierra, 7 túneles</td><td>2/10</td><td>1</td></tr><tr><td><a href=\"/rutas/via-verde-sierra-de-la-demanda/\">Sierra de la Demanda</a></td><td>Burgos</td><td>54,41 km</td><td>Tierra y gravilla, sube a 1.400 m</td><td>3/10</td><td>1 o 2</td></tr><tr><td><a href=\"/rutas/via-verde-vegas-del-guadiana/\">Vegas del Guadiana</a></td><td>Badajoz y Cáceres</td><td>57,69 km</td><td>Tierra compactada, 3 viaductos</td><td>2/10</td><td>1 o 2</td></tr><tr><td><a href=\"/rutas/via-verde-del-tajuna/\">Vía Verde del Tajuña</a></td><td>Madrid y Guadalajara</td><td>66,67 km</td><td>Asfalto rojizo y tierra compactada</td><td>2/10</td><td>1 o 2</td></tr><tr><td><a href=\"/rutas/via-verde-del-eresma/\">Valle del Eresma</a></td><td>Segovia y Valladolid</td><td>73,05 km</td><td>Tierra compactada, 2 túneles</td><td>2/10</td><td>1 o 2</td></tr><tr><td><a href=\"/rutas/via-verde-del-plazaola/\">Vía Verde del Plazaola</a></td><td>Navarra y Gipuzkoa</td><td>77 km</td><td>Tierra compactada, 53 túneles</td><td>3/10</td><td>1 o 2</td></tr><tr><td><a href=\"/rutas/via-verde-sierra-de-alcaraz/\">Sierra de Alcaraz</a></td><td>Albacete</td><td>77,37 km</td><td>Tierra compactada, 19 túneles</td><td>4/10</td><td>1 o 2</td></tr><tr><td><a href=\"/rutas/via-verde-del-noroeste/\">Vía Verde del Noroeste</a></td><td>Región de Murcia</td><td>78,03 km</td><td>Tierra compactada, 6 túneles y 9 viaductos</td><td>3/10</td><td>1 o 2</td></tr><tr><td><a href=\"/rutas/via-verde-de-la-campina/\">La Campiña</a></td><td>Córdoba y Sevilla</td><td>91,92 km</td><td>Tierra compactada, 1 túnel y 10 puentes</td><td>3/10</td><td>1 o 2</td></tr><tr><td><a href=\"/rutas/ruta-del-carrilet/\">Ruta del Carrilet</a></td><td>Girona</td><td>93,7 km</td><td>Tierra compactada y asfalto</td><td>3/10</td><td>1 o 2</td></tr><tr><td><a href=\"/rutas/via-verde-vasco-navarro/\">Vasco-Navarro</a></td><td>Navarra, Álava y Gipuzkoa</td><td>96 km hasta Arlabán (124,8 en total)</td><td>Tierra y asfalto, 12 túneles</td><td>3/10</td><td>2 o 3</td></tr><tr><td><a href=\"/rutas/via-verde-val-de-zafan/\">Val de Zafán</a></td><td>Teruel y Tarragona</td><td>112,28 km</td><td>Tierra compactada, 44 túneles</td><td>3/10</td><td>2 o 3</td></tr><tr><td><a href=\"/rutas/via-verde-del-aceite/\">Vía Verde del Aceite</a></td><td>Jaén y Córdoba</td><td>127,38 km</td><td>Asfalto y tierra, 13 viaductos</td><td>3/10</td><td>2 o 3</td></tr><tr><td><a href=\"/rutas/via-verde-ojos-negros/\">Ojos Negros</a></td><td>Teruel, Castellón y Valencia</td><td>Unos 221 km</td><td>67 % tierra, 22 % asfalto</td><td>3/10</td><td>2 o 3</td></tr><tr><td><a href=\"/rutas/via-verde-santander-mediterraneo/\">Santander–Mediterráneo</a></td><td>De Burgos a Valencia</td><td>535 km de Camino Natural</td><td>Vía verde y enlaces</td><td>7/10</td><td>10</td></tr></tbody></table>"
       },
       {
         "type": "html",
@@ -17435,6 +17459,30 @@
       {
         "type": "html",
         "value": "<h3><a href=\"/rutas/via-verde-de-denia/\">Vía Verde de Dénia</a></h3><p>De Dénia a Els Poblets: 5,9 km entre naranjos por la antigua línea de FEVE. Por la Marjal de Pego-Oliva se puede seguir hasta Gandía. <a href=\"/rutas/via-verde-de-denia/\">Ver la guía</a>.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h3><a href=\"/rutas/via-verde-do-salnes/\">Vía Verde do Salnés</a></h3><p>De Vilagarcía de Arousa a Portas: 9,19 km entre robles y viñedos, con un puente de hierro de 1897 sobre el Umia. <a href=\"/rutas/via-verde-do-salnes/\">Ver la guía</a>.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h3><a href=\"/rutas/ruta-del-ferro-i-del-carbo/\">Ruta del Ferro i del Carbó</a></h3><p>De Ripoll a Sant Joan de les Abadesses y las minas de Ogassa por el valle del Ter. El tramo hasta Sant Joan es apto para sillas de ruedas. <a href=\"/rutas/ruta-del-ferro-i-del-carbo/\">Ver la guía</a>.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h3><a href=\"/rutas/via-xurra/\">Vía Xurra</a></h3><p>De Valencia a Puçol: 16,18 km en línea recta por la huerta de L’Horta Nord, por Alboraia, Meliana y Massamagrell. <a href=\"/rutas/via-xurra/\">Ver la guía</a>.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h3><a href=\"/rutas/via-verde-manacor-arta/\">Vía Verde Manacor–Artà</a></h3><p>De Manacor a Artà por el levante de Mallorca: 28,88 km con tres túneles y un desvío en carril bici hasta Cala Millor. <a href=\"/rutas/via-verde-manacor-arta/\">Ver la guía</a>.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h3><a href=\"/rutas/via-verde-del-guadiato/\">Vía Verde del Guadiato y Los Pedroches</a></h3><p>De Fuente Obejuna a Villanueva del Duque por la cuenca minera de Peñarroya y Belmez. Tiene tramos sin señalizar y cortes por obras. <a href=\"/rutas/via-verde-del-guadiato/\">Ver la guía</a>.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h3><a href=\"/rutas/via-verde-de-la-campina/\">Vía Verde de la Campiña</a></h3><p>De Córdoba a Marchena por el antiguo tren «Marchenilla»: 91,92 km de tierra con un túnel y diez puentes, por Guadalcázar y Écija. <a href=\"/rutas/via-verde-de-la-campina/\">Ver la guía</a>.</p>"
       },
       {
         "type": "html",
@@ -36465,6 +36513,938 @@
       {
         "type": "html",
         "value": "<ul><li>Fundación de los Ferrocarriles Españoles, Vías Verdes: <a href=\"https://viasverdes.com/itinerarios/la-safor/\" rel=\"noopener noreferrer\">ficha técnica</a> y <a href=\"https://viasverdes.com/itinerarios/la-safor/datos-practicos.asp\" rel=\"noopener noreferrer\">datos prácticos</a> de La Safor, y <a href=\"https://viasverdes.com/itinerarios/denia/descripcion-de-la-ruta.asp\" rel=\"noopener noreferrer\">descripción de la Vía Verde de Dénia</a> para el enlace.</li><li>OpenStreetMap: traza de la vía verde, para el mapa y el perfil.</li></ul>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Si has hecho la vía hace poco y algo ha cambiado (obras, cortes, servicios), avísanos para actualizar la guía.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<p><strong>¿Preparando tu próxima ruta en bici?</strong></p>"
+      }
+    ]
+  },
+  {
+    "path": "/rutas/via-verde-manacor-arta",
+    "title": "Vía Verde Manacor–Artà en bicicleta: la ruta por el levante de Mallorca",
+    "excerpt": "Vía Verde Manacor–Artà en bici: 29 km de tierra por el antiguo tren del levante de Mallorca, con tres túneles y vistas a Cala Millor. Dónde empieza, tramos con kilómetros, cómo bajar a la playa y alquiler de bicis.",
+    "image": "/images/routes.jpg",
+    "date": "2026-12-29",
+    "kind": "article",
+    "blocks": [
+      {
+        "type": "html",
+        "value": "<p><strong>La Vía Verde Manacor–Artà va por el levante de Mallorca sobre el antiguo tren Inca–Artà: 28,88 km de tierra compactada con tres túneles, entre campos de almendros y algarrobos y con vistas a la bahía de Cala Millor.</strong> Pasa por Sant Llorenç des Cardassar, Son Carrió y Son Servera.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Guía hecha con la ficha de la Fundación de los Ferrocarriles Españoles (<a href=\"#bsv-fuentes\">ver fuentes</a>). Tienes dónde empezar, los puntos kilométricos, los túneles, cómo bajar a la playa y dónde alquilar bicis.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<div class=\"bs-ficha\"><div><i class=\"bs-i\" data-i=\"distancia\"></i><span>Distancia</span><strong>29 km</strong></div><div><i class=\"bs-i\" data-i=\"dias\"></i><span>Días</span><strong>1</strong></div></div>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Qué es la Vía Verde Manacor–Artà</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Es el antiguo ferrocarril que unía el extremo este de Mallorca. Alterna campos de agricultura tradicional y el bosque mediterráneo de los cerros que el tren rodeaba. La hizo el Govern Balear y la gestiona Serveis Ferroviaris de Mallorca (SFM). Las estaciones siguen el mismo modelo: planta rectangular y muros de mampostería.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Vía Verde Manacor–Artà: datos clave</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<table><tbody><tr><th>Recorrido</th><td>Manacor – Artà, por Sant Llorenç des Cardassar, Son Carrió y Son Servera (Mallorca)</td></tr><tr><th>Distancia</th><td><strong>28,88 km</strong> según la ficha de la FFE</td></tr><tr><th>Firme</th><td>Tierra compactada</td></tr><tr><th>Para quién</th><td>Senderistas y ciclistas. Apta para personas con movilidad reducida, según la FFE</td></tr><tr><th>Obras</th><td>3 túneles y 1 puente</td></tr><tr><th>Playa</th><td>Desde Son Servera, carril bici de 2,5 km hasta Cala Millor</td></tr><tr><th>Otras guías</th><td><a href=\"/rutas/vias-verdes-de-espana/\">Todas las vías verdes de España</a></td></tr></tbody></table>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Mapa de la Vía Verde Manacor–Artà</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<div class=\"bs-mapa-ruta\" data-mapa=\"via-verde-manacor-arta\"></div>"
+      },
+      {
+        "type": "html",
+        "value": "<p>La línea y el perfil salen de OpenStreetMap. Tienes el mapa oficial en la <a href=\"https://viasverdes.com/itinerarios/manacor-arta/\" rel=\"noopener noreferrer\">ficha de la FFE</a>.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Dónde empieza</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p>El km 0 está en el límite este de Manacor, con la carretera de Cala Ratja (MA-4100) como referencia. Se puede aparcar junto a un hipermercado, que sirve también para comprar agua y comida para la ruta. Manacor tiene tren desde Palma (línea T3 de SFM, según OpenStreetMap); mira horarios y si admite bicis en <a href=\"https://www.trensfm.com/\" rel=\"noopener noreferrer\">la web de SFM</a>.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Tramos de la Vía Verde Manacor–Artà</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Puntos kilométricos de la descripción de la FFE. Donde no da kilómetro, ponemos una raya:</p>"
+      },
+      {
+        "type": "html",
+        "value": "<table><thead><tr><th>Km</th><th>Lugar</th><th>Qué hay</th></tr></thead><tbody><tr><td>0</td><td>Manacor</td><td>Límite este del pueblo, junto a la carretera de Cala Ratja (MA-4100). Aparcamiento junto a un hipermercado</td></tr><tr><td>—</td><td>Basílica de Peretó</td><td>Restos de una basílica paleocristiana, con un desvío a la izquierda hacia la MA-15</td></tr><tr><td>—</td><td>Túnel de Sa Cova</td><td>59 m, tras un mirador sobre Sant Llorenç</td></tr><tr><td>7,8</td><td>Estación de Sant Llorenç des Cardassar</td><td>Hoy con restaurante</td></tr><tr><td>—</td><td>Puente del torrente Ses Planes</td><td>Con «balcones» para apartarse del tren</td></tr><tr><td>—</td><td>Museo del Ferrocarril de Mallorca</td><td>En la nave que iba a ser cochera del tren-tram</td></tr><tr><td>11,4</td><td>Estación de San Miguel (Son Carrió)</td><td>Punto de información turística</td></tr><tr><td>—</td><td>Túnel de sa Punta</td><td>Forrado de piedra y con plena visibilidad. Después, las primeras vistas al mar</td></tr><tr><td>—</td><td>Entrada en Son Servera</td><td>Carril bici a Cala Millor (2,5 km). Parque con fuente</td></tr><tr><td>19</td><td>Estación de Son Servera</td><td>Alquiler de bicis</td></tr><tr><td>—</td><td>Túnel de son Sureda</td><td>80 m. Después empieza un largo tramo de subida entre pinares</td></tr><tr><td>24,6</td><td>Cruce de la MA-4041</td><td>Cruce a nivel</td></tr><tr><td>25,2</td><td>Área de descanso</td><td>Llano abierto hacia Artà</td></tr><tr><td>29</td><td>Estación de Artà</td><td>Final. Centro de visitantes, cafetería y alquiler de bicis</td></tr></tbody></table>"
+      },
+      {
+        "type": "html",
+        "value": "<h3>De Manacor a Son Carrió</h3>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Largas rectas entre cereal, algarrobos, almendros y huertas, con hileras de pinos, encinas y acebuches plantadas a los lados. En primavera es la parte más vistosa. Entre Sant Llorenç y Son Carrió el terreno se vuelve más accidentado, con pequeños cerros de bosque mediterráneo. En Son Carrió, la FFE recomienda probar sus «panades» y «cocas».</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h3>De Son Carrió a Son Servera: el tramo del mar</h3>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Es el más llano. No llega a la playa, pero pasa cerca de la costa y tiene vistas de S'Illot a la Costa de los Pinos. Tras el túnel de sa Punta se ven Sa Coma y Cala Millor. Antes de Son Servera hay accesos asfaltados que bajan a la costa: la FFE aconseja usar mejor el carril bici de Son Servera.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h3>De Son Servera a Artà</h3>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Pasado el túnel de son Sureda empieza una subida larga entre pinares. Después se cruza la MA-4041 (km 24,6) y la vía llega a Artà por un llano abierto, con el santuario de Sant Salvador al fondo.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Cómo bajar a Cala Millor</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p>A la entrada de Son Servera, la vía enlaza con el carril bici que va a Cala Millor junto a la MA-4026 (2,5 km). Allí sigue otro carril bici por todo el paseo marítimo de la bahía de Son Servera, de Punta N'Amer a la Costa de los Pinos.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Ideas de recorrido</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Estos planes son una propuesta nuestra con las distancias de la FFE:</p>"
+      },
+      {
+        "type": "html",
+        "value": "<table><thead><tr><th>Plan</th><th>Recorrido</th><th>Para quién</th></tr></thead><tbody><tr><td>Corta</td><td>Son Carrió – Son Servera (unos 8 km)</td><td>El tramo más llano, con vistas al mar</td></tr><tr><td>Con playa</td><td>Son Servera – Cala Millor por el carril bici, y vuelta</td><td>Para acabar con un baño</td></tr><tr><td>Entera</td><td>Manacor – Artà (28,88 km)</td><td>Un día completo. Con vuelta, unos 58 km</td></tr></tbody></table>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Avisos antes de salir</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<ul><li><strong>Subida final:</strong> de Son Servera a Artà hay un tramo largo de subida.</li><li><strong>Cruces:</strong> hay cruces a nivel, como el de la MA-4041 en el km 24,6, y accesos asfaltados cerca de la costa.</li><li><strong>Túneles:</strong> son cortos (el más largo, 80 m). El de sa Punta tiene plena visibilidad.</li><li><strong>Sombra:</strong> el primer tramo era desarbolado y se ha reforestado. En verano, sal temprano y lleva agua.</li></ul>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Alquiler de bicis y estaciones con servicios</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Las estaciones de <strong>Artà y Son Servera</strong> alquilan bicis. La FFE cita también Bici Sancho, Caldentey, Ca'n Nadal y Bicis Verdes (Manacor), Artà Move (Artà) y varias tiendas en Cala Millor. Con servicios: el restaurante de la estación de Sant Llorenç, el punto de información de la de San Miguel y el centro de visitantes y la cafetería de la de Artà.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Teléfonos y webs en los <a href=\"https://viasverdes.com/itinerarios/manacor-arta/datos-practicos.asp\" rel=\"noopener noreferrer\">datos prácticos de la ficha</a>.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Preguntas frecuentes sobre la Vía Verde Manacor–Artà</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<div class=\"bs-faq\"><details><summary>¿Cuántos kilómetros tiene la Vía Verde Manacor–Artà?</summary><div><p>28,88 km según la ficha de la FFE. La descripción sitúa la estación de Artà en el km 29.</p></div></details><details><summary>¿Dónde empieza?</summary><div><p>En el límite este de Manacor, junto a la carretera de Cala Ratja (MA-4100), donde se puede aparcar junto a un hipermercado.</p></div></details><details><summary>¿Cuántos túneles tiene?</summary><div><p>Tres: Sa Cova (59 m), sa Punta y son Sureda (80 m).</p></div></details><details><summary>¿Se puede ir a la playa desde la vía verde?</summary><div><p>Sí. Desde Son Servera sale un carril bici de 2,5 km hasta Cala Millor.</p></div></details><details><summary>¿Es apta para niños?</summary><div><p>La FFE la considera apta para personas con movilidad reducida. El tramo Son Carrió–Son Servera es el más llano.</p></div></details><details><summary>¿Dónde alquilar bicis?</summary><div><p>En las estaciones de Artà y Son Servera, y en tiendas de Manacor, Artà y Cala Millor que cita la FFE.</p></div></details></div>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Otras vías verdes junto al mar</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Si te gustan las vías verdes con vistas al mar, mira la <a href=\"/rutas/via-verde-del-mar/\">Vía Verde del Mar</a> (Castellón), la de <a href=\"/rutas/via-verde-de-denia/\">Dénia</a> o la de <a href=\"/rutas/via-verde-montes-de-hierro/\">Montes de Hierro</a>. Tienes todas en <a href=\"/rutas/vias-verdes-de-espana/\">vías verdes de España</a>.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h2 id=\"bsv-fuentes\">Fuentes y última actualización</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p><strong>Última revisión:</strong> 29 de diciembre de 2026. La guía se actualiza cuando cambia el estado de la vía.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<ul><li>Fundación de los Ferrocarriles Españoles, Vías Verdes: <a href=\"https://viasverdes.com/itinerarios/manacor-arta/\" rel=\"noopener noreferrer\">ficha técnica</a>, <a href=\"https://viasverdes.com/itinerarios/manacor-arta/descripcion-de-la-ruta.asp\" rel=\"noopener noreferrer\">descripción de la ruta</a> y <a href=\"https://viasverdes.com/itinerarios/manacor-arta/datos-practicos.asp\" rel=\"noopener noreferrer\">datos prácticos</a>.</li><li>OpenStreetMap: traza de la vía verde, para el mapa y el perfil, y línea de tren T3 de SFM.</li></ul>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Si has hecho la vía hace poco y algo ha cambiado (obras, cortes, servicios), avísanos para actualizar la guía.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<p><strong>¿Preparando tu próxima ruta en bici?</strong></p>"
+      }
+    ]
+  },
+  {
+    "path": "/rutas/via-verde-do-salnes",
+    "title": "Vía Verde do Salnés en bicicleta: de Vilagarcía a Portas por el río Umia",
+    "excerpt": "Vía Verde do Salnés en bici: 9 km de tierra de Vilagarcía de Arousa a Portas, con el pazo de Rubiáns y un puente de hierro sobre el Umia. Dónde empieza, tramos con kilómetros, enlace con el Camino Portugués y alquiler de bicis.",
+    "image": "/images/routes.jpg",
+    "date": "2026-12-29",
+    "kind": "article",
+    "blocks": [
+      {
+        "type": "html",
+        "value": "<p><strong>La Vía Verde do Salnés (Pontevedra) va de Abelle, en Vilagarcía de Arousa, a la antigua estación de Portas: 9,19 km de tierra compactada entre robles, mimosas y viñedos de albariño, con un puente de hierro sobre el río Umia.</strong> Abrió en 2020.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Guía hecha con la ficha de la Fundación de los Ferrocarriles Españoles (<a href=\"#bsv-fuentes\">ver fuentes</a>). Tienes dónde empezar, los puntos kilométricos, qué ver, el enlace con el Camino Portugués y dónde alquilar bicis.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<div class=\"bs-ficha\"><div><i class=\"bs-i\" data-i=\"distancia\"></i><span>Distancia</span><strong>9 km</strong></div><div><i class=\"bs-i\" data-i=\"dias\"></i><span>Días</span><strong>1</strong></div></div>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Qué es la Vía Verde do Salnés</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Va sobre uno de los primeros ferrocarriles de Galicia: la línea que unió en 1899 Carril, final de la primera línea gallega (Santiago–Carril), con Pontevedra. Cruza Vilagarcía de Arousa, Caldas de Reis y Portas. Tiene tres áreas de descanso, dos miradores y el puente metálico sobre el Umia. La hicieron la Diputación de Pontevedra y los tres ayuntamientos.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Vía Verde do Salnés: datos clave</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<table><tbody><tr><th>Recorrido</th><td>Abelle (Vilagarcía de Arousa) – antigua estación de Portas, por Caldas de Reis (Pontevedra)</td></tr><tr><th>Distancia</th><td><strong>9,19 km</strong> según la ficha de la FFE</td></tr><tr><th>Firme</th><td>Tierra compactada. El último tramo, tras el km 8, es un camino asfaltado</td></tr><tr><th>Para quién</th><td>Senderistas y ciclistas. Apta para personas con movilidad reducida, según la FFE</td></tr><tr><th>Obras</th><td>1 puente metálico de 64 m sobre el Umia</td></tr><tr><th>Caminos de Santiago</th><td>Enlaza con el <a href=\"/rutas/camino-portugues-en-bicicleta/\">Camino Portugués</a> en Caldas de Reis y con la variante Espiritual en Vilagarcía</td></tr></tbody></table>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Mapa de la Vía Verde do Salnés</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<div class=\"bs-mapa-ruta\" data-mapa=\"via-verde-do-salnes\"></div>"
+      },
+      {
+        "type": "html",
+        "value": "<p>La línea y el perfil salen de OpenStreetMap. Tienes el mapa oficial en la <a href=\"https://viasverdes.com/itinerarios/salnes/\" rel=\"noopener noreferrer\">ficha de la FFE</a>.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Dónde empieza</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p>En la aldea de Abelle (km 0), en las afueras de Vilagarcía. El acceso está señalizado tanto si sales hacia Pontevedra como hacia Caldas, y se puede llegar a pie, en bici o en coche. Desde arriba se ven Vilagarcía y la ría. Allí está la primera área de descanso, con un panel y el plano de la vía.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Tramos de la Vía Verde do Salnés</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Puntos kilométricos de la descripción de la FFE. Donde no da kilómetro, ponemos una raya:</p>"
+      },
+      {
+        "type": "html",
+        "value": "<table><thead><tr><th>Km</th><th>Lugar</th><th>Qué hay</th></tr></thead><tbody><tr><td>0</td><td>Abelle (Vilagarcía de Arousa)</td><td>Inicio con área de descanso, panel y vistas a la ría de Arousa</td></tr><tr><td>—</td><td>Pazo de Rubiáns</td><td>Pazo del siglo XVIII con jardín de camelias y viñedo de albariño</td></tr><tr><td>1,7</td><td>Apeadero de Rubiáns</td><td>Recuperado. Poco después, área de descanso al entrar en Caldas de Reis</td></tr><tr><td>—</td><td>Godos</td><td>Mitad de la vía, con el monte Xiabre a la izquierda</td></tr><tr><td>5,5</td><td>Mirador de O Coutiño</td><td>Vistas al río Umia y panel</td></tr><tr><td>6</td><td>Pedra de Rañacús</td><td>Formación de roca señalizada</td></tr><tr><td>—</td><td>Puente sobre el Umia</td><td>Puente de hierro de 64 m, de 1897. Desvío de 50 m a la orilla</td></tr><tr><td>8</td><td>Área de descanso</td><td>Junto al monte Agoseite. Sigue un camino asfaltado</td></tr><tr><td>9,2</td><td>Antigua estación de Portas</td><td>Final, junto a la antigua azucarera</td></tr></tbody></table>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Qué ver en la Vía Verde do Salnés</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<h3>Pazo de Rubiáns</h3>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Un pazo del siglo XVIII levantado sobre una torre del siglo XV. Su jardín de estilo francés tiene magnolias y camelias de 800 variedades, y es «Jardín de excelencia internacional de la camelia». Se llega por una avenida de mimosas.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h3>Puente de hierro sobre el Umia</h3>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Es de 1897 y tiene 64 m sobre dos grandes bases de granito. Justo antes, un desvío a la izquierda baja en 50 m a la orilla, desde donde se ve el puente entero. Desde allí, un sendero sigue el río unos 5 km hasta la villa termal de Caldas de Reis.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h3>Azucarera de Portas</h3>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Al final están los restos de la antigua azucarera, que nació cuando dejó de llegar el azúcar de Cuba tras 1898. Su chimenea de 65 m es hoy un mirador sobre el valle del Salnés, y el edificio rehabilitado tiene uso público.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Ideas de recorrido</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Estos planes son una propuesta nuestra:</p>"
+      },
+      {
+        "type": "html",
+        "value": "<table><thead><tr><th>Plan</th><th>Recorrido</th><th>Para quién</th></tr></thead><tbody><tr><td>Entera</td><td>Abelle – Portas, ida y vuelta (unos 18 km)</td><td>Con niños o para una mañana tranquila</td></tr><tr><td>Con Caldas</td><td>Vía verde hasta el puente del Umia y sendero del río a Caldas de Reis</td><td>El sendero es de unos 5 km y la FFE lo describe a pie</td></tr><tr><td>Peregrina</td><td>Desvío desde el Camino Portugués en Caldas de Reis</td><td>Para quien hace el Camino en bici</td></tr></tbody></table>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Alquiler de bicis</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p>En Vilagarcía de Arousa, la FFE cita <strong>Salnés Click</strong> (alquiler) y <strong>Motobazar</strong> (taller, venta y alquiler), y el taller Deportes Rodas. En Caldas de Reis, el taller García Bicis.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Teléfonos en los <a href=\"https://viasverdes.com/itinerarios/salnes/datos-practicos.asp\" rel=\"noopener noreferrer\">datos prácticos de la ficha</a>.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Preguntas frecuentes sobre la Vía Verde do Salnés</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<div class=\"bs-faq\"><details><summary>¿Cuántos kilómetros tiene la Vía Verde do Salnés?</summary><div><p>9,19 km, de Abelle (Vilagarcía de Arousa) a la antigua estación de Portas, según la ficha de la FFE.</p></div></details><details><summary>¿Dónde empieza?</summary><div><p>En la aldea de Abelle, en las afueras de Vilagarcía. El acceso está señalizado desde las salidas hacia Pontevedra y Caldas.</p></div></details><details><summary>¿Es apta para niños?</summary><div><p>Sí. Es corta, de tierra compactada, y la FFE la considera apta para personas con movilidad reducida.</p></div></details><details><summary>¿Qué se ve por el camino?</summary><div><p>El pazo de Rubiáns, el mirador de O Coutiño, el puente de hierro de 1897 sobre el Umia y la azucarera de Portas.</p></div></details><details><summary>¿Enlaza con el Camino de Santiago?</summary><div><p>Sí: con el Camino Portugués en Caldas de Reis y con la variante Espiritual en Vilagarcía.</p></div></details><details><summary>¿Dónde alquilar bicis?</summary><div><p>En Vilagarcía, Salnés Click y Motobazar, según la FFE.</p></div></details></div>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Otras rutas en Galicia</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Cerca tienes la <a href=\"/rutas/via-verde-compostela-tambre/\">Vía Verde Compostela-Tambre-Lengüelle</a> y el <a href=\"/rutas/camino-portugues-en-bicicleta/\">Camino Portugués en bici</a>. Tienes todas las vías verdes en <a href=\"/rutas/vias-verdes-de-espana/\">vías verdes de España</a>.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h2 id=\"bsv-fuentes\">Fuentes y última actualización</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p><strong>Última revisión:</strong> 29 de diciembre de 2026. La guía se actualiza cuando cambia el estado de la vía.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<ul><li>Fundación de los Ferrocarriles Españoles, Vías Verdes: <a href=\"https://viasverdes.com/itinerarios/salnes/\" rel=\"noopener noreferrer\">ficha técnica</a>, <a href=\"https://viasverdes.com/itinerarios/salnes/descripcion-de-la-ruta.asp\" rel=\"noopener noreferrer\">descripción de la ruta</a> y <a href=\"https://viasverdes.com/itinerarios/salnes/datos-practicos.asp\" rel=\"noopener noreferrer\">datos prácticos</a>.</li><li>OpenStreetMap: traza de la vía verde, para el mapa y el perfil.</li></ul>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Si has hecho la vía hace poco y algo ha cambiado (obras, cortes, servicios), avísanos para actualizar la guía.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<p><strong>¿Preparando tu próxima ruta en bici?</strong></p>"
+      }
+    ]
+  },
+  {
+    "path": "/rutas/ruta-del-ferro-i-del-carbo",
+    "title": "Ruta del Ferro i del Carbó en bicicleta: de Ripoll a Sant Joan de les Abadesses",
+    "excerpt": "Ruta del Ferro i del Carbó en bici: 12 km por el valle del Ter de Ripoll a Sant Joan de les Abadesses y las minas de Ogassa. Cómo salir de Ripoll, tramos, enlace con el Pirinexus y alquiler de bicis.",
+    "image": "/images/routes.jpg",
+    "date": "2026-12-29",
+    "kind": "article",
+    "blocks": [
+      {
+        "type": "html",
+        "value": "<p><strong>La Ruta del Ferro i del Carbó (Girona) sube por el valle del Ter de Ripoll a Sant Joan de les Abadesses y sigue hacia las antiguas minas de Ogassa, sobre el tren que bajaba el carbón del Pirineo.</strong> La ficha de la FFE le da 12,16 km. Los 10 km hasta Sant Joan son aptos para sillas de ruedas y bicis adaptadas.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Guía hecha con la ficha de la Fundación de los Ferrocarriles Españoles (<a href=\"#bsv-fuentes\">ver fuentes</a>). Tienes cómo salir de Ripoll, los tramos, el tramo duro hasta Ogassa, los enlaces con el Pirinexus y dónde alquilar bicis.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<div class=\"bs-ficha\"><div><i class=\"bs-i\" data-i=\"distancia\"></i><span>Distancia</span><strong>12 km</strong></div><div><i class=\"bs-i\" data-i=\"dias\"></i><span>Días</span><strong>1</strong></div></div>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Qué es la Ruta del Ferro i del Carbó</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Es la antigua línea de Ripoll a Sant Joan de les Abadesses, que seguía hasta la terminal de Toralles. Allí llegaban los ramales de la cuenca de hulla de Ogassa, la razón por la que se construyó este ferrocarril desde Barcelona. Del tramo de Toralles en adelante nunca hubo trenes de viajeros. La gestiona el Consorci de les Vies Verdes de Girona.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Ruta del Ferro i del Carbó: datos clave</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<table><tbody><tr><th>Recorrido</th><td>Ripoll – Sant Joan de les Abadesses – Ogassa (Girona)</td></tr><tr><th>Distancia</th><td><strong>12,16 km</strong> según la ficha de la FFE. La descripción cuenta unos 10 km a Sant Joan, 2 más a Toralles y 4 más a Ogassa</td></tr><tr><th>Firme</th><td>Tierra compactada y tramos asfaltados</td></tr><tr><th>Para quién</th><td>Ripoll – Sant Joan: apta para todas las personas, con paneles en braille. Toralles – Ogassa: solo para gente en forma</td></tr><tr><th>Obras</th><td>3 puentes y 1 túnel</td></tr><tr><th>Hitos</th><td>Los hitos de Renfe cuentan desde Barcelona: el primero que verás es el 108</td></tr><tr><th>Enlaces</th><td>Hacia Camprodon por el <a href=\"/rutas/etapas-pirinexus/\">Pirinexus</a></td></tr></tbody></table>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Mapa de la Ruta del Ferro i del Carbó</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<div class=\"bs-mapa-ruta\" data-mapa=\"ruta-del-ferro-i-del-carbo\"></div>"
+      },
+      {
+        "type": "html",
+        "value": "<p>La línea y el perfil salen de OpenStreetMap. Tienes el mapa oficial en la <a href=\"https://viasverdes.com/itinerarios/ferro-i-del-carbo/\" rel=\"noopener noreferrer\">ficha de la FFE</a>.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Cómo salir de Ripoll</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p>La ruta empieza en la estación de Ripoll. No vayas por los raíles: sal de la estación hacia la izquierda por la calle Progrés y toma la primera a la izquierda, la calle Ter. En unos 20 m llegas al paseo de Sant Joan, que es el trazado del tren dentro del pueblo. Antes, la FFE recomienda cruzar el Ter y ver el monasterio de Ripoll.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Junto a una estatua de la sardana, el paseo se convierte en calle con coches. La FFE aconseja subir por la derecha a una calle de casas bajas, con poco tráfico, hasta una glorieta. <strong>Ojo en esa glorieta: hay más tráfico.</strong> Allí empieza la vía verde (km 0), con un paso inferior a los pocos metros.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Tramos de la Ruta del Ferro i del Carbó</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Distancias desde Ripoll, de la descripción de la FFE:</p>"
+      },
+      {
+        "type": "html",
+        "value": "<table><thead><tr><th>Distancia</th><th>Lugar</th><th>Qué hay</th></tr></thead><tbody><tr><td>0</td><td>Estación de Ripoll</td><td>Locomotora 1006 en un pedestal. Se sale por las calles Progrés y Ter al paseo de Sant Joan</td></tr><tr><td>—</td><td>Glorieta a la salida de Ripoll</td><td>Km 0 de la vía verde: pista asfaltada de 2 m con bandas de hierba</td></tr><tr><td>Unos 4 km</td><td>Hito 109</td><td>La vía se asoma al Ter</td></tr><tr><td>—</td><td>Falso túnel</td><td>49 m, entre el río y la ladera</td></tr><tr><td>Unos 6 km</td><td>Puente de hierro sobre el Ter</td><td>Compartido con vehículos de las masías; barandillas bajas</td></tr><tr><td>Unos 10 km</td><td>Estación de Sant Joan de les Abadesses</td><td>Restaurante, albergue y alquiler de bicis</td></tr><tr><td>Unos 12 km</td><td>Cargadero de Toralles</td><td>Final de la parte fácil</td></tr><tr><td>4 km más</td><td>Ogassa</td><td>Camino rehabilitado pero más duro, para ciclistas en forma</td></tr></tbody></table>"
+      },
+      {
+        "type": "html",
+        "value": "<h3>De Ripoll a Sant Joan de les Abadesses</h3>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Prados y manchas de bosque junto al Ter. Las barreras para coches están hechas con traviesas del tren. En el puente de hierro sobre el Ter se cruza a buena altura junto a vehículos de las masías, con barandillas bajas. Pasado el puente, un paso inferior evita la carretera, y la vía gana altura con vistas a la sierra Cavallera.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<p>La estación de Sant Joan está en la parte alta del pueblo. Merece la pena bajar, cruzar el Ter por el puente gótico y ver el románico de sus calles.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h3>De Sant Joan a Ogassa</h3>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Al salir de la estación se cruza la carretera de Ogassa, y otra vez unos 500 m después. A unos 2 km está el cargadero de Toralles, que recibía por teleférico el mineral del tren minero de Ogassa. <strong>Los 4 km hasta Ogassa tienen peor firme y más pendiente:</strong> la FFE los aconseja solo para ciclistas y caminantes en forma.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Hacia Camprodon y el Pirinexus</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Desde Sant Joan hay un tramo de 2 km hasta la colonia Llaudet, junto al Ter. De allí, el <a href=\"/rutas/etapas-pirinexus/\">Pirinexus</a> lleva a Camprodon, donde empiezan otros 3 km de vía verde hasta Llanars. La FFE dice que se trabaja en un enlace de 22 km con la <a href=\"/rutas/ruta-del-carrilet/\">Vía Verde del Carrilet</a> Olot–Girona.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Ideas de recorrido</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Estos planes son una propuesta nuestra con las distancias de la FFE:</p>"
+      },
+      {
+        "type": "html",
+        "value": "<table><thead><tr><th>Plan</th><th>Recorrido</th><th>Para quién</th></tr></thead><tbody><tr><td>Fácil</td><td>Ripoll – Sant Joan de les Abadesses, ida y vuelta (unos 20 km)</td><td>Familias y bicis adaptadas</td></tr><tr><td>Minera</td><td>Ripoll – Toralles, ida y vuelta (unos 24 km)</td><td>Para ver el cargadero</td></tr><tr><td>Hasta Ogassa</td><td>Ripoll – Ogassa (unos 16 km de ida)</td><td>Ciclistas en forma, mejor con bici de montaña</td></tr></tbody></table>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Alquiler de bicis y servicios</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p>En la estación de Sant Joan de les Abadesses está el albergue rural «Ruta del Ferro». La FFE cita para alquilar bicis Oci Actiu – Bikes Ripoll, CAT Can Guetes, Xatardía Turismo Ambiental y Tornasol Aventura (alquiler y transfer). La vía tiene <strong>bicicletas adaptadas para personas con movilidad reducida</strong> (teléfono del consorcio en la ficha).</p>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Teléfonos y puntos de sellado del Pasaporte en los <a href=\"https://viasverdes.com/itinerarios/ferro-i-del-carbo/datos-practicos.asp\" rel=\"noopener noreferrer\">datos prácticos de la ficha</a>.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Preguntas frecuentes sobre la Ruta del Ferro i del Carbó</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<div class=\"bs-faq\"><details><summary>¿Cuántos kilómetros tiene la Ruta del Ferro i del Carbó?</summary><div><p>12,16 km según la ficha de la FFE. La descripción cuenta unos 10 km de Ripoll a Sant Joan, 2 más a Toralles y 4 más a Ogassa.</p></div></details><details><summary>¿Dónde empieza?</summary><div><p>En la estación de Ripoll. La vía verde en sí empieza en una glorieta a la salida del pueblo, tras el paseo de Sant Joan.</p></div></details><details><summary>¿Es apta para niños y sillas de ruedas?</summary><div><p>El tramo Ripoll–Sant Joan de les Abadesses sí, según la FFE. El tramo hasta Ogassa es más duro.</p></div></details><details><summary>¿Tiene túneles?</summary><div><p>Un falso túnel de 49 m, entre el río y la ladera.</p></div></details><details><summary>¿Enlaza con el Pirinexus?</summary><div><p>Sí: desde Sant Joan, 2 km hasta la colonia Llaudet y de allí el Pirinexus hasta Camprodon.</p></div></details><details><summary>¿Dónde alquilar bicis?</summary><div><p>La FFE cita Oci Actiu – Bikes Ripoll, CAT Can Guetes, Xatardía y Tornasol Aventura, que también hace transfer.</p></div></details></div>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Otras rutas en Girona</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p>En Girona tienes la <a href=\"/rutas/ruta-del-carrilet/\">Ruta del Carrilet</a> y el <a href=\"/rutas/etapas-pirinexus/\">Pirinexus</a>. Tienes todas las vías verdes en <a href=\"/rutas/vias-verdes-de-espana/\">vías verdes de España</a>.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h2 id=\"bsv-fuentes\">Fuentes y última actualización</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p><strong>Última revisión:</strong> 29 de diciembre de 2026. La guía se actualiza cuando cambia el estado de la vía.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<ul><li>Fundación de los Ferrocarriles Españoles, Vías Verdes: <a href=\"https://viasverdes.com/itinerarios/ferro-i-del-carbo/\" rel=\"noopener noreferrer\">ficha técnica</a>, <a href=\"https://viasverdes.com/itinerarios/ferro-i-del-carbo/descripcion-de-la-ruta.asp\" rel=\"noopener noreferrer\">descripción de la ruta</a> y <a href=\"https://viasverdes.com/itinerarios/ferro-i-del-carbo/datos-practicos.asp\" rel=\"noopener noreferrer\">datos prácticos</a>.</li><li>OpenStreetMap: traza de la vía verde, para el mapa y el perfil.</li></ul>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Si has hecho la vía hace poco y algo ha cambiado (obras, cortes, servicios), avísanos para actualizar la guía.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<p><strong>¿Preparando tu próxima ruta en bici?</strong></p>"
+      }
+    ]
+  },
+  {
+    "path": "/rutas/via-xurra",
+    "title": "Vía Xurra en bicicleta: de Valencia a Puçol por la huerta",
+    "excerpt": "Vía Xurra en bici: 16 km llanos de Valencia a Puçol por la huerta de L'Horta Nord, pasando por Alboraia, Meliana y Massamagrell. Recorrido, firme, mapa y enlace previsto con Ojos Negros.",
+    "image": "/images/routes.jpg",
+    "date": "2026-12-29",
+    "kind": "article",
+    "blocks": [
+      {
+        "type": "html",
+        "value": "<p><strong>La Vía Xurra es una vía verde de 16,18 km que sale de Valencia hacia el norte y llega a Puçol, en línea recta por la huerta de L'Horta Nord.</strong> Pasa por Alboraia, Meliana, Albalat dels Sorells, Massamagrell y La Pobla de Farnals, sobre asfalto y tierra compactada.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Guía hecha con la ficha de la Fundación de los Ferrocarriles Españoles (<a href=\"#bsv-fuentes\">ver fuentes</a>). Tienes el recorrido, el firme, el mapa, el enlace previsto con Ojos Negros y planes para hacerla.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<div class=\"bs-ficha\"><div><i class=\"bs-i\" data-i=\"distancia\"></i><span>Distancia</span><strong>16 km</strong></div><div><i class=\"bs-i\" data-i=\"dias\"></i><span>Días</span><strong>1</strong></div></div>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Qué es la Vía Xurra</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p>L'Horta Nord está cruzada por dos líneas de tren que salen de Valencia: la de Ferrocarrils de la Generalitat Valenciana (FGV) hasta Rafelbunyol y la de Adif hacia Barcelona y Zaragoza. Hubo una tercera, hoy desmantelada, que cruzaba la comarca en línea recta. La Vía Xurra recupera parte de ese trazado entre naranjos y campos de huerta. La hizo la Generalitat Valenciana.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Vía Xurra: datos clave</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<table><tbody><tr><th>Recorrido</th><td>Valencia – Puçol, por Alboraia, Meliana, Albalat dels Sorells, Massamagrell y La Pobla de Farnals</td></tr><tr><th>Distancia</th><td><strong>16,18 km</strong> según la ficha de la FFE</td></tr><tr><th>Firme</th><td>Asfalto y tierra compactada</td></tr><tr><th>Para quién</th><td>Senderistas y ciclistas. Apta para personas con movilidad reducida, según la FFE</td></tr><tr><th>Obras</th><td>2 puentes</td></tr><tr><th>Enlace previsto</th><td>La FFE dice que se conectará con la <a href=\"/rutas/via-verde-ojos-negros/\">Vía Verde de Ojos Negros</a> por un camino de enlace</td></tr></tbody></table>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Mapa de la Vía Xurra</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<div class=\"bs-mapa-ruta\" data-mapa=\"via-xurra\"></div>"
+      },
+      {
+        "type": "html",
+        "value": "<p>La línea y el perfil salen de OpenStreetMap, donde la vía tiene unos 13 km: falta la salida de Valencia. Tienes el mapa oficial en la <a href=\"https://viasverdes.com/itinerarios/xurra/\" rel=\"noopener noreferrer\">ficha de la FFE</a>.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Recorrido de la Vía Xurra</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p>La FFE sitúa el inicio en el norte de la ciudad de Valencia y el final en Puçol. El orden de los pueblos es este:</p>"
+      },
+      {
+        "type": "html",
+        "value": "<table><thead><tr><th>Orden</th><th>Lugar</th></tr></thead><tbody><tr><td>1</td><td>Valencia (inicio)</td></tr><tr><td>2</td><td>Alboraia</td></tr><tr><td>3</td><td>Meliana</td></tr><tr><td>4</td><td>Albalat dels Sorells</td></tr><tr><td>5</td><td>Massamagrell</td></tr><tr><td>6</td><td>La Pobla de Farnals</td></tr><tr><td>7</td><td>Puçol (final)</td></tr></tbody></table>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Es una vía casi recta y llana entre huertas y naranjos. Al pasar por los pueblos cruza calles y caminos de huerta: ve atento en cada cruce.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Ideas de recorrido</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Estos planes son una propuesta nuestra:</p>"
+      },
+      {
+        "type": "html",
+        "value": "<table><thead><tr><th>Plan</th><th>Recorrido</th><th>Para quién</th></tr></thead><tbody><tr><td>Corta</td><td>Valencia – Meliana, ida y vuelta</td><td>Para una salida de una o dos horas desde la ciudad</td></tr><tr><td>Entera</td><td>Valencia – Puçol (16,18 km)</td><td>Para una mañana. Con vuelta, unos 32 km</td></tr><tr><td>Huerta</td><td>Cualquier tramo entre pueblos, sin prisa</td><td>Para ver la huerta de L'Horta Nord</td></tr></tbody></table>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Avisos antes de salir</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<ul><li><strong>Cruces:</strong> la vía atraviesa pueblos y cruza calles y caminos de huerta.</li><li><strong>Sombra:</strong> es una vía abierta entre campos. En verano, sal temprano y lleva agua.</li><li><strong>Datos:</strong> la descripción detallada de la FFE no estaba disponible el día de la consulta. Si notas algún cambio, avísanos.</li></ul>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Preguntas frecuentes sobre la Vía Xurra</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<div class=\"bs-faq\"><details><summary>¿Cuántos kilómetros tiene la Vía Xurra?</summary><div><p>16,18 km de Valencia a Puçol, según la ficha de la FFE.</p></div></details><details><summary>¿Por qué pueblos pasa?</summary><div><p>Alboraia, Meliana, Albalat dels Sorells, Massamagrell y La Pobla de Farnals, hasta Puçol.</p></div></details><details><summary>¿Qué firme tiene?</summary><div><p>Asfalto y tierra compactada.</p></div></details><details><summary>¿Es apta para niños?</summary><div><p>La FFE la considera apta para personas con movilidad reducida. Es llana; ojo con los cruces en los pueblos.</p></div></details><details><summary>¿Conecta con la Vía Verde de Ojos Negros?</summary><div><p>La FFE dice que estará conectada por un camino de enlace entre las dos vías verdes.</p></div></details></div>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Otras vías verdes en la Comunidad Valenciana</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Cerca tienes la <a href=\"/rutas/via-verde-ojos-negros/\">Vía Verde de Ojos Negros</a>, la de <a href=\"/rutas/via-verde-de-la-safor/\">La Safor</a> y la <a href=\"/rutas/via-verde-del-mar/\">Vía Verde del Mar</a>. Tienes todas en <a href=\"/rutas/vias-verdes-de-espana/\">vías verdes de España</a>.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h2 id=\"bsv-fuentes\">Fuentes y última actualización</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p><strong>Última revisión:</strong> 29 de diciembre de 2026. La guía se actualiza cuando cambia el estado de la vía.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<ul><li>Fundación de los Ferrocarriles Españoles, Vías Verdes: <a href=\"https://viasverdes.com/itinerarios/xurra/\" rel=\"noopener noreferrer\">ficha técnica</a> y <a href=\"https://viasverdes.com/itinerarios/xurra/datos-practicos.asp\" rel=\"noopener noreferrer\">datos prácticos</a>.</li><li>OpenStreetMap: traza de la vía verde, para el mapa y el perfil.</li></ul>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Si has hecho la vía hace poco y algo ha cambiado (obras, cortes, servicios), avísanos para actualizar la guía.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<p><strong>¿Preparando tu próxima ruta en bici?</strong></p>"
+      }
+    ]
+  },
+  {
+    "path": "/rutas/via-verde-de-la-campina",
+    "title": "Vía Verde de la Campiña en bicicleta: de Córdoba a Marchena",
+    "excerpt": "Vía Verde de la Campiña en bici: 92 km de tierra de Córdoba a Marchena por el antiguo tren Marchenilla, con un túnel y diez puentes. Aviso vigente, tramos con kilómetros, agua, plan en dos días y alquiler de bicis.",
+    "image": "/images/routes.jpg",
+    "date": "2026-12-29",
+    "kind": "article",
+    "blocks": [
+      {
+        "type": "html",
+        "value": "<p><strong>La Vía Verde de la Campiña une Córdoba y Marchena (Sevilla) por el antiguo tren «Marchenilla»: 91,92 km de tierra compactada entre campos de cereal, con un túnel y diez puentes.</strong> Pasa por Guadalcázar, La Carlota, Écija, La Luisiana y Fuentes de Andalucía.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Guía hecha con la ficha de la Fundación de los Ferrocarriles Españoles (<a href=\"#bsv-fuentes\">ver fuentes</a>). Tienes el aviso vigente, los puntos kilométricos, dónde hay agua y sombra, un plan en dos días y dónde alquilar bicis.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<div class=\"bs-ficha\"><div><i class=\"bs-i\" data-i=\"distancia\"></i><span>Distancia</span><strong>92 km</strong></div><div><i class=\"bs-i\" data-i=\"dias\"></i><span>Días</span><strong>1 o 2</strong></div></div>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Aviso de la FFE</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p><strong>Aviso del 24/04/2026:</strong> la FFE pide precaución en la bajada a los ríos Salado y Corbones, en el término de Marchena. El tramo tiene paso, pero está algo erosionado por las lluvias y se iba a reparar. Mira la ficha antes de ir.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Qué es la Vía Verde de la Campiña</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Hasta 1970 un modesto ferrocarril, el «Marchenilla», cruzaba la campiña de Córdoba y Sevilla con curvas cerradas. Los 26 km cordobeses, de Valchillón a La Carlota, se recuperaron en 2005 como Camino Natural y desde 2017 los mantiene la Diputación de Córdoba. Los tramos de la provincia de Sevilla los mantienen los ayuntamientos.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Vía Verde de la Campiña: datos clave</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<table><tbody><tr><th>Recorrido</th><td>Córdoba (estación de Valchillón) – Marchena (Sevilla)</td></tr><tr><th>Distancia</th><td><strong>91,92 km</strong> según la ficha de la FFE</td></tr><tr><th>Firme</th><td>Tierra compactada</td></tr><tr><th>Para quién</th><td>Senderistas y ciclistas. Apta con dificultades para personas con movilidad reducida, según la FFE</td></tr><tr><th>Obras</th><td>3 estaciones, 1 túnel y 10 puentes</td></tr><tr><th>Bicis adaptadas</th><td>En Marchena hay bicis adaptadas para personas con discapacidad</td></tr></tbody></table>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Mapa de la Vía Verde de la Campiña</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<div class=\"bs-mapa-ruta\" data-mapa=\"via-verde-de-la-campina\"></div>"
+      },
+      {
+        "type": "html",
+        "value": "<p>La línea y el perfil salen de OpenStreetMap, que la divide en dos tramos (Campiña I y II). Tienes el mapa oficial en la <a href=\"https://viasverdes.com/itinerarios/la-campi%C3%B1a/\" rel=\"noopener noreferrer\">ficha de la FFE</a>.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Dónde empieza</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p>En la estación de Valchillón, a pocos kilómetros de Córdoba. La FFE explica que se llega por una carretera junto al Guadalquivir que sale del polígono de Amargacena. Allí ya no paran trenes. La vía arranca al pie del silo de cereal, hacia el sur.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Tramos de la Vía Verde de la Campiña</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Puntos kilométricos de la descripción de la FFE. Donde no da kilómetro, ponemos una raya:</p>"
+      },
+      {
+        "type": "html",
+        "value": "<table><thead><tr><th>Km</th><th>Lugar</th><th>Qué hay</th></tr></thead><tbody><tr><td>0</td><td>Estación de Valchillón</td><td>Inicio, junto a un alto silo de cereal, a pocos km de Córdoba</td></tr><tr><td>2</td><td>Puente sobre el Guadajoz</td><td>De hormigón y ladrillo, como todos los de la vía</td></tr><tr><td>7</td><td>Apeadero de Las Tablas de Córdoba</td><td>Tras el túnel. Una casilla en medio de tierras de labor</td></tr><tr><td>—</td><td>Puentes del Temple y La Torvisca</td><td>Viaductos sobre vaguadas, con vistas a un castillo en la lejanía</td></tr><tr><td>16</td><td>Estación de Guadalcázar</td><td>Área de descanso con merenderos, fuentes, aparcamiento y juegos</td></tr><tr><td>18</td><td>Parque de El Hecho</td><td>Pinar con barbacoas y sombra</td></tr><tr><td>20</td><td>Las Pinedas</td><td>Área recreativa y fuente de agua potable en el pueblo</td></tr><tr><td>26</td><td>Estación de La Carlota</td><td>Junto a La Fuencubierta. La Carlota queda a 6 km. Fin del tramo cordobés</td></tr><tr><td>46</td><td>Écija</td><td>Mitad de la ruta</td></tr><tr><td>55</td><td>Villanueva del Rey</td><td></td></tr><tr><td>62</td><td>La Luisiana</td><td></td></tr><tr><td>74</td><td>Fuentes de Andalucía</td><td></td></tr><tr><td>91</td><td>Marchena</td><td>Final, junto al silo</td></tr></tbody></table>"
+      },
+      {
+        "type": "html",
+        "value": "<h3>De Valchillón a La Carlota (tramo cordobés)</h3>"
+      },
+      {
+        "type": "html",
+        "value": "<p>La vía sube entre colinas y vaguadas por un paisaje de cereal, más bonito en primavera. Los puentes se rehicieron tras la guerra, en hormigón y ladrillo. Hay sombra en el Parque de El Hecho (km 18) y agua potable en Las Pinedas, antes de las largas rectas hacia La Carlota.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h3>De La Carlota a Marchena (tramo sevillano)</h3>"
+      },
+      {
+        "type": "html",
+        "value": "<p>La segunda parte pasa por Écija (km 46), Villanueva del Rey (km 55), La Luisiana (km 62) y Fuentes de Andalucía (km 74) hasta el silo de Marchena (km 91). La bajada a los ríos Salado y Corbones tiene el aviso de arriba.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Ideas de recorrido</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Estos planes son una propuesta nuestra con los kilómetros de la FFE:</p>"
+      },
+      {
+        "type": "html",
+        "value": "<table><thead><tr><th>Plan</th><th>Recorrido</th><th>Para quién</th></tr></thead><tbody><tr><td>Corta</td><td>Valchillón – Guadalcázar (16 km)</td><td>Con el área de descanso de Guadalcázar como meta</td></tr><tr><td>Tramo cordobés</td><td>Valchillón – La Carlota (26 km)</td><td>Un día tranquilo, con sombra en El Hecho</td></tr><tr><td>Entera en 2 días</td><td>Día 1: Valchillón – Écija (46 km). Día 2: Écija – Marchena (unos 46 km)</td><td>Para dormir en Écija</td></tr></tbody></table>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Avisos antes de salir</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<ul><li><strong>Sol:</strong> la FFE recuerda que son parajes muy expuestos al sol. En verano, sal muy temprano.</li><li><strong>Agua:</strong> hay fuentes en Guadalcázar y Las Pinedas. Fuera de los pueblos, lleva tu propia agua.</li><li><strong>Ríos Salado y Corbones:</strong> mira el aviso de la FFE antes de ir.</li></ul>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Alquiler de bicis</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p>La FFE cita en Écija <strong>Ciclo Écija</strong> y <strong>Bike Sur</strong>, y en Marchena las bicis adaptadas del ayuntamiento. En Córdoba, la Asociación Profesional de Informadores Turísticos. Hay puntos de sellado del Pasaporte de Caminos Naturales en Córdoba, Las Pinedas y Écija.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Teléfonos en los <a href=\"https://viasverdes.com/itinerarios/la-campi%C3%B1a/datos-practicos.asp\" rel=\"noopener noreferrer\">datos prácticos de la ficha</a>.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Preguntas frecuentes sobre la Vía Verde de la Campiña</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<div class=\"bs-faq\"><details><summary>¿Cuántos kilómetros tiene la Vía Verde de la Campiña?</summary><div><p>91,92 km de Córdoba (estación de Valchillón) a Marchena, según la ficha de la FFE.</p></div></details><details><summary>¿Dónde empieza?</summary><div><p>En la estación de Valchillón, a pocos kilómetros de Córdoba, junto a un silo de cereal.</p></div></details><details><summary>¿Se puede hacer en un día?</summary><div><p>Nuestra propuesta es hacerla en dos días, durmiendo en Écija (km 46). El tramo cordobés, de 26 km, se hace en un día tranquilo.</p></div></details><details><summary>¿Dónde hay agua?</summary><div><p>Hay fuentes en el área de descanso de Guadalcázar y en el pueblo de Las Pinedas.</p></div></details><details><summary>¿Hay algún tramo con problemas?</summary><div><p>La FFE avisó el 24/04/2026 de erosión en la bajada a los ríos Salado y Corbones, en Marchena.</p></div></details><details><summary>¿Dónde alquilar bicis?</summary><div><p>En Écija, Ciclo Écija y Bike Sur, según la FFE. En Marchena hay bicis adaptadas del ayuntamiento.</p></div></details></div>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Otras rutas en Andalucía</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p>En Córdoba y Jaén tienes la <a href=\"/rutas/via-verde-del-aceite/\">Vía Verde del Aceite</a> y la del <a href=\"/rutas/via-verde-del-guadiato/\">Guadiato</a>. En Cádiz y Sevilla, la <a href=\"/rutas/via-verde-de-la-sierra/\">Vía Verde de la Sierra</a> y la de la <a href=\"/rutas/via-verde-sierra-norte-de-sevilla/\">Sierra Norte de Sevilla</a>. Tienes todas en <a href=\"/rutas/vias-verdes-de-espana/\">vías verdes de España</a>.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h2 id=\"bsv-fuentes\">Fuentes y última actualización</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p><strong>Última revisión:</strong> 29 de diciembre de 2026. La guía se actualiza cuando cambia el estado de la vía.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<ul><li>Fundación de los Ferrocarriles Españoles, Vías Verdes: <a href=\"https://viasverdes.com/itinerarios/la-campi%C3%B1a/\" rel=\"noopener noreferrer\">ficha técnica y aviso</a>, <a href=\"https://viasverdes.com/itinerarios/la-campi%C3%B1a/descripcion-de-la-ruta.asp\" rel=\"noopener noreferrer\">descripción de la ruta</a> y <a href=\"https://viasverdes.com/itinerarios/la-campi%C3%B1a/datos-practicos.asp\" rel=\"noopener noreferrer\">datos prácticos</a>.</li><li>OpenStreetMap: traza de la vía verde (Campiña I y II), para el mapa y el perfil.</li></ul>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Si has hecho la vía hace poco y algo ha cambiado (obras, cortes, servicios), avísanos para actualizar la guía.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<p><strong>¿Preparando tu próxima ruta en bici?</strong></p>"
+      }
+    ]
+  },
+  {
+    "path": "/rutas/via-verde-del-guadiato",
+    "title": "Vía Verde del Guadiato y Los Pedroches en bicicleta: la ruta minera de Córdoba",
+    "excerpt": "Vía Verde del Guadiato en bici: 39 km de Fuente Obejuna a Villanueva del Duque por la cuenca minera de Peñarroya y Belmez. Avisos de obras, tramos uno a uno, qué ver y alquiler de bicis.",
+    "image": "/images/routes.jpg",
+    "date": "2026-12-29",
+    "kind": "article",
+    "blocks": [
+      {
+        "type": "html",
+        "value": "<p><strong>La Vía Verde del Guadiato y Los Pedroches (Córdoba) va de Fuente Obejuna a Villanueva del Duque por la cuenca minera del Guadiato: 38,93 km de tierra compactada entre pozos de carbón, dehesas y encinares.</strong> Une varios tramos que eran vías verdes separadas, y aún tiene partes sin acondicionar y cortes por obras.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Guía hecha con la ficha de la Fundación de los Ferrocarriles Españoles (<a href=\"#bsv-fuentes\">ver fuentes</a>). Tienes los avisos, los tramos uno a uno, qué ver en Peñarroya y Belmez, un plan por el tramo más cómodo y dónde alquilar bicis.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<div class=\"bs-ficha\"><div><i class=\"bs-i\" data-i=\"distancia\"></i><span>Distancia</span><strong>39 km</strong></div><div><i class=\"bs-i\" data-i=\"dias\"></i><span>Días</span><strong>1</strong></div></div>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Avisos de la FFE</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<ul><li><strong>El camino de enlace entre Fuente Obejuna y Peñarroya-Pueblonuevo no está señalizado</strong> y tiene cierta dificultad. La FFE recomienda consultar el track en su mapa.</li><li><strong>El tramo entre la N-432 y El Cerco de Peñarroya está en recuperación.</strong></li><li>La descripción fecha las obras a mediados de 2023: tramos entre los km 17 y 25 en obras y un corte en el km 32, en el puente del arroyo del Risquillo. Para cada uno da una alternativa por carretera o camino. Mira la ficha antes de ir.</li><li>Hay pendientes puntuales en los km 8, 23 y 34.</li></ul>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Qué es la Vía Verde del Guadiato y Los Pedroches</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Va sobre tramos del ferrocarril de vía estrecha Fuente del Arco–Peñarroya–Puertollano. Hasta 2020 eran vías verdes independientes y aún conservan su señalización: Vía Verde de La Maquinilla y Vía Verde de La Minería. Recorre uno de los grandes patrimonios industriales de España, con pozos centenarios y minas a cielo abierto convertidas en lagos. La gestionan los ayuntamientos de Fuente Obejuna y Villanueva del Duque.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Vía Verde del Guadiato: datos clave</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<table><tbody><tr><th>Recorrido</th><td>Fuente Obejuna – Villanueva del Duque, por Peñarroya-Pueblonuevo, Belmez y Villanueva del Rey (Córdoba)</td></tr><tr><th>Distancia</th><td><strong>38,93 km</strong> según la ficha de la FFE</td></tr><tr><th>Firme</th><td>Tierra compactada, con tramos de camino sin acondicionar</td></tr><tr><th>Para quién</th><td>La FFE la da apta para personas con movilidad reducida, con pendientes puntuales. El enlace sin acondicionar tiene cierta dificultad, según la FFE</td></tr><tr><th>Obras</th><td>1 viaducto, casetas de guardavía, pozos de agua y 2 puntos de información y descanso</td></tr></tbody></table>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Mapa de la Vía Verde del Guadiato</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<div class=\"bs-mapa-ruta\" data-mapa=\"via-verde-del-guadiato\"></div>"
+      },
+      {
+        "type": "html",
+        "value": "<p>La línea y el perfil salen de OpenStreetMap y empiezan en Peñarroya-Pueblonuevo: el primer tramo, en Fuente Obejuna, está suelto en OSM. Tienes el mapa oficial, con el track de los enlaces, en la <a href=\"https://viasverdes.com/itinerarios/guadiato-y-los-pedroches/\" rel=\"noopener noreferrer\">ficha de la FFE</a>.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Tramos de la Vía Verde del Guadiato</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p>De oeste a este, según la descripción de la FFE:</p>"
+      },
+      {
+        "type": "html",
+        "value": "<table><thead><tr><th>Tramo</th><th>Cómo es</th></tr></thead><tbody><tr><td>Fuente Obejuna – aeródromo</td><td>4,8 km de vía verde, con un puente de madera sobre el arroyo San Pedro</td></tr><tr><td>Aeródromo – Peñarroya-Pueblonuevo</td><td>Más de 10 km sin acondicionar ni señalizar: caminos de Los Riscos, del Palenciano y de La Granjuela</td></tr><tr><td>Peñarroya-Pueblonuevo – Belmez</td><td>Vía Verde de La Maquinilla: Cerco Industrial, pozos mineros, humedales y el castillo de Belmez al fondo</td></tr><tr><td>Belmez – N-432</td><td>Por la A-3175 junto a la ermita de los Remedios y un sendero corto con fuerte pendiente</td></tr><tr><td>Vía Verde del Guadiato</td><td>Unos 5 km entre encinas y quejigos, con Peña Ladrones a la derecha</td></tr><tr><td>Arroyo del Risquillo – Cámaras Altas</td><td>Corte por obras: unos 4 km por el arcén de la A-3175 y un camino compactado</td></tr><tr><td>Vía Verde de La Minería</td><td>Unos 5 km serranos entre trincheras hasta la estación de Peñas Blancas, y dehesa hasta el final</td></tr><tr><td>Minas del Soldado</td><td>Final: restos mineros y la estación convertida en casa rural (Villanueva del Duque)</td></tr></tbody></table>"
+      },
+      {
+        "type": "html",
+        "value": "<h3>Peñarroya-Pueblonuevo y La Maquinilla</h3>"
+      },
+      {
+        "type": "html",
+        "value": "<p>El almacén central del Cerco Industrial, de arquitectura «eiffeliana», tiene dentro un museo con locomotoras de las líneas del valle. Desde allí se puede hacer una vuelta circular por el Cerco o salir hacia Belmez. Los hitos de La Maquinilla cuentan desde Belmez, así que verás los números al revés. La antigua estación de Pueblonuevo es hoy el centro de interpretación de la vía.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Por el camino: el pozo nº 4, de carcasa amarilla; humedales que fueron minas a cielo abierto, con aparcamiento; una galería de olmos; un paisaje rojizo de rocas de carbón quemado, y la escombrera del pozo Antolín, el más productivo de la cuenca.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h3>Belmez y la Vía Verde del Guadiato</h3>"
+      },
+      {
+        "type": "html",
+        "value": "<p>En Belmez, la antigua estación de Belmez-ermita es un restaurante con piscina municipal. Para seguir hay que tomar la A-3175, pasar bajo la N-432 y subir un sendero corto de fuerte pendiente a la izquierda. Tras 500 m irregulares empieza el tramo de la Diputación entre encinas, con Peña Ladrones, que alberga la mayor colonia de buitres leonados de la provincia.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h3>La Minería, hasta Minas del Soldado</h3>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Unos 5 km serranos entre trincheras (la FFE destaca la «Trinchera bonita»), jaras, alcornoques y casetas de guardavía con su pozo y su corral. Tras la estación de Peñas Blancas (1906) la vía cruza dehesas de cerdo ibérico de Los Pedroches. Este último tramo se sale a veces del trazado original, con algunos repechos.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Ideas de recorrido</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Estos planes son una propuesta nuestra para evitar los tramos sin acondicionar:</p>"
+      },
+      {
+        "type": "html",
+        "value": "<table><thead><tr><th>Plan</th><th>Recorrido</th><th>Para quién</th></tr></thead><tbody><tr><td>Minera</td><td>Vuelta por el Cerco Industrial de Peñarroya y La Maquinilla hasta Belmez</td><td>Para ver el patrimonio minero</td></tr><tr><td>Serrana</td><td>Vía Verde de La Minería hasta Minas del Soldado, ida y vuelta</td><td>Para dormir en la estación-casa rural</td></tr><tr><td>Entera</td><td>Fuente Obejuna – Villanueva del Duque</td><td>Solo con el track de la FFE y bici de montaña</td></tr></tbody></table>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Alquiler de bicis y servicios</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p>La FFE cita <strong>Villaduke Aventura</strong> (alquiler, servicios y transfers), Aventurocio (rutas guiadas en Espiel), la Asociación La Maquinilla (rutas guiadas) y un taxi transfer en Peñarroya-Pueblonuevo. Con servicios: el centro de interpretación de Peñarroya, el restaurante de Belmez-ermita y la casa rural de la estación de Minas del Soldado.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Teléfonos en los <a href=\"https://viasverdes.com/itinerarios/guadiato-y-los-pedroches/datos-practicos.asp\" rel=\"noopener noreferrer\">datos prácticos de la ficha</a>.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Preguntas frecuentes sobre la Vía Verde del Guadiato</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<div class=\"bs-faq\"><details><summary>¿Cuántos kilómetros tiene la Vía Verde del Guadiato y Los Pedroches?</summary><div><p>38,93 km de Fuente Obejuna a Villanueva del Duque, según la ficha de la FFE.</p></div></details><details><summary>¿Está toda acondicionada?</summary><div><p>No. El enlace entre Fuente Obejuna y Peñarroya no está señalizado, el tramo N-432–El Cerco está en recuperación y la FFE daba obras con alternativas por carretera.</p></div></details><details><summary>¿Qué tramo es el más cómodo?</summary><div><p>Los tramos señalizados: La Maquinilla, de Peñarroya-Pueblonuevo a Belmez, y La Minería, hasta Minas del Soldado.</p></div></details><details><summary>¿Qué ver?</summary><div><p>El Cerco Industrial de Peñarroya y su museo ferroviario, los pozos mineros, el castillo de Belmez, Peña Ladrones y Minas del Soldado.</p></div></details><details><summary>¿Dónde dormir en la vía?</summary><div><p>En la estación de Minas del Soldado, convertida en casa rural.</p></div></details><details><summary>¿Dónde alquilar bicis?</summary><div><p>La FFE cita Villaduke Aventura, que también hace transfers.</p></div></details></div>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Otras rutas en Córdoba y Andalucía</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p>En Córdoba tienes la <a href=\"/rutas/via-verde-de-la-campina/\">Vía Verde de la Campiña</a> y la <a href=\"/rutas/via-verde-del-aceite/\">Vía Verde del Aceite</a>. Otra vía verde minera es la de la <a href=\"/rutas/via-verde-sierra-norte-de-sevilla/\">Sierra Norte de Sevilla</a>. Tienes todas en <a href=\"/rutas/vias-verdes-de-espana/\">vías verdes de España</a>.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h2 id=\"bsv-fuentes\">Fuentes y última actualización</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p><strong>Última revisión:</strong> 29 de diciembre de 2026. La guía se actualiza cuando cambia el estado de la vía.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<ul><li>Fundación de los Ferrocarriles Españoles, Vías Verdes: <a href=\"https://viasverdes.com/itinerarios/guadiato-y-los-pedroches/\" rel=\"noopener noreferrer\">ficha técnica y avisos</a>, <a href=\"https://viasverdes.com/itinerarios/guadiato-y-los-pedroches/descripcion-de-la-ruta.asp\" rel=\"noopener noreferrer\">descripción de la ruta</a> y <a href=\"https://viasverdes.com/itinerarios/guadiato-y-los-pedroches/datos-practicos.asp\" rel=\"noopener noreferrer\">datos prácticos</a>.</li><li>OpenStreetMap: traza de la vía verde, para el mapa y el perfil.</li></ul>"
       },
       {
         "type": "html",

@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="Bikesunrise" xmlns="http://www.topografix.com/GPX/1/1">
+  <metadata>
+    <name>Vía Xurra en bicicleta: de Valencia a Puçol por la huerta</name>
+    <desc>Traza de OpenStreetMap (© colaboradores de OpenStreetMap, ODbL). Altitudes: EU-DEM vía OpenTopoData. Bikesunrise.</desc>
+    <copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+  </metadata>
+  <trk><name>Vía Xurra en bicicleta: de Valencia a Puçol por la huerta</name><trkseg>
+      <trkpt lat="39.50534" lon="-0.34449"><ele>7</ele></trkpt>
+      <trkpt lat="39.50756" lon="-0.34647"><ele>7</ele></trkpt>
+      <trkpt lat="39.50974" lon="-0.34675"><ele>7</ele></trkpt>
+      <trkpt lat="39.51203" lon="-0.34705"><ele>8</ele></trkpt>
+      <trkpt lat="39.51438" lon="-0.3474"><ele>9</ele></trkpt>
+      <trkpt lat="39.51754" lon="-0.3478"><ele>10</ele></trkpt>
+      <trkpt lat="39.51967" lon="-0.3478"><ele>11</ele></trkpt>
+      <trkpt lat="39.52146" lon="-0.34745"><ele>12</ele></trkpt>
+      <trkpt lat="39.52339" lon="-0.34679"><ele>13</ele></trkpt>
+      <trkpt lat="39.52536" lon="-0.34602"><ele>14</ele></trkpt>
+      <trkpt lat="39.52717" lon="-0.34534"><ele>14</ele></trkpt>
+      <trkpt lat="39.52894" lon="-0.34475"><ele>15</ele></trkpt>
+      <trkpt lat="39.53075" lon="-0.34438"><ele>15</ele></trkpt>
+      <trkpt lat="39.53348" lon="-0.34408"><ele>14</ele></trkpt>
+      <trkpt lat="39.53651" lon="-0.34376"><ele>14</ele></trkpt>
+      <trkpt lat="39.53827" lon="-0.34405"><ele>15</ele></trkpt>
+      <trkpt lat="39.54003" lon="-0.34334"><ele>16</ele></trkpt>
+      <trkpt lat="39.54212" lon="-0.34282"><ele>16</ele></trkpt>
+      <trkpt lat="39.54391" lon="-0.34216"><ele>17</ele></trkpt>
+      <trkpt lat="39.54606" lon="-0.34115"><ele>17</ele></trkpt>
+      <trkpt lat="39.54898" lon="-0.33938"><ele>17</ele></trkpt>
+      <trkpt lat="39.55063" lon="-0.33861"><ele>16</ele></trkpt>
+      <trkpt lat="39.55544" lon="-0.33539"><ele>15</ele></trkpt>
+      <trkpt lat="39.55979" lon="-0.33279"><ele>14</ele></trkpt>
+      <trkpt lat="39.56166" lon="-0.33168"><ele>14</ele></trkpt>
+      <trkpt lat="39.56334" lon="-0.33121"><ele>14</ele></trkpt>
+      <trkpt lat="39.56279" lon="-0.33025"><ele>14</ele></trkpt>
+      <trkpt lat="39.56389" lon="-0.33061"><ele>15</ele></trkpt>
+      <trkpt lat="39.56831" lon="-0.32859"><ele>15</ele></trkpt>
+      <trkpt lat="39.57006" lon="-0.32784"><ele>15</ele></trkpt>
+      <trkpt lat="39.57196" lon="-0.32703"><ele>15</ele></trkpt>
+      <trkpt lat="39.57376" lon="-0.32627"><ele>15</ele></trkpt>
+      <trkpt lat="39.57515" lon="-0.32568"><ele>15</ele></trkpt>
+      <trkpt lat="39.57731" lon="-0.32477"><ele>15</ele></trkpt>
+      <trkpt lat="39.5789" lon="-0.32409"><ele>16</ele></trkpt>
+      <trkpt lat="39.58061" lon="-0.32326"><ele>16</ele></trkpt>
+      <trkpt lat="39.58264" lon="-0.32239"><ele>16</ele></trkpt>
+      <trkpt lat="39.58513" lon="-0.32137"><ele>15</ele></trkpt>
+      <trkpt lat="39.58668" lon="-0.32065"><ele>15</ele></trkpt>
+      <trkpt lat="39.58883" lon="-0.31977"><ele>15</ele></trkpt>
+      <trkpt lat="39.59111" lon="-0.31885"><ele>15</ele></trkpt>
+      <trkpt lat="39.59359" lon="-0.3178"><ele>16</ele></trkpt>
+      <trkpt lat="39.59746" lon="-0.31616"><ele>17</ele></trkpt>
+      <trkpt lat="39.60318" lon="-0.31374"><ele>17</ele></trkpt>
+      <trkpt lat="39.60524" lon="-0.31287"><ele>17</ele></trkpt>
+      <trkpt lat="39.60989" lon="-0.31093"><ele>17</ele></trkpt>
+      <trkpt lat="39.61306" lon="-0.30962"><ele>17</ele></trkpt>
+  </trkseg></trk>
+</gpx>

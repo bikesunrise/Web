@@ -44,6 +44,12 @@ import viaVerdeDeTorrevieja from '@/data/guias/via-verde-de-torrevieja.json';
 import viaVerdeDelChicharraCieza from '@/data/guias/via-verde-del-chicharra-cieza.json';
 import viaVerdeDelChicharraYecla from '@/data/guias/via-verde-del-chicharra-yecla.json';
 import viaVerdeDeLaSafor from '@/data/guias/via-verde-de-la-safor.json';
+import viaXurra from '@/data/guias/via-xurra.json';
+import viaVerdeManacorArta from '@/data/guias/via-verde-manacor-arta.json';
+import viaVerdeDoSalnes from '@/data/guias/via-verde-do-salnes.json';
+import rutaDelFerroIDelCarbo from '@/data/guias/ruta-del-ferro-i-del-carbo.json';
+import viaVerdeDelGuadiato from '@/data/guias/via-verde-del-guadiato.json';
+import viaVerdeDeLaCampina from '@/data/guias/via-verde-de-la-campina.json';
 import canalDeCastillaEnBicicleta from '@/data/guias/canal-de-castilla-en-bicicleta.json';
 import caminoFrancesEnBicicleta from '@/data/guias/camino-frances-en-bicicleta.json';
 import caminoPortuguesEnBicicleta from '@/data/guias/camino-portugues-en-bicicleta.json';
@@ -99,6 +105,12 @@ export const GUIAS: Record<string, Guia> = {
   '/rutas/via-verde-del-chicharra-cieza': viaVerdeDelChicharraCieza as unknown as Guia,
   '/rutas/via-verde-del-chicharra-yecla': viaVerdeDelChicharraYecla as unknown as Guia,
   '/rutas/via-verde-de-la-safor': viaVerdeDeLaSafor as unknown as Guia,
+  '/rutas/via-xurra': viaXurra as unknown as Guia,
+  '/rutas/via-verde-manacor-arta': viaVerdeManacorArta as unknown as Guia,
+  '/rutas/via-verde-do-salnes': viaVerdeDoSalnes as unknown as Guia,
+  '/rutas/ruta-del-ferro-i-del-carbo': rutaDelFerroIDelCarbo as unknown as Guia,
+  '/rutas/via-verde-del-guadiato': viaVerdeDelGuadiato as unknown as Guia,
+  '/rutas/via-verde-de-la-campina': viaVerdeDeLaCampina as unknown as Guia,
   '/rutas/canal-de-castilla-en-bicicleta': canalDeCastillaEnBicicleta as unknown as Guia,
   '/rutas/camino-frances-en-bicicleta': caminoFrancesEnBicicleta as unknown as Guia,
   '/rutas/camino-portugues-en-bicicleta': caminoPortuguesEnBicicleta as unknown as Guia,
