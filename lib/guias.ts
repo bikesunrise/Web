@@ -17,6 +17,7 @@ import viaVerdeDelTajuna from '@/data/guias/via-verde-del-tajuna.json';
 import viaVerdeDelAceite from '@/data/guias/via-verde-del-aceite.json';
 import viaVerdeValDeZafan from '@/data/guias/via-verde-val-de-zafan.json';
 import viaVerdeVascoNavarro from '@/data/guias/via-verde-vasco-navarro.json';
+import anilloVerdeCiclistaDeMadrid from '@/data/guias/anillo-verde-ciclista-de-madrid.json';
 import viaVerdeDelEresma from '@/data/guias/via-verde-del-eresma.json';
 import viaVerdeSierraDeLaDemanda from '@/data/guias/via-verde-sierra-de-la-demanda.json';
 import viaVerdeDelNoroeste from '@/data/guias/via-verde-del-noroeste.json';
@@ -78,6 +79,7 @@ export const GUIAS: Record<string, Guia> = {
   '/rutas/via-verde-del-aceite': viaVerdeDelAceite as unknown as Guia,
   '/rutas/via-verde-val-de-zafan': viaVerdeValDeZafan as unknown as Guia,
   '/rutas/via-verde-vasco-navarro': viaVerdeVascoNavarro as unknown as Guia,
+  '/rutas/anillo-verde-ciclista-de-madrid': anilloVerdeCiclistaDeMadrid as unknown as Guia,
   '/rutas/via-verde-del-eresma': viaVerdeDelEresma as unknown as Guia,
   '/rutas/via-verde-sierra-de-la-demanda': viaVerdeSierraDeLaDemanda as unknown as Guia,
   '/rutas/via-verde-del-noroeste': viaVerdeDelNoroeste as unknown as Guia,

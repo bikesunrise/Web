@@ -1355,8 +1355,8 @@
   },
   {
     "path": "/esterilla-de-bikepacking-y-cicloturismo",
-    "title": "Esterilla para bikepacking y cicloturismo: cómo elegirla y 4 modelos",
-    "excerpt": "Cómo elegir esterilla para bikepacking y cicloturismo: qué es el valor R, hinchable, autohinchable o de espuma, y 4 modelos con datos oficiales.",
+    "title": "Esterilla hinchable para bikepacking y cicloturismo: cómo elegirla y 4 modelos",
+    "excerpt": "Cómo elegir esterilla hinchable, autohinchable o de espuma para bikepacking y cicloturismo: qué es el valor R y 4 modelos con datos oficiales.",
     "image": "/images/content/57e3d01a694310a6.png",
     "date": "2026-12-26",
     "kind": "page",
@@ -3505,8 +3505,8 @@
   },
   {
     "path": "/hornillos-de-cicloturismo",
-    "title": "Hornillos para cicloturismo: gas, alcohol o multicombustible",
-    "excerpt": "Qué hornillo llevar en un viaje en bici: de gas, de alcohol o multicombustible. Ventajas, combustible por zonas, 6 modelos con su ficha y la experiencia de Bikesunrise con el MSR Dragonfly.",
+    "title": "Hornillo de camping gas, alcohol o multicombustible: cuál llevar en un viaje en bici",
+    "excerpt": "Qué hornillo de camping llevar en un viaje en bici: de gas, de alcohol o multicombustible. Ventajas, combustible por zonas, 6 modelos con su ficha y la experiencia de Bikesunrise con el MSR Dragonfly.",
     "image": "/images/content/e07b04c2a523bf7e.jpg",
     "date": "2026-12-26",
     "kind": "page",
@@ -4891,8 +4891,8 @@
   },
   {
     "path": "/panel-solar-para-cicloturismo",
-    "title": "Panel solar para cicloturismo: cómo elegirlo y cómo usarlo en ruta",
-    "excerpt": "Panel solar para cicloturismo y bikepacking: qué potencia elegir, cómo llevarlo en la bici, por qué cargar una batería externa y dos modelos comprobados.",
+    "title": "Panel solar y cargador solar portátil para cicloturismo: cómo elegirlo y usarlo en ruta",
+    "excerpt": "Panel solar plegable o cargador solar portátil para cicloturismo y bikepacking: qué potencia elegir, cómo llevarlo en la bici, por qué cargar una batería externa y dos modelos comprobados.",
     "image": "/images/content/dd0ffc738b23a60b.jpg",
     "date": "2026-12-26",
     "kind": "page",
@@ -4912,6 +4912,18 @@
       {
         "type": "html",
         "value": "<table><thead><tr><th>Qué mirar</th><th>Por qué</th></tr></thead><tbody><tr><td>Potencia (W)</td><td>Más vatios cargan más rápido, pero pesan y abultan más</td></tr><tr><td>Peso y tamaño plegado</td><td>Tiene que caber en la bici sin estorbar</td></tr><tr><td>Puertos</td><td>USB-C y USB-A para cargar todo con el mismo cable</td></tr><tr><td>Resistencia al agua</td><td>Te va a pillar la lluvia</td></tr><tr><td>Anillas para colgar</td><td>Para llevarlo puesto mientras pedaleas</td></tr></tbody></table>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Panel solar plegable o cargador solar portátil</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Se llama <strong>cargador solar portátil</strong> a dos cosas distintas. Una es el panel plegable de esta guía, que no guarda energía: carga lo que conectes mientras le da el sol. La otra es una batería externa con una placa pequeña en la tapa.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Esa placa es muy pequeña, así que carga mucho menos que un panel plegable y la batería se llena sobre todo con el enchufe. Sirve como reserva para una emergencia. Si vas a pasar varios días sin enchufe, lleva un panel plegable y una batería externa normal.</p>"
       },
       {
         "type": "html",
@@ -11007,7 +11019,7 @@
       },
       {
         "type": "html",
-        "value": "<p>Normalmente no como tal. Como mucho entra como equipaje, con su límite y sus condiciones de robo. Si tu bici vale mucho, mira si te la cubre el seguro de hogar fuera de casa o un seguro específico para bicis. Antes de salir, apunta el número de cuadro, haz fotos de la bici y guarda las facturas: sin denuncia y sin factura es muy difícil que te paguen un robo.</p>"
+        "value": "<p>Normalmente no como tal. Como mucho entra como equipaje, con su límite y sus condiciones de robo. Si tu bici vale mucho, mira si te la cubre el seguro de hogar fuera de casa o un <a href=\"/seguros/seguro-de-bicicleta/\">seguro específico para bicis</a>. Antes de salir, apunta el número de cuadro, haz fotos de la bici y guarda las facturas: sin denuncia y sin factura es muy difícil que te paguen un robo.</p>"
       },
       {
         "type": "html",
@@ -18321,7 +18333,7 @@
       },
       {
         "type": "html",
-        "value": "<p>Si te gusta, mira la <a href=\"/rutas/via-verde-santander-mediterraneo/\">Santander–Mediterráneo</a> o la de <a href=\"/rutas/via-verde-ojos-negros/\">Ojos Negros</a>, más largas. Tienes todas comparadas en <a href=\"/rutas/vias-verdes-de-espana/\">vías verdes de España</a>, y más ideas en las <a href=\"/rutas/mejores-rutas-en-espana-para-cicloturismo/\">rutas de cicloturismo en España</a>.</p>"
+        "value": "<p>En la misma ciudad de Madrid tienes el <a href=\"/rutas/anillo-verde-ciclista-de-madrid/\">Anillo Verde Ciclista</a>, que da la vuelta a la ciudad en unos 64 km. Si te gusta, mira la <a href=\"/rutas/via-verde-santander-mediterraneo/\">Santander–Mediterráneo</a> o la de <a href=\"/rutas/via-verde-ojos-negros/\">Ojos Negros</a>, más largas. Tienes todas comparadas en <a href=\"/rutas/vias-verdes-de-espana/\">vías verdes de España</a>, y más ideas en las <a href=\"/rutas/mejores-rutas-en-espana-para-cicloturismo/\">rutas de cicloturismo en España</a>.</p>"
       },
       {
         "type": "html",
@@ -23507,7 +23519,7 @@
     "blocks": [
       {
         "type": "html",
-        "value": "<div class=\"bs-caja bs-caja--resumen\"><p class=\"bs-caja-t\"><i class=\"bs-i\" data-i=\"resumen\"></i>La respuesta corta</p><p>El <strong>Muc-Off Puncture Plug Repair Kit</strong> trae 10 mechas (5 finas y 5 gruesas) y una herramienta para raspar y meterlas, todo en 60 g. Sirve para cerrar los pinchazos que el líquido tubeless no sella solo. Se usa sin desmontar la rueda y en un par de minutos. Si vas tubeless, es lo primero que debes llevar.</p></div>"
+        "value": "<div class=\"bs-caja bs-caja--resumen\"><p class=\"bs-caja-t\"><i class=\"bs-i\" data-i=\"resumen\"></i>La respuesta corta</p><p>El <strong>Muc-Off Puncture Plug Repair Kit</strong> trae 10 mechas (5 finas y 5 gruesas) y una herramienta para raspar y meterlas, todo en 60 g. Sirve para cerrar los pinchazos que el líquido tubeless no sella solo. Se usa sin desmontar la rueda y en un par de minutos. Si vas tubeless, es lo primero que debes llevar. Tienes cómo montarlo y cuánto líquido poner en la <a href=\"/tubeless-para-viajar-en-bici/\">guía del tubeless para viajar</a>.</p></div>"
       },
       {
         "type": "html",
@@ -26155,7 +26167,7 @@
       },
       {
         "type": "html",
-        "value": "<p>Hay zonas donde las espinas pinchan cada pocos kilómetros. Antes de pasarte al tubeless, puedes probar a meter líquido en tus cámaras de siempre. Aquí tienes cómo hacerlo con válvula Presta, qué esperar y cuándo no compensa.</p>"
+        "value": "<p>Hay zonas donde las espinas pinchan cada pocos kilómetros. Antes de pasarte al <a href=\"/tubeless-para-viajar-en-bici/\">tubeless</a>, puedes probar a meter líquido en tus cámaras de siempre. Aquí tienes cómo hacerlo con válvula Presta, qué esperar y cuándo no compensa.</p>"
       },
       {
         "type": "html",
@@ -38300,6 +38312,420 @@
       {
         "type": "html",
         "value": "<p><a href=\"https://www.miteco.gob.es/es/parques-nacionales-oapn/red-parques-nacionales/parques-nacionales/picos-europa/guia-visitante/normas-recomendaciones.html\" target=\"_blank\" rel=\"noopener\">Normas de visita del Parque Nacional de Picos de Europa (MITECO)</a>, <a href=\"https://www.aragon.es/documents/d/guest/pernocta_pnomp-pdf\" target=\"_blank\" rel=\"noopener\">La pernocta en el Parque Nacional de Ordesa y Monte Perdido (Gobierno de Aragón)</a>, <a href=\"https://www.comunidad.madrid/medio-ambiente/parque-nacional-sierra-guadarrama\" target=\"_blank\" rel=\"noopener\">Parque Nacional de la Sierra de Guadarrama (Comunidad de Madrid)</a> y <a href=\"https://www.miteco.gob.es/es/parques-nacionales-oapn/red-parques-nacionales/parques-nacionales/sierra-nevada/guia-visitante/normas-recomendaciones.html\" target=\"_blank\" rel=\"noopener\">Normas de visita del Parque Nacional de Sierra Nevada (MITECO)</a>, consultadas el 29/12/2026. Las normas cambian: comprueba la del parque antes de cada viaje.</p>"
+      }
+    ]
+  },
+  {
+    "path": "/rutas/anillo-verde-ciclista-de-madrid",
+    "title": "Anillo Verde Ciclista de Madrid: mapa, kilómetros, tramos y cómo volver en metro",
+    "excerpt": "Anillo Verde Ciclista de Madrid: 64 km de carril bici alrededor de la ciudad. Mapa, puntos kilométricos de las mitades norte y sur, cruces con precaución, fuentes y cómo subir la bici al metro.",
+    "image": "/images/routes.jpg",
+    "date": "2026-12-29",
+    "kind": "article",
+    "blocks": [
+      {
+        "type": "html",
+        "value": "<p><strong>El Anillo Verde Ciclista es un carril bici circular de unos 64 km que rodea Madrid, casi todo separado del tráfico y con un área de descanso cada kilómetro y medio.</strong> Se puede dar la vuelta entera en un día o hacerla por mitades, porque tiene decenas de estaciones de Metro y Cercanías por el camino.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Guía hecha con la información del Ayuntamiento de Madrid y las dos fichas del Consorcio de Transportes (<a href=\"#bsv-fuentes\">ver fuentes</a>). Tienes los puntos kilométricos, los cruces donde hay que ir con cuidado, cómo partirlo y cómo volver en metro con la bici.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<div class=\"bs-ficha\"><div><i class=\"bs-i\" data-i=\"distancia\"></i><span>Distancia</span><strong>64 km</strong></div><div><i class=\"bs-i\" data-i=\"dias\"></i><span>Días</span><strong>1</strong></div></div>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Qué es el Anillo Verde Ciclista</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Es una vía ciclista que rodea el casco urbano de Madrid. Según el <a href=\"https://www.madrid.es/portales/munimadrid/es/Inicio/Movilidad-y-transportes/Oficina-de-la-bici/Madrid-en-bici/Red-de-vias-ciclistas/Anillo-Verde-Ciclista/Que-es-el-Anillo-Verde-Ciclista-/?vgnextfmt=default&vgnextoid=1a66592ff545a210VgnVCM1000000b205a0aRCRD&vgnextchannel=e8e2d8f887e79210VgnVCM2000000c205a0aRCRD\" rel=\"noopener noreferrer\">Ayuntamiento</a>, casi todo el recorrido es un carril bien pavimentado y separado de los coches. Cada kilómetro y medio hay un área de descanso con fuente, aparcabicis, bancos y un plano con las estaciones de Metro y Renfe, las vías pecuarias y los senderos de gran recorrido. Las autovías y las vías del tren se cruzan por pasarelas, y los cruces con calles están señalizados.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<p>No es una ruta de naturaleza como una vía verde. Pasa por la Casa de Campo, el Manzanares, Valdebebas y varios parques lineales, pero también por barrios, junto a la M-40 y por cruces con semáforo. Es ideal para entrenar, para una primera salida larga o para probar las alforjas antes de un viaje.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Anillo Verde Ciclista: datos clave</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<table><tbody><tr><th>Distancia</th><td><strong>Casi 64-65 km</strong> según el Ayuntamiento. Las fichas del Consorcio de Transportes suman 62 km: 31,5 km la mitad norte y 30,5 km la sur</td></tr><tr><th>Tipo</th><td>Circular, alrededor de Madrid</td></tr><tr><th>Firme</th><td>Carril pavimentado. De los 64 km, 37 km se comparten con peatones (Ayuntamiento, 2020)</td></tr><tr><th>Dificultad</th><td>Media, según el Consorcio. La mitad norte sube casi todo el rato en el sentido de su ficha; la sur tiene una bajada larga y luego un perfil de sube y baja</td></tr><tr><th>Servicios</th><td>Área de descanso cada 1,5 km, con fuente</td></tr><tr><th>Tramos oficiales</th><td>Seis, entre las autovías radiales: A-1 a A-2, A-2 a A-3, A-3 a A-4, A-4 a A-5, A-5 a A-6 y A-6 a A-1</td></tr><tr><th>Transporte</th><td>Más de 16 estaciones de Metro, Metro Ligero y Cercanías en la mitad norte y más de 22 en la sur</td></tr><tr><th>Otras guías</th><td><a href=\"/rutas/via-verde-del-tajuna/\">Vía Verde del Tajuña</a>, que sale de Arganda del Rey, y <a href=\"/rutas/vias-verdes-de-espana/\">todas las vías verdes</a></td></tr></tbody></table>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Mapa del Anillo Verde Ciclista</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<div class=\"bs-mapa-ruta\" data-mapa=\"anillo-verde-ciclista-de-madrid\"></div>"
+      },
+      {
+        "type": "html",
+        "value": "<p>La línea y el perfil salen de OpenStreetMap, a partir de las dos rutas verdes del Consorcio. El Ayuntamiento tiene un <a href=\"https://www.madrid.es/portales/munimadrid/es/Inicio/Movilidad-y-transportes/Oficina-de-la-bici/Madrid-en-bici/Red-de-vias-ciclistas/Anillo-Verde-Ciclista/Que-es-el-Anillo-Verde-Ciclista-/?vgnextfmt=default&vgnextoid=1a66592ff545a210VgnVCM1000000b205a0aRCRD&vgnextchannel=e8e2d8f887e79210VgnVCM2000000c205a0aRCRD\" rel=\"noopener noreferrer\">plano oficial en PDF</a> y un perfil longitudinal en la página de <a href=\"https://www.madrid.es/portales/munimadrid/es/Inicio/Movilidad-y-transportes/Oficina-de-la-bici/Madrid-en-bici/Red-de-vias-ciclistas/Anillo-Verde-Ciclista/Los-seis-tramos-del-Anillo-Verde-Ciclista/?vgnextfmt=default&vgnextoid=a819ac499c97a210VgnVCM2000000c205a0aRCRD&vgnextchannel=e8e2d8f887e79210VgnVCM2000000c205a0aRCRD\" rel=\"noopener noreferrer\">los seis tramos</a>.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Mitad norte: de la Casa de Campo al Estadio Metropolitano, 31,5 km</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Es la <a href=\"https://crtm.es/media/mnidn5so/rv01-anilloverdenorte-ruta.pdf\" rel=\"noopener noreferrer\">Ruta Verde 01</a> del Consorcio. Sale del metro Lago, sigue el Manzanares y sube por el norte hasta Montecarmelo. Ahí está el kilómetro cero simbólico del Anillo. Después baja por Valdebebas y Hortaleza hasta el estadio del Atlético. En el sentido de la ficha, casi todo el tramo es de subida.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<table><thead><tr><th>Lugar</th><th>Km</th><th>Qué hay</th></tr></thead><tbody><tr><td>Metro Lago (Casa de Campo)</td><td>0</td><td>Salida por el Paseo del Embarcadero, rodeando el lago</td></tr><tr><td>Pasarela sobre la carretera de Castilla</td><td>3</td><td>Pasado el puente de los Franceses. Empieza el tramo junto al Manzanares</td></tr><tr><td>Pasarela sobre la A-6</td><td>5,8</td><td>Bajas junto al puente de San Fernando</td></tr><tr><td>Pasarela sobre la M-30</td><td>6,5</td><td>Tramo estrecho junto a la M-30: cuidado con quien viene de frente</td></tr><tr><td>Calle Arroyo del Fresno</td><td>7,6</td><td>Empieza una subida larga y constante</td></tr><tr><td>Avenida Cardenal Herrera Oria</td><td>8,7</td><td>Semáforos: precaución con peatones y coches</td></tr><tr><td>Metro Arroyofresno</td><td>11</td><td>Línea 7. Muchos cruces y semáforos en este tramo</td></tr><tr><td>Cruce de la carretera de El Pardo (M-612)</td><td>12,7</td><td>Parques y vistas a la sierra de Madrid</td></tr><tr><td>Cruce con el carril bici de Colmenar</td><td>14,4</td><td>Punto clave: gira a la derecha. Tramo común con el Camino de Santiago</td></tr><tr><td>Avenida del Monasterio de Silos</td><td>15</td><td>Metro Montecarmelo</td></tr><tr><td>Rotonda norte de Montecarmelo</td><td>19</td><td>Junto a la M-40</td></tr><tr><td>Kilómetro cero del Anillo</td><td>20,4</td><td>Punto simbólico de salida y llegada. Puente sobre la A-1</td></tr><tr><td>Valdebebas</td><td>22,5</td><td>El parque queda a pocos metros</td></tr><tr><td>Puente sobre la M-11</td><td>23,5</td><td>Entrada en Hortaleza</td></tr><tr><td>Avenida de los Andes</td><td>27,5</td><td>Zona de oficinas y acceso a IFEMA</td></tr><tr><td>Pasarela sobre la A-2 (Canillejas)</td><td>29,2</td><td>Hasta el estadio del Atlético de Madrid</td></tr><tr><td>Metro Estadio Metropolitano</td><td>31,5</td><td>Línea 7. Fin de la mitad norte</td></tr></tbody></table>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Mitad sur: del Estadio Metropolitano a la Casa de Campo, 30,5 km</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Es la <a href=\"https://crtm.es/media/ux4hirqc/rv02-anilloverdesur-ruta.pdf\" rel=\"noopener noreferrer\">Ruta Verde 02</a>. Pasa por Moratalaz, Vallecas, el Manzanares, Usera, Carabanchel y Aluche hasta volver al Lago. La primera mitad es casi toda de bajada hasta el valle del Manzanares. La segunda sube sin parar por Carabanchel.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<table><thead><tr><th>Lugar</th><th>Km</th><th>Qué hay</th></tr></thead><tbody><tr><td>Metro Estadio Metropolitano</td><td>0</td><td>Línea 7. Inicio de la mitad sur</td></tr><tr><td>Pasarela sobre la M-40</td><td>2,7</td><td>Sigue recto por Las Rosas</td></tr><tr><td>Metro Alsacia</td><td>3,7</td><td>Línea 2 e intercambiador</td></tr><tr><td>Paso bajo el puente de O'Donnell</td><td>4,2</td><td>Hacia Moratalaz</td></tr><tr><td>Moratalaz</td><td>6,2</td><td>La M-40 a la izquierda; metros Valdebernardo y Pavones</td></tr><tr><td>Avenida de la Albufera</td><td>8</td><td>Parque Lineal de Palomeras, metro Miguel Hernández</td></tr><tr><td>Entrevías – Cercanías El Pozo</td><td>10</td><td>Fin de la primera gran bajada</td></tr><tr><td>Paso bajo el ferrocarril y la A-4</td><td>13</td><td>Punto conflictivo: túnel estrecho, compartido con coches y regulado por semáforo</td></tr><tr><td>Puente sobre el Manzanares</td><td>14,7</td><td>Junto a la Caja Mágica</td></tr><tr><td>Metro Hospital 12 de Octubre</td><td>15,8</td><td>Pradolongo y Orcasitas</td></tr><tr><td>Paso bajo la A-42</td><td>18,5</td><td>Entrada en Carabanchel</td></tr><tr><td>Metro San Francisco</td><td>20</td><td>Subida continua junto a la avenida de los Poblados</td></tr><tr><td>Parque de las Cruces</td><td>21,6</td><td>Carabanchel Alto</td></tr><tr><td>Intercambiador de Aluche</td><td>22,7</td><td>Precaución: varios cruces y un tramo de acera compartida</td></tr><tr><td>Pasarela sobre la A-5</td><td>25,3</td><td>Entrada en la Casa de Campo</td></tr><tr><td>Zoo de la Casa de Campo</td><td>27,7</td><td>Precaución: calzada compartida con coches y autobuses</td></tr><tr><td>Metro Lago</td><td>30,5</td><td>Fin de la vuelta</td></tr></tbody></table>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Los puntos donde hay que ir con cuidado</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Las fichas del Consorcio marcan estos sitios:</p>"
+      },
+      {
+        "type": "html",
+        "value": "<ul><li><strong>Junto a la M-30 (km 6,5 norte):</strong> el carril se estrecha.</li><li><strong>Cardenal Herrera Oria y Arroyofresno (km 8,7 a 11 norte):</strong> semáforos y cruces seguidos.</li><li><strong>Cruce del carril bici de Colmenar (km 14,4 norte):</strong> hay que girar a la derecha. Si sigues recto, sales del Anillo hacia el Camino de Santiago.</li><li><strong>Paso bajo el ferrocarril y la A-4 (km 13 sur):</strong> túnel estrecho que se comparte con los coches, con semáforo.</li><li><strong>Aluche (km 22,7 sur):</strong> varios cruces y un trozo de acera compartida con peatones.</li><li><strong>Zoo de la Casa de Campo (km 27,7 sur):</strong> calzada compartida con coches y autobuses.</li></ul>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Además, buena parte del carril se comparte con peatones y corredores, sobre todo los fines de semana. Ve a una velocidad que te deje frenar a tiempo.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Cómo hacerlo: la vuelta entera o por mitades</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<table><thead><tr><th>Plan</th><th>Desde – hasta</th><th>Km</th><th>Cómo volver</th></tr></thead><tbody><tr><td>Vuelta entera</td><td>Metro Lago – Metro Lago</td><td>62-64</td><td>Sales y llegas al mismo sitio</td></tr><tr><td>Mitad norte</td><td>Metro Lago – Metro Estadio Metropolitano</td><td>31,5</td><td>Línea 7 de metro</td></tr><tr><td>Mitad sur</td><td>Metro Estadio Metropolitano – Metro Lago</td><td>30,5</td><td>Línea 10 de metro</td></tr><tr><td>Corto y bonito</td><td>Metro Lago – pasarela de la A-6</td><td>6</td><td>Junto al Manzanares, ida y vuelta</td></tr></tbody></table>"
+      },
+      {
+        "type": "html",
+        "value": "<p>El Consorcio propone la mitad norte en sentido de subida. Si prefieres bajar más que subir, haz la mitad sur en el sentido de su ficha: empieza con una bajada larga hasta Entrevías, aunque termina subiendo por Carabanchel.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Volver en metro con la bici</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Según las <a href=\"https://www.metromadrid.es/en/travel-in-the-metro/passenger-regulations/bicycle-access-in-the-metro-network\" rel=\"noopener noreferrer\">normas de Metro de Madrid</a>:</p>"
+      },
+      {
+        "type": "html",
+        "value": "<ul><li><strong>Sábados, domingos y festivos:</strong> puedes subir la bici en toda la red, a cualquier hora.</li><li><strong>De lunes a viernes:</strong> no se puede entrar con bici de 7:30 a 9:30, de 14:00 a 16:00 ni de 18:00 a 20:00, salvo en algunas líneas y tramos que no tienen límite. Están en el mapa de la misma página.</li><li>Una bici por persona, y como mucho dos en el primer coche y dos en el último, junto a la cabina.</li><li>No se puede ir montado por pasillos ni andenes. Las plegables y las de niño cuentan como equipaje de mano.</li></ul>"
+      },
+      {
+        "type": "html",
+        "value": "<p>El Consorcio también tiene otras <a href=\"https://crtm.es/tu-transporte-publico/intermodalidad/rutas-verdes/\" rel=\"noopener noreferrer\">rutas verdes</a> que salen de estaciones de transporte público.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Qué llevar</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Agua no es problema, porque hay fuentes en las áreas de descanso. Lo que más se echa de menos es un kit para pinchazos y una luz si se te hace de noche: parte del recorrido pasa por zonas poco iluminadas. Si lo vas a usar para probar el equipaje de un viaje, mira la guía de <a href=\"/material/alforjas-para-bicicleta/\">alforjas</a> y la de <a href=\"/viajar/bikepacking/\">bikepacking para empezar</a>.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Preguntas frecuentes sobre el Anillo Verde Ciclista</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<div class=\"bs-faq\"><details><summary>¿Cuántos kilómetros tiene el Anillo Verde Ciclista?</summary><div><p>Casi 64-65 km según el Ayuntamiento de Madrid. Las dos fichas del Consorcio de Transportes suman 62 km: 31,5 km la mitad norte y 30,5 km la sur.</p></div></details><details><summary>¿Dónde empieza?</summary><div><p>Es circular, así que puedes empezar en cualquier punto. El kilómetro cero simbólico está en Montecarmelo, junto al puente sobre la A-1. Las fichas del Consorcio empiezan en el metro Lago, en la Casa de Campo.</p></div></details><details><summary>¿Cuánto se tarda en dar la vuelta?</summary><div><p>Depende de tu ritmo y de cuánto pares en los cruces. A 15 km/h de media son unas 4 horas y media sin contar paradas.</p></div></details><details><summary>¿Es difícil?</summary><div><p>El Consorcio lo da como dificultad media. No tiene puertos, pero hay subidas largas en el norte y en Carabanchel.</p></div></details><details><summary>¿Se puede hacer con niños?</summary><div><p>Por tramos, sí. El de la Casa de Campo y el Manzanares es el más tranquilo. Evita con ellos el paso bajo la A-4 y los cruces de Aluche.</p></div></details><details><summary>¿Se puede subir la bici al metro?</summary><div><p>Sí. Fines de semana y festivos, en toda la red y a cualquier hora. De lunes a viernes hay franjas sin acceso: de 7:30 a 9:30, de 14:00 a 16:00 y de 18:00 a 20:00, salvo en algunas líneas y tramos.</p></div></details><details><summary>¿Hay fuentes?</summary><div><p>Sí. Según el Ayuntamiento, hay un área de descanso con fuente cada kilómetro y medio.</p></div></details></div>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Otras rutas cerca de Madrid</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Desde Arganda del Rey sale la <a href=\"/rutas/via-verde-del-tajuna/\">Vía Verde del Tajuña</a>, y en Segovia empieza la <a href=\"/rutas/via-verde-del-eresma/\">Vía Verde del Eresma</a>. Tienes más ideas en <a href=\"/rutas/mejores-rutas-en-espana-para-cicloturismo/\">las mejores rutas en España</a> y en <a href=\"/rutas/vias-verdes-de-espana/\">vías verdes de España</a>.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h2 id=\"bsv-fuentes\">Fuentes y última actualización</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p><strong>Última revisión:</strong> 29 de diciembre de 2026.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<ul><li>Ayuntamiento de Madrid: <a href=\"https://www.madrid.es/portales/munimadrid/es/Inicio/Movilidad-y-transportes/Oficina-de-la-bici/Madrid-en-bici/Red-de-vias-ciclistas/Anillo-Verde-Ciclista/Que-es-el-Anillo-Verde-Ciclista-/?vgnextfmt=default&vgnextoid=1a66592ff545a210VgnVCM1000000b205a0aRCRD&vgnextchannel=e8e2d8f887e79210VgnVCM2000000c205a0aRCRD\" rel=\"noopener noreferrer\">¿Qué es el Anillo Verde Ciclista?</a>, <a href=\"https://www.madrid.es/portales/munimadrid/es/Inicio/Movilidad-y-transportes/Oficina-de-la-bici/Madrid-en-bici/Red-de-vias-ciclistas/Anillo-Verde-Ciclista/Los-seis-tramos-del-Anillo-Verde-Ciclista/?vgnextfmt=default&vgnextoid=a819ac499c97a210VgnVCM2000000c205a0aRCRD&vgnextchannel=e8e2d8f887e79210VgnVCM2000000c205a0aRCRD\" rel=\"noopener noreferrer\">los seis tramos</a> y la <a href=\"https://diario.madrid.es/blog/notas-de-prensa/el-ayuntamiento-reactiva-la-remodelacion-integral-del-anillo-verde-ciclista-que-estara-lista-en-el-verano-del-ano-que-viene/\" rel=\"noopener noreferrer\">nota de prensa del 24/07/2020</a> sobre la remodelación (64 km, 37 km compartidos con peatones).</li><li>Consorcio Regional de Transportes de Madrid: <a href=\"https://crtm.es/media/mnidn5so/rv01-anilloverdenorte-ruta.pdf\" rel=\"noopener noreferrer\">Ruta Verde 01, mitad norte</a> (edición de febrero de 2021) y <a href=\"https://crtm.es/media/ux4hirqc/rv02-anilloverdesur-ruta.pdf\" rel=\"noopener noreferrer\">Ruta Verde 02, mitad sur</a> (edición de enero de 2019), con los puntos kilométricos y los avisos.</li><li>Metro de Madrid: <a href=\"https://www.metromadrid.es/en/travel-in-the-metro/passenger-regulations/bicycle-access-in-the-metro-network\" rel=\"noopener noreferrer\">acceso con bicicleta a la red</a>.</li><li>OpenStreetMap: traza de las dos rutas verdes, para el mapa y el perfil.</li></ul>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Si lo has recorrido hace poco y algo ha cambiado (obras, desvíos, cruces nuevos), avísanos para actualizar la guía.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<p><strong>¿Preparando tu próxima ruta en bici?</strong></p>"
+      }
+    ]
+  },
+  {
+    "path": "/seguros/seguro-de-bicicleta",
+    "title": "Seguro para bicicleta: qué cubre, si es obligatorio y cuál elegir para viajar",
+    "excerpt": "Seguro de bicicleta: robo, responsabilidad civil, daños y asistencia. Si es obligatorio para la bici eléctrica, qué cubre la licencia federativa, el seguro de hogar y el de viaje, y las coberturas de Mapfre y Cleverea comparadas.",
+    "image": "/images/content/seguro-de-bicicleta.webp",
+    "date": "2026-12-29",
+    "kind": "article",
+    "blocks": [
+      {
+        "type": "html",
+        "value": "<div class=\"bs-caja bs-caja--resumen\"><p class=\"bs-caja-t\"><i class=\"bs-i\" data-i=\"resumen\"></i>La respuesta corta</p><p>Un <strong>seguro de bicicleta</strong> cubre sobre todo tres cosas: los daños que causes a otros (responsabilidad civil), el robo de la bici y, en algunos, los daños de la bici y la asistencia si te quedas tirado. No es obligatorio para una bici normal ni para una eléctrica de pedaleo asistido de hasta 250 W. Para un viaje largo, lo que más importa es dónde te cubre: hay seguros que solo valen en España y alrededores.</p></div>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Antes de contratar uno, mira lo que ya tienes. El seguro de hogar puede cubrir el robo en casa y la responsabilidad civil, la licencia federativa incluye un seguro de accidentes y el seguro de viaje te cubre a ti, pero casi nunca a la bici. Aquí tienes qué cubre cada uno y qué mirar en la letra pequeña.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Qué cubre un seguro de bicicleta</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<table><thead><tr><th>Cobertura</th><th>Qué es</th><th>Para un viaje</th></tr></thead><tbody><tr><td>Responsabilidad civil</td><td>Paga los daños que causes a otras personas o a sus cosas con la bici</td><td>La más importante si atropellas a alguien</td></tr><tr><td>Defensa jurídica</td><td>Abogado si te reclaman, o para reclamar tú</td><td>Útil después de un accidente</td></tr><tr><td>Robo</td><td>Te pagan la bici si te la roban. Casi siempre exige candado homologado y la bici atada a algo fijo</td><td>Mira si vale fuera de casa y fuera de España</td></tr><tr><td>Daños a la bici</td><td>Reparación o cambio de piezas por caída o accidente</td><td>Suele tener franquicia</td></tr><tr><td>Accidentes del ciclista</td><td>Gastos médicos, invalidez o fallecimiento</td><td>Con límites bajos: no sustituye al seguro de viaje</td></tr><tr><td>Asistencia</td><td>Te recogen a ti y a la bici si no puedes seguir</td><td>Mira cuántos servicios al año y dónde</td></tr></tbody></table>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>¿Es obligatorio el seguro para la bici?</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Para una bici normal, no. Para la eléctrica, depende de cuál sea. La <a href=\"https://www.boe.es/buscar/act.php?id=BOE-A-2025-15424\">Ley 5/2025</a> deja fuera del seguro obligatorio las bicicletas de pedaleo asistido con un motor de hasta 250 W que deja de ayudar al llegar a 25 km/h o cuando dejas de pedalear. Son la gran mayoría de las eléctricas que se venden para viajar.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Si tu eléctrica tiene acelerador o pasa de 25 km/h, la ley la trata como un vehículo a motor y necesita un seguro de responsabilidad civil. Algunos ayuntamientos y empresas de alquiler piden su propio seguro: mira las normas de donde vayas.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Lo que ya puedes tener contratado</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<h3>El seguro de hogar</h3>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Muchos cubren la responsabilidad civil de la familia, también en bici, y el robo de la bici dentro de casa o del trastero. Lo habitual es que no cubran el robo en la calle ni durante un viaje. Llama a tu aseguradora y pregunta tres cosas: si la responsabilidad civil incluye la bici, si el robo vale fuera de casa y cuál es el límite para la bici.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h3>La licencia federativa</h3>"
+      },
+      {
+        "type": "html",
+        "value": "<p>La licencia de cicloturista de la <a href=\"https://rfec.com/\">Real Federación Española de Ciclismo</a> incluye un seguro de accidentes deportivo y uno de responsabilidad civil. No cubre el robo ni los daños de la bici. Las sumas aseguradas dependen de tu federación autonómica: búscalas en su póliza antes de contar con ella para un viaje fuera de España.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h3>El seguro de viaje</h3>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Te cubre a ti: médico, hospital, repatriación y rescate, si incluye el cicloturismo. La bici, como mucho, entra como equipaje, con un límite bajo. Tienes cómo elegirlo en la <a href=\"/mejores-seguros-de-viajes-para-viajar-en-bicicleta/\">guía del seguro para viajar en bici</a> y los descuentos en <a href=\"/seguros/\">seguros de viaje</a>.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Dos seguros de bici comparados</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Hemos leído las coberturas que publican dos aseguradoras con un seguro específico para bicis. No son las únicas: sirve para ver qué mirar en cualquier otro seguro.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<table><thead><tr><th></th><th>Mapfre BiciMás</th><th>Cleverea</th></tr></thead><tbody><tr><td>Responsabilidad civil</td><td>150.000 o 300.000 €</td><td>Hasta 150.000 €</td></tr><tr><td>Robo</td><td>Opcional. En casa y fuera, con candado homologado y la bici sujeta a un elemento fijo</td><td>En los packs que lo incluyen. Hasta 6.000 €, franquicia del 10 %, candado homologado</td></tr><tr><td>Daños a la bici</td><td>Opcional, cuando se daña el cuadro</td><td>En el pack Completo, franquicia del 10 %</td></tr><tr><td>Accidentes del ciclista</td><td>Opcionales: invalidez hasta 12.000 €, muerte 6.000 €</td><td>Gastos médicos 2.000 €, incapacidad 6.000 €, fallecimiento 6.000 €</td></tr><tr><td>Asistencia</td><td>Asistencia en viaje en todo el mundo, gastos médicos en el extranjero hasta 2.000 €</td><td>En carretera: reparación 100 €, rescate 600 €, 2 servicios al año</td></tr><tr><td>Dónde cubre</td><td>Asistencia en todo el mundo; mira el resto en las condiciones</td><td>España, Portugal, Gibraltar, Andorra y sur de Francia</td></tr><tr><td>Valor de la bici</td><td>Valor de nuevo los 4 primeros años</td><td>Valor de nuevo hasta 2 años; después, un 5 % menos cada año</td></tr><tr><td>Requisitos</td><td>Acreditar el candado de seguridad</td><td>Fotos de la bici, la factura y el candado antes de un robo o daño</td></tr></tbody></table>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Datos de las páginas de <a href=\"https://www.mapfre.es/particulares/seguros-bicicletas/\">Mapfre</a> y <a href=\"https://www.cleverea.com/es/seguros-movilidad/bicicleta/seguro-bicicleta\">Cleverea</a>, consultadas el 29/12/2026. Lee las condiciones generales antes de contratar: los límites cambian y cada pack incluye cosas distintas.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<div class=\"bs-caja bs-caja--consejo\"><p class=\"bs-caja-t\"><i class=\"bs-i\" data-i=\"consejo\"></i>Para un viaje fuera de España</p><p>Pregunta por escrito si el robo vale en los países por los que vas a pasar y durante cuántos días seguidos fuera de casa. Muchos seguros de bici están pensados para el día a día en tu ciudad, no para meses de viaje.</p></div>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Qué mirar antes de contratar</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<ul><li><strong>Dónde cubre</strong> y si hay un máximo de días fuera de casa.</li><li><strong>El candado que exigen.</strong> Casi todos piden uno homologado y la bici atada a algo fijo. Si te roban la bici sin candado, o con uno que no cumple, no pagan.</li><li><strong>La franquicia</strong>: la parte de cada siniestro que pagas tú.</li><li><strong>Cómo calculan el valor</strong> de la bici con los años.</li><li><strong>Qué piden para un robo</strong>: denuncia, factura, fotos previas o número de cuadro.</li><li><strong>Si cubre el equipaje</strong> (alforjas, GPS) o solo la bici.</li></ul>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Para reducir el riesgo de robo, mira qué <a href=\"/resenas/mejor-candado-para-viajar-en-bici/\">candado llevar en un viaje en bici</a>.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Antes de salir: lo que te pedirán si te roban la bici</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<ul><li>El número de cuadro, apuntado y en una foto.</li><li>Fotos de la bici con el equipaje montado.</li><li>Las facturas de la bici y de lo que lleves de valor.</li><li>La denuncia en la policía del sitio, lo antes posible.</li></ul>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Preguntas frecuentes sobre el seguro de bicicleta</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<div class=\"bs-faq\"><details><summary>¿Es obligatorio tener seguro para la bicicleta?</summary><div><p>No para una bici normal ni para una eléctrica de pedaleo asistido de hasta 250 W que deja de ayudar a 25 km/h. Sí para las eléctricas con acelerador o que superan los 25 km/h.</p></div></details><details><summary>¿El seguro de hogar cubre el robo de la bici?</summary><div><p>Muchos lo cubren dentro de casa o del trastero, pero no en la calle ni de viaje. Pregunta a tu aseguradora.</p></div></details><details><summary>¿La licencia federativa cubre el robo de la bici?</summary><div><p>No. Incluye un seguro de accidentes y uno de responsabilidad civil, pero no el robo ni los daños de la bici.</p></div></details><details><summary>¿El seguro de viaje cubre la bicicleta?</summary><div><p>Como mucho, como equipaje y con un límite bajo. Te cubre a ti, no a la bici.</p></div></details><details><summary>¿Qué candado piden los seguros de bici?</summary><div><p>Casi todos piden un candado homologado y la bici atada a un elemento fijo. Mira cuál exige tu póliza.</p></div></details><details><summary>¿Cubre el seguro de bici en el extranjero?</summary><div><p>Depende. Algunos solo cubren España y países vecinos. Mira el ámbito de cada cobertura en las condiciones.</p></div></details></div>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Fuentes</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p><a href=\"https://www.mapfre.es/particulares/seguros-bicicletas/\" target=\"_blank\" rel=\"noopener\">Seguro BiciMás de Mapfre</a>, <a href=\"https://www.cleverea.com/es/seguros-movilidad/bicicleta/seguro-bicicleta\" target=\"_blank\" rel=\"noopener\">seguro de bicicleta de Cleverea</a> y <a href=\"https://www.boe.es/buscar/act.php?id=BOE-A-2025-15424\" target=\"_blank\" rel=\"noopener\">Ley 5/2025, de 24 de julio (BOE)</a>, consultadas el 29/12/2026. No tenemos acuerdo con Mapfre ni con Cleverea: no hay enlaces de afiliado en esta página.</p>"
+      }
+    ]
+  },
+  {
+    "path": "/tubeless-para-viajar-en-bici",
+    "title": "Tubeless para viajar en bici: líquido antipinchazos, cuánto poner y cómo reparar en ruta",
+    "excerpt": "Tubeless en un viaje en bici: qué necesitas, cuánto líquido antipinchazos poner según la cubierta, cada cuánto rellenarlo, qué llevar para reparar en ruta y cuándo compensa más el líquido en la cámara.",
+    "image": "/images/content/tubeless-para-viajar-en-bici.webp",
+    "date": "2026-12-29",
+    "kind": "page",
+    "blocks": [
+      {
+        "type": "html",
+        "value": "<div class=\"bs-caja bs-caja--resumen\"><p class=\"bs-caja-t\"><i class=\"bs-i\" data-i=\"resumen\"></i>La respuesta corta</p><p>Con <strong>tubeless</strong> la rueda va sin cámara y lleva dentro un <strong>líquido antipinchazos</strong> que cierra solo los agujeros pequeños, como los de espinas y cristales. En un viaje te ahorra muchos pinchazos. A cambio, el líquido se seca y hay que rellenarlo cada pocos meses, y tienes que llevar mechas y una cámara de repuesto para los pinchazos que no cierra.</p></div>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Aquí tienes lo que necesitas para montarlo, cuánto líquido poner según tu cubierta, cada cuánto revisarlo y qué llevar en la bolsa de herramientas para no quedarte tirado.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Tubeless, cámara con líquido o cámara normal</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<table><thead><tr><th></th><th>Tubeless</th><th>Cámara con líquido</th><th>Cámara normal</th></tr></thead><tbody><tr><td>Pinchazos pequeños</td><td>Se cierran solos casi siempre</td><td>Se cierran solos muchos</td><td>Hay que parchear</td></tr><tr><td>Mantenimiento</td><td>Rellenar el líquido cada pocos meses</td><td>Poco: el Slime para cámaras dura hasta 2 años</td><td>Ninguno</td></tr><tr><td>Montaje</td><td>Llanta y cubierta tubeless, fondo de llanta y válvulas</td><td>Tus ruedas de siempre</td><td>Tus ruedas de siempre</td></tr><tr><td>Arreglo en ruta</td><td>Mecha; si no basta, cámara</td><td>Cámara de repuesto</td><td>Parche o cámara</td></tr><tr><td>Para quién</td><td>Pistas y zonas con espinas</td><td>Quien no quiere cambiar las ruedas</td><td>Carretera y viajes cortos</td></tr></tbody></table>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Si no quieres cambiar las ruedas, mira cómo meter <a href=\"/resenas/slime-liquido-antipinchazos-camaras-opiniones/\">líquido antipinchazos en las cámaras</a>: es un paso intermedio barato.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Qué necesitas para montar tubeless</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<ul><li><strong>Llanta tubeless</strong> («tubeless ready»): lo pone en la llanta o en su ficha.</li><li><strong>Cubierta tubeless</strong>: también lo pone en el flanco o en la ficha.</li><li><strong>Fondo de llanta</strong>: una cinta que tapa los agujeros de los radios.</li><li><strong>Válvulas tubeless</strong> con obús desmontable.</li><li><strong>Líquido sellante</strong>: la cantidad depende de la medida, mira la tabla de abajo.</li><li><strong>Una bomba que dé mucho aire de golpe</strong> para asentar la cubierta, o un compresor.</li></ul>"
+      },
+      {
+        "type": "html",
+        "value": "<div class=\"bs-caja bs-caja--consejo\"><p class=\"bs-caja-t\"><i class=\"bs-i\" data-i=\"consejo\"></i>Antes de un viaje largo</p><p>Monta el tubeless unas semanas antes de salir y haz varias salidas. Así ves si la cubierta pierde aire o líquido por algún sitio y lo arreglas en casa, no en mitad de la ruta.</p></div>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Cuánto líquido antipinchazos poner</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Son las cantidades de partida que recomienda Stan's para su líquido Original. Si la cubierta es porosa y no sella, añade un poco más.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<table><thead><tr><th>Medida de la cubierta</th><th>Líquido por rueda</th></tr></thead><tbody><tr><td>700 x 40 mm (gravel)</td><td>60 ml</td></tr><tr><td>700 x 45 mm</td><td>80 ml</td></tr><tr><td>700 x 50 mm</td><td>95 ml</td></tr><tr><td>650b x 47 mm</td><td>80 ml</td></tr><tr><td>26\" x 1,95\"</td><td>80 ml</td></tr><tr><td>29\" x 2,0\"</td><td>95 ml</td></tr><tr><td>29\" x 2,2\"</td><td>100 ml</td></tr><tr><td>29\" x 2,4\"</td><td>110 ml</td></tr><tr><td>27,5\" x 2,4\"</td><td>105 ml</td></tr><tr><td>29\" x 3,0\" (plus)</td><td>140 ml</td></tr></tbody></table>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Datos de la <a href=\"https://stans.com/pages/how-much-sealant\">tabla de cantidades de Stan's</a>, consultada el 29/12/2026. Otras marcas dan cifras parecidas: mira la de tu líquido.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Cada cuánto rellenar el líquido</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Según <a href=\"https://stans.com/pages/sealant-support\">Stan's</a>, su líquido dura <strong>de media entre 2 y 6 meses</strong>. Se seca antes con calor y aire seco, si guardas la bici en un sitio caliente y cuantos más pinchazos haya cerrado. Su consejo es revisarlo <strong>cada tres meses</strong>.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<p>En un viaje de varios meses eso significa rellenarlo en ruta. Lleva una botella pequeña de líquido y la llave para quitar el obús: el líquido entra por la válvula sin desmontar la cubierta.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<div class=\"bs-caja bs-caja--aviso\"><p class=\"bs-caja-t\"><i class=\"bs-i\" data-i=\"aviso\"></i>El líquido de competición no sirve para viajar</p><p>Los líquidos «race» cierran agujeros más grandes, pero hay que revisarlos cada 2 o 3 semanas, según Stan's. Para un viaje, usa el normal.</p></div>"
+      },
+      {
+        "type": "html",
+        "value": "<h3>Con frío y con CO2</h3>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Stan's dice que su líquido aguanta hasta unos −28 °C. Si inflas con un cartucho de CO2 para salir del paso, cámbialo por aire normal cuando puedas: según la marca, el CO2 acorta la vida del líquido.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Qué llevar para reparar un pinchazo en ruta</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<ul><li><strong>Mechas y su herramienta</strong>, como el <a href=\"/resenas/muc-off-kit-tubeless-opiniones/\">kit de Muc-Off</a>: tapan desde fuera los agujeros que el líquido no cierra.</li><li><strong>Una cámara de repuesto</strong> de tu medida, para cortes grandes.</li><li><strong>Desmontables</strong> y unos guantes: el líquido mancha.</li><li><strong>Una botella pequeña de líquido</strong> y la llave de obús.</li><li><strong>Una bomba</strong> que llegue a tu presión: mira la <a href=\"/resenas/mejor-bomba-para-viajar-en-bici/\">mejor bomba para viajar en bici</a>.</li><li><strong>Una multiherramienta</strong>: tienes varias en la <a href=\"/resenas/mejor-multiherramienta-para-viajar-en-bici/\">comparativa de multiherramientas</a>.</li></ul>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Cómo arreglar un pinchazo con tubeless</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<ul><li>Si oyes salir aire, para y gira la rueda con el agujero abajo para que el líquido llegue a él. Muchos se cierran así.</li><li>Si no se cierra, saca lo que lo ha causado y mete una mecha.</li><li>Vuelve a inflar y gira la rueda otra vez.</li><li>Si el corte es muy grande o está en el flanco, quita la válvula, limpia el líquido y pon la cámara de repuesto.</li></ul>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Tienes cómo meter la mecha paso a paso en la <a href=\"/resenas/muc-off-kit-tubeless-opiniones/\">reseña del kit de reparación de Muc-Off</a>.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Antes de pasarte a tubeless</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<ul><li>Mira la garantía de tu cubierta: Stan's avisa de que algunos fabricantes la anulan si usas líquido.</li><li>Si te mancha la ropa, lávala enseguida con agua fría, antes de que se seque. Seco ya no sale.</li><li>Cuando cambies de cubierta, limpia el líquido viejo con un trapo.</li></ul>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Preguntas frecuentes sobre tubeless y líquido antipinchazos</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<div class=\"bs-faq\"><details><summary>¿Merece la pena el tubeless para viajar en bici?</summary><div><p>Si vas por pistas o zonas con espinas, sí: muchos pinchazos se cierran solos. Por carretera y en viajes cortos, una cámara normal también vale.</p></div></details><details><summary>¿Cuánto líquido antipinchazos hay que poner?</summary><div><p>Depende de la medida. Stan's recomienda, por ejemplo, 60 ml en una cubierta de gravel de 40 mm y 100 ml en una de montaña 29 x 2,2.</p></div></details><details><summary>¿Cada cuánto hay que cambiar el líquido tubeless?</summary><div><p>Stan's calcula que dura de 2 a 6 meses y aconseja revisarlo cada tres meses. Con calor se seca antes.</p></div></details><details><summary>¿Se puede poner líquido antipinchazos en una cámara?</summary><div><p>Sí, si la válvula tiene el obús desmontable. El Slime para cámaras sella agujeros de hasta 3 mm según su ficha.</p></div></details><details><summary>¿Qué pasa si el líquido no cierra el pinchazo?</summary><div><p>Mete una mecha. Si el corte es muy grande, pon una cámara dentro de la cubierta.</p></div></details><details><summary>¿Hay que llevar cámara de repuesto con tubeless?</summary><div><p>Sí. Es la solución cuando la mecha no basta o se rompe la válvula.</p></div></details></div>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Fuentes</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p><a href=\"https://stans.com/pages/how-much-sealant\" target=\"_blank\" rel=\"noopener\">Stan's: cuánto líquido poner</a> y <a href=\"https://stans.com/pages/sealant-support\" target=\"_blank\" rel=\"noopener\">Stan's: preguntas sobre el líquido</a>, consultadas el 29/12/2026. Datos del Muc-Off y del Slime de sus fichas, citadas en sus reseñas. No hay enlaces de afiliado en esta guía.</p>"
       }
     ]
   }
