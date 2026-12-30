@@ -10,7 +10,8 @@
     radial-gradient(90% 60% at 85% 0%,rgba(150,165,180,.16),rgba(150,165,180,0) 65%),
     linear-gradient(180deg,#36434e 0%,#232d36 45%,#1a2229 100%)}
 .pv2 .mapa-caja:before{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;
-  background:url('/images/mapa-fondo.webp') center bottom/cover no-repeat;opacity:.16;mix-blend-mode:screen;filter:grayscale(1) contrast(.9) blur(1.5px)}
+  background:url('/images/mapa-fondo-acampada.webp') center 62%/cover no-repeat;opacity:.13;mix-blend-mode:screen;filter:saturate(.45) contrast(.95)}
+/* foto de fondo: acampada del Àlex junto a la bici en una llanura salina (la pasó él el 30/12/2026), casi invisible */
 .pv2 .mapa-caja .mapa-rollo{background:transparent;box-shadow:none}
 
 /* Cabecera del cartel en el océano Índico, que en la vista del mundo queda vacío; solo con el mundo
