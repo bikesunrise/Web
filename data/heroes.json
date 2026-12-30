@@ -772,5 +772,23 @@
   "credito": "Andrew Kvalheim · CC BY-SA 4.0 · Wikimedia Commons",
   "enlace": "https://commons.wikimedia.org/wiki/File:GIG_Car_Share_car_carrying_a_bicycle.jpg",
   "alt": "Coche con una bicicleta de carretera sujeta en un portabicis de techo"
+ },
+ "/bicicleta-de-trekking": {
+  "src": "/images/heroes/bicicleta-de-trekking.webp",
+  "credito": "Regasterios · CC BY-SA 4.0 · Wikimedia Commons",
+  "enlace": "https://commons.wikimedia.org/wiki/File:Cube_Touring_Pro_trekking_ker%C3%A9kp%C3%A1r.jpg",
+  "alt": "Bicicleta de trekking Cube Touring Pro con portabultos, guardabarros y bolsa trasera, aparcada en un prado"
+ },
+ "/dinamo-para-bicicleta": {
+  "src": "/images/heroes/dinamo-para-bicicleta.webp",
+  "credito": "Sylenius · CC BY-SA 3.0 · Wikimedia Commons",
+  "enlace": "https://commons.wikimedia.org/wiki/File:Shimano_hub_dynamo.JPG",
+  "alt": "Dinamo de buje Shimano montada en el centro de una rueda delantera de bicicleta"
+ },
+ "/carro-para-bicicleta": {
+  "src": "/images/heroes/carro-para-bicicleta.webp",
+  "credito": "Findus · CC BY-SA 3.0 · Wikimedia Commons",
+  "enlace": "https://commons.wikimedia.org/wiki/File:Bob_yak_01.JPG",
+  "alt": "Carro de bicicleta de una rueda BOB Yak con su bolsa estanca amarilla"
  }
 }

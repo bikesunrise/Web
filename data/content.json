@@ -311,7 +311,7 @@
       },
       {
         "type": "html",
-        "value": "<ul><li><strong>Trasera</strong>: roja, visible de día en modo intermitente.</li><li><strong>Delantera</strong>: para ver en túneles y al anochecer; recargable por USB.</li><li><strong>Laterales</strong>: reflectantes en ruedas o pedales para que te vean en cruces.</li></ul>"
+        "value": "<ul><li><strong>Trasera</strong>: roja, visible de día en modo intermitente.</li><li><strong>Delantera</strong>: para ver en túneles y al anochecer; recargable por USB o con una <a href=\"/dinamo-para-bicicleta/\">dinamo de buje</a>.</li><li><strong>Laterales</strong>: reflectantes en ruedas o pedales para que te vean en cruces.</li></ul>"
       },
       {
         "type": "html",
@@ -496,7 +496,7 @@
       },
       {
         "type": "html",
-        "value": "<p>Si vas a viajar sin portabultos, con bolsas en el cuadro y el sillín, mira la guía de <a href=\"/bolsas-bikepacking/\">bolsas de bikepacking</a>.</p>"
+        "value": "<p>Si vas a viajar sin portabultos, con bolsas en el cuadro y el sillín, mira la guía de <a href=\"/bolsas-bikepacking/\">bolsas de bikepacking</a>. Si dudas entre una bici de cicloturismo y una de trekking, tienes las diferencias en la guía de la <a href=\"/bicicleta-de-trekking/\">bicicleta de trekking</a>.</p>"
       },
       {
         "type": "html",
@@ -508,7 +508,7 @@
       },
       {
         "type": "html",
-        "value": "<p>Surly la define como una bici de cicloturismo con manillar de carretera para viajar por todo el mundo por rutas sobre todo asfaltadas (<a href=\"https://surlybikes.com/collections/disc-trucker\" target=\"_blank\" rel=\"noopener\">web de Surly</a>). Lleva ejes pasantes de 12 mm, montaje para dinamo y anclajes para todo. Las tallas pequeñas usan ruedas de 26\" y las grandes, de 700c.</p>"
+        "value": "<p>Surly la define como una bici de cicloturismo con manillar de carretera para viajar por todo el mundo por rutas sobre todo asfaltadas (<a href=\"https://surlybikes.com/collections/disc-trucker\" target=\"_blank\" rel=\"noopener\">web de Surly</a>). Lleva ejes pasantes de 12 mm, montaje para <a href=\"/dinamo-para-bicicleta/\">dinamo</a> y anclajes para todo. Las tallas pequeñas usan ruedas de 26\" y las grandes, de 700c.</p>"
       },
       {
         "type": "html",
@@ -4671,7 +4671,7 @@
     "blocks": [
       {
         "type": "html",
-        "value": "<div class=\"bs-caja bs-caja--resumen\"><p class=\"bs-caja-t\"><i class=\"bs-i\" data-i=\"resumen\"></i>La respuesta corta</p><p>Para viajar, busca alforjas <strong>estancas con cierre enrollable</strong> (roll-top) y un enganche que se ajuste bien a tu portabultos. Con dos traseras de unos 20 litros cada una tienes sitio para un viaje de varios días; para un viaje largo con acampada, añade dos delanteras. Bikesunrise ha viajado más de dos años con <strong>Ortlieb</strong>. Si tu bici no lleva portabultos, mira las <a href=\"/bolsas-bikepacking/\">bolsas de bikepacking</a>.</p></div>"
+        "value": "<div class=\"bs-caja bs-caja--resumen\"><p class=\"bs-caja-t\"><i class=\"bs-i\" data-i=\"resumen\"></i>La respuesta corta</p><p>Para viajar, busca alforjas <strong>estancas con cierre enrollable</strong> (roll-top) y un enganche que se ajuste bien a tu portabultos. Con dos traseras de unos 20 litros cada una tienes sitio para un viaje de varios días; para un viaje largo con acampada, añade dos delanteras. Bikesunrise ha viajado más de dos años con <strong>Ortlieb</strong>. Si tu bici no lleva portabultos, mira las <a href=\"/bolsas-bikepacking/\">bolsas de bikepacking</a> o un <a href=\"/carro-para-bicicleta/\">carro para bicicleta</a>.</p></div>"
       },
       {
         "type": "html",
@@ -10800,7 +10800,7 @@
     "title": "Saco de dormir para bikepacking: cómo elegirlo y 5 modelos",
     "excerpt": "Cómo elegir saco de dormir para bikepacking y cicloturismo: qué significan las temperaturas de confort y límite, pluma o sintético, y 5 sacos con datos oficiales.",
     "image": "/images/content/6b4c41c10ceb87bc.jpg",
-    "date": "2026-12-26",
+    "date": "2026-12-30",
     "kind": "page",
     "blocks": [
       {
@@ -10854,6 +10854,22 @@
       {
         "type": "html",
         "value": "<ul><li><strong>Momia</strong>: se ajusta al cuerpo y es la que mejor guarda el calor por gramo. Es la forma de casi todos los sacos de esta guía.</li><li><strong>Capucha con cordón</strong>: cierra la abertura por donde se escapa el aire caliente. Que se ajuste bien alrededor de la cara.</li><li><strong>Cremallera</strong>: una completa ventila mejor en verano; una de 3/4 ahorra peso.</li><li><strong>Tejido exterior repelente</strong>: ayuda con la condensación de la tienda y el rocío.</li><li><strong>Talla</strong>: mira la altura máxima de cada saco. Uno demasiado largo deja aire frío a los pies.</li></ul>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Saco de dormir de 0 grados: cuál elegir</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Cuando un saco se anuncia «de 0 grados», mira a qué cifra se refiere. No es lo mismo un <strong>confort de 0 °C</strong> que un <strong>límite de 0 °C</strong>: con el segundo, a 0 °C ya duermes encogido. Con los sacos de esta guía:</p>"
+      },
+      {
+        "type": "html",
+        "value": "<table><thead><tr><th>Saco</th><th>Confort</th><th>Límite</th><th>A 0 °C</th><th>Peso</th></tr></thead><tbody><tr><td>Decathlon Forclaz MT900 0 °C</td><td>0 °C</td><td>-5 °C</td><td>Duermes a gusto</td><td>930 g</td></tr><tr><td>Ferrino Lightec 800 Duvet</td><td>3 °C</td><td>-2 °C</td><td>Algo justo si eres friolero</td><td>840 g</td></tr><tr><td>Decathlon Forclaz MT900 5 °C</td><td>5 °C</td><td>0 °C</td><td>Ya vas al límite</td><td>830 g</td></tr></tbody></table>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Si esperas noches de 0 °C, busca un saco con <strong>confort de 0 °C o menos</strong> y una esterilla que aísle bien del suelo.</p>"
       },
       {
         "type": "html",
@@ -10965,7 +10981,7 @@
       },
       {
         "type": "html",
-        "value": "<div class=\"bs-faq\"><details><summary>¿Qué temperatura debe tener un saco de dormir para bikepacking?</summary><div><p>Elige por la temperatura de confort: que sea igual o más baja que la noche más fría que esperas. Para primavera, verano y otoño en España, un confort entre 0 y 5 °C cubre la mayoría de viajes.</p></div></details><details><summary>¿Qué diferencia hay entre temperatura de confort y límite?</summary><div><p>Con la de confort, una persona friolera duerme a gusto. Con la de límite, una persona menos friolera duerme encogida sin pasar frío. Para elegir, fíjate en el confort.</p></div></details><details><summary>¿Es mejor un saco de pluma o sintético para viajar en bici?</summary><div><p>El de pluma abriga más por gramo y ocupa menos, por eso es el más usado en bikepacking. El sintético abriga aunque se moje y es más barato, pero pesa y abulta más.</p></div></details><details><summary>¿Cuánto debe pesar un saco de dormir para bikepacking?</summary><div><p>Para tres estaciones, un saco de plumón suele estar por debajo de un kilo. En esta guía, los de plumón pesan entre 830 y 930 g y los sintéticos, unos 1,6 kg.</p></div></details><details><summary>¿Cómo se lleva el saco de dormir en la bici?</summary><div><p>En bikepacking, dentro de una bolsa estanca de compresión en la bolsa de manillar. Con alforjas, dentro de una bolsa impermeable para que no se moje.</p></div></details></div>"
+        "value": "<div class=\"bs-faq\"><details><summary>¿Qué temperatura debe tener un saco de dormir para bikepacking?</summary><div><p>Elige por la temperatura de confort: que sea igual o más baja que la noche más fría que esperas. Para primavera, verano y otoño en España, un confort entre 0 y 5 °C cubre la mayoría de viajes.</p></div></details><details><summary>¿Qué saco de dormir necesito para 0 grados?</summary><div><p>Uno con temperatura de confort de 0 °C o menos. Un saco con límite de 0 °C a esa temperatura ya va justo.</p></div></details><details><summary>¿Qué diferencia hay entre temperatura de confort y límite?</summary><div><p>Con la de confort, una persona friolera duerme a gusto. Con la de límite, una persona menos friolera duerme encogida sin pasar frío. Para elegir, fíjate en el confort.</p></div></details><details><summary>¿Es mejor un saco de pluma o sintético para viajar en bici?</summary><div><p>El de pluma abriga más por gramo y ocupa menos, por eso es el más usado en bikepacking. El sintético abriga aunque se moje y es más barato, pero pesa y abulta más.</p></div></details><details><summary>¿Cuánto debe pesar un saco de dormir para bikepacking?</summary><div><p>Para tres estaciones, un saco de plumón suele estar por debajo de un kilo. En esta guía, los de plumón pesan entre 830 y 930 g y los sintéticos, unos 1,6 kg.</p></div></details><details><summary>¿Cómo se lleva el saco de dormir en la bici?</summary><div><p>En bikepacking, dentro de una bolsa estanca de compresión en la bolsa de manillar. Con alforjas, dentro de una bolsa impermeable para que no se moje.</p></div></details></div>"
       },
       {
         "type": "html",
@@ -39050,6 +39066,252 @@
       {
         "type": "html",
         "value": "<p><a href=\"https://oficinadelperegrino.com/en/pilgrimage/the-compostela/\" target=\"_blank\" rel=\"noopener\">Oficina del Peregrino: la Compostela</a>, <a href=\"https://oficinadelperegrino.com/en/pilgrimage/the-credencial/\" target=\"_blank\" rel=\"noopener\">la Credencial</a> y <a href=\"https://oficinadelperegrino.com/en/faqs/\" target=\"_blank\" rel=\"noopener\">preguntas frecuentes</a>; <a href=\"https://www.caminodesantiago.gal/en/discover/the-way-at-the-present/1.4.2.-the-network-of-public-hostels\" target=\"_blank\" rel=\"noopener\">Xunta: red pública de albergues</a>. Consultadas el 29/12/2026. Las normas pueden cambiar: confírmalas antes de salir. Foto de portada: <a href=\"https://commons.wikimedia.org/wiki/File:Albergue_do_Cebreiro,_Pedrafita_do_Cebreiro.jpg\">amaianos</a>, CC BY 2.0, Wikimedia Commons.</p>"
+      }
+    ]
+  },
+  {
+    "path": "/bicicleta-de-trekking",
+    "title": "Bicicleta de trekking: qué es, para quién y si sirve para viajar con alforjas",
+    "excerpt": "Qué es una bicicleta de trekking, en qué se diferencia de una bici de cicloturismo, una gravel o una híbrida, qué mirar antes de comprarla y cuándo sirve para viajar con alforjas.",
+    "image": "/images/heroes/bicicleta-de-trekking.webp",
+    "date": "2026-12-30",
+    "kind": "page",
+    "blocks": [
+      {
+        "type": "html",
+        "value": "<div class=\"bs-caja bs-caja--resumen\"><p class=\"bs-caja-t\"><i class=\"bs-i\" data-i=\"resumen\"></i>La respuesta corta</p><p>Una bicicleta de trekking es una bici cómoda y polivalente para asfalto y caminos: postura erguida, ruedas grandes con neumáticos mixtos y, muchas veces, guardabarros, portabultos y luces de serie. Sirve para vías verdes y viajes cortos con poca carga. Para viajes largos con mucho peso, mejor una <strong>bicicleta de cicloturismo</strong>.</p></div>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Es la bici que más se vende para pasear y para ir por caminos de tierra sin complicarse. Aquí tienes qué la diferencia de las demás y cuándo te puede valer para un viaje.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Qué es una bicicleta de trekking</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p><a href=\"https://www.decathlon.es/es/deportes/ciclismo/bicicletas-trekking\" target=\"_blank\" rel=\"noopener\">Decathlon</a> la describe así: una geometría más alta delante, que la hace muy cómoda; neumáticos mixtos para asfalto y tierra, por eso también se llama <strong>BTC</strong> (bici todocamino); y muchos montajes posibles. Las hay con o sin suspensión, y pueden traer luces, guardabarros, protector de cadena y portaequipajes. Muchas llevan un solo plato y un solo mando de cambio, así que son muy fáciles de usar.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Trekking, cicloturismo, gravel o híbrida</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<table><thead><tr><th></th><th>Trekking</th><th>Cicloturismo</th><th>Gravel</th><th>Híbrida</th></tr></thead><tbody><tr><td>Para qué</td><td>Pasear y caminos fáciles</td><td>Viajar muchos días con carga</td><td>Asfalto y pistas, rápido</td><td>Ciudad y caminos</td></tr><tr><td>Postura</td><td>Erguida</td><td>Cómoda y estable</td><td>Más deportiva</td><td>Erguida</td></tr><tr><td>Manillar</td><td>Recto</td><td>Curvo o de mariposa</td><td>Curvo</td><td>Recto</td></tr><tr><td>Carga</td><td>Portabultos trasero ligero</td><td>Alforjas delante y detrás</td><td>Bolsas de bikepacking</td><td>Poca</td></tr><tr><td>Neumáticos</td><td>Mixtos</td><td>Anchos y resistentes</td><td>Anchos, con taco suave</td><td>Lisos o mixtos</td></tr></tbody></table>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Tienes cómo elegir una bici para viajar cargado, con cuatro modelos, en la guía de la <a href=\"/bicicleta-de-cicloturismo/\">bicicleta de cicloturismo</a>.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>¿Sirve una bici de trekking para viajar?</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Para una vía verde de un fin de semana o un viaje corto con dos alforjas traseras, sí. Para un viaje de semanas con alforjas delante y detrás, se queda corta en tres cosas:</p>"
+      },
+      {
+        "type": "html",
+        "value": "<ul><li><strong>El portabultos</strong>: el de serie suele ser para poco peso. Mira en la ficha la carga máxima.</li><li><strong>Las ruedas</strong>: con mucha carga, una rueda con pocos radios se descentra antes.</li><li><strong>Los desarrollos</strong>: con un solo plato, subir un puerto cargado cuesta mucho más.</li></ul>"
+      },
+      {
+        "type": "html",
+        "value": "<div class=\"bs-caja bs-caja--experiencia\"><p class=\"bs-caja-t\"><i class=\"bs-i\" data-i=\"experiencia\"></i>Lo que uso yo</p><p>Viajo con una Genesis Croix de Fer 30, una bici de acero con geometría de gravel que va bien con alforjas y en pistas. La tienes, con otras tres, en la guía de la <a href=\"/bicicleta-de-cicloturismo/\">bicicleta de cicloturismo</a>.</p></div>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Qué mirar antes de comprar</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<ul><li><strong>Talla</strong>: pruébala o mira la tabla de alturas de la marca.</li><li><strong>Suspensión</strong>: en asfalto y vías verdes no hace falta. Si la lleva, que se pueda bloquear.</li><li><strong>Frenos</strong>: de disco, si vas a ir con lluvia o con carga.</li><li><strong>Anclajes</strong>: para portabultos, guardabarros y portabidones.</li><li><strong>Peso máximo</strong>: el que la marca permite en total, contigo y el equipaje.</li><li><strong>Luces</strong>: si trae una <a href=\"/dinamo-para-bicicleta/\">dinamo de buje</a>, no dependes de pilas.</li></ul>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Si vas a empezar por una vía verde, mira las <a href=\"/rutas/\">rutas</a> y cómo <a href=\"/viajar-en-bicicleta/\">empezar a viajar en bicicleta</a>. Para la carga, la guía de <a href=\"/mejores-alforjas-para-bicicleta/\">alforjas</a>.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Preguntas frecuentes sobre la bicicleta de trekking</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<div class=\"bs-faq\"><details><summary>¿Qué es una bicicleta de trekking?</summary><div><p>Una bici cómoda para asfalto y caminos, con postura erguida y neumáticos mixtos. Muchas traen guardabarros, portabultos y luces.</p></div></details><details><summary>¿Qué diferencia hay entre una bici de trekking y una de cicloturismo?</summary><div><p>La de cicloturismo está hecha para llevar mucho peso muchos días: cuadro fuerte, anclajes delante y detrás y desarrollos cortos. La de trekking es para pasear y viajes cortos.</p></div></details><details><summary>¿Trekking o gravel?</summary><div><p>La gravel es más rápida y deportiva, con manillar curvo. La de trekking es más cómoda y erguida.</p></div></details><details><summary>¿Se puede hacer el Camino de Santiago con una bici de trekking?</summary><div><p>Sí, si vas con poca carga. Tienes las rutas en la guía del <a href=\"/viajar/camino-de-santiago-en-bicicleta/\">Camino de Santiago en bicicleta</a>.</p></div></details><details><summary>¿Una bici de trekking necesita suspensión?</summary><div><p>En asfalto y vías verdes, no. En caminos con piedra ayuda; mejor si se puede bloquear.</p></div></details></div>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Fuentes</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p><a href=\"https://www.decathlon.es/es/deportes/ciclismo/bicicletas-trekking\" target=\"_blank\" rel=\"noopener\">Decathlon: bicicletas de trekking</a>, consultado el 30/12/2026. No hay enlaces de afiliado en esta guía. Foto de portada: <a href=\"https://commons.wikimedia.org/wiki/File:Cube_Touring_Pro_trekking_ker%C3%A9kp%C3%A1r.jpg\">Regasterios</a>, CC BY-SA 4.0, Wikimedia Commons.</p>"
+      }
+    ]
+  },
+  {
+    "path": "/dinamo-para-bicicleta",
+    "title": "Dinamo para bicicleta: cómo funciona la dinamo de buje y si carga el móvil en un viaje",
+    "excerpt": "Qué es una dinamo de buje, cuánta potencia da, si sirve para cargar el móvil o el GPS en un viaje en bici, qué cargador hace falta y qué mirar antes de montarla.",
+    "image": "/images/heroes/dinamo-para-bicicleta.webp",
+    "date": "2026-12-30",
+    "kind": "page",
+    "blocks": [
+      {
+        "type": "html",
+        "value": "<div class=\"bs-caja bs-caja--resumen\"><p class=\"bs-caja-t\"><i class=\"bs-i\" data-i=\"resumen\"></i>La respuesta corta</p><p>Una dinamo de buje va en el centro de la rueda delantera y da luz mientras pedaleas, sin pilas. Da unos <strong>6 V y 3 W</strong>. También puede cargar el GPS o el móvil con un cargador USB, pero solo a buena velocidad y casi nunca con la luz encendida. Para un móvil moderno, mejor con una batería intermedia.</p></div>"
+      },
+      {
+        "type": "html",
+        "value": "<p>En un viaje largo, la dinamo te da luz sin depender de enchufes. Lo que no hace es cargar un móvil igual que un enchufe. Estos son los datos de SON, un fabricante alemán de dinamos de buje.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Cómo funciona</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<ul><li>Va dentro del buje de la rueda delantera. Al girar la rueda, produce corriente.</li><li>Según <a href=\"https://nabendynamo.de/en/service/faqs/\" target=\"_blank\" rel=\"noopener\">SON</a>, da <strong>6 voltios y 3 vatios</strong> nominales, a velocidades moderadas.</li><li>Un faro de dinamo suele ser de <strong>2,4 W</strong>. Los 0,6 W que sobran son para el piloto trasero.</li><li>Da corriente alterna. Para cargar algo por USB hace falta un cargador que la convierta.</li><li>Los rodamientos van sellados: según SON, aguantan muchas decenas de miles de kilómetros sin mantenimiento.</li></ul>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>¿Carga el móvil?</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<table><thead><tr><th>Lo que quieres cargar</th><th>Qué dice SON</th></tr></thead><tbody><tr><td>GPS o móvil que gasta poco</td><td>Funciona con un cargador adecuado</td></tr><tr><td>Móvil moderno con la pantalla encendida</td><td>Gasta de 2 a 4 W: pocos cargadores dan tanto</td></tr><tr><td>Cargar a menos de 20 km/h</td><td>Mejor un SON 28 que un SONdelux, que es más ligero</td></tr><tr><td>Luz y carga a la vez</td><td>Casi ningún cargador carga con la luz encendida</td></tr></tbody></table>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Según SON, los cargadores sencillos dan <strong>400 a 500 mA</strong> por el USB. Los buenos, como el USB-Werk de Busch & Müller, llegan a <strong>800 mA</strong> (4 W), pero hay que ir bastante por encima de <strong>20 km/h</strong>. Con móviles que piden mucha potencia, como los de Samsung o Apple, recomienda una <strong>batería intermedia</strong>: la dinamo la carga y la batería carga el móvil.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<div class=\"bs-caja bs-caja--consejo\"><p class=\"bs-caja-t\"><i class=\"bs-i\" data-i=\"consejo\"></i>La forma práctica</p><p>Carga una batería externa con la dinamo durante el día y el móvil por la noche desde la batería. Tienes baterías en la <a href=\"/resenas/anker-power-bank-20000-87w-opiniones/\">reseña de la Anker de 20.000 mAh</a> y la <a href=\"/resenas/iniu-power-bank-10000-opiniones/\">de la INIU de 10.000 mAh</a>.</p></div>"
+      },
+      {
+        "type": "html",
+        "value": "<div class=\"bs-caja bs-caja--aviso\"><p class=\"bs-caja-t\"><i class=\"bs-i\" data-i=\"aviso\"></i>El cable y el agua</p><p>SON avisa de que un cable USB siempre conectado puede romper el conector del móvil en caminos con baches, y que con el cable puesto el móvil deja de ser estanco.</p></div>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Qué mirar antes de montarla</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<ul><li><strong>El eje de tu horquilla</strong>: SON tiene modelos para cierre rápido y para eje pasante de 12 y 15 mm.</li><li><strong>Los frenos</strong>: para disco hay versiones con 6 tornillos o Center Lock.</li><li><strong>La rueda</strong>: la dinamo es el buje, así que hay que montar una rueda nueva o radiar la tuya.</li><li><strong>Las luces</strong>: tienen que ser para dinamo, no de pilas.</li><li><strong>El cargador</strong>, si quieres cargar por USB. Se conecta en paralelo con el faro, no en la salida del piloto.</li></ul>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Datos de modelos de la <a href=\"https://nabendynamo.de/en/products/hub-dynamos/for-thru-axles/\" target=\"_blank\" rel=\"noopener\">web de SON</a>. Si buscas una bici que ya la traiga, muchas de <a href=\"/bicicleta-de-trekking/\">trekking</a> y de <a href=\"/bicicleta-de-cicloturismo/\">cicloturismo</a> la llevan de serie o tienen sitio para ella. Para el resto de luces, mira las <a href=\"/resenas/mejores-luces-para-viajar-en-bici/\">mejores luces para viajar en bici</a>.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Preguntas frecuentes sobre la dinamo</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<div class=\"bs-faq\"><details><summary>¿Cuánta potencia da una dinamo de bicicleta?</summary><div><p>Una dinamo de buje da 6 V y 3 W nominales. Un faro de dinamo suele gastar 2,4 W y el piloto, el resto.</p></div></details><details><summary>¿Se puede cargar el móvil con la dinamo?</summary><div><p>Sí, con un cargador USB para dinamo y a buena velocidad. Con móviles modernos, mejor cargando una batería intermedia.</p></div></details><details><summary>¿La dinamo frena la bici?</summary><div><p>Algo, sobre todo con la luz encendida. SON dice que su generador tiene pérdidas muy bajas sin carga.</p></div></details><details><summary>¿Qué mantenimiento necesita una dinamo de buje?</summary><div><p>Según SON, los rodamientos van sellados y no necesitan mantenimiento durante muchas decenas de miles de kilómetros.</p></div></details><details><summary>¿Se puede tener luz y cargar a la vez?</summary><div><p>Con casi todos los cargadores, no: hay que apagar la luz para cargar.</p></div></details></div>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Fuentes</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p><a href=\"https://nabendynamo.de/en/service/faqs/\" target=\"_blank\" rel=\"noopener\">SON: preguntas frecuentes</a> y <a href=\"https://nabendynamo.de/en/products/hub-dynamos/for-thru-axles/\" target=\"_blank\" rel=\"noopener\">SON: dinamos para eje pasante</a>, consultadas el 30/12/2026. No hay enlaces de afiliado a dinamos en esta guía. Foto de portada: <a href=\"https://commons.wikimedia.org/wiki/File:Shimano_hub_dynamo.JPG\">Sylenius</a>, CC BY-SA 3.0, Wikimedia Commons.</p>"
+      }
+    ]
+  },
+  {
+    "path": "/carro-para-bicicleta",
+    "title": "Carro para bicicleta: remolque de una o dos ruedas para viajar y qué dice la DGT",
+    "excerpt": "Cómo elegir un carro o remolque para viajar en bici: de una rueda o de dos, cuánto pesan y cuánto cargan, cuándo compensa frente a las alforjas y qué dice el Reglamento General de Circulación.",
+    "image": "/images/heroes/carro-para-bicicleta.webp",
+    "date": "2026-12-30",
+    "kind": "page",
+    "blocks": [
+      {
+        "type": "html",
+        "value": "<div class=\"bs-caja bs-caja--resumen\"><p class=\"bs-caja-t\"><i class=\"bs-i\" data-i=\"resumen\"></i>La respuesta corta</p><p>Un carro de <strong>una rueda</strong> sigue la línea de la bici y va mejor por pistas y caminos estrechos. Uno de <strong>dos ruedas</strong> se sostiene solo y carga más, y va mejor por asfalto. Por ley, desde el 1 de octubre de 2026, en las carreteras interurbanas solo se puede usar <strong>de día y con buena visibilidad</strong>.</p></div>"
+      },
+      {
+        "type": "html",
+        "value": "<p>El carro saca el peso de la bici. Es útil si tu bici no admite portabultos, si llevas mucha carga o si viajas con un perro pequeño. Aquí tienes los dos tipos, tres ejemplos con datos de las marcas y la norma.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Una rueda o dos ruedas</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<table><thead><tr><th></th><th>Una rueda</th><th>Dos ruedas</th></tr></thead><tbody><tr><td>Por dónde va</td><td>Detrás de la bici, por su misma línea</td><td>Más ancho que la bici</td></tr><tr><td>Terreno</td><td>Pistas, senderos y caminos estrechos</td><td>Asfalto y pistas anchas</td></tr><tr><td>Parado</td><td>Necesita la bici o una pata</td><td>Se sostiene solo</td></tr><tr><td>Carga</td><td>Media</td><td>Más</td></tr><tr><td>En curvas rápidas</td><td>Empuja algo la bici de lado</td><td>Más estable</td></tr></tbody></table>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Tres ejemplos con datos de la marca</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<table><thead><tr><th>Modelo</th><th>Tipo</th><th>Carga máxima</th><th>Detalle</th></tr></thead><tbody><tr><td>Burley Coho XC</td><td>Una rueda</td><td>70 libras (unos 32 kg)</td><td>Suspensión de muelle y cuadro de aluminio</td></tr><tr><td>Burley Nomad</td><td>Dos ruedas</td><td>45 kg</td><td>Pensado para cicloturismo, con funda impermeable</td></tr><tr><td>Extrawheel Voyager PRO</td><td>Una rueda</td><td>La marca no la indica</td><td>Lleva alforjas; la rueda es de bici, de 26\" o 28\"</td></tr></tbody></table>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Datos de las webs de <a href=\"https://burley.com/products/coho-xc\" target=\"_blank\" rel=\"noopener\">Burley Coho XC</a>, <a href=\"https://burley.com/products/nomad\" target=\"_blank\" rel=\"noopener\">Burley Nomad</a> y <a href=\"https://extrawheel.com/products/bicycle-trailer-voyager-pro/\" target=\"_blank\" rel=\"noopener\">Extrawheel</a>, consultadas el 30/12/2026.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h3>El Extrawheel, una rueda de repuesto</h3>"
+      },
+      {
+        "type": "html",
+        "value": "<p>El Voyager PRO usa una rueda de bici normal: 26\" o 28\" de serie, y caben hasta 29 × 2,6\". Mide 85 cm, o 128 cm con la horquilla que lo une a la bici. Según la marca, el cuadro con guardabarros pesa 1,9 kg, la rueda 2 kg y la horquilla 1,2 kg. Las alforjas se cuelgan de un tubo de 12 mm, el de casi todas las alforjas.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Carro o alforjas</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<ul><li><strong>Alforjas</strong>: menos peso total y menos largo. Es lo más usado para viajar.</li><li><strong>Carro</strong>: si tu bici no lleva portabultos, si llevas mucho peso o si quieres que la bici se mueva igual que sin carga.</li><li><strong>Contras del carro</strong>: pesa más, alarga mucho la bici y complica el tren, el avión y algunos alojamientos.</li></ul>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Si te decides por las alforjas, tienes la guía de <a href=\"/mejores-alforjas-para-bicicleta/\">alforjas para bicicleta</a> y la reseña del <a href=\"/resenas/topeak-tetrarack-m2-opiniones/\">portabultos Topeak TetraRack M2</a>, que se monta sin anclajes.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Lo que dice la norma</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Desde el 1 de octubre de 2026, el artículo 154 del <a href=\"https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514\">Reglamento General de Circulación</a> regula la carga y los remolques en bici:</p>"
+      },
+      {
+        "type": "html",
+        "value": "<ul><li>Solo se puede llevar carga o pasajeros si quien conduce es <strong>mayor de edad</strong>.</li><li>Se pueden usar remolques para <strong>personas, animales de hasta 15 kg o carga</strong>, si cumplen las especificaciones de una orden del Ministerio del Interior, y con las restricciones que ponga cada ayuntamiento.</li><li>La carga no puede arrastrar, caerse, hacer inestable la bici ni <strong>tapar las luces</strong>.</li><li>En <strong>vías interurbanas</strong>, solo de día y sin condiciones que reduzcan la visibilidad.</li></ul>"
+      },
+      {
+        "type": "html",
+        "value": "<div class=\"bs-caja bs-caja--aviso\"><p class=\"bs-caja-t\"><i class=\"bs-i\" data-i=\"aviso\"></i>Antes de salir por carretera</p><p>Con carro por carretera, planifica las etapas para llegar antes de que anochezca. Lleva luz trasera y algo reflectante también en el carro.</p></div>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Preguntas frecuentes sobre el carro para bici</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<div class=\"bs-faq\"><details><summary>¿Es legal llevar un remolque en la bici?</summary><div><p>Sí. El artículo 154 del Reglamento General de Circulación lo permite para personas, animales de hasta 15 kg o carga. En vías interurbanas, de día y con buena visibilidad.</p></div></details><details><summary>¿Qué es mejor, carro de una rueda o de dos?</summary><div><p>De una rueda para pistas y caminos estrechos; de dos para asfalto y más carga.</p></div></details><details><summary>¿Cuánto peso aguanta un carro para bici?</summary><div><p>Depende del modelo: el Burley Coho XC, 70 libras (unos 32 kg), y el Burley Nomad, 45 kg.</p></div></details><details><summary>¿Puedo llevar a mi perro en un carro de bici?</summary><div><p>La norma permite remolques para animales de hasta 15 kg. Usa un carro pensado para perros.</p></div></details><details><summary>¿Carro o alforjas para viajar?</summary><div><p>Las alforjas pesan menos y son más prácticas en tren y avión. El carro compensa si la bici no admite portabultos o si llevas mucho peso.</p></div></details></div>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Fuentes</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p><a href=\"https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514\" target=\"_blank\" rel=\"noopener\">Reglamento General de Circulación, artículo 154 (BOE)</a>; webs de <a href=\"https://burley.com/products/coho-xc\" target=\"_blank\" rel=\"noopener\">Burley</a> y <a href=\"https://extrawheel.com/products/bicycle-trailer-voyager-pro/\" target=\"_blank\" rel=\"noopener\">Extrawheel</a>. Consultado el 30/12/2026. No hay enlaces de afiliado en esta guía. Foto de portada: <a href=\"https://commons.wikimedia.org/wiki/File:Bob_yak_01.JPG\">Findus</a>, CC BY-SA 3.0, Wikimedia Commons.</p>"
       }
     ]
   }
