@@ -790,5 +790,23 @@
   "credito": "Findus · CC BY-SA 3.0 · Wikimedia Commons",
   "enlace": "https://commons.wikimedia.org/wiki/File:Bob_yak_01.JPG",
   "alt": "Carro de bicicleta de una rueda BOB Yak con su bolsa estanca amarilla"
+ },
+ "/casco-de-bicicleta": {
+  "src": "/images/heroes/casco-de-bicicleta.webp",
+  "credito": "Pacopac · CC BY-SA 4.0 · Wikimedia Commons",
+  "enlace": "https://commons.wikimedia.org/wiki/File:CAT700_2019_alguns_participants.jpg",
+  "alt": "Cuatro ciclistas con casco y bolsas de bikepacking junto a sus bicis en una carretera de montaña"
+ },
+ "/gafas-de-ciclismo": {
+  "src": "/images/heroes/gafas-de-ciclismo.webp",
+  "credito": "Petar Milošević · CC BY-SA 3.0 · Wikimedia Commons",
+  "enlace": "https://commons.wikimedia.org/wiki/File:Cycling_glasses.JPG",
+  "alt": "Gafas de ciclismo con lentes fotocromáticas sobre una mesa de madera"
+ },
+ "/guardabarros-para-bicicleta": {
+  "src": "/images/heroes/guardabarros-para-bicicleta.webp",
+  "credito": "jglsongs · CC BY 2.0 · Wikimedia Commons",
+  "enlace": "https://commons.wikimedia.org/wiki/File:Bicicleta_naranja_3.jpg",
+  "alt": "Ruedas de bicicletas naranjas con guardabarros aparcadas sobre adoquines"
  }
 }
