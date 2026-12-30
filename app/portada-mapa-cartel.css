@@ -1,67 +1,83 @@
-/* Mapa de la portada en estilo «cartel» (referencia del Àlex, 21/12/2026): el mundo entero muy tenue,
-   la ruta como una línea lima con halo oscuro, países rotulados en mayúsculas y un paisaje casi
-   invisible de fondo. Sin dibujos (árboles, olas, cartela, brújula). Se carga después de
-   portada-v2.css, que es generado: aquí solo se sobrescribe, no se toca el generador. */
-.pv2 .mapa-caja{--tv:#2f3b33;--na:#2f3b33;--pp:#f4f3ee;--lima:#d2ee3c;
-  background:#f4f3ee;box-shadow:none;border:1px solid #c9c4b2;border-radius:0;isolation:isolate}
+/* Mapa de la portada. 21/12/2026: estilo «cartel» claro con la ruta lima. 30/12/2026: el Àlex lo quiso
+   más serio y minimalista, como su cartel de referencia (Iceland Divide FKT): fondo oscuro con niebla,
+   la ruta como una traza fina de GPS en lima, puntos con mira, nombres en mayúsculas y el relieve
+   solo como un sombreado tenue. Sin dibujos (árboles, olas, cartela, brújula).
+   Se carga después de portada-v2.css, que es generado: aquí solo se sobrescribe, no se toca el generador. */
+.pv2 .mapa-caja{--tv:#e9eef2;--na:#e9eef2;--pp:#1c252d;--lima:#dbf23a;--tinta:#e9eef2;
+  background:#1c252d;box-shadow:none;border:0;border-radius:0;isolation:isolate;
+  background-image:
+    radial-gradient(120% 70% at 30% -10%,rgba(190,203,214,.30),rgba(190,203,214,0) 60%),
+    radial-gradient(90% 60% at 85% 0%,rgba(150,165,180,.16),rgba(150,165,180,0) 65%),
+    linear-gradient(180deg,#36434e 0%,#232d36 45%,#1a2229 100%)}
 .pv2 .mapa-caja:before{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;
-  background:url('/images/mapa-fondo.webp') center bottom/cover no-repeat;opacity:.13;filter:saturate(.7) blur(1px)}
-.pv2 .mapa-caja:after{display:none}
+  background:url('/images/mapa-fondo.webp') center bottom/cover no-repeat;opacity:.16;mix-blend-mode:screen;filter:grayscale(1) contrast(.9) blur(1.5px)}
 .pv2 .mapa-caja .mapa-rollo{background:transparent;box-shadow:none}
+
+/* Cabecera del cartel en el océano Índico, que en la vista del mundo queda vacío; solo con el mundo
+   entero a la vista y en pantallas anchas (cifras ya publicadas en la web) */
+.pv2 .mapa-caja:after,.pv2 .mapa-caja .mapa-rollo:after{display:block;position:absolute;inset:auto 3.2% auto auto;
+  border:0;outline:0;border-radius:0;box-shadow:none;background:none;white-space:pre;text-align:right;
+  pointer-events:none;z-index:2;color:#f2f5f7;opacity:0;transition:opacity .5s}
+.pv2 .mapa-caja:after{content:"EL VIAJE\A EN BICICLETA";bottom:calc(7% + 26px);font:700 clamp(22px,2.4vw,32px)/1 Outfit,sans-serif;letter-spacing:.01em}
+.pv2 .mapa-caja .mapa-rollo:after{content:"24 PAÍSES  ·  3 CONTINENTES";bottom:7%;font:600 12px/1 Inter,sans-serif;letter-spacing:.22em}
+.pv2 .mapa-caja.vista-mundo:after{opacity:.94}
+.pv2 .mapa-caja.vista-mundo .mapa-rollo:after{opacity:.75}
+@media (max-width:899px){.pv2 .mapa-caja:after,.pv2 .mapa-caja .mapa-rollo:after{display:none}}
 
 /* fuera los dibujos y adornos */
 .pv2 .mapa-caja .am-fondo,.pv2 .mapa-caja .am-mar,.pv2 .mapa-caja .am-cartela,.pv2 .mapa-caja .am-detalle .il,
 .pv2 .mapa-caja .am-detalle use,.pv2 .mapa-caja .am-mano,.pv2 .mapa-caja .am-rio,.pv2 .mapa-caja .am-lago-in{display:none}
-.pv2 .mapa-caja .am-lago{fill:transparent;stroke:#2f3b33;stroke-opacity:.18;stroke-width:.8px}
+.pv2 .mapa-caja .am-lago{fill:rgba(28,37,45,.6);stroke:#e9eef2;stroke-opacity:.12;stroke-width:.6px}
 
-/* tierra: solo un contorno muy suave; los países del viaje, apenas un tono más */
-.pv2 .mapa-caja .am-otros{fill:rgba(47,59,51,.015);stroke:#2f3b33;stroke-opacity:.14;stroke-width:.7px}
-.pv2 .mapa-caja .am-tierra{fill:rgba(47,59,51,.035);stroke:#2f3b33;stroke-opacity:.26;stroke-width:.9px}
-.pv2 .mapa-caja .am-tierra:hover{fill:rgba(210,238,60,.22)}
-.pv2 .mapa-caja .am-tierra.activa{fill:rgba(210,238,60,.32)}
+/* tierra: apenas una silueta; los países del viaje, un poco más clara */
+.pv2 .mapa-caja .am-otros{fill:rgba(233,238,242,.028);stroke:#e9eef2;stroke-opacity:.10;stroke-width:.6px}
+.pv2 .mapa-caja .am-tierra{fill:rgba(233,238,242,.06);stroke:#e9eef2;stroke-opacity:.22;stroke-width:.7px}
+.pv2 .mapa-caja .am-tierra:hover{fill:rgba(233,238,242,.10)}
+.pv2 .mapa-caja .am-tierra.activa{fill:rgba(233,238,242,.09);stroke-opacity:.4}
 
-/* la ruta */
-.pv2 .mapa-caja .am-halo-ruta{stroke:#2f3b33;stroke-opacity:.35;stroke-width:6px}
-.pv2 .mapa-caja .am-tinta{stroke:var(--lima);stroke-width:3.4px}
-.pv2 .mapa-caja .am-salto{stroke:#2f3b33;stroke-opacity:.55;stroke-width:2.6px;stroke-dasharray:.1 7}
-.pv2 .mapa-caja .am-paradas circle{fill:var(--lima);stroke:#2f3b33;stroke-width:1.2px}
+/* la ruta: traza fina con un brillo muy suave */
+.pv2 .mapa-caja .am-halo-ruta{stroke:var(--lima);stroke-opacity:.14;stroke-width:5px;vector-effect:non-scaling-stroke}
+.pv2 .mapa-caja .am-tinta{stroke:var(--lima);stroke-width:1.7px;vector-effect:non-scaling-stroke}
+.pv2 .mapa-caja .am-salto{stroke:#e9eef2;stroke-opacity:.5;stroke-width:1.6px;stroke-dasharray:.1 6;vector-effect:non-scaling-stroke}
+.pv2 .mapa-caja .am-paradas{display:none}
 
-/* países: punto lima con aro fino y nombre en mayúsculas */
-.pv2 .mapa-caja .am-zona{fill:transparent}
-.pv2 .mapa-caja .am-punto{r:5.5px;fill:var(--lima);stroke:#2f3b33;stroke-width:1.4px;vector-effect:non-scaling-stroke;animation:none}
-.pv2 .mapa-caja .am-pais .am-zona{r:11px;fill:none;stroke:#2f3b33;stroke-opacity:.5;stroke-width:1px;vector-effect:non-scaling-stroke}
-.pv2 .mapa-caja .am-pais:hover .am-punto,.pv2 .mapa-caja .am-pais:focus-visible .am-punto,.pv2 .mapa-caja .am-pais.activo .am-punto{fill:#b55332}
-.pv2 .mapa-caja .am-guia{stroke:#2f3b33;stroke-opacity:.35;stroke-width:1px}
-.pv2 .mapa-caja .am-nombre{font:600 15px/1 Inter,sans-serif;letter-spacing:.14em;fill:#2f3b33;stroke:#f4f3ee;stroke-width:4px}
-.pv2 .mapa-caja .am-pais:hover .am-nombre,.pv2 .mapa-caja .am-pais.activo .am-nombre{fill:#2f3b33}
+/* países: punto lima con mira y nombre en mayúsculas */
+.pv2 .mapa-caja .am-zona{fill:transparent;stroke:none}
+.pv2 .mapa-caja .am-pais .am-zona{r:14px}
+.pv2 .mapa-caja .am-punto{r:4.6px;fill:var(--lima);stroke:none;animation:none}
+.pv2 .mapa-caja .am-mira{fill:none;stroke:var(--lima);stroke-width:1.8px;stroke-linecap:butt;vector-effect:non-scaling-stroke}
+.pv2 .mapa-caja .am-pais:hover .am-punto,.pv2 .mapa-caja .am-pais:focus-visible .am-punto,.pv2 .mapa-caja .am-pais.activo .am-punto{fill:#fff}
+.pv2 .mapa-caja .am-pais:hover .am-mira,.pv2 .mapa-caja .am-pais:focus-visible .am-mira,.pv2 .mapa-caja .am-pais.activo .am-mira{stroke:#fff}
+.pv2 .mapa-caja .am-guia{stroke:#e9eef2;stroke-opacity:.3;stroke-width:1px}
+.pv2 .mapa-caja .am-nombre{font:700 13px/1 Outfit,sans-serif;letter-spacing:.04em;fill:#f2f5f7;stroke:#1c252d;stroke-opacity:.55;stroke-width:3px;paint-order:stroke}
+.pv2 .mapa-caja .am-pais:hover .am-nombre,.pv2 .mapa-caja .am-pais.activo .am-nombre{fill:var(--lima)}
 
 /* rótulos de continentes y océanos, discretos */
-.pv2 .mapa-caja .am-cont{font:600 13px/1 Inter,sans-serif;letter-spacing:.32em;text-transform:uppercase;fill:#5d665f;font-style:normal}
-.pv2 .mapa-caja .am-oceano{font:500 9.5px/1 Inter,sans-serif;letter-spacing:.4em;fill:#5d665f;opacity:.45}
-.pv2 .mapa-caja .am-rot{fill:#5d665f}
-.pv2 .mapa-caja .am-agua{font-family:Inter,sans-serif;font-style:normal;letter-spacing:.2em;fill:#5d665f}
+.pv2 .mapa-caja .am-cont{font:600 12px/1 Inter,sans-serif;letter-spacing:.34em;text-transform:uppercase;fill:#e9eef2;opacity:.45;font-style:normal}
+.pv2 .mapa-caja .am-oceano{font:500 9px/1 Inter,sans-serif;letter-spacing:.42em;fill:#e9eef2;opacity:.28}
+.pv2 .mapa-caja .am-rot{fill:#e9eef2}
+.pv2 .mapa-caja .am-agua{font-family:Inter,sans-serif;font-style:normal;letter-spacing:.2em;fill:#9fb2bf}
 
-/* la bici que recorre el viaje, en la misma tinta */
-.pv2 .mapa-caja .am-halo{fill:#f4f3ee;stroke:#2f3b33;stroke-width:1.6px}
-.pv2 .mapa-caja .am-bici-ico{stroke:#2f3b33}
+/* la bici que recorre el viaje */
+.pv2 .mapa-caja .am-halo{fill:#1c252d;stroke:var(--lima);stroke-width:1.4px}
+.pv2 .mapa-caja .am-bici-ico{stroke:var(--lima)}
 /* sin el latido de los puntos (portada-v2 lo pone con un selector más fuerte y engorda el borde) */
 .pv2 .mapa-caja .atlas-mundo[data-vista] .am-punto{animation:none}
 
-/* relieve real al acercarse a un país (components/portada-v2/relieve.ts) */
+/* relieve real al acercarse a un país (components/portada-v2/relieve.ts): solo el sombreado, invertido
+   (llano = negro) y sumado en modo «screen», así se ve como niebla sobre las montañas */
 .pv2 .mapa-caja .am-relieve{opacity:0;transition:opacity .6s;pointer-events:none}
 .pv2 .mapa-caja .atlas-mundo[data-vista="pais"] .am-relieve.foco{opacity:1}
-.pv2 .mapa-caja .am-curva{fill:none;stroke:#a7a290;stroke-opacity:.5;stroke-width:.55px;vector-effect:non-scaling-stroke;stroke-linejoin:round}
-.pv2 .mapa-caja .am-curva--m{stroke:#6f6c5e;stroke-opacity:.6;stroke-width:.9px}
+.pv2 .mapa-caja .am-sombra{filter:invert(1) contrast(1.15);mix-blend-mode:screen;opacity:.34}
 
 /* Subtítulos de la portada con la misma letra que el resto (portada-v2.css, generado, fija 700 y sin ejes) */
 .pv2 h2,.pv2 h3{font-weight:600!important;font-variation-settings:var(--subtitulos-ejes)!important;letter-spacing:-.015em!important}
 
-/* Nombres del zoom de país en su sitio real (portada-v2/lugares.ts): punto pequeño y nombre corto al lado,
-   como en el cartel de referencia. Sustituyen a los rótulos del atlas ilustrado, que se apartaban de su sitio. */
+/* Nombres del zoom de país en su sitio real (portada-v2/lugares.ts): punto pequeño y nombre corto al lado */
 .pv2 .mapa-caja .am-rotulos{display:none}
 .pv2 .mapa-caja .am-lugares{opacity:0;transition:opacity .4s;pointer-events:none}
 .pv2 .mapa-caja .atlas-mundo[data-vista="pais"] .am-lugares.foco{opacity:1}
-.pv2 .mapa-caja .am-lugares circle{r:calc(var(--u,1)*2.6px);fill:#2f3b33;stroke:#f4f3ee;stroke-width:1.2px;vector-effect:non-scaling-stroke}
-.pv2 .mapa-caja .am-lugar{font-family:Inter,sans-serif;font-weight:500;font-size:calc(var(--u,1)*11px);fill:#2f3b33;paint-order:stroke;stroke:#f4f3ee;stroke-width:calc(var(--u,1)*3px);stroke-linejoin:round}
-.pv2 .mapa-caja .am-lugar--agua{font-style:italic;font-size:calc(var(--u,1)*10.5px);fill:#56727d;letter-spacing:.02em}
-.pv2 .mapa-caja .atlas-mundo[data-vista="pais"] .am-detalle.foco .am-rio{display:inline;stroke:#7f9aa5;stroke-opacity:.6;stroke-width:1px;stroke-dasharray:none}
+.pv2 .mapa-caja .am-lugares circle{r:calc(var(--u,1)*2.4px);fill:#1c252d;stroke:var(--lima);stroke-width:1.3px;vector-effect:non-scaling-stroke}
+.pv2 .mapa-caja .am-lugar{font-family:Outfit,sans-serif;font-weight:600;font-size:calc(var(--u,1)*10.5px);letter-spacing:.05em;text-transform:uppercase;fill:#f2f5f7;paint-order:stroke;stroke:#1c252d;stroke-opacity:.6;stroke-width:calc(var(--u,1)*3px);stroke-linejoin:round}
+.pv2 .mapa-caja .am-lugar--agua{font-family:Inter,sans-serif;font-style:italic;text-transform:none;font-weight:500;font-size:calc(var(--u,1)*10px);fill:#9fb2bf;letter-spacing:.02em}
+.pv2 .mapa-caja .atlas-mundo[data-vista="pais"] .am-detalle.foco .am-rio{display:inline;stroke:#9fb2bf;stroke-opacity:.35;stroke-width:.9px;stroke-dasharray:none}

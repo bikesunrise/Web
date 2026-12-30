@@ -1,5 +1,6 @@
-// Relieve del atlas al acercarse a un país (pedido del Àlex, 21/12/2026): curvas de nivel reales, sin
-// sombreado (lo quiso más minimalista), generadas con contenido/relieve/paises.py en public/portada/relieve/<i>.json.
+// Relieve del atlas al acercarse a un país. 21/12/2026: curvas de nivel reales. 30/12/2026: el Àlex lo quiso más
+// minimalista y serio, como su cartel de referencia (Iceland Divide): ahora es solo el sombreado real del terreno,
+// muy tenue, sin curvas. Lo genera contenido/relieve/paises.py en public/portada/relieve/<i>.webp (la caja, en <i>.json).
 // Se carga solo el del país enfocado, la primera vez que se enfoca. Escrito a mano: atlas.ts es generado.
 const LON0 = -135, LAT1 = 64, K = Math.cos((20 * Math.PI) / 180), SX = 1448 / ((108 - LON0) * K);
 const P = (lon: number, lat: number): [number, number] => [(lon - LON0) * K * SX, (LAT1 - lat) * SX];
@@ -28,14 +29,23 @@ export function iniciaRelieve(raiz: HTMLElement): () => void {
       g.setAttribute('aria-hidden', 'true');
       const c = document.createElementNS(NS, 'g');
       c.setAttribute('transform', `translate(${x0},${y0}) scale(${(x1 - x0) / d.w},${(y1 - y0) / d.h})`);
-      c.innerHTML = d.curvas.map(([, m, p]) => `<path class="am-curva${m ? ' am-curva--m' : ''}" d="${p}"/>`).join('');
+      const im = document.createElementNS(NS, 'image');
+      im.setAttribute('href', `/portada/relieve/${i}.webp`);
+      im.setAttribute('width', String(d.w));
+      im.setAttribute('height', String(d.h));
+      im.setAttribute('preserveAspectRatio', 'none');
+      im.setAttribute('class', 'am-sombra');
+      c.append(im);
       g.append(c);
       svg.insertBefore(g, ancla);
       hechos.set(i, g);
       actualiza();
     } catch { /* sin relieve, el mapa sigue igual */ } finally { pidiendo.delete(i); }
   };
+  const caja = raiz.querySelector<HTMLElement>('.mapa-caja');
   const actualiza = () => {
+    // la cabecera del cartel (portada-mapa-cartel.css) solo con el mundo entero a la vista
+    caja?.classList.toggle('vista-mundo', svg.dataset.vista === 'mundo');
     const pais = svg.dataset.vista === 'pais';
     const foco = svg.querySelector<SVGGElement>('.am-detalle.foco');
     const i = pais && foco ? Number(foco.dataset.i) : -1;
