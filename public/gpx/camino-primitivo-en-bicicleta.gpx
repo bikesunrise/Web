@@ -1,11 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="Bikesunrise" xmlns="http://www.topografix.com/GPX/1/1">
   <metadata>
-    <name>Camino Primitivo en bici: etapas desde Oviedo en 4, 5 y 6 días</name>
+    <name>Camino Primitivo en bici: etapas, albergues y plan de 4 a 7 días</name>
     <desc>Traza de OpenStreetMap (© colaboradores de OpenStreetMap, ODbL). Altitudes: EU-DEM vía OpenTopoData. Bikesunrise.</desc>
     <copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
   </metadata>
-  <trk><name>Camino Primitivo en bici: etapas desde Oviedo en 4, 5 y 6 días</name><trkseg>
+  <trk><name>Camino Primitivo en bici: etapas, albergues y plan de 4 a 7 días</name><trkseg>
       <trkpt lat="43.36227" lon="-5.84369"><ele>238</ele></trkpt>
       <trkpt lat="43.36411" lon="-5.84788"><ele>239</ele></trkpt>
       <trkpt lat="43.36493" lon="-5.854"><ele>239</ele></trkpt>

@@ -18979,15 +18979,15 @@
   },
   {
     "path": "/rutas/camino-primitivo-en-bicicleta",
-    "title": "Camino Primitivo en bici: etapas desde Oviedo en 4, 5 y 6 días",
-    "excerpt": "Camino Primitivo en bicicleta: unos 310 km de Oviedo a Santiago, planes de 4 a 6 días, Hospitales o Pola de Allande, desde dónde salir para la Compostela en bici, mapa y GPX.",
+    "title": "Camino Primitivo en bici: etapas, albergues y plan de 4 a 7 días",
+    "excerpt": "Camino Primitivo en bicicleta: unos 310 km de Oviedo a Santiago, planes de 4 a 7 días, albergues por etapas, Hospitales o Pola de Allande, mejor época, mapa y GPX.",
     "image": "/images/routes.jpg",
     "date": "2026-12-28",
     "kind": "article",
     "blocks": [
       {
         "type": "html",
-        "value": "<p><strong>El Camino Primitivo en bici son unos 310 km de Oviedo a Santiago de Compostela, por el interior de Asturias y Lugo.</strong> Es corto pero duro, con subidas largas y menos gente que en el Francés. En bici se hace en 4 a 6 días. Desde Oviedo ya tienes los 200 km que pide la Compostela en bici.</p>"
+        "value": "<p><strong>El Camino Primitivo en bici son unos 310 km de Oviedo a Santiago de Compostela, por el interior de Asturias y Lugo.</strong> Es corto pero duro, con subidas largas. En bici se hace en 4 a 7 días. Desde Oviedo ya tienes los 200 km que pide la Compostela en bici.</p>"
       },
       {
         "type": "html",
@@ -18995,7 +18995,7 @@
       },
       {
         "type": "html",
-        "value": "<div class=\"bs-ficha\"><div><i class=\"bs-i\" data-i=\"distancia\"></i><span>Desde Oviedo</span><strong>310 km</strong></div><div><i class=\"bs-i\" data-i=\"dias\"></i><span>En bici</span><strong>4 a 6 días</strong></div></div>"
+        "value": "<div class=\"bs-ficha\"><div><i class=\"bs-i\" data-i=\"distancia\"></i><span>Desde Oviedo</span><strong>310 km</strong></div><div><i class=\"bs-i\" data-i=\"dias\"></i><span>En bici</span><strong>4 a 7 días</strong></div></div>"
       },
       {
         "type": "html",
@@ -19003,7 +19003,7 @@
       },
       {
         "type": "html",
-        "value": "<table><tbody><tr><th>Salida</th><td>Oviedo</td></tr><tr><th>Distancia</th><td>257,7 km hasta Melide por Pola de Allande y unos 52 km más hasta Santiago</td></tr><tr><th>Final</th><td>Se une al Camino Francés en Melide</td></tr><tr><th>Compostela en bici</th><td>Últimos 200 km: desde Borres (226,9 km) o antes</td></tr><tr><th>Cómo es</th><td>Montaña: subidas largas, pistas y carreteras de puerto</td></tr><tr><th>Dónde dormir</th><td>Albergues y hostales en los pueblos de etapa, más separados que en el Francés</td></tr></tbody></table>"
+        "value": "<table><tbody><tr><th>Salida</th><td>Oviedo</td></tr><tr><th>Distancia</th><td>257,7 km hasta Melide por Pola de Allande y unos 52 km más hasta Santiago</td></tr><tr><th>Final</th><td>Se une al Camino Francés en Melide</td></tr><tr><th>Compostela en bici</th><td>Últimos 200 km: desde Borres (226,9 km) o antes</td></tr><tr><th>Cómo es</th><td>Montaña: subidas largas, pistas y carreteras de puerto</td></tr><tr><th>Dónde dormir</th><td>Albergue público en casi todos los finales de etapa; también privados y de donativo</td></tr></tbody></table>"
       },
       {
         "type": "html",
@@ -19043,6 +19043,18 @@
       },
       {
         "type": "html",
+        "value": "<h3>Desde Oviedo en 7 días</h3>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Unos 44 km al día. Para ir tranquilo con alforjas o si es tu primer viaje en bici.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<table><thead><tr><th>Día</th><th>Tramo</th><th>Km</th><th>Dónde dormir al final</th></tr></thead><tbody><tr><td>1</td><td>Oviedo – Salas</td><td>47,5</td><td>Albergue público y privados</td></tr><tr><td>2</td><td>Salas – Borres</td><td>35,7</td><td>Albergue público y privados</td></tr><tr><td>3</td><td>Borres – Grandas de Salime</td><td>49,0</td><td>Albergue público y privados</td></tr><tr><td>4</td><td>Grandas de Salime – O Cádavo</td><td>49,5</td><td>Albergue público y privados</td></tr><tr><td>5</td><td>O Cádavo – A Ponte Ferreira</td><td>56,0</td><td>Solo privados; público en San Romao da Retorta, 8 km antes</td></tr><tr><td>6</td><td>A Ponte Ferreira – Arzúa</td><td>33,7</td><td>Albergue público (Xunta) y privados</td></tr><tr><td>7</td><td>Arzúa – Santiago de Compostela</td><td>38,7</td><td>Albergue público (San Lázaro) y muchos privados</td></tr></tbody></table>"
+      },
+      {
+        "type": "html",
         "value": "<h3>Desde Oviedo en 6 días</h3>"
       },
       {
@@ -19051,7 +19063,7 @@
       },
       {
         "type": "html",
-        "value": "<table><thead><tr><th>Día</th><th>Tramo</th><th>Km</th></tr></thead><tbody><tr><td>1</td><td>Oviedo – Salas</td><td>47,5</td></tr><tr><td>2</td><td>Salas – Berducedo</td><td>64,3</td></tr><tr><td>3</td><td>Berducedo – A Fonsagrada</td><td>45,6</td></tr><tr><td>4</td><td>A Fonsagrada – Lugo</td><td>53,8</td></tr><tr><td>5</td><td>Lugo – Melide</td><td>46,5</td></tr><tr><td>6</td><td>Melide – Santiago de Compostela</td><td>52,4</td></tr></tbody></table>"
+        "value": "<table><thead><tr><th>Día</th><th>Tramo</th><th>Km</th><th>Dónde dormir al final</th></tr></thead><tbody><tr><td>1</td><td>Oviedo – Salas</td><td>47,5</td><td>Albergue público y privados</td></tr><tr><td>2</td><td>Salas – Berducedo</td><td>64,3</td><td>Albergue público y privados</td></tr><tr><td>3</td><td>Berducedo – A Fonsagrada</td><td>45,6</td><td>Albergue público y privados</td></tr><tr><td>4</td><td>A Fonsagrada – Lugo</td><td>53,8</td><td>Albergue público y privados</td></tr><tr><td>5</td><td>Lugo – Melide</td><td>46,5</td><td>Albergue público y privados</td></tr><tr><td>6</td><td>Melide – Santiago de Compostela</td><td>52,4</td><td>Albergue público (San Lázaro) y muchos privados</td></tr></tbody></table>"
       },
       {
         "type": "html",
@@ -19063,7 +19075,7 @@
       },
       {
         "type": "html",
-        "value": "<table><thead><tr><th>Día</th><th>Tramo</th><th>Km</th></tr></thead><tbody><tr><td>1</td><td>Oviedo – Tineo</td><td>67,3</td></tr><tr><td>2</td><td>Tineo – Grandas de Salime</td><td>64,9</td></tr><tr><td>3</td><td>Grandas de Salime – O Cádavo</td><td>49,5</td></tr><tr><td>4</td><td>O Cádavo – A Ponte Ferreira</td><td>56,0</td></tr><tr><td>5</td><td>A Ponte Ferreira – Santiago de Compostela</td><td>72,4</td></tr></tbody></table>"
+        "value": "<table><thead><tr><th>Día</th><th>Tramo</th><th>Km</th><th>Dónde dormir al final</th></tr></thead><tbody><tr><td>1</td><td>Oviedo – Tineo</td><td>67,3</td><td>Albergue público y privados</td></tr><tr><td>2</td><td>Tineo – Grandas de Salime</td><td>64,9</td><td>Albergue público y privados</td></tr><tr><td>3</td><td>Grandas de Salime – O Cádavo</td><td>49,5</td><td>Albergue público y privados</td></tr><tr><td>4</td><td>O Cádavo – A Ponte Ferreira</td><td>56,0</td><td>Solo privados; público en San Romao da Retorta, 8 km antes</td></tr><tr><td>5</td><td>A Ponte Ferreira – Santiago de Compostela</td><td>72,4</td><td>Albergue público (San Lázaro) y muchos privados</td></tr></tbody></table>"
       },
       {
         "type": "html",
@@ -19075,7 +19087,7 @@
       },
       {
         "type": "html",
-        "value": "<table><thead><tr><th>Día</th><th>Tramo</th><th>Km</th></tr></thead><tbody><tr><td>1</td><td>Oviedo – Borres</td><td>83,2</td></tr><tr><td>2</td><td>Borres – A Fonsagrada</td><td>74,2</td></tr><tr><td>3</td><td>A Fonsagrada – A Ponte Ferreira</td><td>80,3</td></tr><tr><td>4</td><td>A Ponte Ferreira – Santiago de Compostela</td><td>72,4</td></tr></tbody></table>"
+        "value": "<table><thead><tr><th>Día</th><th>Tramo</th><th>Km</th><th>Dónde dormir al final</th></tr></thead><tbody><tr><td>1</td><td>Oviedo – Borres</td><td>83,2</td><td>Albergue público y privados</td></tr><tr><td>2</td><td>Borres – A Fonsagrada</td><td>74,2</td><td>Albergue público y privados</td></tr><tr><td>3</td><td>A Fonsagrada – A Ponte Ferreira</td><td>80,3</td><td>Solo privados; público en San Romao da Retorta, 8 km antes</td></tr><tr><td>4</td><td>A Ponte Ferreira – Santiago de Compostela</td><td>72,4</td><td>Albergue público (San Lázaro) y muchos privados</td></tr></tbody></table>"
       },
       {
         "type": "html",
@@ -19087,11 +19099,75 @@
       },
       {
         "type": "html",
-        "value": "<h2>Dónde dormir</h2>"
+        "value": "<h2>Dónde dormir: albergues del Camino Primitivo por etapas</h2>"
       },
       {
         "type": "html",
-        "value": "<p>Hay albergues públicos y privados en los pueblos de etapa, pero entre unos y otros puede haber muchos kilómetros sin servicios. Planifica dónde vas a dormir y lleva agua y comida. En los albergues públicos de Galicia, quienes van a pie tienen prioridad sobre quienes van en bici.</p>"
+        "value": "<p>En casi todos los pueblos donde acaba una etapa a pie hay un <strong>albergue de peregrinos público</strong>, del concejo en Asturias o de la Xunta en Galicia. Además hay albergues privados, algunos de donativo, y hostales. La única excepción es A Ponte Ferreira, que solo tiene albergues privados.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<ul><li><strong>Albergues de la Xunta (Galicia)</strong>: no admiten reservas, abren de 13 a 22 h y solo dejan dormir una noche. Las plazas se dan por orden de prioridad: primero quienes tienen limitaciones físicas, luego quienes van a pie, a caballo y, después, en bici.</li><li><strong>Albergues públicos de Asturias</strong>: son de los concejos y muchos son pequeños. En algunos las llaves se recogen en un bar o con una persona del pueblo: el teléfono está en la lista del Principado.</li><li><strong>Albergues privados</strong>: muchos admiten reserva. Si vas en bici, reservar el final del día te quita la carrera por la cama.</li><li>Para todos necesitas la <strong>credencial del peregrino</strong>. Las normas para ciclistas, la credencial y los campings los tienes en la guía de <a href=\"/viajar/albergues-y-credencial-del-camino-de-santiago-en-bici/\">albergues y credencial del Camino en bici</a>.</li></ul>"
+      },
+      {
+        "type": "html",
+        "value": "<h3>Albergues en cada final de etapa</h3>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Por etapas a pie de Gronze, por Pola de Allande. «Público» es un albergue de la red pública de Asturias o de la Xunta; «otros» son los privados y de asociación de la lista de la Federación Española de Asociaciones de Amigos del Camino (FEAACS).</p>"
+      },
+      {
+        "type": "html",
+        "value": "<table><thead><tr><th>Etapa</th><th>Final</th><th>Albergue público</th><th>Otros albergues</th><th>Antes de llegar</th></tr></thead><tbody><tr><td>Salida</td><td>Oviedo</td><td>El Salvador (Seminario)</td><td>La Peregrina, La Hospedería Oviedo</td><td>—</td></tr><tr><td>1</td><td>Grado</td><td>Villa de Grado (municipal)</td><td>La Quintana</td><td>El Escamplero (público)</td></tr><tr><td>2</td><td>Salas</td><td>Salas (municipal)</td><td>La Campa, Valle del Nonaya, El Tulipán</td><td>San Juan de Villapañada (público, con desvío), Cabruñana (público), Cornellana (público, en el monasterio), San Marcelo, Doriga y La Rodriga (privados)</td></tr><tr><td>3</td><td>Tineo</td><td>Mater Christi</td><td>Palacio de Merás, La Plaza</td><td>Porciles, Bodenaya (donativo), La Espina (cuatro privados) y La Pereda</td></tr><tr><td>4</td><td>Borres</td><td>Santa María de Borres (municipal)</td><td>La Montera</td><td>Campiello (dos privados) y El Espín</td></tr><tr><td>5</td><td>Berducedo</td><td>Berducedo (municipal)</td><td>Camín Antiguo</td><td>Por Pola de Allande: Samblismo, Colinas de Arriba, Pola de Allande (público y un privado) y Peñaseita (público). Por Hospitales no hay ninguno</td></tr><tr><td>6</td><td>Grandas de Salime</td><td>El Salvador</td><td>Casa Sánchez</td><td>La Mesa: el público está cerrado según la FEAACS; queda el Albergue Miguelín</td></tr><tr><td>7</td><td>A Fonsagrada</td><td>Casa de Pasarín (Xunta)</td><td>Cantábrico (Os Chaos, cerrado según la FEAACS)</td><td>Castro (privado)</td></tr><tr><td>8</td><td>O Cádavo</td><td>O Cádavo (Xunta)</td><td>Porta Santa, San Mateo</td><td>—</td></tr><tr><td>9</td><td>Lugo</td><td>Lugo (Xunta)</td><td>Roots &amp; Boots, Casa da Chanca</td><td>Castroverde (Xunta), Vilar de Cas (privado)</td></tr><tr><td>10</td><td>A Ponte Ferreira</td><td>No hay</td><td>Ponte Ferreira, Cruz Ferreira</td><td>San Romao da Retorta (Xunta y O Cándido), unos 8 km antes</td></tr><tr><td>11</td><td>Melide</td><td>Melide (Xunta)</td><td>Más de diez privados</td><td>A Leboreira (privado), As Seixas (Xunta y dos privados)</td></tr></tbody></table>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Los albergues abren, cierran y cambian de dueño a menudo. Antes de salir, mira las listas oficiales (enlaces en las fuentes) y llama al de cada noche.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h3>De Melide a Santiago</h3>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Desde Melide vas por el Camino Francés y hay muchos más albergues. Los públicos de la Xunta en este tramo son los de Ribadiso, Arzúa, Santa Irene, Arca (O Pedrouzo), Monte do Gozo y San Lázaro, ya en Santiago. Tienes los detalles en la guía del <a href=\"/rutas/camino-frances-en-bicicleta/\">Camino Francés en bici</a>.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h3>Campings</h3>"
+      },
+      {
+        "type": "html",
+        "value": "<p>En OpenStreetMap hay un camping en A Fonsagrada y, ya en el Camino Francés, los de Teiraboa (Arzúa), O Castiñeiro (O Pino), San Marcos y As Cancelas (Santiago). Hasta Melide, el único junto al camino es el de A Fonsagrada. En el mapa de esta guía ves todos los albergues y campings en la pestaña «Lugares».</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Mejor época y tiempo</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p>El Primitivo es de montaña y llueve incluso en verano. Lo más cómodo en bici es de junio a septiembre, con menos días de lluvia. En abril, mayo y octubre llueve uno de cada dos o tres días. En invierno hiela a menudo: en Lugo hay de media unos 11 días de helada en enero.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<table><thead><tr><th>Mes</th><th>Oviedo: máx. / mín.</th><th>Oviedo: días de lluvia</th><th>Lugo: máx. / mín.</th><th>Lugo: días de lluvia</th></tr></thead><tbody><tr><td>Abril</td><td>15,7 / 6,8</td><td>12</td><td>15,7 / 4,3</td><td>14</td></tr><tr><td>Mayo</td><td>18,2 / 9,5</td><td>12</td><td>19,3 / 7,2</td><td>12</td></tr><tr><td>Junio</td><td>20,9 / 12,4</td><td>8</td><td>22,3 / 9,9</td><td>7</td></tr><tr><td>Julio</td><td>22,8 / 14,5</td><td>7</td><td>24,4 / 12,0</td><td>5</td></tr><tr><td>Agosto</td><td>23,3 / 14,8</td><td>8</td><td>25,2 / 11,8</td><td>5</td></tr><tr><td>Septiembre</td><td>22,1 / 13,1</td><td>8</td><td>23,0 / 9,8</td><td>8</td></tr><tr><td>Octubre</td><td>18,7 / 10,4</td><td>11</td><td>18,3 / 7,6</td><td>14</td></tr></tbody></table>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Temperaturas medias en °C y días con 1 mm de lluvia o más. Fuente: AEMET, valores normales de Oviedo (1981-2010) y Lugo Aeropuerto (1985-2010). Los altos del camino, entre Pola de Allande y A Fonsagrada, pasan de 1.000 m y son más frescos que las dos ciudades.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Qué bici llevar</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<ul><li><strong>Firme</strong>: en la traza de OpenStreetMap, al menos el 30 % es asfalto y el 19 % tierra o grava. Del resto, OpenStreetMap no dice el firme.</li><li><strong>Gravel, MTB o trekking</strong>: cualquiera vale si lleva cubiertas anchas y desarrollos cortos para las subidas largas. Con alforjas, piensa en un desarrollo más corto del que usas en casa.</li><li><strong>Bici de carretera</strong>: por el camino a pie no es buena idea. Tendrás que buscar carreteras alternativas en los tramos de pista. Esta guía no tiene ese trazado.</li><li><strong>Bici eléctrica</strong>: se puede hacer. Pregunta al reservar si puedes cargar la batería, y lleva el cargador.</li></ul>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Para el resto del equipo, mira qué llevar en el <a href=\"/equipo-cicloturismo/\">equipo de cicloturismo</a>, las <a href=\"/mejores-alforjas-para-bicicleta/\">alforjas</a> y la <a href=\"/ropa-para-cicloturismo/\">ropa por capas</a>.</p>"
       },
       {
         "type": "html",
@@ -19107,7 +19183,7 @@
       },
       {
         "type": "html",
-        "value": "<div class=\"bs-faq\"><details><summary>¿Cuántos días se tarda en hacer el Camino Primitivo en bici?</summary><div><p>Entre 4 y 6 días desde Oviedo, a unos 52 a 78 km al día, con los planes de esta guía.</p></div></details><details><summary>¿Es duro el Camino Primitivo en bici?</summary><div><p>Sí. Es corto, unos 310 km, pero es de montaña, con subidas largas y tramos sin servicios.</p></div></details><details><summary>¿Se puede ir en bici por la ruta de Hospitales?</summary><div><p>Se puede, pero son 24,1 km por la sierra sin servicios. Si vas con alforjas o hace mal tiempo, Pola de Allande es más segura.</p></div></details><details><summary>¿Hay GPX del Camino Primitivo?</summary><div><p>Sí, por Pola de Allande. Lo descargas en el mapa de esta guía. Está sacado de OpenStreetMap.</p></div></details></div>"
+        "value": "<div class=\"bs-faq\"><details><summary>¿Cuántos días se tarda en hacer el Camino Primitivo en bici?</summary><div><p>Entre 4 y 7 días desde Oviedo, a unos 44 a 78 km al día, con los planes de esta guía.</p></div></details><details><summary>¿Es duro el Camino Primitivo en bici?</summary><div><p>Sí. Es corto, unos 310 km, pero es de montaña, con subidas largas y tramos sin servicios.</p></div></details><details><summary>¿Se puede ir en bici por la ruta de Hospitales?</summary><div><p>Se puede, pero son 24,1 km por la sierra sin servicios. Si vas con alforjas o hace mal tiempo, Pola de Allande es más segura.</p></div></details><details><summary>¿Cuál es la etapa más dura del Camino Primitivo?</summary><div><p>En la escala de dificultad de Gronze, la etapa 5, de Borres a Berducedo, tanto por Hospitales como por Pola de Allande. Es la única del camino con un 4; las demás tienen un 2 o un 3.</p></div></details><details><summary>¿Hay albergues públicos en el Camino Primitivo?</summary><div><p>Sí, en casi todos los finales de etapa: los de los concejos en Asturias y los de la Xunta en Galicia. La excepción es A Ponte Ferreira, que solo tiene privados. En los de la Xunta, quien va a pie tiene prioridad sobre quien va en bici.</p></div></details><details><summary>¿Se pueden reservar los albergues del Camino Primitivo?</summary><div><p>Los públicos de la Xunta no admiten reservas. Muchos privados sí: llama o escribe al albergue.</p></div></details><details><summary>¿Cuál es la mejor época para hacer el Camino Primitivo en bici?</summary><div><p>De junio a septiembre, cuando menos llueve. En Oviedo hay unos 7 u 8 días de lluvia al mes en verano y unos 11 o 12 en primavera y en otoño, según AEMET.</p></div></details><details><summary>¿Se puede hacer el Camino Primitivo en bici eléctrica?</summary><div><p>Sí. Las subidas son largas, así que planifica dónde cargar la batería y pregunta en cada alojamiento.</p></div></details><details><summary>¿Se puede hacer el Camino Primitivo en bici de carretera?</summary><div><p>Por el camino a pie no: hay muchas pistas y sendas. Necesitas una bici con cubiertas anchas, como una gravel o una MTB.</p></div></details><details><summary>¿Hay GPX del Camino Primitivo?</summary><div><p>Sí, por Pola de Allande. Lo descargas en el mapa de esta guía. Está sacado de OpenStreetMap.</p></div></details></div>"
       },
       {
         "type": "html",
@@ -19127,11 +19203,11 @@
       },
       {
         "type": "html",
-        "value": "<p><strong>Última revisión:</strong> 28 de diciembre de 2026.</p>"
+        "value": "<p><strong>Última revisión:</strong> 30 de diciembre de 2026.</p>"
       },
       {
         "type": "html",
-        "value": "<ul><li>Etapas y distancias: <a href=\"https://www.gronze.com/camino-primitivo\" rel=\"noopener noreferrer\">Gronze, Camino Primitivo</a> y, de Arzúa a Santiago, <a href=\"https://www.gronze.com/camino-frances\" rel=\"noopener noreferrer\">Gronze, Camino Francés</a>. Los planes en bici juntan sus etapas a pie.</li><li>Requisitos de la Compostela: <a href=\"https://oficinadelperegrino.com/en/ufaq/where-can-i-get-the-credencial-del-peregrino/\" rel=\"noopener noreferrer\">Oficina del Peregrino</a>.</li><li>Prioridad en los albergues públicos: <a href=\"https://www.caminodesantiago.gal/es/descubre/el-camino-en-la-actualidad/la-red-de-albergues-publicos\" rel=\"noopener noreferrer\">Red Pública de Albergues de la Xunta</a>.</li><li>Envío de la bici: <a href=\"https://www.correos.es/es/es/particulares/enviar/envios-nacionales/envio-de-bicicletas\" rel=\"noopener noreferrer\">Correos, Paq Bicicleta</a>.</li><li>Trazado y tramo Melide–Arzúa: OpenStreetMap.</li></ul>"
+        "value": "<ul><li>Etapas y distancias: <a href=\"https://www.gronze.com/camino-primitivo\" rel=\"noopener noreferrer\">Gronze, Camino Primitivo</a> y, de Arzúa a Santiago, <a href=\"https://www.gronze.com/camino-frances\" rel=\"noopener noreferrer\">Gronze, Camino Francés</a>. Los planes en bici juntan sus etapas a pie.</li><li>Requisitos de la Compostela: <a href=\"https://oficinadelperegrino.com/en/ufaq/where-can-i-get-the-credencial-del-peregrino/\" rel=\"noopener noreferrer\">Oficina del Peregrino</a>.</li><li>Albergues públicos y sus normas en Galicia: <a href=\"https://www.caminodesantiago.gal/es/descubre/el-camino-en-la-actualidad/la-red-de-albergues-publicos\" rel=\"noopener noreferrer\">Red Pública de Albergues de la Xunta</a>.</li><li>Albergues públicos de Asturias: <a href=\"https://caminodesantiago.asturias.es/albergues\" rel=\"noopener noreferrer\">Principado de Asturias, albergues del Camino</a>.</li><li>Otros albergues y cierres: <a href=\"https://caminosantiago.org/cpperegrino/caminos/ListaBreveAlb.asp?CaminoId=2&kCamino=ES05a\" rel=\"noopener noreferrer\">FEAACS, listado de albergues del Camino Primitivo</a>. Las tres listas, consultadas el 30 de diciembre de 2026.</li><li>Dificultad de las etapas: <a href=\"https://www.gronze.com/camino-primitivo\" rel=\"noopener noreferrer\">escala de Gronze</a>.</li><li>Clima: <a href=\"https://www.aemet.es/es/serviciosclimaticos/datosclimatologicos/valoresclimatologicos\" rel=\"noopener noreferrer\">AEMET, valores climatológicos normales</a> de Oviedo y Lugo Aeropuerto.</li><li>Envío de la bici: <a href=\"https://www.correos.es/es/es/particulares/enviar/envios-nacionales/envio-de-bicicletas\" rel=\"noopener noreferrer\">Correos, Paq Bicicleta</a>.</li><li>Trazado, firme, campings y tramo Melide–Arzúa: OpenStreetMap.</li></ul>"
       },
       {
         "type": "html",
