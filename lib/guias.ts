@@ -57,6 +57,12 @@ import caminoPortuguesEnBicicleta from '@/data/guias/camino-portugues-en-bicicle
 import caminoDelNorteEnBicicleta from '@/data/guias/camino-del-norte-en-bicicleta.json';
 import caminoPrimitivoEnBicicleta from '@/data/guias/camino-primitivo-en-bicicleta.json';
 import caminoDeInviernoEnBicicleta from '@/data/guias/camino-de-invierno-en-bicicleta.json';
+import caminoLebaniegoEnBicicleta from '@/data/guias/camino-lebaniego-en-bicicleta.json';
+import caminoInglesEnBicicleta from '@/data/guias/camino-ingles-en-bicicleta.json';
+import caminoMozarabeEnBicicleta from '@/data/guias/camino-mozarabe-en-bicicleta.json';
+import caminoSanabresEnBicicleta from '@/data/guias/camino-sanabres-en-bicicleta.json';
+import caminoDeFisterraYMuxiaEnBicicleta from '@/data/guias/camino-de-fisterra-y-muxia-en-bicicleta.json';
+import caminoDelSalvadorEnBicicleta from '@/data/guias/camino-del-salvador-en-bicicleta.json';
 import donanaEnBicicleta from '@/data/guias/donana-en-bicicleta.json';
 import rutaMontanasVacias from '@/data/guias/ruta-montanas-vacias.json';
 import type { Guia } from '@/components/GuiaRuta';
@@ -119,6 +125,12 @@ export const GUIAS: Record<string, Guia> = {
   '/rutas/camino-del-norte-en-bicicleta': caminoDelNorteEnBicicleta as unknown as Guia,
   '/rutas/camino-primitivo-en-bicicleta': caminoPrimitivoEnBicicleta as unknown as Guia,
   '/rutas/camino-de-invierno-en-bicicleta': caminoDeInviernoEnBicicleta as unknown as Guia,
+  '/rutas/camino-lebaniego-en-bicicleta': caminoLebaniegoEnBicicleta as unknown as Guia,
+  '/rutas/camino-ingles-en-bicicleta': caminoInglesEnBicicleta as unknown as Guia,
+  '/rutas/camino-mozarabe-en-bicicleta': caminoMozarabeEnBicicleta as unknown as Guia,
+  '/rutas/camino-sanabres-en-bicicleta': caminoSanabresEnBicicleta as unknown as Guia,
+  '/rutas/camino-de-fisterra-y-muxia-en-bicicleta': caminoDeFisterraYMuxiaEnBicicleta as unknown as Guia,
+  '/rutas/camino-del-salvador-en-bicicleta': caminoDelSalvadorEnBicicleta as unknown as Guia,
   '/rutas/donana-en-bicicleta': donanaEnBicicleta as unknown as Guia,
   '/rutas/ruta-montanas-vacias': rutaMontanasVacias as unknown as Guia,
 };

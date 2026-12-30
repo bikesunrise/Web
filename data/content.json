@@ -7779,7 +7779,7 @@
   },
   {
     "path": "/rutas/mejores-rutas-en-espana-para-cicloturismo",
-    "title": "Rutas de cicloturismo en España: 58 guías con mapa y etapas",
+    "title": "Rutas de cicloturismo en España: 64 guías con mapa y etapas",
     "excerpt": "Las mejores rutas de cicloturismo en España con guía propia: vías verdes para empezar y rutas de varios días como el Camino de Santiago, la Vía de la Plata, el Camino del Cid, la Transpirenaica o Montañas Vacías.",
     "image": "/images/content/1f9890c8041b315b.jpg",
     "date": "2026-12-26",
@@ -7799,11 +7799,11 @@
       },
       {
         "type": "html",
-        "value": "<h2>Las 58 rutas de un vistazo</h2>"
+        "value": "<h2>Las 64 rutas de un vistazo</h2>"
       },
       {
         "type": "html",
-        "value": "<table><thead><tr><th>Ruta</th><th>Distancia</th><th>Tipo</th><th>Plan de la guía</th></tr></thead><tbody><tr><td><a href=\"/rutas/donana-en-bicicleta/\">Doñana en bici</a></td><td>De 5,7 a 24,5 km</td><td>Carriles oficiales y playa</td><td>1 día por carril</td></tr><tr><td><a href=\"/rutas/via-verde-del-mar/\">Vía Verde del Mar</a></td><td>5,74 km</td><td>Vía verde junto al mar</td><td>1 día</td></tr><tr><td><a href=\"/rutas/via-verde-de-denia/\">Vía Verde de Dénia</a></td><td>5,9 km</td><td>Vía verde entre naranjos</td><td>1 día</td></tr><tr><td><a href=\"/rutas/via-verde-de-la-safor/\">Vía Verde de La Safor</a></td><td>6,2 km</td><td>Vía verde entre naranjos</td><td>1 día</td></tr><tr><td><a href=\"/rutas/via-verde-del-irati/\">Vía Verde del Irati</a></td><td>6,4 km</td><td>Vía verde por la foz de Lumbier</td><td>1 día</td></tr><tr><td><a href=\"/rutas/via-verde-de-torrevieja/\">Vía Verde de Torrevieja</a></td><td>6,61 km</td><td>Vía verde junto a la laguna rosa</td><td>1 día</td></tr><tr><td><a href=\"/rutas/via-verde-de-la-camocha/\">Vía Verde de La Camocha</a></td><td>6,97 km</td><td>Vía verde minera en Gijón</td><td>1 día</td></tr><tr><td><a href=\"/rutas/via-verde-de-fuso/\">Vía Verde de Fuso</a></td><td>8,46 km</td><td>Vía verde desde Oviedo</td><td>1 día</td></tr><tr><td><a href=\"/rutas/via-verde-del-chicharra-yecla/\">Vía Verde del Chicharra en Yecla</a></td><td>8,91 km</td><td>Vía verde entre viñedos</td><td>1 día</td></tr><tr><td><a href=\"/rutas/via-verde-do-salnes/\">Vía Verde do Salnés</a></td><td>9,19 km</td><td>Vía verde entre viñedos</td><td>1 día</td></tr><tr><td><a href=\"/rutas/via-verde-del-eo/\">Vía Verde del Eo</a></td><td>11,42 km</td><td>Vía verde con túneles junto al río</td><td>1 día</td></tr><tr><td><a href=\"/rutas/ruta-del-ferro-i-del-carbo/\">Ruta del Ferro i del Carbó</a></td><td>12,16 km</td><td>Vía verde minera junto al Ter</td><td>1 día</td></tr><tr><td><a href=\"/rutas/via-verde-del-chicharra-cieza/\">Vía Verde del Chicharra en Cieza</a></td><td>13,7 km</td><td>Vía verde entre frutales</td><td>1 día</td></tr><tr><td><a href=\"/rutas/via-verde-de-lucainena/\">Vía Verde de Lucainena de las Torres</a></td><td>15,54 km</td><td>Vía verde minera en el desierto</td><td>1 día</td></tr><tr><td><a href=\"/rutas/via-verde-del-xixarra/\">Vía Verde del Xixarra</a></td><td>15,87 km</td><td>Vía verde entre viñas</td><td>1 día</td></tr><tr><td><a href=\"/rutas/via-xurra/\">Vía Xurra</a></td><td>16,18 km</td><td>Vía verde por la huerta</td><td>1 día</td></tr><tr><td><a href=\"/rutas/via-verde-sierra-norte-de-sevilla/\">Vía Verde de la Sierra Norte de Sevilla</a></td><td>18,27 km</td><td>Vía verde junto al río</td><td>1 día</td></tr><tr><td><a href=\"/rutas/via-verde-del-maigmo/\">Vía Verde del Maigmó</a></td><td>21,14 km</td><td>Vía verde con túneles</td><td>1 día</td></tr><tr><td><a href=\"/rutas/via-verde-de-alcoi/\">Vía Verde de Alcoi</a></td><td>21,77 km</td><td>Vía verde con túneles y viaductos</td><td>1 día</td></tr><tr><td><a href=\"/rutas/via-verde-manacor-arta/\">Vía Verde Manacor–Artà</a></td><td>28,88 km</td><td>Vía verde por el levante de Mallorca</td><td>1 día</td></tr><tr><td><a href=\"/rutas/via-verde-compostela-tambre/\">Vía Verde Compostela-Tambre-Lengüelle</a></td><td>31,43 km</td><td>Vía verde por bosque atlántico</td><td>1 día</td></tr><tr><td><a href=\"/rutas/via-verde-del-cidacos/\">Vía Verde del Cidacos</a></td><td>33,71 km</td><td>Vía verde hasta las termas</td><td>1 día</td></tr><tr><td><a href=\"/rutas/senda-del-oso-en-bicicleta/\">Senda del Oso</a></td><td>Unos 34 km</td><td>Vía verde casi llana</td><td>1 día</td></tr><tr><td><a href=\"/rutas/via-verde-del-pas/\">Vía Verde del Pas</a></td><td>34,82 km</td><td>Vía verde en bajada hasta el mar</td><td>1 día</td></tr><tr><td><a href=\"/rutas/via-verde-de-la-sierra/\">Vía Verde de la Sierra</a></td><td>36,5 km</td><td>Vía verde con túneles</td><td>1 día</td></tr><tr><td><a href=\"/rutas/via-verde-del-guadiato/\">Vía Verde del Guadiato y Los Pedroches</a></td><td>38,93 km</td><td>Vía verde minera</td><td>1 día</td></tr><tr><td><a href=\"/rutas/via-verde-del-rio-oja/\">Vía Verde del Río Oja</a></td><td>39,55 km (vía verde y Ruta Verde)</td><td>Vía verde de la sierra al Ebro</td><td>1 día</td></tr><tr><td><a href=\"/rutas/via-verde-del-urola/\">Vía Verde del Urola</a></td><td>40,19 km</td><td>Vía verde con túneles por el valle</td><td>1 día</td></tr><tr><td><a href=\"/rutas/via-verde-del-bidasoa/\">Vía Verde del Bidasoa</a></td><td>42 km</td><td>Vía verde junto al río</td><td>1 día</td></tr><tr><td><a href=\"/rutas/via-verde-montes-de-hierro/\">Vía Verde de los Montes de Hierro</a></td><td>39,07 km</td><td>Vía verde minera hasta el mar</td><td>1 día</td></tr><tr><td><a href=\"/rutas/via-verde-sierra-de-la-demanda/\">Vía Verde de la Sierra de la Demanda</a></td><td>54,41 km</td><td>Vía verde de montaña</td><td>1 o 2 días</td></tr><tr><td><a href=\"/rutas/via-verde-vegas-del-guadiana/\">Vía Verde de las Vegas del Guadiana</a></td><td>57,69 km</td><td>Vía verde llana entre arrozales</td><td>1 o 2 días</td></tr><tr><td><a href=\"/rutas/via-verde-del-tajuna/\">Vía Verde del Tajuña</a></td><td>66,67 km</td><td>Vía verde junto al río</td><td>1 o 2 días</td></tr><tr><td><a href=\"/rutas/via-verde-del-eresma/\">Vía Verde del Eresma</a></td><td>73,05 km</td><td>Vía verde junto al río</td><td>1 o 2 días</td></tr><tr><td><a href=\"/rutas/via-verde-del-plazaola/\">Vía Verde del Plazaola</a></td><td>77 km</td><td>Vía verde con 53 túneles</td><td>1 o 2 días</td></tr><tr><td><a href=\"/rutas/via-verde-sierra-de-alcaraz/\">Vía Verde de la Sierra de Alcaraz</a></td><td>77,37 km</td><td>Vía verde con 19 túneles</td><td>1 o 2 días</td></tr><tr><td><a href=\"/rutas/via-verde-del-noroeste/\">Vía Verde del Noroeste</a></td><td>78,03 km</td><td>Vía verde con albergues</td><td>1 o 2 días</td></tr><tr><td><a href=\"/rutas/via-verde-de-la-campina/\">Vía Verde de la Campiña</a></td><td>91,92 km</td><td>Vía verde entre campos de cereal</td><td>1 o 2 días</td></tr><tr><td><a href=\"/rutas/ruta-del-carrilet/\">Ruta del Carrilet</a></td><td>93,7 km</td><td>Vía verde</td><td>En dos tramos</td></tr><tr><td><a href=\"/rutas/via-verde-vasco-navarro/\">Vía Verde del Vasco-Navarro</a></td><td>96 km hasta Arlabán</td><td>Vía verde con 12 túneles</td><td>2 o 3 días</td></tr><tr><td><a href=\"/rutas/via-verde-val-de-zafan/\">Vía Verde de la Val de Zafán</a></td><td>112,28 km</td><td>Vía verde con 44 túneles</td><td>2 o 3 días</td></tr><tr><td><a href=\"/rutas/via-verde-del-aceite/\">Vía Verde del Aceite</a></td><td>127,38 km</td><td>Vía verde entre olivos</td><td>2 o 3 días</td></tr><tr><td><a href=\"/rutas/canal-de-castilla-en-bicicleta/\">Canal de Castilla</a></td><td>207 km en tres ramales</td><td>Camino de sirga junto al canal</td><td>3 o 4 días</td></tr><tr><td><a href=\"/rutas/via-verde-ojos-negros/\">Vía Verde de Ojos Negros</a></td><td>221 km</td><td>Vía verde</td><td>3 etapas</td></tr><tr><td><a href=\"/rutas/camino-portugues-en-bicicleta/\">Camino Portugués</a></td><td>241,4 km desde Oporto</td><td>Camino de Santiago</td><td>3 a 5 días</td></tr><tr><td><a href=\"/rutas/camino-de-invierno-en-bicicleta/\">Camino de Invierno</a></td><td>266,1 km desde Ponferrada</td><td>Camino de Santiago por la Ribeira Sacra</td><td>4 o 5 días</td></tr><tr><td><a href=\"/rutas/camino-primitivo-en-bicicleta/\">Camino Primitivo</a></td><td>Unos 310 km desde Oviedo</td><td>Camino de Santiago de montaña</td><td>4 a 6 días</td></tr><tr><td><a href=\"/rutas/etapas-pirinexus/\">Pirinexus</a></td><td>340 km</td><td>Circular, terreno mixto</td><td>2 a 7 días</td></tr><tr><td><a href=\"/rutas/transnevada-en-bicicleta/\">Transnevada</a></td><td>429–453 km</td><td>Vuelta a Sierra Nevada</td><td>8 etapas</td></tr><tr><td><a href=\"/rutas/via-verde-santander-mediterraneo/\">Santander–Mediterráneo</a></td><td>535 km (unos 700 hasta el mar)</td><td>Camino Natural</td><td>10 días</td></tr><tr><td><a href=\"/rutas/camino-de-la-lana-en-bicicleta/\">Camino de la Lana</a></td><td>676,94 km hasta Burgos</td><td>Camino de Santiago desde Alicante</td><td>10 días</td></tr><tr><td><a href=\"/rutas/ruta-montanas-vacias/\">Montañas Vacías</a></td><td>680 km</td><td>Bikepacking, circular</td><td>Varios días</td></tr><tr><td><a href=\"/rutas/camino-frances-en-bicicleta/\">Camino Francés</a></td><td>739,5 km desde Roncesvalles</td><td>Camino de Santiago</td><td>7 a 10 días</td></tr><tr><td><a href=\"/rutas/transpirenaica-en-bicicleta/\">Transpirenaica</a></td><td>720–1.125 km</td><td>Carretera, BTT o gravel</td><td>6 a 16 días</td></tr><tr><td><a href=\"/rutas/camino-del-norte-en-bicicleta/\">Camino del Norte</a></td><td>820,9 km desde Irún</td><td>Camino de Santiago por la costa</td><td>12 a 14 días</td></tr><tr><td><a href=\"/rutas/via-de-la-plata-en-bicicleta/\">Vía de la Plata</a></td><td>980 km</td><td>Camino histórico</td><td>15 días</td></tr><tr><td><a href=\"/rutas/camino-del-cid-en-bicicleta/\">Camino del Cid</a></td><td>1.485 km</td><td>Ruta señalizada</td><td>7 rutas, 25 etapas</td></tr><tr><td><a href=\"/rutas/transandalus-en-bicicleta/\">TransAndalus</a></td><td>2.188 km</td><td>BTT circular, sin señalizar</td><td>76 tramos</td></tr></tbody></table>"
+        "value": "<table><thead><tr><th>Ruta</th><th>Distancia</th><th>Tipo</th><th>Plan de la guía</th></tr></thead><tbody><tr><td><a href=\"/rutas/donana-en-bicicleta/\">Doñana en bici</a></td><td>De 5,7 a 24,5 km</td><td>Carriles oficiales y playa</td><td>1 día por carril</td></tr><tr><td><a href=\"/rutas/via-verde-del-mar/\">Vía Verde del Mar</a></td><td>5,74 km</td><td>Vía verde junto al mar</td><td>1 día</td></tr><tr><td><a href=\"/rutas/via-verde-de-denia/\">Vía Verde de Dénia</a></td><td>5,9 km</td><td>Vía verde entre naranjos</td><td>1 día</td></tr><tr><td><a href=\"/rutas/via-verde-de-la-safor/\">Vía Verde de La Safor</a></td><td>6,2 km</td><td>Vía verde entre naranjos</td><td>1 día</td></tr><tr><td><a href=\"/rutas/via-verde-del-irati/\">Vía Verde del Irati</a></td><td>6,4 km</td><td>Vía verde por la foz de Lumbier</td><td>1 día</td></tr><tr><td><a href=\"/rutas/via-verde-de-torrevieja/\">Vía Verde de Torrevieja</a></td><td>6,61 km</td><td>Vía verde junto a la laguna rosa</td><td>1 día</td></tr><tr><td><a href=\"/rutas/via-verde-de-la-camocha/\">Vía Verde de La Camocha</a></td><td>6,97 km</td><td>Vía verde minera en Gijón</td><td>1 día</td></tr><tr><td><a href=\"/rutas/via-verde-de-fuso/\">Vía Verde de Fuso</a></td><td>8,46 km</td><td>Vía verde desde Oviedo</td><td>1 día</td></tr><tr><td><a href=\"/rutas/via-verde-del-chicharra-yecla/\">Vía Verde del Chicharra en Yecla</a></td><td>8,91 km</td><td>Vía verde entre viñedos</td><td>1 día</td></tr><tr><td><a href=\"/rutas/via-verde-do-salnes/\">Vía Verde do Salnés</a></td><td>9,19 km</td><td>Vía verde entre viñedos</td><td>1 día</td></tr><tr><td><a href=\"/rutas/via-verde-del-eo/\">Vía Verde del Eo</a></td><td>11,42 km</td><td>Vía verde con túneles junto al río</td><td>1 día</td></tr><tr><td><a href=\"/rutas/ruta-del-ferro-i-del-carbo/\">Ruta del Ferro i del Carbó</a></td><td>12,16 km</td><td>Vía verde minera junto al Ter</td><td>1 día</td></tr><tr><td><a href=\"/rutas/via-verde-del-chicharra-cieza/\">Vía Verde del Chicharra en Cieza</a></td><td>13,7 km</td><td>Vía verde entre frutales</td><td>1 día</td></tr><tr><td><a href=\"/rutas/via-verde-de-lucainena/\">Vía Verde de Lucainena de las Torres</a></td><td>15,54 km</td><td>Vía verde minera en el desierto</td><td>1 día</td></tr><tr><td><a href=\"/rutas/via-verde-del-xixarra/\">Vía Verde del Xixarra</a></td><td>15,87 km</td><td>Vía verde entre viñas</td><td>1 día</td></tr><tr><td><a href=\"/rutas/via-xurra/\">Vía Xurra</a></td><td>16,18 km</td><td>Vía verde por la huerta</td><td>1 día</td></tr><tr><td><a href=\"/rutas/via-verde-sierra-norte-de-sevilla/\">Vía Verde de la Sierra Norte de Sevilla</a></td><td>18,27 km</td><td>Vía verde junto al río</td><td>1 día</td></tr><tr><td><a href=\"/rutas/via-verde-del-maigmo/\">Vía Verde del Maigmó</a></td><td>21,14 km</td><td>Vía verde con túneles</td><td>1 día</td></tr><tr><td><a href=\"/rutas/via-verde-de-alcoi/\">Vía Verde de Alcoi</a></td><td>21,77 km</td><td>Vía verde con túneles y viaductos</td><td>1 día</td></tr><tr><td><a href=\"/rutas/via-verde-manacor-arta/\">Vía Verde Manacor–Artà</a></td><td>28,88 km</td><td>Vía verde por el levante de Mallorca</td><td>1 día</td></tr><tr><td><a href=\"/rutas/via-verde-compostela-tambre/\">Vía Verde Compostela-Tambre-Lengüelle</a></td><td>31,43 km</td><td>Vía verde por bosque atlántico</td><td>1 día</td></tr><tr><td><a href=\"/rutas/via-verde-del-cidacos/\">Vía Verde del Cidacos</a></td><td>33,71 km</td><td>Vía verde hasta las termas</td><td>1 día</td></tr><tr><td><a href=\"/rutas/senda-del-oso-en-bicicleta/\">Senda del Oso</a></td><td>Unos 34 km</td><td>Vía verde casi llana</td><td>1 día</td></tr><tr><td><a href=\"/rutas/via-verde-del-pas/\">Vía Verde del Pas</a></td><td>34,82 km</td><td>Vía verde en bajada hasta el mar</td><td>1 día</td></tr><tr><td><a href=\"/rutas/via-verde-de-la-sierra/\">Vía Verde de la Sierra</a></td><td>36,5 km</td><td>Vía verde con túneles</td><td>1 día</td></tr><tr><td><a href=\"/rutas/via-verde-del-guadiato/\">Vía Verde del Guadiato y Los Pedroches</a></td><td>38,93 km</td><td>Vía verde minera</td><td>1 día</td></tr><tr><td><a href=\"/rutas/via-verde-del-rio-oja/\">Vía Verde del Río Oja</a></td><td>39,55 km (vía verde y Ruta Verde)</td><td>Vía verde de la sierra al Ebro</td><td>1 día</td></tr><tr><td><a href=\"/rutas/via-verde-del-urola/\">Vía Verde del Urola</a></td><td>40,19 km</td><td>Vía verde con túneles por el valle</td><td>1 día</td></tr><tr><td><a href=\"/rutas/via-verde-del-bidasoa/\">Vía Verde del Bidasoa</a></td><td>42 km</td><td>Vía verde junto al río</td><td>1 día</td></tr><tr><td><a href=\"/rutas/via-verde-montes-de-hierro/\">Vía Verde de los Montes de Hierro</a></td><td>39,07 km</td><td>Vía verde minera hasta el mar</td><td>1 día</td></tr><tr><td><a href=\"/rutas/via-verde-sierra-de-la-demanda/\">Vía Verde de la Sierra de la Demanda</a></td><td>54,41 km</td><td>Vía verde de montaña</td><td>1 o 2 días</td></tr><tr><td><a href=\"/rutas/via-verde-vegas-del-guadiana/\">Vía Verde de las Vegas del Guadiana</a></td><td>57,69 km</td><td>Vía verde llana entre arrozales</td><td>1 o 2 días</td></tr><tr><td><a href=\"/rutas/via-verde-del-tajuna/\">Vía Verde del Tajuña</a></td><td>66,67 km</td><td>Vía verde junto al río</td><td>1 o 2 días</td></tr><tr><td><a href=\"/rutas/camino-lebaniego-en-bicicleta/\">Camino Lebaniego</a></td><td>71,73 km hasta Santo Toribio</td><td>Peregrinación a Liébana, de la costa a los Picos de Europa</td><td>1 o 2 días</td></tr><tr><td><a href=\"/rutas/via-verde-del-eresma/\">Vía Verde del Eresma</a></td><td>73,05 km</td><td>Vía verde junto al río</td><td>1 o 2 días</td></tr><tr><td><a href=\"/rutas/via-verde-del-plazaola/\">Vía Verde del Plazaola</a></td><td>77 km</td><td>Vía verde con 53 túneles</td><td>1 o 2 días</td></tr><tr><td><a href=\"/rutas/via-verde-sierra-de-alcaraz/\">Vía Verde de la Sierra de Alcaraz</a></td><td>77,37 km</td><td>Vía verde con 19 túneles</td><td>1 o 2 días</td></tr><tr><td><a href=\"/rutas/via-verde-del-noroeste/\">Vía Verde del Noroeste</a></td><td>78,03 km</td><td>Vía verde con albergues</td><td>1 o 2 días</td></tr><tr><td><a href=\"/rutas/camino-de-fisterra-y-muxia-en-bicicleta/\">Camino de Fisterra y Muxía</a></td><td>86,2 km de Santiago a Fisterra</td><td>Camino de Santiago hacia la Costa da Morte</td><td>2 o 3 días</td></tr><tr><td><a href=\"/rutas/via-verde-de-la-campina/\">Vía Verde de la Campiña</a></td><td>91,92 km</td><td>Vía verde entre campos de cereal</td><td>1 o 2 días</td></tr><tr><td><a href=\"/rutas/ruta-del-carrilet/\">Ruta del Carrilet</a></td><td>93,7 km</td><td>Vía verde</td><td>En dos tramos</td></tr><tr><td><a href=\"/rutas/via-verde-vasco-navarro/\">Vía Verde del Vasco-Navarro</a></td><td>96 km hasta Arlabán</td><td>Vía verde con 12 túneles</td><td>2 o 3 días</td></tr><tr><td><a href=\"/rutas/camino-ingles-en-bicicleta/\">Camino Inglés</a></td><td>111,5 km desde Ferrol</td><td>Camino de Santiago corto por las rías</td><td>2 o 3 días</td></tr><tr><td><a href=\"/rutas/via-verde-val-de-zafan/\">Vía Verde de la Val de Zafán</a></td><td>112,28 km</td><td>Vía verde con 44 túneles</td><td>2 o 3 días</td></tr><tr><td><a href=\"/rutas/camino-del-salvador-en-bicicleta/\">Camino del Salvador</a></td><td>119,4 km de León a Oviedo</td><td>Camino de montaña por el puerto de Pajares</td><td>2 o 3 días</td></tr><tr><td><a href=\"/rutas/via-verde-del-aceite/\">Vía Verde del Aceite</a></td><td>127,38 km</td><td>Vía verde entre olivos</td><td>2 o 3 días</td></tr><tr><td><a href=\"/rutas/canal-de-castilla-en-bicicleta/\">Canal de Castilla</a></td><td>207 km en tres ramales</td><td>Camino de sirga junto al canal</td><td>3 o 4 días</td></tr><tr><td><a href=\"/rutas/via-verde-ojos-negros/\">Vía Verde de Ojos Negros</a></td><td>221 km</td><td>Vía verde</td><td>3 etapas</td></tr><tr><td><a href=\"/rutas/camino-portugues-en-bicicleta/\">Camino Portugués</a></td><td>241,4 km desde Oporto</td><td>Camino de Santiago</td><td>3 a 5 días</td></tr><tr><td><a href=\"/rutas/camino-de-invierno-en-bicicleta/\">Camino de Invierno</a></td><td>266,1 km desde Ponferrada</td><td>Camino de Santiago por la Ribeira Sacra</td><td>4 o 5 días</td></tr><tr><td><a href=\"/rutas/camino-primitivo-en-bicicleta/\">Camino Primitivo</a></td><td>Unos 310 km desde Oviedo</td><td>Camino de Santiago de montaña</td><td>4 a 6 días</td></tr><tr><td><a href=\"/rutas/etapas-pirinexus/\">Pirinexus</a></td><td>340 km</td><td>Circular, terreno mixto</td><td>2 a 7 días</td></tr><tr><td><a href=\"/rutas/camino-sanabres-en-bicicleta/\">Camino Sanabrés</a></td><td>361,8 km desde Granja de Moreruela</td><td>Final de la Vía de la Plata por Sanabria y Ourense</td><td>5 a 7 días</td></tr><tr><td><a href=\"/rutas/transnevada-en-bicicleta/\">Transnevada</a></td><td>429–453 km</td><td>Vuelta a Sierra Nevada</td><td>8 etapas</td></tr><tr><td><a href=\"/rutas/via-verde-santander-mediterraneo/\">Santander–Mediterráneo</a></td><td>535 km (unos 700 hasta el mar)</td><td>Camino Natural</td><td>10 días</td></tr><tr><td><a href=\"/rutas/camino-mozarabe-en-bicicleta/\">Camino Mozárabe</a></td><td>616,2 km de Almería a Mérida</td><td>Camino de Santiago por Andalucía y Extremadura</td><td>10 a 12 días</td></tr><tr><td><a href=\"/rutas/camino-de-la-lana-en-bicicleta/\">Camino de la Lana</a></td><td>676,94 km hasta Burgos</td><td>Camino de Santiago desde Alicante</td><td>10 días</td></tr><tr><td><a href=\"/rutas/ruta-montanas-vacias/\">Montañas Vacías</a></td><td>680 km</td><td>Bikepacking, circular</td><td>Varios días</td></tr><tr><td><a href=\"/rutas/camino-frances-en-bicicleta/\">Camino Francés</a></td><td>739,5 km desde Roncesvalles</td><td>Camino de Santiago</td><td>7 a 10 días</td></tr><tr><td><a href=\"/rutas/transpirenaica-en-bicicleta/\">Transpirenaica</a></td><td>720–1.125 km</td><td>Carretera, BTT o gravel</td><td>6 a 16 días</td></tr><tr><td><a href=\"/rutas/camino-del-norte-en-bicicleta/\">Camino del Norte</a></td><td>820,9 km desde Irún</td><td>Camino de Santiago por la costa</td><td>12 a 14 días</td></tr><tr><td><a href=\"/rutas/via-de-la-plata-en-bicicleta/\">Vía de la Plata</a></td><td>980 km</td><td>Camino histórico</td><td>15 días</td></tr><tr><td><a href=\"/rutas/camino-del-cid-en-bicicleta/\">Camino del Cid</a></td><td>1.485 km</td><td>Ruta señalizada</td><td>7 rutas, 25 etapas</td></tr><tr><td><a href=\"/rutas/transandalus-en-bicicleta/\">TransAndalus</a></td><td>2.188 km</td><td>BTT circular, sin señalizar</td><td>76 tramos</td></tr></tbody></table>"
       },
       {
         "type": "html",
@@ -8040,6 +8040,30 @@
       {
         "type": "html",
         "value": "<h3><a href=\"/rutas/camino-de-invierno-en-bicicleta/\">Camino de Invierno</a></h3><p>266,1 km de Ponferrada a Santiago por Las Médulas, el Sil y la Ribeira Sacra, sin subir a O Cebreiro. Se hace en 4 o 5 días. <a href=\"/rutas/camino-de-invierno-en-bicicleta/\">Ver la guía</a>.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h3><a href=\"/rutas/camino-sanabres-en-bicicleta/\">Camino Sanabrés</a></h3><p>361,8 km de Granja de Moreruela a Santiago por Puebla de Sanabria y Ourense: el final de la Vía de la Plata, en 5 a 7 días. <a href=\"/rutas/camino-sanabres-en-bicicleta/\">Ver la guía</a>.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h3><a href=\"/rutas/camino-mozarabe-en-bicicleta/\">Camino Mozárabe</a></h3><p>616,2 km de Almería a Mérida por Granada y Córdoba, con ramales desde Málaga y Jaén. En Mérida sigue por la Vía de la Plata. <a href=\"/rutas/camino-mozarabe-en-bicicleta/\">Ver la guía</a>.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h3><a href=\"/rutas/camino-ingles-en-bicicleta/\">Camino Inglés</a></h3><p>111,5 km desde Ferrol o 72,4 km desde A Coruña. Corto y por las rías, pero en bici no llega a los 200 km de la Compostela. <a href=\"/rutas/camino-ingles-en-bicicleta/\">Ver la guía</a>.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h3><a href=\"/rutas/camino-del-salvador-en-bicicleta/\">Camino del Salvador</a></h3><p>119,4 km de León a Oviedo cruzando la cordillera por Pajares. Muy duro, por pistas y senderos; en Oviedo sigue el Primitivo. <a href=\"/rutas/camino-del-salvador-en-bicicleta/\">Ver la guía</a>.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h3><a href=\"/rutas/camino-de-fisterra-y-muxia-en-bicicleta/\">Camino de Fisterra y Muxía</a></h3><p>De Santiago a la Costa da Morte: 86,2 km a Fisterra y 85,3 km a Muxía, en 2 o 3 días. <a href=\"/rutas/camino-de-fisterra-y-muxia-en-bicicleta/\">Ver la guía</a>.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h3><a href=\"/rutas/camino-lebaniego-en-bicicleta/\">Camino Lebaniego</a></h3><p>71,73 km de San Vicente de la Barquera al monasterio de Santo Toribio de Liébana, en 1 o 2 días. <a href=\"/rutas/camino-lebaniego-en-bicicleta/\">Ver la guía</a>.</p>"
       },
       {
         "type": "html",
@@ -9818,6 +9842,10 @@
       {
         "type": "html",
         "value": "<p>Si te interesa el Camino de Santiago en bici, mira nuestra guía del <a href=\"/viajar/camino-de-santiago-en-bicicleta/\">Camino de Santiago en bicicleta</a>. Para otra gran travesía de pistas tienes el <a href=\"/rutas/camino-del-cid-en-bicicleta/\">Camino del Cid</a>, la <a href=\"/rutas/transpirenaica-en-bicicleta/\">Transpirenaica</a> o la <a href=\"/rutas/transnevada-en-bicicleta/\">Transnevada</a>, y más ideas en las <a href=\"/rutas/mejores-rutas-en-espana-para-cicloturismo/\">mejores rutas en España para cicloturismo</a>. En los <a href=\"/videos-bikesunrise/\">vídeos de Bikesunrise</a> contamos cómo es viajar meses en bici.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<p>La Vía de la Plata enlaza con otros caminos: en Mérida llega el <a href=\"/rutas/camino-mozarabe-en-bicicleta/\">Camino Mozárabe</a>, que viene de Andalucía, y desde Granja de Moreruela tienes la guía del <a href=\"/rutas/camino-sanabres-en-bicicleta/\">Camino Sanabrés</a> con planes solo para ese tramo.</p>"
       },
       {
         "type": "html",
@@ -11975,7 +12003,7 @@
   {
     "path": "/viajar/camino-de-santiago-en-bicicleta",
     "title": "Camino de Santiago en bicicleta: rutas, etapas y cómo prepararlo",
-    "excerpt": "Guía para hacer el Camino de Santiago en bici: qué ruta elegir entre el Francés, el Portugués, el Norte y el Primitivo, cuántos días se tarda, la Compostela en bici, albergues, qué llevar y cómo volver con la bici.",
+    "excerpt": "Guía para hacer el Camino de Santiago en bici: mapa de los caminos, qué ruta elegir entre el Francés, el Portugués, el Norte, el Primitivo y otros caminos, cuántos días se tarda, la Compostela en bici, albergues, qué llevar y cómo volver con la bici.",
     "image": "/images/content/mapa-caminos-de-santiago.webp",
     "date": "2026-12-28",
     "kind": "article",
@@ -11998,11 +12026,23 @@
       },
       {
         "type": "html",
-        "value": "<table><thead><tr><th>Ruta</th><th>Salida</th><th>Distancia</th><th>Cómo es</th></tr></thead><tbody><tr><td><a href=\"/rutas/camino-frances-en-bicicleta/\">Camino Francés</a></td><td>Roncesvalles</td><td>739,5 km</td><td>El más señalizado y con más servicios; también el más concurrido</td></tr><tr><td><a href=\"/rutas/camino-frances-en-bicicleta/\">Camino Francés</a></td><td>Saint-Jean-Pied-de-Port</td><td>763,7 km</td><td>Empieza cruzando los Pirineos</td></tr><tr><td><a href=\"/rutas/camino-del-norte-en-bicicleta/\">Camino del Norte</a></td><td>Irún</td><td>820,9 km</td><td>Por la costa cantábrica, con muchas subidas y tramos urbanos</td></tr><tr><td><a href=\"/rutas/camino-primitivo-en-bicicleta/\">Camino Primitivo</a></td><td>Oviedo</td><td>Unos 310 km; se une al Francés en Melide</td><td>Por el interior de Asturias y Galicia; duro y con menos gente</td></tr><tr><td><a href=\"/rutas/camino-de-invierno-en-bicicleta/\">Camino de Invierno</a></td><td>Ponferrada</td><td>266,1 km; se une a la Vía de la Plata en Silleda</td><td>Por el Sil y la Ribeira Sacra, sin subir a O Cebreiro; con poca gente</td></tr><tr><td><a href=\"/rutas/camino-portugues-en-bicicleta/\">Camino Portugués</a></td><td>Lisboa / Oporto / Tui</td><td>608,1 / 241,4 / 115,8 km</td><td>Desde Oporto es una buena opción corta; desde Tui no llegas a los 200 km de la Compostela</td></tr><tr><td><a href=\"/rutas/camino-de-la-lana-en-bicicleta/\">Camino de la Lana</a></td><td>Alicante</td><td>676,94 km hasta Burgos; allí sigue por el Francés</td><td>Por La Mancha, Cuenca y Soria; muy pocos peregrinos y albergues</td></tr><tr><td>Vía de la Plata</td><td>Sevilla</td><td>Tienes los datos en <a href=\"/rutas/via-de-la-plata-en-bicicleta/\">nuestra guía</a></td><td>La más larga y solitaria, con mucho calor en verano</td></tr></tbody></table>"
+        "value": "<table><thead><tr><th>Ruta</th><th>Salida</th><th>Distancia</th><th>Cómo es</th></tr></thead><tbody><tr><td><a href=\"/rutas/camino-frances-en-bicicleta/\">Camino Francés</a></td><td>Roncesvalles</td><td>739,5 km</td><td>El más señalizado y con más servicios; también el más concurrido</td></tr><tr><td><a href=\"/rutas/camino-frances-en-bicicleta/\">Camino Francés</a></td><td>Saint-Jean-Pied-de-Port</td><td>763,7 km</td><td>Empieza cruzando los Pirineos</td></tr><tr><td><a href=\"/rutas/camino-del-norte-en-bicicleta/\">Camino del Norte</a></td><td>Irún</td><td>820,9 km</td><td>Por la costa cantábrica, con muchas subidas y tramos urbanos</td></tr><tr><td><a href=\"/rutas/camino-primitivo-en-bicicleta/\">Camino Primitivo</a></td><td>Oviedo</td><td>Unos 310 km; se une al Francés en Melide</td><td>Por el interior de Asturias y Galicia; duro y con menos gente</td></tr><tr><td><a href=\"/rutas/camino-de-invierno-en-bicicleta/\">Camino de Invierno</a></td><td>Ponferrada</td><td>266,1 km; se une a la Vía de la Plata en Silleda</td><td>Por el Sil y la Ribeira Sacra, sin subir a O Cebreiro; con poca gente</td></tr><tr><td><a href=\"/rutas/camino-portugues-en-bicicleta/\">Camino Portugués</a></td><td>Lisboa / Oporto / Tui</td><td>608,1 / 241,4 / 115,8 km</td><td>Desde Oporto es una buena opción corta; desde Tui no llegas a los 200 km de la Compostela</td></tr><tr><td><a href=\"/rutas/camino-de-la-lana-en-bicicleta/\">Camino de la Lana</a></td><td>Alicante</td><td>676,94 km hasta Burgos; allí sigue por el Francés</td><td>Por La Mancha, Cuenca y Soria; muy pocos peregrinos y albergues</td></tr><tr><td>Vía de la Plata</td><td>Sevilla</td><td>Tienes los datos en <a href=\"/rutas/via-de-la-plata-en-bicicleta/\">nuestra guía</a></td><td>La más larga y solitaria, con mucho calor en verano</td></tr><tr><td><a href=\"/rutas/camino-sanabres-en-bicicleta/\">Camino Sanabrés</a></td><td>Granja de Moreruela (Zamora)</td><td>361,8 km</td><td>El final de la Vía de la Plata, por Sanabria y Ourense; para la Compostela en bici, sal de Lubián o antes</td></tr><tr><td><a href=\"/rutas/camino-mozarabe-en-bicicleta/\">Camino Mozárabe</a></td><td>Almería / Granada / Málaga / Jaén / Córdoba</td><td>616,2 km de Almería a Mérida; allí sigue por la Vía de la Plata</td><td>Por Andalucía y Extremadura; mejor en primavera u otoño</td></tr><tr><td><a href=\"/rutas/camino-ingles-en-bicicleta/\">Camino Inglés</a></td><td>Ferrol / A Coruña</td><td>111,5 / 72,4 km</td><td>Corto, por las rías; en bici no llega a los 200 km de la Compostela</td></tr><tr><td><a href=\"/rutas/camino-del-salvador-en-bicicleta/\">Camino del Salvador</a></td><td>León</td><td>119,4 km hasta Oviedo; allí sigue por el Primitivo</td><td>Muy duro: montaña, pistas de tierra y senderos</td></tr><tr><td><a href=\"/rutas/camino-de-fisterra-y-muxia-en-bicicleta/\">Camino de Fisterra y Muxía</a></td><td>Santiago</td><td>86,2 / 85,3 km</td><td>Sale de Santiago hacia la Costa da Morte; da la Fisterrana y la Muxiana, no la Compostela</td></tr><tr><td><a href=\"/rutas/camino-lebaniego-en-bicicleta/\">Camino Lebaniego</a></td><td>San Vicente de la Barquera</td><td>71,73 km hasta Santo Toribio (web oficial)</td><td>No va a Santiago: es la peregrinación a Liébana, con su propio certificado</td></tr></tbody></table>"
       },
       {
         "type": "html",
-        "value": "<p>Las distancias son la suma de las etapas a pie de Gronze. En bici puedes seguir el mismo camino o tomar carreteras paralelas en los tramos más difíciles, así que tu cuenta final cambiará un poco.</p>"
+        "value": "<p>Las distancias son la suma de las etapas a pie de Gronze, salvo la del Lebaniego, que es la oficial. En bici puedes seguir el mismo camino o tomar carreteras paralelas en los tramos más difíciles, así que tu cuenta final cambiará un poco.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Mapa de los Caminos de Santiago</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<figure><img src=\"/images/content/mapa-caminos-de-santiago.webp\" alt=\"Mapa de los Caminos de Santiago con guía en bici: Francés, Norte, Primitivo, Portugués, Invierno, Inglés, Fisterra y Muxía, Salvador, Lebaniego, Mozárabe, Vía de la Plata y Sanabrés\" loading=\"lazy\" width=\"2000\" height=\"2198\"><figcaption>Los caminos con guía en esta web. Trazados de OpenStreetMap; costas y fronteras de Natural Earth.</figcaption></figure>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Todos los caminos llegan a Santiago menos dos: el de Fisterra y Muxía, que sale de Santiago hacia la costa, y el Lebaniego, que va a Santo Toribio de Liébana. En cada guía tienes el mapa del camino con zoom y el GPX para descargar.</p>"
       },
       {
         "type": "html",
@@ -12014,7 +12054,7 @@
       },
       {
         "type": "html",
-        "value": "<table><thead><tr><th>Camino</th><th>Desde</th><th>Km</th><th>Días en bici</th></tr></thead><tbody><tr><td><a href=\"/rutas/camino-frances-en-bicicleta/\">Francés</a></td><td>Roncesvalles</td><td>739,5</td><td>7 a 10</td></tr><tr><td><a href=\"/rutas/camino-frances-en-bicicleta/\">Francés</a></td><td>Burgos</td><td>482,4</td><td>7</td></tr><tr><td><a href=\"/rutas/camino-frances-en-bicicleta/\">Francés</a></td><td>León</td><td>304,5</td><td>4 o 5</td></tr><tr><td><a href=\"/rutas/camino-portugues-en-bicicleta/\">Portugués</a></td><td>Oporto</td><td>241,4 (unos 271 por la costa)</td><td>3 a 5</td></tr><tr><td><a href=\"/rutas/camino-del-norte-en-bicicleta/\">Norte</a></td><td>Irún</td><td>820,9</td><td>12 a 14</td></tr><tr><td><a href=\"/rutas/camino-del-norte-en-bicicleta/\">Norte</a></td><td>Gijón</td><td>341,0</td><td>6</td></tr><tr><td><a href=\"/rutas/camino-primitivo-en-bicicleta/\">Primitivo</a></td><td>Oviedo</td><td>Unos 310</td><td>4 a 6</td></tr><tr><td><a href=\"/rutas/camino-de-invierno-en-bicicleta/\">Invierno</a></td><td>Ponferrada</td><td>266,1</td><td>4 o 5</td></tr></tbody></table>"
+        "value": "<table><thead><tr><th>Camino</th><th>Desde</th><th>Km</th><th>Días en bici</th></tr></thead><tbody><tr><td><a href=\"/rutas/camino-frances-en-bicicleta/\">Francés</a></td><td>Roncesvalles</td><td>739,5</td><td>7 a 10</td></tr><tr><td><a href=\"/rutas/camino-frances-en-bicicleta/\">Francés</a></td><td>Burgos</td><td>482,4</td><td>7</td></tr><tr><td><a href=\"/rutas/camino-frances-en-bicicleta/\">Francés</a></td><td>León</td><td>304,5</td><td>4 o 5</td></tr><tr><td><a href=\"/rutas/camino-portugues-en-bicicleta/\">Portugués</a></td><td>Oporto</td><td>241,4 (unos 271 por la costa)</td><td>3 a 5</td></tr><tr><td><a href=\"/rutas/camino-del-norte-en-bicicleta/\">Norte</a></td><td>Irún</td><td>820,9</td><td>12 a 14</td></tr><tr><td><a href=\"/rutas/camino-del-norte-en-bicicleta/\">Norte</a></td><td>Gijón</td><td>341,0</td><td>6</td></tr><tr><td><a href=\"/rutas/camino-primitivo-en-bicicleta/\">Primitivo</a></td><td>Oviedo</td><td>Unos 310</td><td>4 a 6</td></tr><tr><td><a href=\"/rutas/camino-de-invierno-en-bicicleta/\">Invierno</a></td><td>Ponferrada</td><td>266,1</td><td>4 o 5</td></tr><tr><td><a href=\"/rutas/camino-sanabres-en-bicicleta/\">Sanabrés</a></td><td>Granja de Moreruela</td><td>361,8</td><td>5 a 7</td></tr><tr><td><a href=\"/rutas/camino-mozarabe-en-bicicleta/\">Mozárabe</a></td><td>Almería (hasta Mérida)</td><td>616,2</td><td>10 a 12</td></tr><tr><td><a href=\"/rutas/camino-ingles-en-bicicleta/\">Inglés</a></td><td>Ferrol</td><td>111,5</td><td>2 o 3</td></tr><tr><td><a href=\"/rutas/camino-del-salvador-en-bicicleta/\">Salvador</a></td><td>León (hasta Oviedo)</td><td>119,4</td><td>2 o 3</td></tr><tr><td><a href=\"/rutas/camino-de-fisterra-y-muxia-en-bicicleta/\">Fisterra y Muxía</a></td><td>Santiago</td><td>86,2 a Fisterra</td><td>2 o 3</td></tr><tr><td><a href=\"/rutas/camino-lebaniego-en-bicicleta/\">Lebaniego</a></td><td>San Vicente de la Barquera</td><td>71,73</td><td>1 o 2</td></tr></tbody></table>"
       },
       {
         "type": "html",
@@ -18545,6 +18585,10 @@
       },
       {
         "type": "html",
+        "value": "<p>Del Francés salen otros caminos: en León empieza el <a href=\"/rutas/camino-del-salvador-en-bicicleta/\">Camino del Salvador</a>, que llega a Oviedo, y a Mansilla de las Mulas llega la Ruta Vadiniense, que viene del <a href=\"/rutas/camino-lebaniego-en-bicicleta/\">Camino Lebaniego</a>. Al llegar a Santiago puedes seguir por el <a href=\"/rutas/camino-de-fisterra-y-muxia-en-bicicleta/\">Camino de Fisterra y Muxía</a>.</p>"
+      },
+      {
+        "type": "html",
         "value": "<h2 id=\"bsv-fuentes\">Fuentes y última actualización</h2>"
       },
       {
@@ -18716,6 +18760,10 @@
       {
         "type": "html",
         "value": "<p>Si buscas otra opción, mira el <a href=\"/rutas/camino-frances-en-bicicleta/\">Camino Francés</a>, el <a href=\"/rutas/camino-del-norte-en-bicicleta/\">Camino del Norte</a> o el <a href=\"/rutas/camino-primitivo-en-bicicleta/\">Camino Primitivo</a>. Tienes todas las guías en las <a href=\"/rutas/mejores-rutas-en-espana-para-cicloturismo/\">rutas de cicloturismo en España</a>.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Para una ruta corta por Galicia tienes también el <a href=\"/rutas/camino-ingles-en-bicicleta/\">Camino Inglés</a>. Al llegar a Santiago puedes seguir por el <a href=\"/rutas/camino-de-fisterra-y-muxia-en-bicicleta/\">Camino de Fisterra y Muxía</a>.</p>"
       },
       {
         "type": "html",
@@ -18897,6 +18945,10 @@
       },
       {
         "type": "html",
+        "value": "<p>En San Vicente de la Barquera sale el <a href=\"/rutas/camino-lebaniego-en-bicicleta/\">Camino Lebaniego</a>, que sube al valle de Liébana. Al llegar a Santiago puedes seguir por el <a href=\"/rutas/camino-de-fisterra-y-muxia-en-bicicleta/\">Camino de Fisterra y Muxía</a>.</p>"
+      },
+      {
+        "type": "html",
         "value": "<h2 id=\"bsv-fuentes\">Fuentes y última actualización</h2>"
       },
       {
@@ -19052,6 +19104,10 @@
       {
         "type": "html",
         "value": "<p>Si buscas otra opción, mira el <a href=\"/rutas/camino-del-norte-en-bicicleta/\">Camino del Norte</a>, que también pasa por Asturias, el <a href=\"/rutas/camino-frances-en-bicicleta/\">Camino Francés</a> o el <a href=\"/rutas/camino-portugues-en-bicicleta/\">Camino Portugués</a>. Tienes todas las guías en las <a href=\"/rutas/mejores-rutas-en-espana-para-cicloturismo/\">rutas de cicloturismo en España</a>.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Si vienes de León, puedes llegar a Oviedo por el <a href=\"/rutas/camino-del-salvador-en-bicicleta/\">Camino del Salvador</a>, que cruza la cordillera por el puerto de Pajares.</p>"
       },
       {
         "type": "html",
@@ -19214,6 +19270,10 @@
       {
         "type": "html",
         "value": "<p>El Camino de Invierno sale del <a href=\"/rutas/camino-frances-en-bicicleta/\">Camino Francés</a> en Ponferrada y acaba por la <a href=\"/rutas/via-de-la-plata-en-bicicleta/\">Vía de la Plata</a>. Si buscas otra opción, mira el <a href=\"/rutas/camino-primitivo-en-bicicleta/\">Camino Primitivo</a> o el <a href=\"/rutas/camino-del-norte-en-bicicleta/\">Camino del Norte</a>. Tienes todas las guías en las <a href=\"/rutas/mejores-rutas-en-espana-para-cicloturismo/\">rutas de cicloturismo en España</a>.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Desde Silleda, el Camino de Invierno sigue hasta Santiago por el mismo trazado que el <a href=\"/rutas/camino-sanabres-en-bicicleta/\">Camino Sanabrés</a>.</p>"
       },
       {
         "type": "html",
@@ -39578,6 +39638,822 @@
       {
         "type": "html",
         "value": "<p><a href=\"https://support.sks-germany.com/hc/en-gb/articles/20748587448337-What-is-the-best-mudguard-width\" target=\"_blank\" rel=\"noopener\">SKS: ancho del guardabarros</a>, <a href=\"https://www.sks-germany.com/en/Products/Mudguards/EDGE-AL-SET.htm?a=article&ProdNr=114&p=1003\" target=\"_blank\" rel=\"noopener\">SKS: ficha del EDGE AL</a> y <a href=\"https://ru.sks-germany.com/wp-content/uploads/2021/08/AB_bedienungsanleitung_S_BOARD_en.pdf\" target=\"_blank\" rel=\"noopener\">SKS: instrucciones del S-BOARD</a>, consultadas el 30/12/2026. No hay enlaces de afiliado en esta guía. Foto de portada: <a href=\"https://commons.wikimedia.org/wiki/File:Bicicleta_naranja_3.jpg\" target=\"_blank\" rel=\"noopener\">jglsongs</a>, CC BY 2.0, Wikimedia Commons.</p>"
+      }
+    ]
+  },
+  {
+    "path": "/rutas/camino-lebaniego-en-bicicleta",
+    "title": "Camino Lebaniego en bici: etapas de San Vicente a Santo Toribio",
+    "excerpt": "Camino Lebaniego en bicicleta: 71,73 km de San Vicente de la Barquera a Santo Toribio de Liébana, etapas oficiales, plan de 1 o 2 días, la nueva credencial, la Lebannensis, mapa y GPX.",
+    "image": "/images/routes.jpg",
+    "date": "2026-12-30",
+    "kind": "article",
+    "blocks": [
+      {
+        "type": "html",
+        "value": "<p><strong>El Camino Lebaniego en bici son 71,73 km de San Vicente de la Barquera al monasterio de Santo Toribio de Liébana, según la web oficial.</strong> Sale de la costa de Cantabria, cruza hacia el valle de Liébana y acaba junto a Potes, al pie de los Picos de Europa. En bici se hace en uno o dos días, y al llegar te dan la Lebannensis, el certificado de la peregrinación.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Aquí tienes las etapas oficiales, cómo repartirlas en bici, dónde conseguir la credencial y cómo seguir hacia el Camino Francés por la Ruta Vadiniense si quieres llegar a Santiago.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<div class=\"bs-ficha\"><div><i class=\"bs-i\" data-i=\"distancia\"></i><span>Distancia</span><strong>71,73 km</strong></div><div><i class=\"bs-i\" data-i=\"dias\"></i><span>En bici</span><strong>1 o 2 días</strong></div></div>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Camino Lebaniego en bici: datos clave</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<table><tbody><tr><th>Salida</th><td>San Vicente de la Barquera, en el Camino del Norte</td></tr><tr><th>Llegada</th><td>Monasterio de Santo Toribio de Liébana, junto a Potes</td></tr><tr><th>Distancia</th><td>71,73 km en 3 etapas oficiales</td></tr><tr><th>Credencial</th><td>La oficial del Camino Lebaniego, obligatoria desde el 19 de mayo de 2026</td></tr><tr><th>Certificado</th><td>La Lebannensis, a pie, en bici o a caballo</td></tr><tr><th>Para seguir</th><td>Ruta Vadiniense de Potes a Mansilla de las Mulas (152,4 km), en el Camino Francés</td></tr></tbody></table>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Mapa del Camino Lebaniego</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<div class=\"bs-mapa-ruta\" data-mapa=\"camino-lebaniego-en-bicicleta\"></div>"
+      },
+      {
+        "type": "html",
+        "value": "<p>El trazado es el del camino a pie en OpenStreetMap, de San Vicente de la Barquera a Santo Toribio. Puedes descargar el GPX.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Etapas oficiales</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p>La <a href=\"https://www.caminolebaniego.com/caminos/camino-lebaniego\" rel=\"noopener noreferrer\">web oficial del Camino Lebaniego</a> lo divide en tres etapas. Son a pie: en bici puedes juntarlas.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<table><thead><tr><th>Etapa</th><th>Tramo</th><th>Km</th></tr></thead><tbody><tr><td>1</td><td>San Vicente de la Barquera – Cades</td><td>28,5</td></tr><tr><td>2</td><td>Cades – Cabañes</td><td>30,53</td></tr><tr><td>3</td><td>Cabañes – Santo Toribio</td><td>13,7</td></tr></tbody></table>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Plan en bici</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<ul><li><strong>En un día</strong>: los 71,73 km del tirón. Solo si vas ligero y entrenado, porque pasas de la costa a la montaña.</li><li><strong>En dos días</strong>: de San Vicente de la Barquera a Cades (28,5 km) el primero y de Cades a Santo Toribio (44,2 km) el segundo. Así llegas al monasterio con tiempo para verlo.</li></ul>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Credencial y certificado</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<ul><li>Desde el 19 de mayo de 2026 hay una <a href=\"https://www.caminolebaniego.com/informacion-ultil-para-el-peregrino/dudas-sobre-credenciales\" rel=\"noopener noreferrer\">credencial oficial nueva</a>, de la Fundación Camino Lebaniego y el Obispado de Santander. Las antiguas solo valen si ya habías empezado con ellas.</li><li>La consigues en cuatro sitios: la oficina del peregrino de la catedral de Santander, la iglesia de Nuestra Señora de los Ángeles en San Vicente de la Barquera (el km 0), el Centro de Estudios Lebaniegos de Potes y el monasterio de Santo Toribio.</li><li>Al llegar, con la credencial sellada te dan la <strong>Lebannensis</strong>, el certificado de la peregrinación. Vale a pie, en bici o a caballo. También hay la <strong>Lebaniega</strong>, un certificado de visita.</li><li>No hace falta que sea Año Jubilar para hacerlo. El último fue en 2023-2024, según la <a href=\"https://www.caminolebaniego.com/historia-y-cultura/ano-jubilar-lebaniego\" rel=\"noopener noreferrer\">web oficial</a>.</li></ul>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Del Lebaniego a Santiago: la Ruta Vadiniense</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Desde Liébana, muchos peregrinos siguen hacia Santiago. La Ruta Vadiniense va de Potes a Mansilla de las Mulas, ya en el Camino Francés, cruzando la cordillera por Fuente Dé, Riaño y Cistierna. Son 152,4 km sumando las etapas de <a href=\"https://www.gronze.com/camino-vadiniense\" rel=\"noopener noreferrer\">Gronze</a>. En Mansilla de las Mulas sigues por el <a href=\"/rutas/camino-frances-en-bicicleta/\">Camino Francés</a> hasta Santiago.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<table><thead><tr><th>Día</th><th>Tramo</th><th>Km</th></tr></thead><tbody><tr><td>1</td><td>Potes – Espinama</td><td>26,3</td></tr><tr><td>2</td><td>Espinama – Riaño</td><td>43,9</td></tr><tr><td>3</td><td>Riaño – Cistierna</td><td>36,3</td></tr><tr><td>4</td><td>Cistierna – Mansilla de las Mulas</td><td>45,9</td></tr></tbody></table>"
+      },
+      {
+        "type": "html",
+        "value": "<p>También hay un Camino Lebaniego Castellano, de Palencia a Santo Toribio por la montaña palentina: 220,6 km en las etapas de <a href=\"https://www.gronze.com/camino-lebaniego-castellano\" rel=\"noopener noreferrer\">Gronze</a>.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Cómo llegar y cómo volver</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<ul><li><strong>A San Vicente de la Barquera</strong> llegas por el Camino del Norte, que pasa por el pueblo. Si vas en transporte público, consulta antes si admiten bicis.</li><li><strong>Volver con la bici</strong>: Correos tiene el Paq Bicicleta para enviarla, con caja de 150 × 30 × 90 cm y hasta 20 kg. Si vuelves en tren o autobús, consulta antes las condiciones para llevar la bici.</li></ul>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Preguntas frecuentes sobre el Camino Lebaniego en bici</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<div class=\"bs-faq\"><details><summary>¿Cuántos kilómetros tiene el Camino Lebaniego?</summary><div><p>71,73 km de San Vicente de la Barquera a Santo Toribio de Liébana, según la web oficial, en 3 etapas a pie.</p></div></details><details><summary>¿Se puede hacer el Camino Lebaniego en bici?</summary><div><p>Sí. La Lebannensis, el certificado oficial, se da a quien lo hace a pie, en bici o a caballo.</p></div></details><details><summary>¿Cuántos días se tarda en bici?</summary><div><p>Uno o dos días. En dos, puedes dormir en Cades y llegar a Santo Toribio al día siguiente.</p></div></details><details><summary>¿Dónde consigo la credencial del Camino Lebaniego?</summary><div><p>En la catedral de Santander, en la iglesia de Nuestra Señora de los Ángeles de San Vicente de la Barquera, en el Centro de Estudios Lebaniegos de Potes o en el propio monasterio.</p></div></details><details><summary>¿Hay GPX del Camino Lebaniego?</summary><div><p>Sí. Lo descargas en el mapa de esta guía. Está sacado de OpenStreetMap.</p></div></details></div>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Otras rutas en bici</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p>El Lebaniego sale del <a href=\"/rutas/camino-del-norte-en-bicicleta/\">Camino del Norte</a> y, por la Vadiniense, enlaza con el <a href=\"/rutas/camino-frances-en-bicicleta/\">Camino Francés</a>. Tienes todas las guías del Camino en la <a href=\"/viajar/camino-de-santiago-en-bicicleta/\">guía general del Camino de Santiago en bici</a> y el resto de rutas en las <a href=\"/rutas/mejores-rutas-en-espana-para-cicloturismo/\">rutas de cicloturismo en España</a>.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h2 id=\"bsv-fuentes\">Fuentes y última actualización</h2><p><strong>Última revisión:</strong> 30 de diciembre de 2026.</p><ul><li>Distancia, etapas, credencial y certificados: <a href=\"https://www.caminolebaniego.com/caminos/camino-lebaniego\" rel=\"noopener noreferrer\">web oficial del Camino Lebaniego</a> y <a href=\"https://www.caminolebaniego.com/informacion-ultil-para-el-peregrino/dudas-sobre-credenciales\" rel=\"noopener noreferrer\">dudas sobre credenciales</a>.</li><li>Año Jubilar: <a href=\"https://www.caminolebaniego.com/historia-y-cultura/ano-jubilar-lebaniego\" rel=\"noopener noreferrer\">Año Jubilar Lebaniego</a>.</li><li>Ruta Vadiniense y Lebaniego Castellano: <a href=\"https://www.gronze.com/camino-vadiniense\" rel=\"noopener noreferrer\">Gronze, Vadiniense</a> y <a href=\"https://www.gronze.com/camino-lebaniego-castellano\" rel=\"noopener noreferrer\">Gronze, Lebaniego Castellano</a>.</li><li>Envío de la bici: <a href=\"https://www.correos.es/es/es/particulares/enviar/envios-nacionales/envio-de-bicicletas\" rel=\"noopener noreferrer\">Correos, Paq Bicicleta</a>.</li><li>Trazado: OpenStreetMap.</li><li>Foto de portada: <a href=\"https://commons.wikimedia.org/wiki/File:Mirador_de_San_Miguel,_Camale%C3%B1o_03.jpg\" rel=\"noopener noreferrer\">Simon Burchell · CC BY-SA 4.0 · Wikimedia Commons</a>.</li></ul>"
+      },
+      {
+        "type": "html",
+        "value": "<p><strong>¿Preparando tu próxima ruta en bici?</strong></p>"
+      }
+    ]
+  },
+  {
+    "path": "/rutas/camino-ingles-en-bicicleta",
+    "title": "Camino Inglés en bici: etapas desde Ferrol y A Coruña",
+    "excerpt": "Camino Inglés en bicicleta: 112,4 km desde Ferrol o 72,8 km desde A Coruña, planes de 1 a 3 días, por dónde pasa, por qué en bici no da la Compostela, mapa y GPX.",
+    "image": "/images/routes.jpg",
+    "date": "2026-12-30",
+    "kind": "article",
+    "blocks": [
+      {
+        "type": "html",
+        "value": "<p><strong>El Camino Inglés en bici son 112,4 km desde Ferrol o 72,8 km desde A Coruña hasta Santiago, según la Xunta.</strong> Es un camino corto, por las rías y el interior de A Coruña, que se hace en bici en uno a tres días. Lo que conviene saber antes: en bici no llega a los 200 km que pide la Compostela.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Aquí tienes los planes de etapas en bici hechos con las etapas a pie de <a href=\"https://www.gronze.com/camino-ingles\" rel=\"noopener noreferrer\">Gronze</a>, por dónde pasa y qué opciones tienes si quieres la Compostela.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<div class=\"bs-ficha\"><div><i class=\"bs-i\" data-i=\"distancia\"></i><span>Desde Ferrol</span><strong>112,4 km</strong></div><div><i class=\"bs-i\" data-i=\"dias\"></i><span>En bici</span><strong>1 a 3 días</strong></div></div>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Camino Inglés en bici: datos clave</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<table><tbody><tr><th>Salidas</th><td>Ferrol o A Coruña. Los dos ramales se juntan en Hospital de Bruma</td></tr><tr><th>Distancia</th><td>112,4 km desde Ferrol y 72,8 km desde A Coruña, según la Xunta</td></tr><tr><th>Dificultad</th><td>Media, según la Xunta</td></tr><tr><th>Compostela en bici</th><td>No llega: en bici piden 200 km</td></tr><tr><th>Por dónde</th><td>Ría de Ferrol, Pontedeume, Betanzos y el interior hasta Sigüeiro</td></tr></tbody></table>"
+      },
+      {
+        "type": "html",
+        "value": "<p>La <a href=\"https://www.caminodesantiago.gal/es/planifica/las-rutas/camino-ingles\" rel=\"noopener noreferrer\">Xunta</a> da 112,4 km desde Ferrol y 72,8 km desde A Coruña. La suma de etapas de Gronze sale 111,5 y 72,4 km. Los planes de abajo usan las de Gronze.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Mapa del Camino Inglés</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<div class=\"bs-mapa-ruta\" data-mapa=\"camino-ingles-en-bicicleta\"></div>"
+      },
+      {
+        "type": "html",
+        "value": "<p>El trazado es el del camino a pie en OpenStreetMap. Puedes descargar el GPX.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Plan de etapas en bici</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<h3>Desde Ferrol en 3 días</h3>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Unos 37 km al día: un viaje tranquilo, con tiempo para Pontedeume y Betanzos.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<table><thead><tr><th>Día</th><th>Tramo</th><th>Km</th></tr></thead><tbody><tr><td>1</td><td>Ferrol – Pontedeume</td><td>27,7</td></tr><tr><td>2</td><td>Pontedeume – Hospital de Bruma</td><td>43,7</td></tr><tr><td>3</td><td>Hospital de Bruma – Santiago de Compostela</td><td>40,1</td></tr></tbody></table>"
+      },
+      {
+        "type": "html",
+        "value": "<h3>Desde Ferrol en 2 días</h3>"
+      },
+      {
+        "type": "html",
+        "value": "<table><thead><tr><th>Día</th><th>Tramo</th><th>Km</th></tr></thead><tbody><tr><td>1</td><td>Ferrol – Betanzos</td><td>47,4</td></tr><tr><td>2</td><td>Betanzos – Santiago de Compostela</td><td>64,1</td></tr></tbody></table>"
+      },
+      {
+        "type": "html",
+        "value": "<h3>Desde A Coruña en 1 o 2 días</h3>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Son 72,4 km. En un día, si vas ligero. En dos, duermes en Hospital de Bruma.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<table><thead><tr><th>Día</th><th>Tramo</th><th>Km</th></tr></thead><tbody><tr><td>1</td><td>A Coruña – Hospital de Bruma</td><td>32,3</td></tr><tr><td>2</td><td>Hospital de Bruma – Santiago de Compostela</td><td>40,1</td></tr></tbody></table>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Por dónde pasa</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<ul><li><strong>Ferrol y la ría</strong>: sales del puerto y rodeas la ría por Neda y Fene.</li><li><strong>Pontedeume y Betanzos</strong>: dos villas medievales, con sus puentes sobre el Eume y el Mandeo.</li><li><strong>El interior</strong>: desde Betanzos subes hacia Bruma, donde se junta el ramal de A Coruña, y sigues por Sigüeiro hasta Santiago.</li></ul>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>La Compostela en bici</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<ul><li>La <a href=\"https://oficinadelperegrino.com/peregrinacion/la-compostela/\" rel=\"noopener noreferrer\">Oficina del Peregrino</a> pide <strong>200 km en bici</strong>, y no deja mezclar rutas. Con 112,4 km desde Ferrol, el Camino Inglés no llega.</li><li>A pie, en cambio, desde Ferrol sí tienes los 100 km.</li><li>Si la Compostela es importante para ti, mira el <a href=\"/rutas/camino-portugues-en-bicicleta/\">Camino Portugués</a> desde Oporto o el <a href=\"/rutas/camino-frances-en-bicicleta/\">Camino Francés</a> desde Ponferrada o antes.</li></ul>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Cómo llegar y cómo volver</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<ul><li><strong>A Ferrol y A Coruña</strong> llega el tren. Consulta en Renfe las condiciones para llevar la bici.</li><li><strong>Volver con la bici</strong>: Correos tiene el Paq Bicicleta para enviarla, con caja de 150 × 30 × 90 cm y hasta 20 kg. Si vuelves en tren o autobús, consulta antes las condiciones para llevar la bici.</li></ul>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Preguntas frecuentes sobre el Camino Inglés en bici</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<div class=\"bs-faq\"><details><summary>¿Cuántos kilómetros tiene el Camino Inglés?</summary><div><p>112,4 km desde Ferrol y 72,8 km desde A Coruña, según la Xunta de Galicia.</p></div></details><details><summary>¿Cuántos días se tarda en bici?</summary><div><p>Desde Ferrol, 2 o 3 días. Desde A Coruña, 1 o 2 días.</p></div></details><details><summary>¿Dan la Compostela en bici por el Camino Inglés?</summary><div><p>No. En bici la Oficina del Peregrino pide 200 km, y el Camino Inglés tiene 112,4 km desde Ferrol.</p></div></details><details><summary>¿Qué ramal es mejor, Ferrol o A Coruña?</summary><div><p>Desde Ferrol es más largo y pasa por Pontedeume y Betanzos. Desde A Coruña es más corto y se junta con el otro en Hospital de Bruma.</p></div></details></div>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Otras rutas del Camino de Santiago en bici</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Si quieres un camino corto que sí dé la Compostela en bici, mira el <a href=\"/rutas/camino-portugues-en-bicicleta/\">Camino Portugués</a> desde Oporto. Para seguir al llegar a Santiago, tienes el <a href=\"/rutas/camino-de-fisterra-y-muxia-en-bicicleta/\">Camino de Fisterra y Muxía</a>. Tienes todas las guías del Camino en la <a href=\"/viajar/camino-de-santiago-en-bicicleta/\">guía general del Camino de Santiago en bici</a> y el resto de rutas en las <a href=\"/rutas/mejores-rutas-en-espana-para-cicloturismo/\">rutas de cicloturismo en España</a>.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h2 id=\"bsv-fuentes\">Fuentes y última actualización</h2><p><strong>Última revisión:</strong> 30 de diciembre de 2026.</p><ul><li>Longitudes oficiales y dificultad: <a href=\"https://www.caminodesantiago.gal/es/planifica/las-rutas/camino-ingles\" rel=\"noopener noreferrer\">Xunta, Camino Inglés</a>.</li><li>Etapas y distancias de los planes: <a href=\"https://www.gronze.com/camino-ingles\" rel=\"noopener noreferrer\">Gronze, Camino Inglés</a>.</li><li>Requisitos de la Compostela: <a href=\"https://oficinadelperegrino.com/peregrinacion/la-compostela/\" rel=\"noopener noreferrer\">Oficina del Peregrino</a>.</li><li>Envío de la bici: <a href=\"https://www.correos.es/es/es/particulares/enviar/envios-nacionales/envio-de-bicicletas\" rel=\"noopener noreferrer\">Correos, Paq Bicicleta</a>.</li><li>Trazado: OpenStreetMap.</li><li>Foto de portada: <a href=\"https://commons.wikimedia.org/wiki/File:Betanzos_desde_el_puente_viejo,_o_Ponte_Vella._Galicia,_Espa%C3%B1a.jpg\" rel=\"noopener noreferrer\">CARLOS TEIXIDOR CADENAS · CC BY-SA 4.0 · Wikimedia Commons</a>.</li></ul>"
+      },
+      {
+        "type": "html",
+        "value": "<p><strong>¿Preparando tu próxima ruta en bici?</strong></p>"
+      }
+    ]
+  },
+  {
+    "path": "/rutas/camino-mozarabe-en-bicicleta",
+    "title": "Camino Mozárabe en bici: etapas de Almería, Granada y Córdoba a Mérida",
+    "excerpt": "Camino Mozárabe en bicicleta: unos 616,2 km de Almería a Mérida por Granada y Córdoba, ramales de Málaga y Jaén, planes de 4 a 12 días, mejor época, mapa y GPX.",
+    "image": "/images/routes.jpg",
+    "date": "2026-12-30",
+    "kind": "article",
+    "blocks": [
+      {
+        "type": "html",
+        "value": "<p><strong>El Camino Mozárabe en bici son unos 616,2 km de Almería a Mérida por Granada y Córdoba, sumando las etapas de Gronze.</strong> Hay ramales desde Almería, Granada, Jaén y Málaga que se juntan en Córdoba, y desde allí una sola ruta sube por Sierra Morena hasta Mérida, donde se une a la Vía de la Plata. En bici, de Almería a Mérida son unos 10 a 12 días.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Aquí tienes los planes de etapas en bici desde cada salida, la mejor época para ir y cómo seguir hasta Santiago.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<div class=\"bs-ficha\"><div><i class=\"bs-i\" data-i=\"distancia\"></i><span>Almería – Mérida</span><strong>616,2 km</strong></div><div><i class=\"bs-i\" data-i=\"dias\"></i><span>En bici</span><strong>10 a 12 días</strong></div></div>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Camino Mozárabe en bici: datos clave</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<table><thead><tr><th>Salida</th><th>Hasta Mérida</th><th>Días en bici</th></tr></thead><tbody><tr><td>Almería, por Guadix y Granada</td><td>616,2 km</td><td>10 a 12</td></tr><tr><td>Málaga, por Antequera y Lucena</td><td>472,9 km</td><td>8 o 9</td></tr><tr><td>Granada</td><td>423,1 km</td><td>7 u 8</td></tr><tr><td>Jaén, por Martos</td><td>387,8 km</td><td>6 o 7</td></tr><tr><td>Córdoba</td><td>249,2 km</td><td>4 o 5</td></tr></tbody></table>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Las distancias son sumas de las etapas a pie de <a href=\"https://www.gronze.com/camino-mozarabe\" rel=\"noopener noreferrer\">Gronze</a>. Según <a href=\"https://www.andalucia.org/es/rutas-camino-mozarabe-de-santiago\" rel=\"noopener noreferrer\">Turismo de Andalucía</a>, los caminos de Almería, Granada, Jaén y Málaga se juntan en Córdoba, y de allí sale una sola ruta hasta Mérida.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Mapa del Camino Mozárabe</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<div class=\"bs-mapa-ruta\" data-mapa=\"camino-mozarabe-en-bicicleta\"></div>"
+      },
+      {
+        "type": "html",
+        "value": "<p>El mapa dibuja el camino a pie de OpenStreetMap desde Almería hasta Mérida. Puedes descargar el GPX.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Plan de etapas en bici</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Cada plan junta etapas a pie enteras, así que siempre acabas el día en un pueblo.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h3>Desde Almería en 12 días</h3>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Unos 51 km al día. El plan más tranquilo, con alforjas.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<table><thead><tr><th>Día</th><th>Tramo</th><th>Km</th></tr></thead><tbody><tr><td>1</td><td>Almería – Abla</td><td>65,9</td></tr><tr><td>2</td><td>Abla – Guadix</td><td>61,1</td></tr><tr><td>3</td><td>Guadix – Quéntar</td><td>49,3</td></tr><tr><td>4</td><td>Quéntar – Moclín</td><td>50,1</td></tr><tr><td>5</td><td>Moclín – Alcaudete</td><td>45,9</td></tr><tr><td>6</td><td>Alcaudete – Castro del Río</td><td>46,0</td></tr><tr><td>7</td><td>Castro del Río – Córdoba</td><td>48,7</td></tr><tr><td>8</td><td>Córdoba – Villaharta</td><td>38,3</td></tr><tr><td>9</td><td>Villaharta – Hinojosa del Duque</td><td>55,3</td></tr><tr><td>10</td><td>Hinojosa del Duque – Castuera</td><td>52,2</td></tr><tr><td>11</td><td>Castuera – Don Benito</td><td>49,5</td></tr><tr><td>12</td><td>Don Benito – Mérida</td><td>53,9</td></tr></tbody></table>"
+      },
+      {
+        "type": "html",
+        "value": "<h3>Desde Almería en 10 días</h3>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Unos 62 km al día.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<table><thead><tr><th>Día</th><th>Tramo</th><th>Km</th></tr></thead><tbody><tr><td>1</td><td>Almería – Abla</td><td>65,9</td></tr><tr><td>2</td><td>Abla – Guadix</td><td>61,1</td></tr><tr><td>3</td><td>Guadix – Granada</td><td>66,1</td></tr><tr><td>4</td><td>Granada – Alcalá la Real</td><td>55,9</td></tr><tr><td>5</td><td>Alcalá la Real – Castro del Río</td><td>69,3</td></tr><tr><td>6</td><td>Castro del Río – Cerro Muriano</td><td>66,6</td></tr><tr><td>7</td><td>Cerro Muriano – Alcaracejos</td><td>54,1</td></tr><tr><td>8</td><td>Alcaracejos – Monterrubio de la Serena</td><td>55,4</td></tr><tr><td>9</td><td>Monterrubio de la Serena – Don Benito</td><td>67,9</td></tr><tr><td>10</td><td>Don Benito – Mérida</td><td>53,9</td></tr></tbody></table>"
+      },
+      {
+        "type": "html",
+        "value": "<h3>Desde Granada en 7 días</h3>"
+      },
+      {
+        "type": "html",
+        "value": "<table><thead><tr><th>Día</th><th>Tramo</th><th>Km</th></tr></thead><tbody><tr><td>1</td><td>Granada – Alcalá la Real</td><td>55,9</td></tr><tr><td>2</td><td>Alcalá la Real – Castro del Río</td><td>69,3</td></tr><tr><td>3</td><td>Castro del Río – Cerro Muriano</td><td>66,6</td></tr><tr><td>4</td><td>Cerro Muriano – Alcaracejos</td><td>54,1</td></tr><tr><td>5</td><td>Alcaracejos – Monterrubio de la Serena</td><td>55,4</td></tr><tr><td>6</td><td>Monterrubio de la Serena – Don Benito</td><td>67,9</td></tr><tr><td>7</td><td>Don Benito – Mérida</td><td>53,9</td></tr></tbody></table>"
+      },
+      {
+        "type": "html",
+        "value": "<h3>Desde Málaga en 8 días</h3>"
+      },
+      {
+        "type": "html",
+        "value": "<p>El ramal de Málaga se junta con el camino principal en Baena.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<table><thead><tr><th>Día</th><th>Tramo</th><th>Km</th></tr></thead><tbody><tr><td>1</td><td>Málaga – Antequera</td><td>59,3</td></tr><tr><td>2</td><td>Antequera – Lucena</td><td>61,0</td></tr><tr><td>3</td><td>Lucena – Castro del Río</td><td>54,7</td></tr><tr><td>4</td><td>Castro del Río – Cerro Muriano</td><td>66,6</td></tr><tr><td>5</td><td>Cerro Muriano – Alcaracejos</td><td>54,1</td></tr><tr><td>6</td><td>Alcaracejos – Monterrubio de la Serena</td><td>55,4</td></tr><tr><td>7</td><td>Monterrubio de la Serena – Don Benito</td><td>67,9</td></tr><tr><td>8</td><td>Don Benito – Mérida</td><td>53,9</td></tr></tbody></table>"
+      },
+      {
+        "type": "html",
+        "value": "<h3>Desde Córdoba en 4 días</h3>"
+      },
+      {
+        "type": "html",
+        "value": "<table><thead><tr><th>Día</th><th>Tramo</th><th>Km</th></tr></thead><tbody><tr><td>1</td><td>Córdoba – Alcaracejos</td><td>72,0</td></tr><tr><td>2</td><td>Alcaracejos – Monterrubio de la Serena</td><td>55,4</td></tr><tr><td>3</td><td>Monterrubio de la Serena – Don Benito</td><td>67,9</td></tr><tr><td>4</td><td>Don Benito – Mérida</td><td>53,9</td></tr></tbody></table>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Por dónde pasa</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<ul><li><strong>De Almería a Granada</strong>: subes por el valle del Andarax y el altiplano de Guadix, al norte de Sierra Nevada.</li><li><strong>De Granada a Córdoba</strong>: Pinos Puente, Moclín, Alcalá la Real, Alcaudete y Baena, entre olivares.</li><li><strong>De Córdoba a Mérida</strong>: cruzas Sierra Morena y el valle de Los Pedroches, y entras en Extremadura por La Serena hasta Mérida.</li></ul>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Mejor época</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p><a href=\"https://www.gronze.com/camino-mozarabe/informacion\" rel=\"noopener noreferrer\">Gronze</a> desaconseja hacer el Camino Mozárabe entre junio y septiembre: en el interior de Andalucía y en Extremadura se pasa de 40 grados a la sombra, en pistas sin sombra entre olivares. Ve en primavera u otoño, sal temprano y lleva mucha agua.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>De Mérida a Santiago y la Compostela</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<ul><li>En Mérida el camino se une a la <a href=\"/rutas/via-de-la-plata-en-bicicleta/\">Vía de la Plata</a>, que sigue hacia el norte hasta Santiago.</li><li>Para la Compostela en bici necesitas llegar a Santiago con los últimos 200 km sellados, según la <a href=\"https://oficinadelperegrino.com/peregrinacion/la-compostela/\" rel=\"noopener noreferrer\">Oficina del Peregrino</a>. Si solo haces el tramo andaluz hasta Mérida, no te la dan.</li></ul>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Cómo llegar y cómo volver</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<ul><li><strong>A Almería, Granada, Málaga, Jaén o Córdoba</strong> llega el tren. Consulta en Renfe las condiciones para llevar la bici.</li><li><strong>Volver con la bici</strong>: Correos tiene el Paq Bicicleta para enviarla, con caja de 150 × 30 × 90 cm y hasta 20 kg. Si vuelves en tren o autobús, consulta antes las condiciones para llevar la bici.</li></ul>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Preguntas frecuentes sobre el Camino Mozárabe en bici</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<div class=\"bs-faq\"><details><summary>¿Cuántos kilómetros tiene el Camino Mozárabe?</summary><div><p>De Almería a Mérida, unos 616,2 km sumando las etapas de Gronze. Desde Córdoba, 249,2 km.</p></div></details><details><summary>¿Cuántos días se tarda en bici?</summary><div><p>De Almería a Mérida, de 10 a 12 días. Desde Granada, 7 u 8. Desde Córdoba, 4 o 5.</p></div></details><details><summary>¿Cuál es la mejor época para hacer el Camino Mozárabe?</summary><div><p>Primavera y otoño. Gronze desaconseja ir de junio a septiembre por el calor.</p></div></details><details><summary>¿Dónde se une el Camino Mozárabe con la Vía de la Plata?</summary><div><p>En Mérida. Desde allí sigues por la Vía de la Plata hasta Santiago.</p></div></details><details><summary>¿Hay GPX del Camino Mozárabe?</summary><div><p>Sí. Lo descargas en el mapa de esta guía. Está sacado de OpenStreetMap.</p></div></details></div>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Otras rutas en bici por Andalucía</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Para seguir hacia el norte, mira la <a href=\"/rutas/via-de-la-plata-en-bicicleta/\">Vía de la Plata</a>. Si buscas más rutas en el sur, tienes la <a href=\"/rutas/transandalus-en-bicicleta/\">TransAndalus</a> y <a href=\"/rutas/cicloturismo-en-andalucia/\">cicloturismo en Andalucía</a>. Tienes todas las guías del Camino en la <a href=\"/viajar/camino-de-santiago-en-bicicleta/\">guía general del Camino de Santiago en bici</a> y el resto de rutas en las <a href=\"/rutas/mejores-rutas-en-espana-para-cicloturismo/\">rutas de cicloturismo en España</a>.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h2 id=\"bsv-fuentes\">Fuentes y última actualización</h2><p><strong>Última revisión:</strong> 30 de diciembre de 2026.</p><ul><li>Etapas y distancias: <a href=\"https://www.gronze.com/camino-mozarabe\" rel=\"noopener noreferrer\">Gronze, Camino Mozárabe</a>. Los planes en bici juntan sus etapas a pie.</li><li>Mejor época y ramales: <a href=\"https://www.gronze.com/camino-mozarabe/informacion\" rel=\"noopener noreferrer\">Gronze, información del Camino Mozárabe</a>.</li><li>Ramales y unión en Córdoba y Mérida: <a href=\"https://www.andalucia.org/es/rutas-camino-mozarabe-de-santiago\" rel=\"noopener noreferrer\">Turismo de Andalucía</a>.</li><li>Requisitos de la Compostela: <a href=\"https://oficinadelperegrino.com/peregrinacion/la-compostela/\" rel=\"noopener noreferrer\">Oficina del Peregrino</a>.</li><li>Envío de la bici: <a href=\"https://www.correos.es/es/es/particulares/enviar/envios-nacionales/envio-de-bicicletas\" rel=\"noopener noreferrer\">Correos, Paq Bicicleta</a>.</li><li>Trazado: OpenStreetMap.</li><li>Foto de portada: <a href=\"https://commons.wikimedia.org/wiki/File:Fortaleza_de_la_Mota_de_Alcal%C3%A1_la_Real.jpg\" rel=\"noopener noreferrer\">JuanFrancisco89 · CC BY-SA 4.0 · Wikimedia Commons</a>.</li></ul>"
+      },
+      {
+        "type": "html",
+        "value": "<p><strong>¿Preparando tu próxima ruta en bici?</strong></p>"
+      }
+    ]
+  },
+  {
+    "path": "/rutas/camino-sanabres-en-bicicleta",
+    "title": "Camino Sanabrés en bici: etapas de Zamora a Santiago",
+    "excerpt": "Camino Sanabrés en bicicleta: unos 361,8 km de Granja de Moreruela a Santiago por Puebla de Sanabria y Ourense, planes de 5 a 7 días, variantes de Laza y Verín, Compostela, mapa y GPX.",
+    "image": "/images/routes.jpg",
+    "date": "2026-12-30",
+    "kind": "article",
+    "blocks": [
+      {
+        "type": "html",
+        "value": "<p><strong>El Camino Sanabrés en bici son unos 361,8 km de Granja de Moreruela, en Zamora, a Santiago por Puebla de Sanabria y Ourense.</strong> Es la parte final de la Vía de la Plata: deja la ruta hacia Astorga, entra en Galicia por la montaña y llega a Santiago por el interior. En bici se hace en 5 a 7 días.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Aquí tienes los planes de etapas en bici, las dos variantes (por Laza o por Verín) y desde dónde salir para tener la Compostela.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<div class=\"bs-ficha\"><div><i class=\"bs-i\" data-i=\"distancia\"></i><span>Granja de Moreruela – Santiago</span><strong>361,8 km</strong></div><div><i class=\"bs-i\" data-i=\"dias\"></i><span>En bici</span><strong>5 a 7 días</strong></div></div>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Camino Sanabrés en bici: datos clave</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<table><tbody><tr><th>Salida</th><td>Granja de Moreruela (Zamora), donde se separa de la Vía de la Plata hacia Astorga</td></tr><tr><th>Distancia</th><td>361,8 km por Laza, sumando las etapas de Gronze</td></tr><tr><th>Por dónde</th><td>Tábara, Puebla de Sanabria, Lubián, A Gudiña, Ourense y Silleda</td></tr><tr><th>Compostela en bici</th><td>Sal de Lubián (217,9 km) o antes</td></tr><tr><th>En Galicia</th><td>222,5 km por Laza y 253,3 km por Verín, según la Xunta</td></tr></tbody></table>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Mapa del Camino Sanabrés</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<div class=\"bs-mapa-ruta\" data-mapa=\"camino-sanabres-en-bicicleta\"></div>"
+      },
+      {
+        "type": "html",
+        "value": "<p>El trazado es el del Camino Sanabrés en OpenStreetMap, de Granja de Moreruela a Santiago. Puedes descargar el GPX.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Plan de etapas en bici</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Cada plan junta etapas a pie enteras, así que siempre acabas el día en un pueblo.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h3>En 7 días</h3>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Unos 52 km al día.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<table><thead><tr><th>Día</th><th>Tramo</th><th>Km</th></tr></thead><tbody><tr><td>1</td><td>Granja de Moreruela – Santa Marta de Tera</td><td>48,0</td></tr><tr><td>2</td><td>Santa Marta de Tera – Mombuey</td><td>36,1</td></tr><tr><td>3</td><td>Mombuey – Lubián</td><td>59,8</td></tr><tr><td>4</td><td>Lubián – Laza</td><td>57,7</td></tr><tr><td>5</td><td>Laza – Ourense</td><td>54,8</td></tr><tr><td>6</td><td>Ourense – Silleda</td><td>64,8</td></tr><tr><td>7</td><td>Silleda – Santiago de Compostela</td><td>40,6</td></tr></tbody></table>"
+      },
+      {
+        "type": "html",
+        "value": "<h3>En 6 días</h3>"
+      },
+      {
+        "type": "html",
+        "value": "<table><thead><tr><th>Día</th><th>Tramo</th><th>Km</th></tr></thead><tbody><tr><td>1</td><td>Granja de Moreruela – Santa Marta de Tera</td><td>48,0</td></tr><tr><td>2</td><td>Santa Marta de Tera – Puebla de Sanabria</td><td>67,8</td></tr><tr><td>3</td><td>Puebla de Sanabria – A Gudiña</td><td>51,8</td></tr><tr><td>4</td><td>A Gudiña – Xunqueira de Ambía</td><td>67,0</td></tr><tr><td>5</td><td>Xunqueira de Ambía – O Castro</td><td>58,6</td></tr><tr><td>6</td><td>O Castro (Dozón) – Santiago de Compostela</td><td>68,6</td></tr></tbody></table>"
+      },
+      {
+        "type": "html",
+        "value": "<h3>En 5 días</h3>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Unos 72 km al día. Solo si vas ligero.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<table><thead><tr><th>Día</th><th>Tramo</th><th>Km</th></tr></thead><tbody><tr><td>1</td><td>Granja de Moreruela – Mombuey</td><td>84,1</td></tr><tr><td>2</td><td>Mombuey – A Gudiña</td><td>83,5</td></tr><tr><td>3</td><td>A Gudiña – Xunqueira de Ambía</td><td>67,0</td></tr><tr><td>4</td><td>Xunqueira de Ambía – O Castro</td><td>58,6</td></tr><tr><td>5</td><td>O Castro (Dozón) – Santiago de Compostela</td><td>68,6</td></tr></tbody></table>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Variantes: por Laza o por Verín</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Pasado A Gudiña, el camino se divide hasta Ourense.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<ul><li><strong>Por Laza</strong>: 88,8 km de A Gudiña a Ourense. Es la ruta de los planes de esta guía.</li><li><strong>Por Verín</strong>: 119,2 km, por Verín, Xinzo de Limia y Allariz.</li></ul>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>La Compostela en bici: desde dónde salir</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p>En bici, la <a href=\"https://oficinadelperegrino.com/peregrinacion/la-compostela/\" rel=\"noopener noreferrer\">Oficina del Peregrino</a> pide 200 km. Estas son las distancias a Santiago desde cada pueblo de etapa, por Laza:</p>"
+      },
+      {
+        "type": "html",
+        "value": "<table><thead><tr><th>Desde</th><th>Km a Santiago</th><th>¿Vale para la Compostela en bici?</th></tr></thead><tbody><tr><td>Puebla de Sanabria</td><td>246,0</td><td>Sí</td></tr><tr><td>Lubián</td><td>217,9</td><td>Sí</td></tr><tr><td>A Gudiña</td><td>194,2</td><td>No</td></tr><tr><td>Ourense</td><td>105,4</td><td>No</td></tr></tbody></table>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Desde Ourense, que es una salida muy habitual a pie, en bici no te llega.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Cómo llegar y cómo volver</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<ul><li><strong>A Zamora y Puebla de Sanabria</strong> llega el tren. Consulta en Renfe las condiciones para llevar la bici.</li><li><strong>Volver con la bici</strong>: Correos tiene el Paq Bicicleta para enviarla, con caja de 150 × 30 × 90 cm y hasta 20 kg. Si vuelves en tren o autobús, consulta antes las condiciones para llevar la bici.</li></ul>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Preguntas frecuentes sobre el Camino Sanabrés en bici</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<div class=\"bs-faq\"><details><summary>¿Cuántos kilómetros tiene el Camino Sanabrés?</summary><div><p>Unos 361,8 km de Granja de Moreruela a Santiago por Laza, sumando las etapas de Gronze.</p></div></details><details><summary>¿Cuántos días se tarda en bici?</summary><div><p>Entre 5 y 7 días, a unos 52 a 72 km al día.</p></div></details><details><summary>¿Desde dónde salgo para tener la Compostela en bici?</summary><div><p>Desde Lubián (217,9 km) o antes. Desde A Gudiña o desde Ourense ya no llegas a los 200 km.</p></div></details><details><summary>¿Es lo mismo el Camino Sanabrés que la Vía de la Plata?</summary><div><p>Es su parte final. La Vía de la Plata viene de Sevilla y en Granja de Moreruela gira hacia Sanabria y Galicia.</p></div></details></div>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Otras rutas del Camino de Santiago en bici</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Si quieres hacerlo desde Sevilla, tienes la guía completa de la <a href=\"/rutas/via-de-la-plata-en-bicicleta/\">Vía de la Plata en bici</a>. El <a href=\"/rutas/camino-de-invierno-en-bicicleta/\">Camino de Invierno</a> también acaba por este tramo, desde Silleda. Tienes todas las guías del Camino en la <a href=\"/viajar/camino-de-santiago-en-bicicleta/\">guía general del Camino de Santiago en bici</a> y el resto de rutas en las <a href=\"/rutas/mejores-rutas-en-espana-para-cicloturismo/\">rutas de cicloturismo en España</a>.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h2 id=\"bsv-fuentes\">Fuentes y última actualización</h2><p><strong>Última revisión:</strong> 30 de diciembre de 2026.</p><ul><li>Etapas y distancias: <a href=\"https://www.gronze.com/via-plata\" rel=\"noopener noreferrer\">Gronze, Vía de la Plata</a> (etapas 24B a 37B y variante por Verín). Los planes en bici juntan sus etapas a pie.</li><li>Longitud del tramo gallego: <a href=\"https://www.caminodesantiago.gal/es/planifica/las-rutas/via-de-la-plata\" rel=\"noopener noreferrer\">Xunta, Vía de la Plata</a>.</li><li>Requisitos de la Compostela: <a href=\"https://oficinadelperegrino.com/peregrinacion/la-compostela/\" rel=\"noopener noreferrer\">Oficina del Peregrino</a>.</li><li>Envío de la bici: <a href=\"https://www.correos.es/es/es/particulares/enviar/envios-nacionales/envio-de-bicicletas\" rel=\"noopener noreferrer\">Correos, Paq Bicicleta</a>.</li><li>Trazado: OpenStreetMap.</li><li>Foto de portada: <a href=\"https://commons.wikimedia.org/wiki/File:Castillo_de_Puebla_de_Sanabria_(Zamora).JPG\" rel=\"noopener noreferrer\">Vegafotoswiki · CC BY-SA 3.0 · Wikimedia Commons</a>.</li></ul>"
+      },
+      {
+        "type": "html",
+        "value": "<p><strong>¿Preparando tu próxima ruta en bici?</strong></p>"
+      }
+    ]
+  },
+  {
+    "path": "/rutas/camino-de-fisterra-y-muxia-en-bicicleta",
+    "title": "Camino de Fisterra y Muxía en bici: etapas desde Santiago",
+    "excerpt": "Camino de Fisterra y Muxía en bicicleta: 89 km de Santiago a Fisterra y 87 a Muxía, planes de 2 y 3 días, el enlace entre los dos, la Fisterrana y la Muxiana, mapa y GPX.",
+    "image": "/images/routes.jpg",
+    "date": "2026-12-30",
+    "kind": "article",
+    "blocks": [
+      {
+        "type": "html",
+        "value": "<p><strong>El Camino de Fisterra y Muxía en bici son 89 km de Santiago a Fisterra o 87 km a Muxía, según la Xunta.</strong> Es el único camino que sale de Santiago en vez de llegar: va hacia el oeste, hasta la Costa da Morte. En bici se hace en 2 o 3 días, y si vas a los dos sitios, unos 115 km.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Aquí tienes los planes en bici, el enlace entre Fisterra y Muxía y los certificados que te dan al llegar.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<div class=\"bs-ficha\"><div><i class=\"bs-i\" data-i=\"distancia\"></i><span>Santiago – Fisterra</span><strong>89 km</strong></div><div><i class=\"bs-i\" data-i=\"dias\"></i><span>En bici</span><strong>2 o 3 días</strong></div></div>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Camino de Fisterra y Muxía en bici: datos clave</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<table><tbody><tr><th>Salida</th><td>Santiago de Compostela</td></tr><tr><th>Distancia</th><td>89 km a Fisterra y 87 a Muxía, según la Xunta</td></tr><tr><th>Los dos destinos</th><td>Entre 113 y 117 km según el orden, con el enlace de 27,8 km entre Fisterra y Muxía</td></tr><tr><th>Dificultad</th><td>Media, según la Xunta</td></tr><tr><th>Certificados</th><td>La Fisterrana en Fisterra y la Muxiana en Muxía</td></tr></tbody></table>"
+      },
+      {
+        "type": "html",
+        "value": "<p>La <a href=\"https://www.caminodesantiago.gal/es/planifica/las-rutas/camino-de-fisterra-e-muxia\" rel=\"noopener noreferrer\">Xunta</a> da 89 km a Fisterra y 87 a Muxía. La suma de etapas de <a href=\"https://www.gronze.com/santiago-finisterre\" rel=\"noopener noreferrer\">Gronze</a> sale 86,2 y 85,3 km. Los planes usan las de Gronze.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Mapa del Camino de Fisterra y Muxía</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<div class=\"bs-mapa-ruta\" data-mapa=\"camino-de-fisterra-y-muxia-en-bicicleta\"></div>"
+      },
+      {
+        "type": "html",
+        "value": "<p>El trazado es el del camino a pie en OpenStreetMap, de Santiago a Fisterra pasando por Muxía. Puedes descargar el GPX.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Plan de etapas en bici</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<h3>A Fisterra en 2 días</h3>"
+      },
+      {
+        "type": "html",
+        "value": "<table><thead><tr><th>Día</th><th>Tramo</th><th>Km</th></tr></thead><tbody><tr><td>1</td><td>Santiago de Compostela – Olveiroa</td><td>54,2</td></tr><tr><td>2</td><td>Olveiroa – Fisterra</td><td>32,0</td></tr></tbody></table>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Desde el pueblo de Fisterra al faro del cabo hay 3,2 km más.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h3>A Muxía en 2 días</h3>"
+      },
+      {
+        "type": "html",
+        "value": "<table><thead><tr><th>Día</th><th>Tramo</th><th>Km</th></tr></thead><tbody><tr><td>1</td><td>Santiago de Compostela – Olveiroa</td><td>54,2</td></tr><tr><td>2</td><td>Olveiroa – Muxía</td><td>31,1</td></tr></tbody></table>"
+      },
+      {
+        "type": "html",
+        "value": "<h3>A Muxía y Fisterra en 3 días</h3>"
+      },
+      {
+        "type": "html",
+        "value": "<p>El plan para ver los dos finales. El enlace entre Muxía y Fisterra está señalizado en los dos sentidos.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<table><thead><tr><th>Día</th><th>Tramo</th><th>Km</th></tr></thead><tbody><tr><td>1</td><td>Santiago de Compostela – Olveiroa</td><td>54,2</td></tr><tr><td>2</td><td>Olveiroa – Muxía</td><td>31,1</td></tr><tr><td>3</td><td>Muxía – Fisterra</td><td>27,6</td></tr></tbody></table>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Por dónde pasa</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<ul><li><strong>Ponte Maceira y Negreira</strong>: sales de Santiago hacia el oeste y cruzas el Tambre por el puente medieval de Ponte Maceira.</li><li><strong>Olveiroa</strong>: por el valle del Xallas. Aquí se separan los caminos a Fisterra y a Muxía.</li><li><strong>Corcubión y Fisterra</strong>: bajas a la costa y sigues por la orilla hasta el pueblo y el cabo.</li><li><strong>Muxía</strong>: el santuario da Virxe da Barca, sobre las rocas del mar.</li></ul>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>La Fisterrana y la Muxiana</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Como no acaba en Santiago, este camino no da la Compostela. Con la credencial sellada, al final te dan la <strong>Fisterrana</strong> en Fisterra, la <strong>Muxiana</strong> en Muxía o las dos, si llegas a los dos sitios caminando o pedaleando, según <a href=\"https://www.gronze.com/santiago-finisterre/informacion\" rel=\"noopener noreferrer\">Gronze</a>.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Cómo volver</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<ul><li><strong>A Santiago</strong>: hay quien vuelve pedaleando por el mismo camino. Si vuelves en autobús, consulta antes si admiten bicis.</li><li><strong>Volver con la bici</strong>: Correos tiene el Paq Bicicleta para enviarla, con caja de 150 × 30 × 90 cm y hasta 20 kg. Si vuelves en tren o autobús, consulta antes las condiciones para llevar la bici.</li></ul>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Preguntas frecuentes sobre el Camino de Fisterra en bici</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<div class=\"bs-faq\"><details><summary>¿Cuántos kilómetros hay de Santiago a Fisterra?</summary><div><p>89 km según la Xunta, y 87 km a Muxía.</p></div></details><details><summary>¿Cuántos días se tarda en bici?</summary><div><p>Dos días a Fisterra o a Muxía. Tres, si vas a los dos sitios.</p></div></details><details><summary>¿Dan la Compostela por el Camino de Fisterra?</summary><div><p>No, porque no acaba en Santiago. Te dan la Fisterrana en Fisterra y la Muxiana en Muxía.</p></div></details><details><summary>¿Primero Fisterra o Muxía?</summary><div><p>Las dos opciones valen: el enlace de 27,8 km entre Fisterra y Muxía está señalizado en los dos sentidos.</p></div></details></div>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Otras rutas del Camino de Santiago en bici</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Es el final perfecto de cualquier camino: el <a href=\"/rutas/camino-frances-en-bicicleta/\">Francés</a>, el <a href=\"/rutas/camino-portugues-en-bicicleta/\">Portugués</a> o el <a href=\"/rutas/camino-ingles-en-bicicleta/\">Inglés</a>. Tienes todas las guías del Camino en la <a href=\"/viajar/camino-de-santiago-en-bicicleta/\">guía general del Camino de Santiago en bici</a> y el resto de rutas en las <a href=\"/rutas/mejores-rutas-en-espana-para-cicloturismo/\">rutas de cicloturismo en España</a>.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h2 id=\"bsv-fuentes\">Fuentes y última actualización</h2><p><strong>Última revisión:</strong> 30 de diciembre de 2026.</p><ul><li>Longitudes oficiales y dificultad: <a href=\"https://www.caminodesantiago.gal/es/planifica/las-rutas/camino-de-fisterra-e-muxia\" rel=\"noopener noreferrer\">Xunta, Camino de Fisterra y Muxía</a>.</li><li>Etapas, enlace y certificados: <a href=\"https://www.gronze.com/santiago-finisterre\" rel=\"noopener noreferrer\">Gronze, Fisterra y Muxía</a> y <a href=\"https://www.gronze.com/santiago-finisterre/informacion\" rel=\"noopener noreferrer\">su página de información</a>.</li><li>Envío de la bici: <a href=\"https://www.correos.es/es/es/particulares/enviar/envios-nacionales/envio-de-bicicletas\" rel=\"noopener noreferrer\">Correos, Paq Bicicleta</a>.</li><li>Trazado: OpenStreetMap.</li><li>Foto de portada: <a href=\"https://commons.wikimedia.org/wiki/File:Santuario_da_Virxe_da_Barca,_Mux%C3%ADa,_Mai_2026_15.jpg\" rel=\"noopener noreferrer\">JensKunstfreund · CC BY-SA 4.0 · Wikimedia Commons</a>.</li></ul>"
+      },
+      {
+        "type": "html",
+        "value": "<p><strong>¿Preparando tu próxima ruta en bici?</strong></p>"
+      }
+    ]
+  },
+  {
+    "path": "/rutas/camino-del-salvador-en-bicicleta",
+    "title": "Camino del Salvador en bici: etapas de León a Oviedo",
+    "excerpt": "Camino del Salvador en bicicleta: unos 119,4 km de León a Oviedo por el puerto de Pajares, planes de 2 y 3 días, la etapa de montaña, el aviso de la N-630, la Salvadorana, mapa y GPX.",
+    "image": "/images/routes.jpg",
+    "date": "2026-12-30",
+    "kind": "article",
+    "blocks": [
+      {
+        "type": "html",
+        "value": "<p><strong>El Camino del Salvador en bici son unos 119,4 km de León a Oviedo, cruzando la cordillera Cantábrica.</strong> Es corto pero muy duro: Gronze lo describe como muy exigente, con dos collados de más de 1.500 m y casi todo por caminos de tierra y senderos. En bici se hace en 2 o 3 días, y en Oviedo puedes seguir por el Camino Primitivo.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Aquí tienes los planes de etapas, el tramo de montaña que hay que conocer y por qué no debes tirar por la carretera N-630.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<div class=\"bs-ficha\"><div><i class=\"bs-i\" data-i=\"distancia\"></i><span>León – Oviedo</span><strong>119,4 km</strong></div><div><i class=\"bs-i\" data-i=\"dias\"></i><span>En bici</span><strong>2 o 3 días</strong></div></div>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Camino del Salvador en bici: datos clave</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<table><tbody><tr><th>Salida</th><td>León, en el Camino Francés</td></tr><tr><th>Llegada</th><td>Oviedo, donde empieza el Camino Primitivo</td></tr><tr><th>Distancia</th><td>119,4 km sumando las etapas de Gronze</td></tr><tr><th>Puntos altos</th><td>Dos collados de 1.568 y 1.564 m y el puerto de Pajares, a 1.378 m</td></tr><tr><th>Firme</th><td>Sobre todo caminos de tierra y senderos, según Gronze</td></tr><tr><th>Certificado</th><td>La Salvadorana, en la catedral de Oviedo</td></tr></tbody></table>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Mapa del Camino del Salvador</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<div class=\"bs-mapa-ruta\" data-mapa=\"camino-del-salvador-en-bicicleta\"></div>"
+      },
+      {
+        "type": "html",
+        "value": "<p>El trazado es el del camino a pie en OpenStreetMap, de León a Oviedo. Puedes descargar el GPX.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Plan de etapas en bici</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<h3>En 3 días</h3>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Unos 40 km al día. Es el plan que recomendamos con alforjas, porque el segundo día cruzas la montaña.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<table><thead><tr><th>Día</th><th>Tramo</th><th>Km</th></tr></thead><tbody><tr><td>1</td><td>León – Poladura de la Tercia</td><td>50,5</td></tr><tr><td>2</td><td>Poladura de la Tercia – Pola de Lena</td><td>37,3</td></tr><tr><td>3</td><td>Pola de Lena – Oviedo</td><td>31,6</td></tr></tbody></table>"
+      },
+      {
+        "type": "html",
+        "value": "<h3>En 2 días</h3>"
+      },
+      {
+        "type": "html",
+        "value": "<p>Solo si vas ligero y entrenado.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<table><thead><tr><th>Día</th><th>Tramo</th><th>Km</th></tr></thead><tbody><tr><td>1</td><td>León – Pajares</td><td>64,0</td></tr><tr><td>2</td><td>Pajares – Oviedo</td><td>55,4</td></tr></tbody></table>"
+      },
+      {
+        "type": "html",
+        "value": "<h3>Las etapas a pie</h3>"
+      },
+      {
+        "type": "html",
+        "value": "<table><thead><tr><th>Etapa a pie</th><th>Tramo</th><th>Km</th></tr></thead><tbody><tr><td>1</td><td>León – La Robla</td><td>27,2</td></tr><tr><td>2</td><td>La Robla – Poladura de la Tercia</td><td>23,3</td></tr><tr><td>3</td><td>Poladura de la Tercia – Pajares</td><td>13,5</td></tr><tr><td>4</td><td>Pajares – Pola de Lena</td><td>23,8</td></tr><tr><td>5</td><td>Pola de Lena – Mieres</td><td>13,6</td></tr><tr><td>6</td><td>Mieres – Oviedo</td><td>18,0</td></tr></tbody></table>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>El tramo de montaña</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<ul><li><strong>Poladura de la Tercia – Pajares</strong>: <a href=\"https://www.gronze.com/etapa/poladura-tercia/pajares\" rel=\"noopener noreferrer\">Gronze</a> la llama la etapa reina. Son 13,5 km sin ningún pueblo en medio, con los dos collados de 1.568 y 1.564 m. Está bien señalizada, pero es una ruta de montaña y el tiempo cambia rápido.</li><li><strong>Con la bici</strong>: buena parte de este camino son senderos. Con alforjas, cuenta con empujar en algunos tramos y ve sin prisa.</li><li><strong>La N-630</strong>: Gronze avisa de que la carretera nacional N-630 «no es una opción ni para caminantes ni para ciclistas». Es una de las más peligrosas de España y ha habido accidentes con víctimas. No la uses como atajo, ni con buen tiempo ni con lluvia o nieve.</li></ul>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Credencial y Salvadorana</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<ul><li>Puedes usar la credencial general del Camino de Santiago o la específica del Camino del Salvador, que venden en León (en el albergue de las Carbajalas y en otros albergues de la ciudad).</li><li>Pon al menos un sello al día. Con la credencial sellada, en la catedral de Oviedo te dan la <strong>Salvadorana</strong>, según <a href=\"https://www.gronze.com/camino-salvador/informacion\" rel=\"noopener noreferrer\">Gronze</a>.</li></ul>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>De Oviedo a Santiago</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p>En Oviedo empieza el <a href=\"/rutas/camino-primitivo-en-bicicleta/\">Camino Primitivo</a>, que llega a Santiago por Lugo. Gronze cuenta que mucha gente hace el Salvador y después el Primitivo. Si quieres la Compostela, pregunta antes en la <a href=\"https://oficinadelperegrino.com/peregrinacion/la-compostela/\" rel=\"noopener noreferrer\">Oficina del Peregrino</a> cómo te cuentan los dos caminos seguidos.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Cómo llegar y cómo volver</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<ul><li><strong>A León</strong> llega el tren. Consulta en Renfe las condiciones para llevar la bici.</li><li><strong>Volver con la bici</strong>: Correos tiene el Paq Bicicleta para enviarla, con caja de 150 × 30 × 90 cm y hasta 20 kg. Si vuelves en tren o autobús, consulta antes las condiciones para llevar la bici.</li></ul>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Preguntas frecuentes sobre el Camino del Salvador en bici</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<div class=\"bs-faq\"><details><summary>¿Cuántos kilómetros tiene el Camino del Salvador?</summary><div><p>Unos 120 km de León a Oviedo. La suma de etapas de Gronze da 119,4 km.</p></div></details><details><summary>¿Se puede hacer el Camino del Salvador en bici?</summary><div><p>Sí, pero es muy duro: va casi todo por caminos de tierra y senderos de montaña. En algunos tramos tocará empujar.</p></div></details><details><summary>¿Cuántos días se tarda en bici?</summary><div><p>2 o 3 días. Con alforjas, mejor en 3.</p></div></details><details><summary>¿Puedo ir por la N-630 para evitar la montaña?</summary><div><p>No. Gronze avisa de que no es una opción ni para caminantes ni para ciclistas, por el riesgo de accidente.</p></div></details></div>"
+      },
+      {
+        "type": "html",
+        "value": "<h2>Otras rutas del Camino de Santiago en bici</h2>"
+      },
+      {
+        "type": "html",
+        "value": "<p>El Salvador sale del <a href=\"/rutas/camino-frances-en-bicicleta/\">Camino Francés</a> en León y se continúa por el <a href=\"/rutas/camino-primitivo-en-bicicleta/\">Camino Primitivo</a>. Tienes todas las guías del Camino en la <a href=\"/viajar/camino-de-santiago-en-bicicleta/\">guía general del Camino de Santiago en bici</a> y el resto de rutas en las <a href=\"/rutas/mejores-rutas-en-espana-para-cicloturismo/\">rutas de cicloturismo en España</a>.</p>"
+      },
+      {
+        "type": "html",
+        "value": "<h2 id=\"bsv-fuentes\">Fuentes y última actualización</h2><p><strong>Última revisión:</strong> 30 de diciembre de 2026.</p><ul><li>Etapas y distancias: <a href=\"https://www.gronze.com/camino-salvador\" rel=\"noopener noreferrer\">Gronze, Camino del Salvador</a>.</li><li>Altitudes, firme, aviso de la N-630, credencial y Salvadorana: <a href=\"https://www.gronze.com/camino-salvador/informacion\" rel=\"noopener noreferrer\">Gronze, información del Camino del Salvador</a>.</li><li>Etapa Poladura de la Tercia – Pajares: <a href=\"https://www.gronze.com/etapa/poladura-tercia/pajares\" rel=\"noopener noreferrer\">Gronze</a>.</li><li>Envío de la bici: <a href=\"https://www.correos.es/es/es/particulares/enviar/envios-nacionales/envio-de-bicicletas\" rel=\"noopener noreferrer\">Correos, Paq Bicicleta</a>.</li><li>Trazado: OpenStreetMap.</li><li>Foto de portada: <a href=\"https://commons.wikimedia.org/wiki/File:Camino_de_San_Salvador,_Arb%C3%A1s_del_Puerto_02.jpg\" rel=\"noopener noreferrer\">Mongolo1984 · CC BY-SA 4.0 · Wikimedia Commons</a>.</li></ul>"
+      },
+      {
+        "type": "html",
+        "value": "<p><strong>¿Preparando tu próxima ruta en bici?</strong></p>"
       }
     ]
   }

@@ -23,6 +23,13 @@ export const RUTAS_FILTRO: RutaFiltro[] = [
   { path: '/rutas/transpirenaica-en-bicicleta', tipo: 'bikepacking', dias: [6, 16] },
   { path: '/rutas/ruta-montanas-vacias', tipo: 'bikepacking', dias: [4, 10] },
   { path: '/rutas/via-verde-de-la-sierra', tipo: 'faciles', dias: [1, 1] },
+  // tanda Camino 30/12/2026
+  { path: '/rutas/camino-lebaniego-en-bicicleta', tipo: 'camino', dias: [1, 2] },
+  { path: '/rutas/camino-ingles-en-bicicleta', tipo: 'camino', dias: [1, 3] },
+  { path: '/rutas/camino-mozarabe-en-bicicleta', tipo: 'camino', dias: [4, 12] },
+  { path: '/rutas/camino-sanabres-en-bicicleta', tipo: 'camino', dias: [5, 7] },
+  { path: '/rutas/camino-de-fisterra-y-muxia-en-bicicleta', tipo: 'camino', dias: [2, 3] },
+  { path: '/rutas/camino-del-salvador-en-bicicleta', tipo: 'camino', dias: [2, 3] },
   { path: '/eurovelo/eurovelo-8', tipo: 'eurovelo' },
   { path: '/rutas/via-verde-santander-mediterraneo', tipo: 'faciles', dias: [10, 10] },
   { path: '/rutas/etapas-pirinexus', tipo: 'bikepacking', dias: [2, 7] },

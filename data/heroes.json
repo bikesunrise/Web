@@ -808,5 +808,41 @@
   "credito": "jglsongs · CC BY 2.0 · Wikimedia Commons",
   "enlace": "https://commons.wikimedia.org/wiki/File:Bicicleta_naranja_3.jpg",
   "alt": "Ruedas de bicicletas naranjas con guardabarros aparcadas sobre adoquines"
+ },
+ "/rutas/camino-lebaniego-en-bicicleta": {
+  "src": "/images/heroes/rutas-camino-lebaniego-en-bicicleta.webp",
+  "credito": "Simon Burchell · CC BY-SA 4.0 · Wikimedia Commons",
+  "enlace": "https://commons.wikimedia.org/wiki/File:Mirador_de_San_Miguel,_Camale%C3%B1o_03.jpg",
+  "alt": "Valle de Liébana desde el mirador de San Miguel, junto al monasterio de Santo Toribio"
+ },
+ "/rutas/camino-ingles-en-bicicleta": {
+  "src": "/images/heroes/rutas-camino-ingles-en-bicicleta.webp",
+  "credito": "CARLOS TEIXIDOR CADENAS · CC BY-SA 4.0 · Wikimedia Commons",
+  "enlace": "https://commons.wikimedia.org/wiki/File:Betanzos_desde_el_puente_viejo,_o_Ponte_Vella._Galicia,_Espa%C3%B1a.jpg",
+  "alt": "Betanzos desde el puente viejo, por donde pasa el Camino Inglés"
+ },
+ "/rutas/camino-mozarabe-en-bicicleta": {
+  "src": "/images/heroes/rutas-camino-mozarabe-en-bicicleta.webp",
+  "credito": "JuanFrancisco89 · CC BY-SA 4.0 · Wikimedia Commons",
+  "enlace": "https://commons.wikimedia.org/wiki/File:Fortaleza_de_la_Mota_de_Alcal%C3%A1_la_Real.jpg",
+  "alt": "Fortaleza de la Mota sobre Alcalá la Real, en el Camino Mozárabe"
+ },
+ "/rutas/camino-sanabres-en-bicicleta": {
+  "src": "/images/heroes/rutas-camino-sanabres-en-bicicleta.webp",
+  "credito": "Vegafotoswiki · CC BY-SA 3.0 · Wikimedia Commons",
+  "enlace": "https://commons.wikimedia.org/wiki/File:Castillo_de_Puebla_de_Sanabria_(Zamora).JPG",
+  "alt": "Castillo de Puebla de Sanabria, en el Camino Sanabrés"
+ },
+ "/rutas/camino-de-fisterra-y-muxia-en-bicicleta": {
+  "src": "/images/heroes/rutas-camino-de-fisterra-y-muxia-en-bicicleta.webp",
+  "credito": "JensKunstfreund · CC BY-SA 4.0 · Wikimedia Commons",
+  "enlace": "https://commons.wikimedia.org/wiki/File:Santuario_da_Virxe_da_Barca,_Mux%C3%ADa,_Mai_2026_15.jpg",
+  "alt": "Santuario da Virxe da Barca, en Muxía, final del camino"
+ },
+ "/rutas/camino-del-salvador-en-bicicleta": {
+  "src": "/images/heroes/rutas-camino-del-salvador-en-bicicleta.webp",
+  "credito": "Mongolo1984 · CC BY-SA 4.0 · Wikimedia Commons",
+  "enlace": "https://commons.wikimedia.org/wiki/File:Camino_de_San_Salvador,_Arb%C3%A1s_del_Puerto_02.jpg",
+  "alt": "Valle de Arbás del Puerto, en la etapa reina del Camino del Salvador"
  }
 }
