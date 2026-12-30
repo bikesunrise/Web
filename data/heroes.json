@@ -844,5 +844,23 @@
   "credito": "Mongolo1984 · CC BY-SA 4.0 · Wikimedia Commons",
   "enlace": "https://commons.wikimedia.org/wiki/File:Camino_de_San_Salvador,_Arb%C3%A1s_del_Puerto_02.jpg",
   "alt": "Valle de Arbás del Puerto, en la etapa reina del Camino del Salvador"
+ },
+ "/rutas/camino-natural-del-guadiana": {
+  "src": "/images/heroes/rutas-camino-natural-del-guadiana.webp",
+  "credito": "M.Peinado from Alcalá de Henares, España · CC BY 2.0 · Wikimedia Commons",
+  "enlace": "https://commons.wikimedia.org/wiki/File:000424_-_Lagunas_de_Ruidera_(3308282099).jpg",
+  "alt": "Lagunas de Ruidera, junto al nacimiento del Guadiana, entre Ciudad Real y Albacete"
+ },
+ "/rutas/senda-del-duero-en-bicicleta": {
+  "src": "/images/heroes/rutas-senda-del-duero-en-bicicleta.webp",
+  "credito": "Tres1416 · Public domain · Wikimedia Commons",
+  "enlace": "https://commons.wikimedia.org/wiki/File:El_almezal_de_Mieza.jpg",
+  "alt": "El almezal de Mieza, en los Arribes del Duero, visto desde el mirador del Colagón del Tío Paco"
+ },
+ "/rutas/camino-natural-del-tajo": {
+  "src": "/images/heroes/rutas-camino-natural-del-tajo.webp",
+  "credito": "Alta Falisa · CC BY-SA 4.0 · Wikimedia Commons",
+  "enlace": "https://commons.wikimedia.org/wiki/File:Alc%C3%A1ntara,_Puente_Romano.jpg",
+  "alt": "Puente romano de Alcántara sobre el río Tajo, en Cáceres"
  }
 }

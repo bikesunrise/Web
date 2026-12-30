@@ -63,6 +63,9 @@ import caminoMozarabeEnBicicleta from '@/data/guias/camino-mozarabe-en-bicicleta
 import caminoSanabresEnBicicleta from '@/data/guias/camino-sanabres-en-bicicleta.json';
 import caminoDeFisterraYMuxiaEnBicicleta from '@/data/guias/camino-de-fisterra-y-muxia-en-bicicleta.json';
 import caminoDelSalvadorEnBicicleta from '@/data/guias/camino-del-salvador-en-bicicleta.json';
+import sendaDelDueroEnBicicleta from '@/data/guias/senda-del-duero-en-bicicleta.json';
+import caminoNaturalDelTajo from '@/data/guias/camino-natural-del-tajo.json';
+import caminoNaturalDelGuadiana from '@/data/guias/camino-natural-del-guadiana.json';
 import donanaEnBicicleta from '@/data/guias/donana-en-bicicleta.json';
 import rutaMontanasVacias from '@/data/guias/ruta-montanas-vacias.json';
 import type { Guia } from '@/components/GuiaRuta';
@@ -131,6 +134,9 @@ export const GUIAS: Record<string, Guia> = {
   '/rutas/camino-sanabres-en-bicicleta': caminoSanabresEnBicicleta as unknown as Guia,
   '/rutas/camino-de-fisterra-y-muxia-en-bicicleta': caminoDeFisterraYMuxiaEnBicicleta as unknown as Guia,
   '/rutas/camino-del-salvador-en-bicicleta': caminoDelSalvadorEnBicicleta as unknown as Guia,
+  '/rutas/senda-del-duero-en-bicicleta': sendaDelDueroEnBicicleta as unknown as Guia,
+  '/rutas/camino-natural-del-tajo': caminoNaturalDelTajo as unknown as Guia,
+  '/rutas/camino-natural-del-guadiana': caminoNaturalDelGuadiana as unknown as Guia,
   '/rutas/donana-en-bicicleta': donanaEnBicicleta as unknown as Guia,
   '/rutas/ruta-montanas-vacias': rutaMontanasVacias as unknown as Guia,
 };
