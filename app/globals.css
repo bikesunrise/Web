@@ -308,6 +308,17 @@ h2,.atlas-heading h2,.section-opening h2,.mission h2,.story-copy h2,.gear-item h
 .bs-faq summary:focus-visible{outline:2px solid #b55332;outline-offset:2px;border-radius:6px}
 .bs-faq details>div{padding:0 46px 20px 4px}
 .bs-faq details>div p{margin:0 0 .6em;font-size:16.5px;line-height:1.7}
+/* Directorio tramo a tramo de la «Guía práctica» de las guías (contenido/guias/servicios.py) */
+.bs-dir{border-top:1.5px solid #294334;margin:8px 0 20px}
+.bs-dir details{border-bottom:1px solid #d6cfbd}
+.bs-dir summary{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:14px 4px;cursor:pointer;list-style:none;font:600 16.5px/1.35 var(--display);color:#294334}
+.bs-dir summary::-webkit-details-marker{display:none}
+.bs-dir summary::after{content:"";flex:none;width:26px;height:26px;border-radius:50%;background:#e6e0cf url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3E%3Cpath d='M9 15h12M15 9v12' stroke='%23294334' stroke-width='2' stroke-linecap='round'/%3E%3C/svg%3E") center/26px no-repeat;transition:transform .2s}
+.bs-dir details[open] summary::after{transform:rotate(45deg);background-color:#294334;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3E%3Cpath d='M9 15h12M15 9v12' stroke='%23fff' stroke-width='2' stroke-linecap='round'/%3E%3C/svg%3E")}
+.bs-dir summary:focus-visible{outline:2px solid #b55332;outline-offset:2px;border-radius:6px}
+.bs-dir details>div{padding:0 4px 16px}
+.bs-dir details>div ul{margin:0;padding-left:1.1em}
+.bs-dir details>div li{margin:0 0 .55em;font-size:15.5px;line-height:1.6}
 @media(max-width:700px){.bs-ficha{grid-template-columns:1fr 1fr}.bs-ficha>div:nth-child(3){border-left:0}.bs-ficha>div:nth-child(n+3){border-top:1px solid #d6cfbd}.bs-producto{grid-template-columns:1fr}.bs-procon{grid-template-columns:1fr}.bs-caja{padding:18px 18px 16px}.bs-caja>:not(.bs-caja-t){padding-left:0}.bs-faq details>div{padding-right:4px}}
 @media(prefers-reduced-motion:reduce){.bs-faq summary::after{transition:none}}
 .rich-block .bs-producto ul,.rich-block .bs-caja ul{background:none;border:0;box-shadow:none;border-radius:0;margin:0 0 16px;padding:0 0 0 1.1em}

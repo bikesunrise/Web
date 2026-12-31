@@ -34,12 +34,13 @@ export const MODIFICADO: Record<string, string> = Object.fromEntries([
 
 const sinEtiquetas = (h: string) => h.replace(/<[^>]+>/g, ' ').replace(/&nbsp;/g, ' ').replace(/&amp;/g, '&').replace(/&quot;/g, '"').replace(/&#0?39;/g, "'").replace(/\s+/g, ' ').trim();
 
-/** Preguntas frecuentes de los bloques <details><summary> → FAQPage (solo si hay al menos 2). */
+/** Preguntas frecuentes de los bloques <details><summary> → FAQPage (solo si hay al menos 2). Los <details data-bs-dir>
+ *  (directorio tramo a tramo de la «Guía práctica») no son preguntas y se saltan. */
 export function faqDe(htmls: string[]): object | undefined {
   const qa: object[] = [];
   for (const h of htmls) {
     if (!h.includes('<details')) continue;
-    for (const m of h.matchAll(/<details[^>]*>\s*<summary[^>]*>([\s\S]*?)<\/summary>([\s\S]*?)<\/details>/g)) {
+    for (const m of h.matchAll(/<details(?![^>]*data-bs-dir)[^>]*>\s*<summary[^>]*>([\s\S]*?)<\/summary>([\s\S]*?)<\/details>/g)) {
       const q = sinEtiquetas(m[1]), a = sinEtiquetas(m[2].replace(/<p>\s*(?:<(?:strong|b)>\s*)?<a\b[\s\S]*?<\/a>\s*(?:<\/(?:strong|b)>\s*)?<\/p>/g, ''));  // fuera los párrafos que solo son un enlace (p. ej. descuentos)
       if (q && a) qa.push({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } });
     }
